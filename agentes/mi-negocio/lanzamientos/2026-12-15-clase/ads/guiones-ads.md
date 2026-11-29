@@ -466,7 +466,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## O2-pod · 50 palos y sin sueldo
 
-**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~68 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~72 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al dueño que factura mucho y no le queda plata
 - **Su dolor:** Factura y no se puede pagar un sueldo
@@ -483,8 +483,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «Es que cada mes le vendés a gente nueva. Y a la gente nueva la pagás con pauta, cada vez más cara.»  
 «El margen está en el cliente que vuelve: la segunda compra te deja nueve veces más que la primera, porque no la pagás con anuncios.»  
 «Con un químico, que se termina, podés hacer que ese cliente te compre todos los meses. Eso se llama modelo de suscripción.»  
-[TARJETA: «$60M → $275M por mes»]  
-«Yo pasé de 60 a 275 millones por mes cuando dejé de venderle una sola vez a cada cliente.»  
+[TARJETA: «CPA: $75.000 · $275M por mes»]  
+«Yo hoy pago $75.000 por cada cliente y facturo $275M por mes. Me cierra porque ese cliente no me compra una vez: me compra todos los meses.»  
 
 ### CTA
 
@@ -574,27 +574,29 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «El martes 15 de diciembre a las 18 hs doy una clase privada y gratis donde te muestro cómo construir un ecommerce de químicos de más de un millón por día, con clientes que te compran todos los meses y sin renovar creativos cada semana. Los que asisten se llevan el sistema de agentes que renueva tus creativos en automático. Anotate con el link de acá abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## O6-piz · El CPA va a seguir subiendo
+## O6-piz · Pago $75.000 por cliente y me cierra
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~61 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~73 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al dueño al que el CPA le sube todos los meses
-- **Su dolor:** El CPA le come el margen
-- **Hacia dónde va el cuerpo:** Gana el que puede pagar más por cliente → $30.000 contra $90.000
+- **Su dolor:** El CPA le come el margen y apaga campañas
+- **Hacia dónde va el cuerpo:** Manu paga $75.000 por cliente y le cierra → porque el cliente vuelve todos los meses
 
 ### HOOK
 
-[ESCRIBE: «CPA $75.000»]  
-«El CPA va a seguir subiendo. La pregunta es si tu cliente vale lo suficiente para pagarlo.»  
+[ESCRIBE en grande: «CPA: $75.000»]  
+«Hoy pago $75.000 por cada cliente que consigo. Y me cierra.»  
 
 ### CUERPO
 
-[ESCRIBE: «COMPRA ÚNICA: $30.000»]  
-«En compra única, con mis números, lo máximo que puedo pagar por un cliente es $30.000.»  
-[ESCRIBE: «SUSCRIPCIÓN: $90.000»]  
-«Cuando ese cliente me compra todos los meses, puedo pagar $90.000. Y hoy opero en $75.000.»  
-«Gana el que puede pagar más por cada cliente. Y para eso tu cliente tiene que volver.»  
-«Con un químico, que se termina, eso se arma. Se llama modelo de suscripción, y casi ninguna marca que veo en Argentina lo está usando.»  
+«Si a vos te cobran eso, seguramente apagás la campaña. Vendiéndole una sola vez a cada cliente, no hay forma de que cierre.»  
+«A mí me cierra porque ese cliente no me compra una vez: me compra todos los meses.»  
+[ESCRIBE: «1 cliente → mes 1, mes 2, mes 3…»]  
+«Lo que pago para conseguirlo lo recupero con las compras que vienen después, sin volver a pagar pauta.»  
+«El CPA va a seguir subiendo para todos. Gana el que puede pagar más por cada cliente, y para eso tu cliente tiene que volver.»  
+«Con un químico, que se termina, eso se arma. Se llama modelo de suscripción.»  
+[CAPTURA: panel de suscriptores]  
+«Así facturo $275M por mes, con 3.943 clientes que me compran todos los meses.»  
 
 ### CTA
 
@@ -657,7 +659,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## M3-piz · Pagar el triple por cliente
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~58 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~63 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al dueño al que la pauta le come todo
 - **Su dolor:** Paga cada vez más por cliente
@@ -671,10 +673,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CUERPO
 
 «No tienen mejor producto ni mejores creativos. Tienen otro modelo.»  
-«Su cliente les compra todos los meses. Entonces cada cliente vale más, y pueden pagar más para conseguirlo.»  
-[ESCRIBE: «$30.000 → $90.000»]  
-«Con mis números: $30.000 por cliente en compra única, $90.000 cuando me compra todos los meses.»  
+[ESCRIBE: «CPA: $75.000»]  
+«Te doy mi caso: hoy pago $75.000 por cada cliente que consigo. Para la mayoría, eso es apagar la campaña.»  
+«A mí me cierra porque ese cliente me compra todos los meses. Cada cliente vale más, entonces puedo pagar más para conseguirlo.»  
 «Eso se llama modelo de suscripción. Con un químico, que se termina, se puede instalar sin frenar lo que hoy vendés.»  
+[CAPTURA: panel de suscriptores]  
+«Así facturo $275M por mes.»  
 
 ### CTA
 
@@ -736,7 +740,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## M6-piz · El primero se queda con todos
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~58 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~63 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que siente que siempre llega tarde a los winners
 - **Su dolor:** Cuando llega, ya está saturado
@@ -752,8 +756,9 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «Pegás un producto, al mes tenés diez vendiendo lo mismo, y el último en entrar paga el CPM más caro.»  
 [DIBUJA: «EL PRIMERO» contento]  
 «Con clientes que te compran todos los meses pasa al revés: el que llega primero se queda con todos.»  
-«Eso se llama modelo de suscripción. Tus clientes no se los lleva la competencia, porque ya te compran a vos.»  
-«Hoy en Argentina estás a tiempo de ser el primero: casi ninguna marca que veo lo está haciendo.»  
+[ESCRIBE: «CPA: $75.000»]  
+«Yo hoy pago $75.000 por cada cliente y no me preocupa: ese cliente me compra todos los meses, y no se lo lleva la competencia.»  
+«Eso se llama modelo de suscripción. Hoy en Argentina estás a tiempo de ser el primero: casi ninguna marca que veo lo está haciendo.»  
 
 ### CTA
 
