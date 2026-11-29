@@ -41,6 +41,9 @@ button{font:inherit;cursor:pointer}
 .zoom .pct{font-size:12px;width:46px;font-variant-numeric:tabular-nums}
 #vp{position:absolute;inset:0;cursor:grab;touch-action:none;background-image:radial-gradient(var(--dot) 1.2px,transparent 1.3px);background-size:24px 24px}
 #vp.drag{cursor:grabbing}
+#vp,#vp *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#vp img,#vp svg{-webkit-user-drag:none;pointer-events:none}
+.bar,.zoom{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 #world{position:absolute;left:0;top:0;transform-origin:0 0;display:flex;gap:90px;padding:80px 60px 60px;width:max-content;align-items:flex-start}
 .frame{background:var(--frame);border:1px solid var(--frame-line);border-radius:6px;padding:34px 30px 34px;position:relative;box-shadow:0 1px 3px #0000000d;display:flex;flex-direction:column;gap:60px}
 .frame>.ftitle{position:absolute;top:-34px;left:0;font-family:var(--font-head);font-weight:700;font-size:20px;color:var(--ink);white-space:nowrap}
@@ -400,7 +403,9 @@ vp.addEventListener("wheel",e=>{e.preventDefault();
 
 /* Arrastre y pellizco táctil */
 const pts=new Map();let last=null,pinch=null;
-vp.addEventListener("pointerdown",e=>{if(e.button>0&&e.pointerType==="mouse"&&e.button!==1)return;vp.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});vp.classList.add("drag");last={x:e.clientX,y:e.clientY};pinch=null;tween=null;ts=s});
+vp.addEventListener("selectstart",e=>e.preventDefault());
+vp.addEventListener("mousedown",e=>{if(e.detail>1)e.preventDefault()});
+vp.addEventListener("pointerdown",e=>{if(e.button>0&&e.pointerType==="mouse"&&e.button!==1)return;try{getSelection().removeAllRanges()}catch(_){}vp.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});vp.classList.add("drag");last={x:e.clientX,y:e.clientY};pinch=null;tween=null;ts=s});
 vp.addEventListener("pointermove",e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
   if(pts.size===2){const[a,b]=[...pts.values()];const d=Math.hypot(a.x-b.x,a.y-b.y),cx=(a.x+b.x)/2,cy=(a.y+b.y)/2;
     if(pinch&&pinch.d>0){zoomNow(d/pinch.d,cx,cy);panBy(cx-pinch.cx,cy-pinch.cy)}pinch={d,cx,cy};return}
