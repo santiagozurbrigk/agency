@@ -1,6 +1,6 @@
 # Clase privada 15/12 · Narrativa y regalos
 
-Versión 4 del 29/11/2026: headlines con cifras exactas. Incorpora las decisiones de Manu (dos avatares con su promesa y su landing, regalos nuevos, hora, mecanismo, triage y garantía). Lo que sigue abierto está marcado **[DECIDIR]**.
+Versión 5 del 29/11/2026: una sola landing con test A/B/C y promesa main para los ads. Incorpora las decisiones de Manu (dos avatares con su promesa y su landing, regalos nuevos, hora, mecanismo, triage y garantía). Lo que sigue abierto está marcado **[DECIDIR]**.
 
 **Datos fijos:** martes 15/12/2026, 18 hs (Argentina) · clase privada, gratis y en vivo · mecanismo: **Método B.A.S.E.** · sin garantía (no se ofrece ni se menciona).
 
@@ -101,58 +101,56 @@ Lo que más inclina la compra, según las ventas del 17/11: **«me meto en tu ti
 
 El tramo 5 es la oportunidad (modelo de suscripción) y es el destino de todos: el principiante arranca pensado para eso y el que ya vende pasa su marca a eso.
 
-**Los ads y las landings sí se separan por avatar** (ver la promesa). La clase es una sola.
+**Los hooks de los ads sí se separan por avatar;** la landing (con su test A/B/C) y la clase son una sola para los dos.
 
 **Qué oferta recibe cada uno se decide en la venta, no en el marketing.** El marketing no menciona ofertas distintas por avatar. En el triage y en la llamada, el closer ve la situación del lead, la plata que tiene para invertir y su perfil, y le ofrece:
 
 - **Genesis OS** o **Genesis Lite**, según lo que califique. El que vende sin marca o al que no le dura una marca entra en cualquiera de las dos.
 - **La oferta de USD 800** solo al que arranca de cero y no puede pagar Lite. No tiene nombre y no aparece en ningún lugar del marketing.
 
-## Las promesas
+## La promesa y el test A/B/C de la landing
 
-Dos landings, cada una con la promesa de su avatar, y los ads de cada avatar mandan a su landing. Además hay tres promesas unificadas por si se prefiere una sola landing. Todas siguen el punto medio: el deseo en el título y, en la bajada, la explicación simple con su nombre (modelo de suscripción) y la prueba de Manu.
+**Decisión (29/11): una sola landing para los dos avatares, con tres versiones que compiten entre sí.** Los ads de los dos avatares mandan al mismo test.
 
-**Cada headline lleva una cifra exacta**, porque hace tangible la promesa. Hay dos tipos de cifra y no se mezclan:
+### Cómo se mantiene la coherencia entre ad y landing
 
-- **Cifras de Manu** (lo que ya logró y se ve en el panel): $275M por mes, antes $60M con compra única · 3.943 clientes que le compran todos los meses · 7,2% de bajas · la segunda venta deja $18.185 contra $1.935 de la primera (9 veces más) · puede pagar hasta $90.000 por cliente contra $30.000 con compra única.
-- **Cifras objetivo para el lead** (a dónde lo lleva el método): tu primer $1.000.000 de facturación por día, estable y con 30% de margen (es el regalo 2) · +$100M por mes para el que ya vende (es la promesa de Genesis OS en `ventas/oferta-genesis.html`).
+Si el ad promete una cosa y la landing abre con otra, el lead siente que entró a otro lado y baja el opt-in. Por eso las tres versiones comparten un **núcleo fijo** y cambian solo la **cola**:
 
-Una cifra del lead se dice como objetivo («tu primer…», «cómo llegar a…»), nunca como garantía.
+> **Núcleo (igual en los ads y en las 3 landings):** «Cómo construir un ecommerce de químicos de +$1M por día»
+> **Cola (una por versión):** lo que cambia es *cómo* se llega: sin testeos ni creativos (A), con clientes que te compran todos los meses (B) o con el modelo que casi nadie usa en Argentina (C).
 
-### Landing A · Genesis OS (ya vende con marca)
+Las primeras ocho palabras del headline son idénticas en las tres versiones y son las que Manu dice en todos los ads. Así cualquier ad cae en cualquier landing sin salto.
 
-Lo que cree que necesita: más creativos, bajar el CPA, margen, escalar estable.
+### La promesa main (la que va en los ads)
 
-1. **Cómo pasé de $60M a $275M por mes sin depender de sacar creativos nuevos todos los días.**
-   Bajada: Con 3.943 clientes que me compran todos los meses: eso se llama modelo de suscripción. En la clase te muestro el panel real y cómo pasar tu marca a +$100M por mes.
-2. **Cómo hacer que cada cliente te deje 9 veces más, aunque el CPA siga subiendo.**
-   Bajada: La primera venta me deja $1.935; la segunda, al mismo cliente y sin pagar pauta, $18.185. Que el mismo cliente te compre todos los meses se llama modelo de suscripción, y en Argentina ningún mentor te lo muestra con sus propias marcas.
-3. **Cómo poder pagar $90.000 por cada cliente cuando tu competencia solo puede pagar $30.000.**
-   Bajada: El CPA va a seguir subiendo. Gana el que puede pagar más por cliente, y eso pasa cuando el cliente te compra todos los meses: el modelo de suscripción. Te muestro mi panel con 3.943 clientes que me compran así.
+Incluye las tres colas, para que cada versión de landing sea una parte de lo que el lead ya escuchó:
 
-### Landing B · Genesis Lite (arranca de cero o ya testeó)
+**Versión completa** (para el CTA hablado y el copy del ad):
+> El martes 15 de diciembre a las 18 hs te muestro **cómo construir un ecommerce de químicos de más de un millón por día**, con clientes que te compran todos los meses y sin perder plata en testeos ni renovar creativos cada semana. Se llama modelo de suscripción, y en Argentina casi nadie lo usa. Clase privada y gratis.
 
-Lo que cree que necesita: por dónde empezar, no perder sus ahorros, dejar de testear a ciegas, algo que dure, vivir de esto.
+**Versión corta** (para títulos del ad o placas):
+> Cómo construir un ecommerce de químicos de +$1M por día con clientes que te compran todos los meses.
 
-1. **Cómo llegar a tu primer $1.000.000 de facturación por día con 30% de margen, sin tirar tus ahorros en testeos a ciegas.**
-   Bajada: Con un producto que tus clientes te compran todos los meses: eso se llama modelo de suscripción. Casi nadie lo usa en Argentina, y yo tengo 3.943 clientes que me compran así.
-2. **El paso a paso para tu primer $1.000.000 por día estable, sin depender de pegar un winner.**
-   Bajada: Clientes que te compran todos los meses en vez de ventas sueltas. Se llama modelo de suscripción, y es el que me lleva a $275M por mes. Te enseño a armarlo desde el primer producto.
-3. **De $0 a tu primer $1.000.000 por día, sabiendo cuánto vas a vender el mes que viene.**
-   Bajada: Cuando tus clientes te compran todos los meses, el mes ya empieza vendido. Eso se llama modelo de suscripción, y te muestro mi panel con 3.943 personas que me compran así.
+### Las tres versiones de la landing
 
-### Unificadas (una sola landing para los dos)
+| | Headline | Subheadline | Qué pone a prueba |
+|---|---|---|---|
+| **A** (main) | Cómo construir un ecommerce de químicos de +$1M por día sin perder plata en testeos ni renovar creativos cada semana | Los químicos se terminan y se vuelven a comprar. Te muestro cómo hacer que cada cliente que entra a tu ecommerce se convierta en un suscriptor que te compra todos los meses con el modelo de suscripción. | **El dolor:** lo que el lead quiere dejar de hacer (testear a ciegas en Lite, renovar creativos en OS) |
+| **B** | Cómo construir un ecommerce de químicos de +$1M por día con clientes que te compran todos los meses | Un químico se termina y hay que reponerlo. En vez de salir a buscar clientes nuevos todos los días, hacés que el que ya te compró te vuelva a comprar solo, cada mes. Eso se llama modelo de suscripción, y te muestro cómo armarlo desde tu primer producto o en la marca que ya tenés. | **El deseo:** algo estable, saber cuánto entra el mes que viene |
+| **C** | Cómo construir un ecommerce de químicos de +$1M por día con el modelo que en Argentina casi nadie usa | Yo lo uso en mis marcas: 3.943 clientes me compran todos los meses y facturo $275M por mes. Se llama modelo de suscripción, y te muestro paso a paso cómo aplicarlo a un ecommerce de químicos, arranques de cero o ya vendas. | **La oportunidad y la prueba:** el FOMO de algo nuevo, respaldado con el panel de Manu |
 
-1. **Cómo hago $275M por mes con 3.943 clientes que me compran todos los meses, sin depender de un winner ni de los creativos.**
-   Bajada: El paso a paso para tu primer $1.000.000 por día si arrancás, o para pasar tu marca a +$100M por mes si ya vendés. Eso se llama modelo de suscripción, y en Argentina ningún mentor te lo muestra con sus propias marcas.
-2. **Tu primer $1.000.000 por día o tus próximos $100M por mes: el mismo modelo, con clientes que te compran todos los meses.**
-   Bajada: Arranques de cero o ya factures. Se llama modelo de suscripción, y te muestro el panel real de mis marcas: de $60M a $275M por mes.
-3. **De tu primer producto a $275M por mes: el paso a paso con clientes que te compran todos los meses.**
-   Bajada: Para el que arranca, el que ya testeó y el que ya vende. Te muestro el modelo de suscripción con mis números reales: 3.943 clientes, 7,2% de bajas.
+Las tres subheadlines tienen la misma estructura (por qué funciona con químicos → qué hacés distinto → «eso se llama modelo de suscripción» → para quién) y un largo parecido, para que el test mida el ángulo y no el largo del texto.
 
-Recomendación:
-- Dos landings: **A1** (la cifra de Manu más fuerte y el dolor de los creativos, que es lo que más repite OS) y **B1** (la cifra objetivo del regalo 2 y el miedo a testear a ciegas, que es lo que más repite Lite).
-- Una sola landing: **U2**, porque cada avatar encuentra su cifra en el título.
+### Cómo correr el test
+
+- Mismo tráfico repartido en partes iguales entre A, B y C, con los mismos ads.
+- Todo lo demás de la landing es igual en las tres (bullets, regalos, prueba, formulario, fecha).
+- Métrica principal: opt-in (registro). Secundaria: asistencia a la clase y aplicaciones por versión, porque un headline puede registrar más pero traer menos gente calificada.
+- **[DECIDIR]** Cuántos registros por versión antes de cortar. Como referencia, con ~100 registros por versión ya se ve una diferencia grande; diferencias chicas necesitan más.
+
+### Las promesas anteriores
+
+Las nueve promesas con cifras de la versión 4 (tres para OS, tres para Lite y tres unificadas) quedan como banco para hooks de ads y para la apertura de la clase. Las cifras de Manu siguen siendo las mismas: $275M por mes (antes $60M), 3.943 clientes, 7,2% de bajas, segunda venta 9 veces más ($18.185 contra $1.935), $90.000 contra $30.000 por cliente.
 
 ## Los regalos
 
@@ -202,20 +200,19 @@ Con la regla, el board queda así:
 | M6 | «En compra única, el que entra último pierde. En suscripción, el que entra primero se queda con los clientes.» | «Con un winner, el que llega último pierde. Con clientes que te compran todos los meses, el que llega primero se queda con todos. Hoy en Argentina estás a tiempo de ser el primero.» |
 
 - **Sumar 2 o 3 ads de prueba:** Manu mostrando el panel de sus marcas (sin nombrarlas) con «esto es lo que ningún mentor en Argentina te puede mostrar». Formato de referencia: «Entrada + notebook con pruebas» u «Objeción en blanco y negro» con el panel (O5).
-- **Los ads de cada avatar mandan a su landing** (Lite A y Lite B → landing B; OS → landing A) y su CTA repite la promesa de esa landing:
-  - Lite: «El martes 15 de diciembre a las 18 hs te muestro cómo elegir y lanzar tu primer producto sin tirar tus ahorros en testeos a ciegas. Clase privada y gratis».
-  - OS: «El martes 15 de diciembre a las 18 hs te muestro cómo escalar tu marca sin depender de sacar creativos nuevos todos los días. Clase privada y gratis».
+- **Todos los ads, de los dos avatares, cierran con la promesa main** y mandan al test A/B/C de la landing: «El martes 15 de diciembre a las 18 hs te muestro cómo construir un ecommerce de químicos de más de un millón por día, con clientes que te compran todos los meses y sin perder plata en testeos ni renovar creativos cada semana». El hook de cada ad le habla a su avatar; el cierre es el mismo para todos.
 - Los ángulos M quedan aprobados. Se corrigen cuando estén los guiones de todos los ads.
 - Donde aparece la oportunidad, se nombra con la regla: «clientes que te compran todos los meses: eso se llama modelo de suscripción».
 
-### 2. Landings de registro (A y B)
+### 2. Landing de registro (una sola, con versiones A, B y C)
 
-Las dos tienen la misma estructura y cambian el título, los bullets y el caso de prueba:
+Las tres versiones son iguales salvo el headline y el subheadline (ver «La promesa y el test A/B/C de la landing»):
 
-- **Título y bajada:** la promesa elegida para esa landing.
-- **Tres bullets:** dos con deseos del avatar y uno con la oportunidad.
-  - Landing B (Lite): «Cómo saber si un producto se puede testear antes de gastar en pauta» · «El paso a paso desde tu primer producto» · «Qué es el modelo de suscripción y por qué casi nadie lo usa en Argentina».
-  - Landing A (OS): «Cómo dejar de depender de renovar creativos todos los días» · «Cómo cuidar el margen aunque suba el CPA» · «Cómo pasar tu marca al modelo de suscripción sin frenar lo que hoy vendés».
+- **Headline y subheadline:** los de la versión.
+- **Tres bullets,** uno por escalón de la escalera, iguales en las tres versiones:
+  - «Cómo saber si un producto se puede testear antes de gastar en pauta» (arranca o ya testeó).
+  - «Cómo escalar sin renovar creativos cada semana ni depender del CPA» (ya vende).
+  - «Qué es el modelo de suscripción y por qué casi nadie lo usa en Argentina» (todos).
 - **Prueba en la primera pantalla,** en una línea: «3.943 personas me compran todos los meses».
 - **Los tres regalos** con sus nombres, «para todos los que asisten a la clase».
 - **Fecha y hora:** martes 15/12, 18 hs (Argentina).
@@ -289,7 +286,7 @@ Acá se entrega lo que necesita: el consumible pensado para recompra, la suscrip
 | Tema | Decisión |
 |---|---|
 | Para quién es la clase | Para los dos avatares, como una escalera del más principiante al que ya vende |
-| Promesas | Dos landings (A para OS, B para Lite) con promesa propia, más tres unificadas para elegir |
+| Promesa y landing | Una sola landing para los dos avatares, con test A/B/C de headline y subheadline. Núcleo fijo: «Cómo construir un ecommerce de químicos de +$1M por día». Los ads usan la promesa main |
 | Hora | Martes 15/12, 18 hs (Argentina) |
 | Regalos por asistir | 1 agente filtro de productos · 2 estrategia para el primer $1.000.000 por día estable con 30% de margen · 3 sistema de agentes que renueva tus creativos |
 | Regalos por comprar | 4 revisión 1 a 1 para todos · 5 USD 1.000 de descuento para los primeros 10 |
@@ -303,7 +300,7 @@ Acá se entrega lo que necesita: el consumible pensado para recompra, la suscrip
 
 ## Pendientes
 
-1. Elegir las promesas: dos para las landings (A y B) o una unificada.
+1. Aprobar las versiones B y C de la landing y definir cuántos registros por versión antes de cortar el test.
 2. Confirmar que el agente filtro de productos (regalo 1) y el sistema de agentes de creativos (regalo 3) existen y funcionan antes del 15/12.
 3. Precio en pantalla durante la clase.
 4. Si el descuento de los primeros 10 aplica también a OS.
