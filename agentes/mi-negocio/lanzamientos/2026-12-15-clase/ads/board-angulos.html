@@ -254,7 +254,7 @@ const PAINS=[
  {av:"Lite A",title:"Tiró plata en testeos y no aprendió nada",intro:"Apagó testeo tras testeo sin poder explicar por qué. La plata se fue sin dejar ni un aprendizaje.",
   quotes:[["Miles de testeos y ninguna explicación de porque apagarlo","22/7"],["mandarse a ciegas significa perder plata, tiempo y frustrarse","27/6"],["tiré mi primer testeo y fue mal","18/8"],["Con cursos anteriores hicimos testeos, pero no han funcionado","17/9"]],
   angles:[
-   {id:"A1",hook:"Si apagaste más de 20 testeos y no podés explicar por qué apagaste ninguno, no estuviste testeando: estuviste apostando tus ahorros a la ruleta.",bridge:"Un testeo de 3 días mide si alguien compra una vez. Lo que hace una marca es la segunda compra, y eso se elige y se arma con la suscripción.",f:["cam","alerta"],script:"2"},
+   {id:"A1",hook:"Si tu último testeo se vio así y no sabés explicar por qué lo apagaste, no estuviste testeando: estuviste apostando tu plata.",bridge:"Un testeo de 3 días mide si alguien compra una vez. Lo que hace una marca es la segunda compra, y eso se elige y se arma con la suscripción.",f:["cam","alerta"],script:"2"},
    {id:"A2",hook:"Sumá todo lo que gastaste en testeos este año. Ahora decime qué aprendiste con esa plata.",bridge:"Esa plata compró ventas sueltas. Con un consumible con suscripción, cada venta te deja un cliente que vuelve a pagar.",f:["pizarra"]},
    {id:"A3",hook:"Me escribió alguien con 40 testeos encima. No le faltaba producto: le faltaba saber qué estaba midiendo.",bridge:"Se mide la recompra, no los primeros 3 días.",f:["detras","cam"],flag:"Caso real: pedir permiso o contarlo sin datos que lo identifiquen"}]},
  {av:"Lite A",title:"Ya pagó una mentoría y sigue sin vender",intro:"Ya no cree en nadie: se entra con que se reconozca, no con una promesa. Le vendieron que era cuestión de suerte.",
@@ -262,7 +262,7 @@ const PAINS=[
   angles:[
    {id:"A4",hook:"Si ya pagaste una mentoría y seguís sin vender, el esfuerzo lo pusiste. Lo que te enseñaron fue a tener suerte.",bridge:"Buscar un winner es esperar que pegue. Una marca de consumible con suscripción es una cuenta que podés hacer antes de gastar un peso.",f:["cam","ia"],script:"3"},
    {id:"A5",hook:"Te enseñaron a pegar un producto. Nunca te dijeron qué hacés el mes siguiente.",bridge:"El mes siguiente es donde está la plata: la recompra deja 9 veces la ganancia de la primera venta.",f:["pizarra"]},
-   {id:"A6",hook:"Este video les va a caer mal a los que venden autos para enseñar ecommerce.",bridge:"Ni autos ni winners: una marca que te cobra todos los meses, con los números a la vista.",f:["alerta"]}]},
+   {id:"A6",hook:"Este video les va a caer mal a los que muestran autos para venderte cursos de ecommerce.",bridge:"Ni autos ni winners: una marca que te cobra todos los meses, con los números a la vista.",f:["alerta"]}]},
  {av:"Lite B",title:"Una sola bala",intro:"Pone plata que juntó. El miedo no es irracional: con el método de testear hasta pegar, lo más probable es quemarla.",
   quotes:[["Tengo miedo de testear","27/6"],["sin perder tiempo ni dinero en el proceso","9/6"],["El miedo y la incertidumbre de saber si va a salir bien","25/6"],["Volví a capitalizarme para seguir aprendiendo","22/7"]],
   angles:[
@@ -271,32 +271,32 @@ const PAINS=[
  {av:"Lite B",title:"Quiere dejar el sueldo, y un winner no reemplaza un sueldo",intro:"El puente más natural: lo que quiere es plata que entre todos los meses, y eso es literalmente una suscripción.",
   quotes:[["dejar el laburo antes de 2027 para dedicarme 100% al ecom y que no sea solo un ingreso \"extra\"","25/8"],["El sueldo ya no alcanza","8/7"],["renuncie a mi laburo","24/7"],["Mi objetivo es poder vivir de esto","25/6"]],
   angles:[
-   {id:"B3",hook:"Un winner no te deja renunciar. Te deja un buen mes.",bridge:"Lo que reemplaza un sueldo es plata que entra todos los meses: el mismo cliente te paga cada 4 semanas.",f:["cam"],script:"1"},
-   {id:"B4",hook:"Renunciar con un producto que vende es renunciar con fecha de vencimiento.",bridge:"Al producto que vende le salen competidores. El que ya está suscripto te sigue pagando.",f:["alerta"]},
+   {id:"B3",hook:"Si querés vivir del ecom, un winner no te alcanza: te deja un buen mes.",bridge:"Lo que reemplaza un sueldo es plata que entra todos los meses: el mismo cliente te paga cada 4 semanas.",f:["cam"],script:"1"},
+   {id:"B4",hook:"Si pegaste un winner y creés que ya vivís del ecom, estás equivocado.",bridge:"Al producto que vende le salen competidores. El que ya está suscripto te sigue pagando.",f:["alerta"]},
    {id:"B5",hook:"Tu sueldo tiene una sola cosa que tu ecommerce no tiene: sabés cuánto entra el mes que viene.",bridge:"Los suscriptores te dicen el piso del mes antes de que empiece.",f:["pizarra","placas"]}]},
  {av:"OS",title:"Factura mucho y le queda poco",intro:"Factura millones y a fin de mes no queda plata, con un margen tan chico que un día malo se come la semana.",
   quotes:[["Es cuestión de que pase un día y irme a pérdida","llamada · 6,59% de margen"],["quiero escalar, aprender a estabilozarme","30/6 · 700 mil a 1M por día"]],
   angles:[
-   {id:"O1",hook:"Con 6% de margen, un día malo de pauta se come la ganancia de la semana.",bridge:"La primera venta te deja poco porque la pagaste con pauta. La segunda te deja casi todo: 9 veces más.",f:["placas","pizarra"],script:"4"},
-   {id:"O2",hook:"Facturás 50 palos por mes y a fin de mes no te podés pagar un sueldo.",bridge:"El margen está en la segunda compra, no en la primera.",f:["cam"],flag:"Hipótesis: ningún dueño lo dijo con estas palabras"}]},
+   {id:"O1",hook:"Con 10% de profit, un día que te suba el CPA te come todo el margen.",bridge:"La primera venta te deja poco porque la pagaste con pauta. La segunda te deja casi todo: 9 veces más.",f:["placas","pizarra"],script:"4"},
+   {id:"O2",hook:"Si facturás 50 palos por mes o más y a fin de mes no te podés pagar un sueldo, el problema no es la pauta.",bridge:"El margen está en la segunda compra, no en la primera.",f:["cam"],flag:"Hipótesis: ningún dueño lo dijo con estas palabras"}]},
  {av:"OS",title:"La marca para cuando deja de sacar creativos",intro:"Si no renueva creativos, le sube el CPA. El negocio no funciona sin él produciendo todos los días.",
   quotes:[["Cuando no renovamos nos suben los CPA","llamadas · los 4 que más pagaron"],["Mi producción de Creativos","20/6 · marca de 40-50M"],["La renovación de creativos y la investigación por detras","10/8 · 1M por día"],["creativos y escalado sin duda","14/9"]],
   angles:[
-   {id:"O3",hook:"Hacé esta prueba: dejá de subir creativos una semana y mirá cuánto vendés.",bridge:"El suscriptor del segundo mes no necesita un creativo nuevo para volver a pagar.",f:["alerta"]},
-   {id:"O4",hook:"Si tenés que renovar creativos todos los días, no tenés un negocio: tenés una cinta de correr.",bridge:"Cada suscriptor que ya conseguiste no te pide un creativo el mes que viene.",f:["detras"]},
+   {id:"O3",hook:"Hacé esta prueba: un día sin subir creativos y mirá cuánto vendés.",bridge:"El suscriptor del segundo mes no necesita un creativo nuevo para volver a pagar.",f:["alerta"]},
+   {id:"O4",hook:"Si dejás de subir creativos dos días y se te caen las ventas, tu marca no depende de tu producto: depende de vos.",bridge:"Cada suscriptor que ya conseguiste no te pide un creativo el mes que viene.",f:["detras"]},
    {id:"O5",hook:"Te dijeron que en Argentina nadie se suscribe. Este es el tablero de una marca que lo hace.",bridge:"3.943 suscriptores activos y 7,2% de cancelaciones, en Argentina.",f:["pantalla"],tag:"Objeción"},
-   {id:"O6",hook:"El CPA va a seguir subiendo. La pregunta es si tu cliente vale lo suficiente para pagarlo.",bridge:"Techo de $30.000 por cliente con compra única y $90.000 con suscripción, operando en $75.000.",f:["pizarra"]}]},
+   {id:"O6",hook:"Tengo $75.000 de CPA y aun así gano con 53% de margen.",bridge:"Techo de $30.000 por cliente con compra única y $90.000 con suscripción, operando en $75.000.",f:["pizarra"]}]},
  {av:"Nuevo",title:"Vende, pero no le dura",intro:"Ya vendió, incluso escaló productos, pero nada se sostiene. Encaja con \"el que ya vende pero no le dura\" del pizarrón del equipo.",
   quotes:[["escalamos varios productos pero nunca perduramos en el tiempo","14/9"],["ingresos inconsistentes","25/8"],["se me cayo la operacion","13/8"],["El escalar de manera estable","13/8"]],angles:[]}
 ];
 const PIEZAS=[["Qué cambió","Ya casi no queda producto virgen, el CPM y el CPA están caros y todos venden lo mismo."],["Por qué lo viejo se muere","Testear hasta pegar y vender una sola vez es venderle siempre a gente nueva. El winner se satura."],["El modelo nuevo","El mismo cliente paga todos los meses: techo de $30.000 por cliente con compra única y $90.000 con suscripción."],["La prueba","Afuera ya pasó (AG1, Grüns, IM8). En Argentina: 3.943 suscriptores activos y 7,2% de cancelaciones."],["Por qué ahora","La primera ola del ecommerce que se acumula. Con suscripción, el que entra primero se queda con la base."]];
 const OPP=[
- {id:"M1",av:"Todos",hook:"Todas las olas del ecommerce se saturaron. Esta es la primera que se acumula.",bridge:"Pieza 5 · todos",f:["pizarra"],script:"5"},
- {id:"M2",av:"Todos",hook:"AG1, Grüns e IM8 no te venden un producto: te cobran todos los meses.",bridge:"Pieza 4 · todos (viene de los ads del 19/10)",f:["placas","pantalla"]},
- {id:"M3",av:"OS",hook:"Hay marcas que pueden pagar el triple por un cliente que vos. No tienen mejor producto: tienen otro modelo.",bridge:"Pieza 3 · OS",f:["pizarra"]},
- {id:"M4",av:"Lite B",hook:"Si vas a arrancar en ecommerce en 2027, no arranques como se arrancaba hace cinco años.",bridge:"Piezas 1 y 2 · Lite B",f:["cam"]},
- {id:"M5",av:"Lite A",av2:"OS",hook:"El modelo con el que escalaron las marcas de USD 100M de afuera casi nadie lo está usando en Argentina.",bridge:"Piezas 4 y 5 · Lite A y OS",f:["cam","pantalla"],flag:"\"Casi nadie\" hay que poder sostenerlo"},
- {id:"M6",av:"OS",hook:"En compra única, el que entra último pierde. En suscripción, el que entra primero se queda con los clientes.",bridge:"Pieza 5 · OS",f:["pizarra"]}
+ {id:"M1",av:"Todos",hook:"Si estás cansado de que cada winner se te caiga al segundo mes: hay una forma de vender que no se satura, y en Argentina casi nadie la usa.",bridge:"Pieza 5 · todos",f:["pizarra"],script:"5"},
+ {id:"M2",av:"Todos",hook:"Si querés que tu ecom de químicos dure, mirá cómo lo hicieron AG1, Grüns e IM8: el mismo cliente les compra todos los meses.",bridge:"Pieza 4 · todos (viene de los ads del 19/10)",f:["placas","pantalla"]},
+ {id:"M3",av:"OS",hook:"Si sentís que el CPA te come todo el margen: hay marcas que pueden pagar el triple de CPA que vos y ser rentables.",bridge:"Pieza 3 · OS",f:["pizarra"]},
+ {id:"M4",av:"Lite B",hook:"Si vas a arrancar en 2027 con tus ahorros, no lo hagas testeando a ciegas: hay una forma nueva que casi nadie en Argentina está usando.",bridge:"Piezas 1 y 2 · Lite B",f:["cam"]},
+ {id:"M5",av:"Lite A",av2:"OS",hook:"«Manu, el modelo de suscripción solo funciona en Estados Unidos.» Eso es lo que cree todo el mundo. Por eso ningún mentor en Argentina te habla de esto.",bridge:"Piezas 4 y 5 · Lite A y OS",f:["cam","pantalla"],flag:"\"Casi nadie\" hay que poder sostenerlo"},
+ {id:"M6",av:"OS",hook:"Con un producto winner, el que llega último pierde. Con clientes que te compran todos los meses, el que llega primero se queda con todos.",bridge:"Pieza 5 · OS",f:["pizarra"]}
 ];
 const SCRIPTS=[
  {n:"1",name:"Un buen mes",ang:"B3",av:"Lite B",f:"cam",len:"~45 s",beats:[["Hook","Un winner no te deja renunciar a tu laburo. Te deja un buen mes."],["Promesa","Plata que entra todos los meses, sin salir a buscarla de nuevo."],["Mecanismo","Un producto que se termina; el mismo cliente te paga cada cuatro semanas, como una cuota."],["Prueba","3.943 personas me pagan así, con 7,2% de cancelaciones."]]},
@@ -325,34 +325,34 @@ const DROPPED="Sacados por no tener referencia en la cuenta: cartel de alerta, a
 
 /* Creativos por ángulo: formato, anuncios de referencia, apertura adaptada y contenido del preview */
 const MAP={
- A1:[{f:"pod",refs:["v10","v18"],open:"(Captura del Ads Manager desde el segundo 0) Si tu último testeo se vio así y no sabés explicar por qué lo apagaste, no estuviste testeando: estuviste apostando tus ahorros a la ruleta.",sub:"Si tu último testeo",card:["Último testeo · 0 compras","CTR 0,4%"]},
-     {f:"piz",refs:["v00"],open:"(Dibuja) Vos, 20 testeos apagados. Del otro lado, la marca que mide la segunda compra.",b:{l:["VOS","sad"],m:"20 testeos ✗",r:["MARCA","happy"]}}],
- A2:[{f:"piz",refs:["v02"],open:"(Escribe la suma) Sumá todo lo que gastaste en testeos este año. Ahora decime qué aprendiste.",b:{l:["VOS","sad"],m:"-$$$",r:["APRENDIZAJE: 0","none"]}}],
- A3:[{f:"bn",refs:["v12"],q:"«Naza, tiré 40 testeos y ninguno funcionó»",msg:true,open:"(B/N, con la captura del mensaje) «Naza, tiré 40 testeos…» (color) No te faltaba producto: te faltaba saber qué medías."}],
- A4:[{f:"piz",refs:["v02"],open:"(Dibuja vos y el gurú) Si ya pagaste una mentoría y seguís sin vender, el esfuerzo lo pusiste vos.",b:{l:["VOS","sad"],m:"$$$ →",r:["GURÚ","happy"]}}],
- A5:[{f:"piz",refs:["v00"],open:"(Dibuja mes 1 y mes 2) Te enseñaron a pegar un producto. Nunca te dijeron qué hacés el mes siguiente.",b:{l:["MES 1","happy"],m:"→",r:["MES 2","sad"]}}],
- A6:[{f:"piz",refs:["v02"],open:"(Dibuja al gurú con el auto) Este video les va a caer mal a los que venden autos para enseñar ecommerce.",b:{l:["GURÚ","happy"],m:"AUTO",r:["VOS","sad"]}}],
- B1:[{f:"bn",refs:["v09"],q:"«Naza, me da miedo testear»",open:"(B/N) «Naza, me da miedo testear.» (color) Y tenés razón: testear es apostar."}],
+ A1:[{f:"pod",refs:["v10","v18"],open:"(CAPTURA desde el segundo 0, a pantalla casi completa: campaña real del Ads Manager con todas las métricas malas) Si tu último testeo se vio así y no sabés explicar por qué lo apagaste, no estuviste testeando: estuviste apostando tu plata.",sub:"Si tu último testeo",card:["Último testeo · 0 compras","CTR 0,4%"]},
+     {f:"piz",refs:["v00"],open:"(DIBUJA: muñequito «VOS» triste, abajo escribe «20 testeos ✗») Este sos vos: veinte testeos apagados y ni idea de por qué.",b:{l:["VOS","sad"],m:"20 testeos ✗",r:["MARCA","happy"]}}],
+ A2:[{f:"piz",refs:["v02"],open:"(ESCRIBE en grande: «-$$$») Sumá todo lo que gastaste en testeos estos últimos tres meses. Ahora decime qué aprendiste con esa plata.",b:{l:["VOS","sad"],m:"-$$$",r:["APRENDIZAJE: 0","none"]}}],
+ A3:[{f:"bn",refs:["v12"],q:"«Manu, tiré 40 testeos y ninguno funcionó»",msg:true,open:"(B/N · CAPTURA del mensaje en el celular) Manu, tiré 40 testeos y ninguno me funcionó. (CORTE A COLOR) No te faltaba producto. Te faltaba saber qué estabas midiendo."}],
+ A4:[{f:"piz",refs:["v02"],open:"(DIBUJA: «VOS» triste, flecha con «$$$» hacia «GURÚ» contento) Si ya pagaste una mentoría y seguís sin vender, el esfuerzo lo pusiste vos. Lo que te enseñaron fue a tener suerte.",b:{l:["VOS","sad"],m:"$$$ →",r:["GURÚ","happy"]}}],
+ A5:[{f:"piz",refs:["v00"],open:"(DIBUJA: «MES 1» contento → «MES 2» triste) Te enseñaron a pegar un producto. Nunca te dijeron qué hacés el mes siguiente.",b:{l:["MES 1","happy"],m:"→",r:["MES 2","sad"]}}],
+ A6:[{f:"piz",refs:["v02"],open:"(DIBUJA: «GURÚ» contento al lado de un auto) Este video les va a caer mal a los que muestran autos para venderte cursos de ecommerce.",b:{l:["GURÚ","happy"],m:"AUTO",r:["VOS","sad"]}}],
+ B1:[{f:"bn",refs:["v09"],q:"«Manu, me da miedo testear»",open:"(B/N) Manu, me da miedo testear. (CORTE A COLOR) Y tenés razón."}],
  B2:[{f:"pod",refs:["v05"],sub:"Si la plata",open:"Si la plata para arrancar es la que ahorraste, no la gastes buscando un winner."}],
- B3:[{f:"pod",refs:["v05","v10"],sub:"Si querés renunciar",open:"Si querés renunciar a tu laburo, un winner no te alcanza: te deja un buen mes."},
-     {f:"mesa",refs:["v17"],q:"«Naza, quiero dejar mi laburo con un winner»",open:"(Lee la objeción) «Naza, quiero dejar mi laburo…» Un winner no te deja renunciar. Te deja un buen mes."}],
- B4:[{f:"piz",refs:["v04"],open:"(Dibuja vos feliz y vos un mes después) Renunciar con un producto que vende es renunciar con fecha de vencimiento.",b:{l:["VOS + WINNER","happy"],m:"1 mes después",r:["VOS","sad"]}}],
- B5:[{f:"piz",refs:["v00"],open:"(Dibuja sueldo y ecommerce) Tu sueldo tiene una cosa que tu ecommerce no: sabés cuánto entra el mes que viene.",b:{l:["SUELDO","happy"],m:"vs",r:["ECOMMERCE","q"]}}],
- O1:[{f:"pod",refs:["v18"],sub:"Si facturás",card:["Margen","6,59%"],open:"Si facturás todos los meses con 6% de margen, un día malo de pauta se come la semana."},
-     {f:"piz",refs:["v02"],open:"(Escribe los dos números) Primera venta te deja $1.935. La segunda, $18.185.",b:{l:["1ª VENTA","sad"],m:"$1.935 / $18.185",r:["2ª VENTA","happy"]}}],
- O2:[{f:"pod",refs:["v18"],sub:"Si facturás 50 palos",open:"Si facturás 50 palos por mes y no te podés pagar un sueldo, el problema no es la pauta."}],
- O3:[{f:"mesa",blue:true,refs:["v11"],q:"«Naza, si dejo de subir creativos no vendo»",open:"(Lee la objeción) «Naza, si dejo de subir creativos no vendo.» Hacé esta prueba: una semana sin subir nada."}],
- O4:[{f:"piz",refs:["v04"],open:"(Dibuja vos en la cinta) Si tenés que renovar creativos todos los días, no tenés un negocio: tenés una cinta de correr.",b:{l:["VOS","sad"],m:"creativos todos los días",r:["SUSCRIPTOR","happy"]}}],
- O5:[{f:"bn",refs:["v13"],q:"«Naza, en Argentina nadie se suscribe»",card:["Suscriptores activos","3.943"],open:"(B/N) «Naza, en Argentina nadie se suscribe.» (color, con el panel) Este es el tablero de una marca que lo hace."}],
- O6:[{f:"piz",refs:["v02"],open:"(Escribe los techos) El CPA va a seguir subiendo. La pregunta es si tu cliente vale lo suficiente.",b:{l:["COMPRA ÚNICA","sad"],m:"techo $30k vs $90k",r:["SUSCRIPCIÓN","happy"]}}],
- M1:[{f:"piz",refs:["v00"],open:"(Dibuja las dos curvas) Todas las olas del ecommerce se saturaron. Esta es la primera que se acumula.",b:{l:["WINNER","sad"],m:"se satura / se acumula",r:["SUSCRIPCIÓN","happy"]}}],
- M2:[{f:"note",refs:["v01"],sub:"te cobran todos los meses",screen:["AG1 · suscripción","Grüns · suscripción","IM8 · suscripción"],open:"(Entra, abre la notebook) AG1, Grüns e IM8 no te venden un producto: te cobran todos los meses."}],
- M3:[{f:"piz",refs:["v02"],open:"(Dibuja vos y la otra marca) Hay marcas que pueden pagar el triple por un cliente que vos.",b:{l:["VOS","sad"],m:"x3 por cliente",r:["OTRA MARCA","happy"]}}],
- M4:[{f:"pod",refs:["v05"],sub:"Si vas a arrancar",open:"Si vas a arrancar en ecommerce en 2027, no arranques como se arrancaba hace cinco años."}],
- M5:[{f:"bn",refs:["v13"],q:"«Naza, eso funciona en Estados Unidos»",open:"(B/N) «Naza, eso funciona en Estados Unidos.» (color) Es el modelo con el que escalaron las marcas de afuera."}],
- M6:[{f:"piz",refs:["v00"],open:"(Dibuja el último y el primero) En compra única el que entra último pierde. En suscripción el primero se queda con los clientes.",b:{l:["EL ÚLTIMO","sad"],m:"única / suscripción",r:["EL PRIMERO","happy"]}}],
- Q1:[{f:"pod",refs:["v10","v18"],sub:"Todos los mentores",card:["Clientes que me compran todos los meses","3.943"],open:"Todos los mentores te dicen que el mejor nicho es el de químicos. Pero nadie le saca el máximo provecho: un químico se termina y se vuelve a comprar."}],
- Q2:[{f:"piz",refs:["v00","v02"],open:"(Dibuja al mentor y a vos) Mentor: «Testeá el nicho de químicos, que es el mejor de todos». Vos: no pegás ni un testeo en el nicho de químicos.",b:{l:["MENTOR","happy"],m:"químicos",r:["VOS","sad"]}}]
+ B3:[{f:"pod",refs:["v05","v10"],sub:"Si querés vivir del ecom",open:"Si querés vivir del ecom, un winner no te alcanza: te deja un buen mes."},
+     {f:"mesa",refs:["v17"],q:"«Manu, quiero vivir del ecom con un winner»",open:"(Lee del celular) Manu, quiero vivir del ecom con un winner. (A cámara) Un winner no te deja vivir del ecom. Te deja un buen mes."}],
+ B4:[{f:"piz",refs:["v04"],open:"(DIBUJA: «VOS + WINNER» contento) Si pegaste un winner y creés que ya vivís del ecom, estás equivocado.",b:{l:["VOS + WINNER","happy"],m:"1 mes después",r:["VOS","sad"]}}],
+ B5:[{f:"piz",refs:["v00"],open:"(DIBUJA: «SUELDO» contento · «vs» · «ECOMMERCE» con signo de pregunta) Tu sueldo tiene una sola cosa que tu ecommerce no tiene: sabés cuánto entra el mes que viene.",b:{l:["SUELDO","happy"],m:"vs",r:["ECOMMERCE","q"]}}],
+ O1:[{f:"pod",refs:["v18"],sub:"Con 10% de profit",card:["Margen en Scalafy","9%"],open:"(CAPTURA desde el primer segundo hasta que termina el hook: métrica de margen de Scalafy en 9%) Con 10% de profit, un día que te suba el CPA te come todo el margen."},
+     {f:"piz",refs:["v02"],open:"(CAPTURA desde el primer segundo hasta que termina el hook: métrica de margen de Scalafy en 9%) (ESCRIBE en grande: «10%») Con 10% de profit, un día que te suba el CPA te come todo el margen.",b:{l:["10% PROFIT","sad"],m:"$1.935 / $18.185",r:["2ª VENTA","happy"]}}],
+ O2:[{f:"pod",refs:["v18"],sub:"Si facturás 50 palos",open:"Si facturás 50 palos por mes o más y a fin de mes no te podés pagar un sueldo, el problema no es la pauta."}],
+ O3:[{f:"mesa",blue:true,refs:["v11"],q:"«Manu, si dejo de subir creativos no vendo»",open:"(Lee del celular · fondo cortina azul) Manu, si dejo de subir creativos, no vendo. (A cámara) Hacé esta prueba: un día sin subir nada y mirá cuánto vendés."}],
+ O4:[{f:"piz",refs:["v04"],open:"(DIBUJA: «VOS» triste rodeado de celulares con anuncios) Si dejás de subir creativos dos días y se te caen las ventas, tu marca no depende de tu producto: depende de vos.",b:{l:["VOS","sad"],m:"sin creativos → 0",r:["SUSCRIPTOR","happy"]}}],
+ O5:[{f:"bn",refs:["v13"],q:"«Manu, en Argentina nadie se suscribe»",card:["Suscriptores activos","3.943"],open:"(B/N) Manu, en Argentina nadie se suscribe. (CORTE A COLOR · CAPTURA del panel) Este es el panel de una marca mía."}],
+ O6:[{f:"piz",refs:["v02"],open:"(ESCRIBE en grande: «CPA $75.000 · margen 53%») Tengo $75.000 de CPA y aun así gano con 53% de margen.",b:{l:["COMPRA ÚNICA","sad"],m:"techo $30k vs $90k",r:["SUSCRIPCIÓN","happy"]}}],
+ M1:[{f:"piz",refs:["v00"],open:"(DIBUJA: curva que sube y cae, arriba «WINNER») Si estás cansado de que cada winner se te caiga al segundo mes: hay una forma de vender que no se satura, y en Argentina casi nadie la usa.",b:{l:["WINNER","sad"],m:"se satura / se acumula",r:["SUSCRIPCIÓN","happy"]}}],
+ M2:[{f:"note",refs:["v01"],sub:"te cobran todos los meses",screen:["AG1 · suscripción","Grüns · suscripción","IM8 · suscripción"],open:"(Entra a cuadro, se sienta y abre la notebook) Si querés que tu ecom de químicos dure, mirá cómo lo hicieron AG1, Grüns e IM8."}],
+ M3:[{f:"piz",refs:["v02"],open:"(DIBUJA: «VOS» triste y «OTRA MARCA» contenta, en el medio escribe «CPA x3») Si sentís que el CPA te come todo el margen: hay marcas que pueden pagar el triple de CPA que vos y ser rentables.",b:{l:["VOS","sad"],m:"CPA x3",r:["OTRA MARCA","happy"]}}],
+ M4:[{f:"pod",refs:["v05"],sub:"Si vas a arrancar",open:"Si vas a arrancar en 2027 con tus ahorros, no lo hagas testeando a ciegas: hay una forma nueva que casi nadie en Argentina está usando."}],
+ M5:[{f:"bn",refs:["v13"],q:"«Manu, el modelo de suscripción solo funciona en Estados Unidos»",open:"(B/N) Manu, el modelo de suscripción solo funciona en Estados Unidos. (CORTE A COLOR) Eso es lo que cree todo el mundo. Por eso ningún mentor en Argentina te habla de esto."}],
+ M6:[{f:"piz",refs:["v00"],open:"(DIBUJA: «EL ÚLTIMO» triste) Con un producto winner, el que llega último pierde.",b:{l:["EL ÚLTIMO","sad"],m:"única / suscripción",r:["EL PRIMERO","happy"]}}],
+ Q1:[{f:"pod",refs:["v10","v18"],sub:"Todos los mentores",card:["Clientes que me compran todos los meses","3.943"],open:"Todos los mentores te dicen que el mejor nicho es el de químicos. Pero nadie le saca el máximo provecho."}],
+ Q2:[{f:"piz",refs:["v00","v02"],open:"(DIBUJA: muñequito «MENTOR» contento) Mentor: “Testeá el nicho de químicos, que es el mejor de todos.” (DIBUJA: del otro lado, muñequito «VOS» triste) Vos: no pegás ni un testeo en el nicho de químicos.",b:{l:["MENTOR","happy"],m:"químicos",r:["VOS","sad"]}}]
 };
 
 const h=(t,a={},...k)=>{const n=document.createElement(t);for(const[x,v]of Object.entries(a)){if(x==="class")n.className=v;else if(x==="text")n.textContent=v;else if(x==="style")n.style.cssText=v;else n.setAttribute(x,v)}for(const c of k)if(c!=null)n.append(c);return n};

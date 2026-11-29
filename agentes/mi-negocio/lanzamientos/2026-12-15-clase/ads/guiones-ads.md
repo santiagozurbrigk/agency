@@ -69,7 +69,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### HOOK
 
 [CAPTURA desde el segundo 0, a pantalla casi completa: campaña real del Ads Manager con todas las métricas malas]  
-«Si tu último testeo se vio así y no sabés explicar por qué lo apagaste, no estuviste testeando: estuviste apostando tus ahorros a la ruleta.»  
+«Si tu último testeo se vio así y no sabés explicar por qué lo apagaste, no estuviste testeando: estuviste apostando tu plata.»  
 
 ### CUERPO
 
@@ -82,16 +82,16 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo testear con criterio y llegar a tu primer millón por día sin apostar tus ahorros. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo testear con criterio para llegar a tu primer millón por día estable sin apostar tu plata. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## A1-piz · Si apagaste más de 20 testeos…
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~64 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~77 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que testea hace tiempo y apaga sin entender por qué
 - **Su dolor:** No aprende nada de cada testeo
-- **Hacia dónde va el cuerpo:** Nadie le enseñó qué mirar → testear con criterio → el primer criterio es un producto que se recompra
+- **Hacia dónde va el cuerpo:** Testear sin criterio → una marca ya escalada testeó con criterio → arrancó por un producto que se recompra
 
 ### HOOK
 
@@ -104,20 +104,22 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «Te enseñaron esto: producto, tres días, si no vende apagás. Y repetís.»  
 «Veinte veces lo mismo, y no sabés si el problema era el producto, la oferta, el anuncio o la página.»  
 [DIBUJA: del otro lado, «MARCA» contento con una lista: «producto · oferta · anuncio · página»]  
-«Esta marca testea con criterio: antes de gastar un peso sabe qué mide en cada paso.»  
-«Y arranca por el producto: elige algo que se termina y se vuelve a comprar, como un químico, porque ese cliente le puede comprar todos los meses. Eso se llama modelo de suscripción.»  
+[CAPTURAS: landing y producto de una marca ya escalada de referencia (AG1, Grüns o IM8)]  
+«Esta marca testeó con criterio: antes de gastar un peso supo qué medir en cada paso. Y de ahí escaló.»  
+«Y arrancó por el producto: eligió algo que se termina y se vuelve a comprar, porque ese cliente le puede comprar todos los meses. Eso se llama modelo de suscripción.»  
+«Funciona así: tu cliente se suscribe una vez, se le cobra solo todos los meses y el producto le llega a su casa sin que tenga que volver a comprarlo.»  
 [CAPTURA: panel de suscriptores]  
 «Así armé mis marcas: 3.943 clientes que me compran todos los meses.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro qué medir en cada paso para llegar a tu primer millón por día sin testear a ciegas. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro qué medir en cada paso para llegar a tu primer millón por día estable sin testear a ciegas. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## A2-piz · Sumá lo que gastaste en testeos
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~78 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~80 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al que testea hace meses, no pega un producto y viene de otras mentorías
 - **Su dolor:** Gastó plata y no aprendió nada
@@ -142,12 +144,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro por qué el winner no existe y cómo testear con criterio hasta tu primer millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro por qué el winner no existe y cómo testear con criterio para tu primer millón por día estable. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## A3-bn · 40 testeos y le faltaba saber qué medía
 
-**Avatar:** Lite A · **Formato:** Objeción en blanco y negro · **Duración:** ~80 s · **Referencia:** [#13](https://www.facebook.com/ads/library/?id=2334587340642119)
+**Avatar:** Lite A · **Formato:** Objeción en blanco y negro · **Duración:** ~85 s · **Referencia:** [#13](https://www.facebook.com/ads/library/?id=2334587340642119)
 
 - **A quién le habla:** Al que cambia de producto cada vez que un testeo no anda
 - **Su dolor:** Cree que el problema es el producto
@@ -166,7 +168,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 «Cuando un testeo no anda, la mayoría cambia de producto. Y hace exactamente lo mismo con el siguiente.»  
 «Pero si no sabés qué estás midiendo, el producto número 41 va a terminar igual que los otros 40.»  
-«Un testeo de tres días solo te dice si alguien compró una vez. No te dice si ese producto puede sostener un negocio.»  
+«Un testeo de tres días solo te dice si el producto, aunque sea, se vende. No te dice si puede sostener un negocio a largo plazo o si se te va a caer en el segundo mes.»  
 «Lo que hay que medir es si ese cliente te vuelve a comprar. Con productos que se terminan, como los químicos, eso se puede armar para que pase todos los meses. Eso se llama modelo de suscripción.»  
 [CAPTURA: panel de suscriptores]  
 «Es lo que mido en mis marcas: 3.943 clientes que me compran todos los meses. Y en Argentina ningún mentor te lo muestra con sus propias marcas.»  
@@ -174,12 +176,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro qué tenés que medir para dejar de cambiar de producto y tener una marca que te venda todos los meses. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro qué medir para dejar de cambiar de producto y tener una marca que te venda todos los meses. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## A4-piz · Ya pagó una mentoría
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~79 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~82 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al que ya pagó una mentoría y sigue sin vender
 - **Su dolor:** Desconfía y cree que el problema es él
@@ -192,23 +194,23 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### CUERPO
 
-«Te dijeron que era cuestión de testear hasta pegar uno. Hiciste todo lo que te pidieron, y no pegó.»  
-«Y seguramente pensaste que el problema eras vos. No: te enseñaron un método que depende de la suerte.»  
+«Te dijeron que era cuestión de testear hasta pegar un winner. Hiciste todo lo que te pidieron, y no pegó.»  
+«Y seguramente pensaste que el problema eras vos, pero no: te enseñaron un método que depende de la suerte.»  
 [ESCRIBE: «suerte ✗ · criterio ✓»]  
-«Un método que funciona no depende de que algo pegue. Te dice qué producto elegir, por qué, y qué números mirar antes de gastar.»  
+«Un método que funciona no depende de un winner. Te dice qué producto elegir, por qué, y qué números mirar antes de salir a testear.»  
 «El mío arranca por elegir algo que se termina y se vuelve a comprar, como un químico, para que el mismo cliente te compre todos los meses. Eso se llama modelo de suscripción, y es una cuenta que podés hacer antes de gastar un peso.»  
 [CAPTURA: panel de suscriptores]  
-«No te pido que me creas: te muestro mis números. 3.943 clientes que me compran así.»  
+«No te pido que me creas: te muestro mis números. 3.943 clientes que me compran con este modelo.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro el método que no depende de la suerte, para que por fin vivas de tu ecommerce. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro el método que no depende de un winner, para que por fin vivas de tu ecommerce. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## A5-piz · Qué hacés el mes siguiente
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~69 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~70 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que pegó un producto y se le cayó al mes
 - **Su dolor:** Las ventas se caen y vuelve a empezar de cero
@@ -225,18 +227,18 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «Y volvés a empezar de cero, buscando otro producto, porque nadie te enseñó a quedarte con los clientes que ya conseguiste.»  
 [ESCRIBE: «2ª venta = 9x»]  
 «La plata está en el mes siguiente: con mis números, la segunda venta al mismo cliente me deja nueve veces más que la primera, porque no pago pauta para conseguirla.»  
-«Con un químico, que se termina y hay que reponer, esa segunda venta puede llegar sola todos los meses. Eso se llama modelo de suscripción.»  
+«Con un químico, que se termina y hay que reponer, esa segunda venta puede llegar sola todos los meses si aplicás el modelo de suscripción.»  
 «Y casi nadie en Argentina lo está haciendo.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo quedarte con tus clientes y venderles todos los meses, para que tu facturación deje de caerse. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo quedarte con tus clientes y venderles todos los meses, para que tu facturación deje de caerse. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## A6-piz · Los que venden autos
+## A6-piz · Los que muestran autos
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~69 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~72 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al que desconfía de los mentores que muestran lifestyle
 - **Su dolor:** Le vendieron humo
@@ -245,13 +247,13 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### HOOK
 
 [DIBUJA: «GURÚ» contento al lado de un auto]  
-«Este video les va a caer mal a los que venden autos para enseñar ecommerce.»  
+«Este video les va a caer mal a los que muestran autos para venderte cursos de ecommerce.»  
 
 ### CUERPO
 
 [DIBUJA: «VOS» triste del otro lado]  
 «Te muestran el auto, el viaje y la facturación de un día buenísimo. Nunca te muestran el mes siguiente.»  
-«Porque lo que enseñan es pegar un producto, exprimirlo y salir a buscar otro. Y eso no se puede mostrar en un panel de doce meses.»  
+«Porque lo que enseñan detrás del auto es pegar un producto, exprimirlo y salir a buscar otro. Y eso no se puede mostrar en un panel de doce meses.»  
 «Yo no te voy a mostrar un auto. Te voy a mostrar números de todos los meses.»  
 [CAPTURA: panel de suscriptores]  
 «3.943 clientes que me compran todos los meses. Con productos que se terminan, como los químicos, el mismo cliente vuelve: eso se llama modelo de suscripción. Y es lo que ningún mentor en Argentina te puede mostrar con sus propias marcas.»  
@@ -259,12 +261,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro el panel de mis marcas mes por mes y cómo armar el tuyo para vivir de esto. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro el panel de mis marcas mes por mes y cómo armar el tuyo para vivir de esto. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## B1-bn · Miedo a testear
 
-**Avatar:** Lite B · **Formato:** Objeción en blanco y negro · **Duración:** ~73 s · **Referencia:** [#10](https://www.facebook.com/ads/library/?id=1850193042832274)
+**Avatar:** Lite B · **Formato:** Objeción en blanco y negro · **Duración:** ~74 s · **Referencia:** [#10](https://www.facebook.com/ads/library/?id=1850193042832274)
 
 - **A quién le habla:** Al que arranca con sus ahorros y tiene miedo
 - **Su dolor:** Miedo a perder la plata que juntó
@@ -289,12 +291,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo elegir un producto con criterio para que tus ahorros se conviertan en un ingreso de todos los meses. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo elegir un producto con criterio para que tus ahorros se conviertan en un ingreso de todos los meses. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## B2-pod · Tus ahorros no van a un winner
 
-**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~72 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
+**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~73 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
 
 - **A quién le habla:** Al que arranca con plata contada
 - **Su dolor:** Una sola bala: no le alcanza para testear hasta pegar
@@ -316,26 +318,26 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo hacer que cada venta te rinda más de una vez y llegar a tu primer millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo hacer que cada venta rinda más de una vez para llegar a tu primer millón por día estable. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## B3-pod · Un winner no te deja renunciar
+## B3-pod · Vivir del ecom con un winner
 
-**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~68 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351) · [#11](https://www.facebook.com/ads/library/?id=1596314358918412)
+**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~72 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351) · [#11](https://www.facebook.com/ads/library/?id=1596314358918412)
 
-- **A quién le habla:** Al que quiere dejar el laburo
-- **Su dolor:** Un winner no le da la estabilidad de un sueldo
-- **Hacia dónde va el cuerpo:** Lo que reemplaza un sueldo es plata que entra todos los meses
+- **A quién le habla:** Al que quiere vivir del ecom
+- **Su dolor:** Un winner no le da estabilidad
+- **Hacia dónde va el cuerpo:** Lo que da seguridad es plata que entra todos los meses
 
 ### HOOK
 
-«Si querés renunciar a tu laburo, un winner no te alcanza: te deja un buen mes.»  
+«Si querés vivir del ecom, un winner no te alcanza: te deja un buen mes.»  
 
 ### CUERPO
 
-«La mayoría de los que me escriben quieren eso: dejar el sueldo y vivir de esto.»  
-«Juntan plata, testean, pega uno y sienten que ya está. Y al mes otros venden lo mismo más barato y las ventas se caen.»  
-«Lo que reemplaza un sueldo es plata que entra todos los meses sin salir a buscarla de nuevo.»  
+«La mayoría de los que me escriben quieren eso: dejar de depender de un winner, armar una marca a largo plazo y vivir de esto.»  
+«Testean, pega uno y sienten que ya está. Y al mes otros venden lo mismo más barato y las ventas se caen.»  
+«Lo que da seguridad y estabilidad es plata que entra todos los meses, sin salir a buscarla de nuevo.»  
 «Con un químico, que se termina, el mismo cliente te compra cada cuatro semanas. Eso se llama modelo de suscripción: se parece más a cobrar una cuota que a vender un producto.»  
 [TARJETA: «3.943 clientes · 7,2% de bajas»]  
 «Yo tengo 3.943 personas que me compran así, con 7,2% de bajas.»  
@@ -343,68 +345,70 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo armar un ingreso que entre todos los meses para que puedas dejar tu laburo. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo armar un ingreso que entre todos los meses para que vivas del ecom. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## B3-mesa · Un winner no te deja renunciar
+## B3-mesa · Vivir del ecom con un winner
 
-**Avatar:** Lite B · **Formato:** Objeción sentado en la mesa · **Duración:** ~59 s · **Referencia:** [#18](https://www.facebook.com/ads/library/?id=1114350231648249)
+**Avatar:** Lite B · **Formato:** Objeción sentado en la mesa · **Duración:** ~74 s · **Referencia:** [#18](https://www.facebook.com/ads/library/?id=1114350231648249)
 
-- **A quién le habla:** Al que quiere dejar el laburo
-- **Su dolor:** Un winner no le da la estabilidad de un sueldo
-- **Hacia dónde va el cuerpo:** Lo que reemplaza un sueldo es plata que entra todos los meses
+- **A quién le habla:** Al que quiere vivir del ecom con un winner
+- **Su dolor:** Un winner le da un buen mes, no estabilidad
+- **Hacia dónde va el cuerpo:** Saber cuánto vas a vender el mes que viene
 
 ### HOOK
 
 [Lee del celular]  
-«Manu, quiero dejar mi laburo con un winner.»  
+«Manu, quiero vivir del ecom con un winner.»  
 [A cámara]  
-«Un winner no te deja renunciar. Te deja un buen mes.»  
+«Un winner no te deja vivir del ecom. Te deja un buen mes.»  
 
 ### CUERPO
 
-«Te lo digo porque lo veo todas las semanas: pega un producto, renunciás, y al mes te lo copian.»  
-«Lo que te deja renunciar es saber cuánto vas a cobrar el mes que viene.»  
+«Te lo digo porque lo veo todas las semanas: pega un producto, te ilusionás, y al mes te lo copian.»  
+«Lo que te deja vivir de esto es saber cuánto vas a vender el mes que viene.»  
 «Eso pasa cuando tus clientes te compran todos los meses. Con un químico, que se termina y hay que reponer, se puede. Se llama modelo de suscripción.»  
+«Funciona así: tu cliente se suscribe una vez, se le cobra solo todos los meses y el producto le llega a su casa sin que tenga que volver a comprarlo.»  
 «Yo tengo 3.943 clientes así. Y casi ninguna marca que veo en Argentina lo está haciendo.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo saber cuánto vas a cobrar el mes que viene para renunciar tranquilo. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo saber cuánto vas a vender el mes que viene para vivir del ecom tranquilo. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## B4-piz · Renunciar con fecha de vencimiento
+## B4-piz · Pegaste un winner y creés que ya está
 
-**Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~54 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
+**Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~67 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
 
-- **A quién le habla:** Al que piensa renunciar porque algo le está vendiendo
+- **A quién le habla:** Al que pegó un winner y cree que ya está
 - **Su dolor:** Lo que vende hoy se cae mañana
 - **Hacia dónde va el cuerpo:** Las copias se llevan el producto, no a tus clientes
 
 ### HOOK
 
 [DIBUJA: «VOS + WINNER» contento]  
-«Renunciar con un producto que vende es renunciar con fecha de vencimiento.»  
+«Si pegaste un winner y creés que ya vivís del ecom, estás equivocado.»  
 
 ### CUERPO
 
 [ESCRIBE: «1 mes después» y DIBUJA: «VOS» triste]  
-«Un mes después: competidores, precio más bajo, CPA más caro. Y vos sin sueldo.»  
+«Un mes después: competidores, precio más bajo, CPA más caro. Y las ventas, para abajo.»  
 «Al producto que vende le salen copias. Al cliente que ya te compra todos los meses, no.»  
 «Con un químico, que se termina, podés hacer que cada cliente se quede comprándote todos los meses. Eso se llama modelo de suscripción.»  
+«Funciona así: tu cliente se suscribe una vez, se le cobra solo todos los meses y el producto le llega a su casa sin que tenga que volver a comprarlo.»  
 [CAPTURA: panel de suscriptores]  
 «Así tengo 3.943 clientes. Ese número no te lo copia nadie, porque son tus clientes.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo quedarte con clientes que nadie te puede copiar y renunciar sin fecha de vencimiento. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo quedarte con clientes que nadie te puede copiar para vivir del ecom de verdad. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## B5-piz · Lo que tiene tu sueldo
 
-**Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~60 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~72 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que no se anima a largar el sueldo
 - **Su dolor:** No saber cuánto va a entrar el mes que viene
@@ -420,32 +424,33 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «Por eso da miedo largar el laburo. En el ecommerce como te lo enseñaron, cada mes arranca en cero.»  
 «Pero se puede saber. Si tus clientes te compran todos los meses, el mes arranca con un piso: ya sabés cuántos te van a comprar.»  
 «Con productos que se terminan, como los químicos, eso se arma. Se llama modelo de suscripción.»  
+«Funciona así: tu cliente se suscribe una vez, se le cobra solo todos los meses y el producto le llega a su casa sin que tenga que volver a comprarlo.»  
 [CAPTURA: panel de suscriptores]  
 «Yo arranco cada mes con 3.943 clientes que me compran. Casi nadie en Argentina trabaja así todavía.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo arrancar cada mes con un piso de clientes y cambiar tu sueldo por tu ecommerce. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo arrancar cada mes con un piso de clientes y cambiar tu sueldo por tu ecommerce. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## O1-pod · 6% de margen
+## O1-pod · 10% de profit
 
-**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~80 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~82 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
-- **A quién le habla:** Al dueño de marca con margen chico
-- **Su dolor:** Un día malo de pauta se come la semana
+- **A quién le habla:** Al dueño de marca con 10% de profit
+- **Su dolor:** Un día que sube el CPA le come el margen
 - **Hacia dónde va el cuerpo:** El margen está en la segunda venta (9 veces más)
 
 ### HOOK
 
-«Si facturás todos los meses con 6% de margen, un día malo de pauta se come la ganancia de la semana.»  
-[TARJETA: «Margen: 6,59%»]  
+[CAPTURA desde el primer segundo hasta que termina el hook: métrica de margen de Scalafy en 9%]  
+«Con 10% de profit, un día que te suba el CPA te come todo el margen.»  
 
 ### CUERPO
 
-«Ese número me lo trajo el dueño de una marca en una llamada. Factura bien, y cada mañana abre el Ads Manager para ver si ese día ganó o perdió.»  
-«El margen que le falta no está en la primera venta. Está en la segunda.»  
+«Es lo que les pasa a la mayoría de las marcas que veo: facturan bien, y cada noche, cuando abren el Ads Manager para ver cómo les fue el día, rezan para que el CPA no se haya disparado.»  
+«El margen que falta no está en la primera venta. Está en la segunda.»  
 [TARJETA: «1ª venta $1.935 · 2ª venta $18.185»]  
 «Con mis números: la primera venta me deja $1.935. La segunda al mismo cliente, sin pagar pauta, $18.185. Nueve veces más.»  
 «En compra única casi nunca llegás a esa segunda. Con clientes que te compran todos los meses, llega sola. Eso se llama modelo de suscripción, y con un químico, que se termina, se instala sin frenar lo que hoy vendés.»  
@@ -457,23 +462,24 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «El martes 15 a las 18 hs, en una clase gratis, te muestro dónde está el margen que te falta y cómo escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## O1-piz · 6% de margen
+## O1-piz · 10% de profit
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~71 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~72 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
-- **A quién le habla:** Al dueño de marca con margen chico
-- **Su dolor:** Un día malo de pauta se come la semana
+- **A quién le habla:** Al dueño de marca con 10% de profit
+- **Su dolor:** Un día que sube el CPA le come el margen
 - **Hacia dónde va el cuerpo:** El margen está en la segunda venta (9 veces más)
 
 ### HOOK
 
-[ESCRIBE en grande: «6%»]  
-«Con 6% de margen, un día malo de pauta se te come la semana.»  
+[CAPTURA desde el primer segundo hasta que termina el hook: métrica de margen de Scalafy en 9%]  
+[ESCRIBE en grande: «10%»]  
+«Con 10% de profit, un día que te suba el CPA te come todo el margen.»  
 
 ### CUERPO
 
 [ESCRIBE: «1ª VENTA $1.935»]  
-«Mirá. Ticket de $69.800. La primera venta la pagaste con pauta: te quedan $1.935.»  
+«Mirá por qué. Ticket de $69.800. La primera venta la pagaste con pauta: te quedan $1.935.»  
 [ESCRIBE: «2ª VENTA $18.185»]  
 «Segunda venta al mismo cliente, sin pauta: $18.185. Nueve veces más.»  
 «El problema es que en compra única el cliente se olvida de vos y esa segunda nunca llega.»  
@@ -500,7 +506,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### HOOK
 
-«Si facturás 50 palos por mes y a fin de mes no te podés pagar un sueldo, el problema no es la pauta.»  
+«Si facturás 50 palos por mes o más y a fin de mes no te podés pagar un sueldo, el problema no es la pauta.»  
 
 ### CUERPO
 
@@ -509,15 +515,15 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «Con un químico, que se termina, podés hacer que ese cliente te compre todos los meses. Eso se llama modelo de suscripción.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 [TARJETA: «CPA: $75.000 · $275M por mes · 53% de margen»]  
-«Yo hoy pago $75.000 por cada cliente y facturo $275M por mes con 53% de margen. Me cierra porque ese cliente no me compra una vez: me compra todos los meses.»  
+«Yo hoy tengo $75.000 de CPA y facturo $275M por mes con 53% de margen. Me cierra porque ese cliente no me compra una vez: me compra todos los meses.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo pago $75.000 por cliente y me cierra, para que escales a $100M por mes con margen. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo tengo $75.000 de CPA y soy rentable igual, para que escales a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## O3-mesa · Una semana sin creativos
+## O3-mesa · Un día sin creativos
 
 **Avatar:** OS · **Formato:** Objeción sentado en la mesa · **Duración:** ~67 s · **Referencia:** [#12](https://www.facebook.com/ads/library/?id=2391617454987642)
 
@@ -530,7 +536,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 [Lee del celular · fondo cortina azul]  
 «Manu, si dejo de subir creativos, no vendo.»  
 [A cámara]  
-«Hacé esta prueba: una semana sin subir nada y mirá cuánto vendés.»  
+«Hacé esta prueba: un día sin subir nada y mirá cuánto vendés.»  
 
 ### CUERPO
 
@@ -546,25 +552,25 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «El martes 15 a las 18 hs, en una clase gratis, te muestro cómo vender sin depender de subir creativos y escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## O4-piz · La cinta de correr
+## O4-piz · Tu marca depende de vos
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~67 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~71 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
 
-- **A quién le habla:** Al dueño que renueva creativos todos los días
-- **Su dolor:** Vive en una cinta de correr
-- **Hacia dónde va el cuerpo:** El suscriptor no pide creativos nuevos
+- **A quién le habla:** Al dueño que depende de subir creativos todos los días
+- **Su dolor:** Si para dos días, las ventas se caen
+- **Hacia dónde va el cuerpo:** El suscriptor no necesita creativos nuevos para volver a pagar
 
 ### HOOK
 
-[DIBUJA: «VOS» triste en una cinta de correr]  
-«Si tenés que renovar creativos todos los días, no tenés un negocio: tenés una cinta de correr.»  
+[DIBUJA: «VOS» triste rodeado de celulares con anuncios]  
+«Si dejás de subir creativos dos días y se te caen las ventas, tu marca no depende de tu producto: depende de vos.»  
 
 ### CUERPO
 
-[ESCRIBE: «creativos todos los días»]  
-«Parás un día y te caés. Cada semana más creativos, más investigación, más CPA.»  
+[ESCRIBE: «con creativos → vende · sin creativos → 0»]  
+«Cada semana más creativos, más investigación, más CPA. Y el día que parás, la marca para con vos.»  
 [DIBUJA: «SUSCRIPTOR» contento]  
-«Ahora mirá este: el cliente que ya te compra todos los meses. No te pide un creativo nuevo para volver a pagar.»  
+«Ahora mirá este: el cliente que ya te compra todos los meses. No necesita un creativo nuevo para volver a pagar.»  
 «Con productos que se terminan, como los químicos, podés pasar a tus clientes a comprarte todos los meses. Eso se llama modelo de suscripción.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 [CAPTURA: panel de suscriptores]  
@@ -573,7 +579,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo bajarte de la cinta de correr de los creativos y escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo hacer que tu marca venda aunque no subas creativos y escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## O5-bn · En Argentina nadie se suscribe
@@ -606,26 +612,26 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «El martes 15 a las 18 hs, en una clase gratis, te muestro mi panel completo y cómo pasar tu marca a este modelo para escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## O6-piz · Pago $75.000 por cliente y me cierra
+## O6-piz · $75.000 de CPA y 53% de margen
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~82 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~81 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
-- **A quién le habla:** Al dueño al que el CPA le sube todos los meses
-- **Su dolor:** El CPA le come el margen y apaga campañas
-- **Hacia dónde va el cuerpo:** Manu paga $75.000 por cliente y le cierra → porque el cliente vuelve todos los meses
+- **A quién le habla:** Al dueño al que el CPA le come el margen
+- **Su dolor:** Con un CPA alto apaga campañas
+- **Hacia dónde va el cuerpo:** Manu tiene $75.000 de CPA y 53% de margen → porque el cliente vuelve todos los meses
 
 ### HOOK
 
-[ESCRIBE en grande: «CPA: $75.000»]  
-«Hoy pago $75.000 por cada cliente que consigo. Y me cierra.»  
+[ESCRIBE en grande: «CPA $75.000 · margen 53%»]  
+«Tengo $75.000 de CPA y aun así gano con 53% de margen.»  
 
 ### CUERPO
 
-«Si a vos te cobran eso, seguramente apagás la campaña. Vendiéndole una sola vez a cada cliente, no hay forma de que cierre.»  
+«Si vos tuvieras ese CPA, seguramente apagás la campaña. Vendiéndole una sola vez a cada cliente, no hay forma de que te cierre.»  
 «A mí me cierra porque ese cliente no me compra una vez: me compra todos los meses.»  
 [ESCRIBE: «1 cliente → mes 1, mes 2, mes 3…»]  
-«Lo que pago para conseguirlo lo recupero con las compras que vienen después, sin volver a pagar pauta.»  
-«El CPA va a seguir subiendo para todos. Gana el que puede pagar más por cada cliente, y para eso tu cliente tiene que volver.»  
+«Lo que me cuesta conseguirlo lo recupero con las compras que vienen después, sin volver a pagar pauta.»  
+«El CPA va a seguir subiendo para todos. Gana el que puede bancarse un CPA más alto, y para eso tu cliente tiene que volver.»  
 «Con un químico, que se termina, eso se arma. Se llama modelo de suscripción.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 [CAPTURA: panel de suscriptores]  
@@ -634,12 +640,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro por qué me cierra pagar $75.000 por cliente y cómo escalar a $100M por mes sin miedo al CPA. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo sostengo $75.000 de CPA con 53% de margen y cómo escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## M1-piz · La forma que no se satura
+## M1-piz · Cada winner se cae al segundo mes
 
-**Avatar:** Todos · **Formato:** Pizarra con personajes · **Duración:** ~64 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Todos · **Formato:** Pizarra con personajes · **Duración:** ~65 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que se cansó de productos que pegan y se caen
 - **Su dolor:** Todo lo que funciona se satura
@@ -648,7 +654,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### HOOK
 
 [DIBUJA: curva que sube y cae, arriba «WINNER»]  
-«Si estás cansado de que cada producto que pega se te caiga al mes: hay una forma de vender que no se satura, y en Argentina casi nadie la usa.»  
+«Si estás cansado de que cada winner se te caiga al segundo mes: hay una forma de vender que no se satura, y en Argentina casi nadie la usa.»  
 
 ### CUERPO
 
@@ -662,10 +668,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo armar una forma de vender que se acumula y llegar a tu primer millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo armar una forma de vender que se acumula para llegar a tu primer millón por día estable. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## M2-note · AG1, Grüns e IM8
+## M2-note · Que tu ecom de químicos dure
 
 **Avatar:** Todos · **Formato:** Entrada + notebook con pruebas · **Duración:** ~55 s · **Referencia:** [#2](https://www.facebook.com/ads/library/?id=1021636126899933)
 
@@ -676,7 +682,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### HOOK
 
 [Entra a cuadro, se sienta y abre la notebook]  
-«Si querés una marca que dure, mirá cómo lo hicieron AG1, Grüns e IM8.»  
+«Si querés que tu ecom de químicos dure, mirá cómo lo hicieron AG1, Grüns e IM8.»  
 
 ### CUERPO
 
@@ -690,28 +696,28 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo aplicar lo de AG1, Grüns e IM8 a una marca de químicos de más de un millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo aplicar lo de AG1, Grüns e IM8 a tu ecom de químicos de +$1M por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## M3-piz · Pagar el triple por cliente
+## M3-piz · El triple de CPA y rentables
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~70 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~73 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
-- **A quién le habla:** Al dueño al que la pauta le come todo
+- **A quién le habla:** Al dueño al que el CPA le come el margen
 - **Su dolor:** Paga cada vez más por cliente
-- **Hacia dónde va el cuerpo:** Otras marcas pagan el triple porque su cliente vuelve
+- **Hacia dónde va el cuerpo:** Otras marcas pagan el triple de CPA y son rentables porque su cliente vuelve
 
 ### HOOK
 
-[DIBUJA: «VOS» triste y «OTRA MARCA» contenta, en el medio escribe «x3»]  
-«Si sentís que la pauta te come todo: hay marcas que pueden pagar el triple por cada cliente.»  
+[DIBUJA: «VOS» triste y «OTRA MARCA» contenta, en el medio escribe «CPA x3»]  
+«Si sentís que el CPA te come todo el margen: hay marcas que pueden pagar el triple de CPA que vos y ser rentables.»  
 
 ### CUERPO
 
 «No tienen mejor producto ni mejores creativos. Tienen otro modelo.»  
 [ESCRIBE: «CPA: $75.000»]  
-«Te doy mi caso: hoy pago $75.000 por cada cliente que consigo. Para la mayoría, eso es apagar la campaña.»  
-«A mí me cierra porque ese cliente me compra todos los meses. Cada cliente vale más, entonces puedo pagar más para conseguirlo.»  
+«Te doy mi caso: hoy tengo $75.000 de CPA. Para la mayoría, eso es apagar la campaña.»  
+«A mí me cierra porque ese cliente me compra todos los meses. Cada cliente vale más, entonces me banco un CPA más alto y sigo siendo rentable.»  
 «Eso se llama modelo de suscripción. Con un químico, que se termina, se puede instalar sin frenar lo que hoy vendés.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 [CAPTURA: panel de suscriptores]  
@@ -720,12 +726,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo poder pagar más por cada cliente y escalar a $100M por mes con margen. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo bancarte el triple de CPA y escalar a $100M por mes siendo rentable. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## M4-pod · Arrancar en 2027
 
-**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~70 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
+**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~69 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
 
 - **A quién le habla:** Al que va a arrancar en 2027 con sus ahorros
 - **Su dolor:** Miedo a quemar los ahorros testeando a ciegas
@@ -746,28 +752,28 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo arrancar en 2027 con criterio y llegar a tu primer millón por día sin testear a ciegas. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo arrancar en 2027 con criterio para llegar a tu primer millón por día estable. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## M5-bn · Eso funciona en Estados Unidos
+## M5-bn · Solo funciona en Estados Unidos
 
-**Avatar:** Lite A + OS · **Formato:** Objeción en blanco y negro · **Duración:** ~60 s · **Referencia:** [#14](https://www.facebook.com/ads/library/?id=1471449361619515)
+**Avatar:** Lite A + OS · **Formato:** Objeción en blanco y negro · **Duración:** ~62 s · **Referencia:** [#14](https://www.facebook.com/ads/library/?id=1471449361619515)
 
-- **A quién le habla:** Al que cree que eso solo funciona afuera
+- **A quién le habla:** Al que cree que el modelo de suscripción solo funciona afuera
 - **Su dolor:** La objeción «eso es de Estados Unidos»
 - **Hacia dónde va el cuerpo:** El panel de Manu en Argentina
 
 ### HOOK
 
 [B/N]  
-«Manu, eso funciona en Estados Unidos.»  
+«Manu, el modelo de suscripción solo funciona en Estados Unidos.»  
 [CORTE A COLOR]  
-«Ningún mentor de ecommerce en Argentina te habla de esto, y es como escalaron las marcas más grandes de afuera.»  
+«Eso es lo que cree todo el mundo. Por eso ningún mentor en Argentina te habla de esto.»  
 
 ### CUERPO
 
-«Que el mismo cliente te compre todos los meses. Eso se llama modelo de suscripción.»  
-«Sí, afuera lo hacen AG1, Grüns e IM8. Pero también funciona acá.»  
+«Que el mismo cliente te compre todos los meses: eso es el modelo de suscripción. Y sí, afuera lo hacen AG1, Grüns e IM8.»  
+«Pero también funciona acá.»  
 [CAPTURA: panel de suscriptores]  
 «Mi panel: 3.943 clientes en Argentina, 7,2% de bajas.»  
 «No conozco otro mentor en Argentina que te pueda mostrar su propio panel con suscriptores. Y con productos que se terminan, como los químicos, se arma desde el día uno.»  
@@ -775,10 +781,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro mi panel en Argentina y cómo armar una marca de químicos de más de un millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro mi panel en Argentina y cómo armar una marca de químicos de más de un millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## M6-piz · El primero se queda con todos
+## M6-piz · Con un producto winner, el último pierde
 
 **Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~70 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
@@ -789,7 +795,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### HOOK
 
 [DIBUJA: «EL ÚLTIMO» triste]  
-«Con un winner, el que llega último pierde.»  
+«Con un producto winner, el que llega último pierde.»  
 
 ### CUERPO
 
@@ -797,7 +803,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 [DIBUJA: «EL PRIMERO» contento]  
 «Con clientes que te compran todos los meses pasa al revés: el que llega primero se queda con todos.»  
 [ESCRIBE: «CPA: $75.000»]  
-«Yo hoy pago $75.000 por cada cliente y no me preocupa: ese cliente me compra todos los meses, y no se lo lleva la competencia.»  
+«Yo hoy tengo $75.000 de CPA y no me preocupa: ese cliente me compra todos los meses, y no se lo lleva la competencia.»  
 «Eso se llama modelo de suscripción. Hoy en Argentina estás a tiempo de ser el primero: casi ninguna marca que veo lo está haciendo.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 
@@ -809,7 +815,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## Q1-pod · El mejor nicho, mal aprovechado
 
-**Avatar:** Todos · **Formato:** Llamado al avatar · **Duración:** ~85 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** Todos · **Formato:** Llamado al avatar · **Duración:** ~86 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al que entró o quiere entrar al nicho de químicos porque se lo recomendaron
 - **Su dolor:** Lo vende como cualquier producto, una vez, y no le rinde lo que le prometieron
@@ -832,12 +838,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo sacarle el máximo provecho al nicho de químicos y facturar más de un millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo sacarle el máximo provecho al nicho de químicos y facturar más de un millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## Q2-piz · Mentor: testeá químicos
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~75 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609) · [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~76 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609) · [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al que testea químicos porque un mentor le dijo que era el mejor nicho, y no pega
 - **Su dolor:** Le dijeron que era el mejor nicho y no pega ni un testeo
@@ -866,5 +872,5 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo testear químicos para ganar en la segunda venta y llegar a tu primer millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo testear químicos para ganar en la segunda venta y llegar a tu primer millón por día estable. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
