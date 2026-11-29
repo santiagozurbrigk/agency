@@ -305,8 +305,8 @@ const SCRIPTS=[
  {n:"4",name:"Con 6% de margen",ang:"O1",av:"OS",f:"pizarra",len:"~60 s",beats:[["Hook","Escribe «6%» grande: un día malo de pauta se come la semana."],["Mecanismo","Ticket 69.800: primera venta deja $1.935, la segunda $18.185. Nueve veces más."],["Objeción","«En Argentina nadie se suscribe»: 3.943 activos, 7,2% de cancelaciones."],["CTA","Cómo pasar tu marca a suscripción sin frenar lo que hoy vendés."]]},
  {n:"5",name:"La ola que se acumula",ang:"M1",av:"Lite B",f:"detras",len:"~60 s",beats:[["Formato","Manu en el escritorio le explica a alguien del equipo que pregunta en off."],["Idea","Dropshipping y winners se saturaron; con suscripción cada cliente se suma al anterior."],["Prueba","AG1, Grüns, IM8 afuera. Acá 3.943 suscriptores activos."],["Ojo","«Casi todas las marcas que veo» va en primera persona: no es dato de mercado."]]}
 ];
-const PEND=["Hora de la clase y regalos del cierre (todos los guiones tienen [COMPLETAR]).","Qué promete la clase para cada avatar.","Oferta de USD 800: quién es y qué incluye.","Grupo «vende sin marca y no le dura» (6): ¿sub-avatar con ángulos propios? ¿es el de USD 800?","Nombre del mecanismo para Lite: «Método B.A.S.E.» u otro.","Más frases de dueños de marca (llamadas de venta) para reforzar OS.","Validar O2 con un dueño real."];
-const RISK=["Meta restringe oportunidades de negocio con ganancias rápidas: no juntar «oportunidad única» con montos de ganancia.","Nunca «churn cero» ni «plata garantizada»: decir «predecible, estable».","«Casi nadie lo hace en Argentina» no tiene datos (M5): el análisis es sobre mentores, no marcas.","Siempre con un número real: una oportunidad sin prueba suena a las que ya les vendieron."];
+const PEND=["Aprobar las versiones B y C de la landing y cuántos registros por versión antes de cortar el test.","Confirmar que el agente filtro de productos (regalo 1) y el sistema de agentes de creativos (regalo 3) existen antes de grabar: se muestran en el iPad durante el CTA.","Precio en pantalla durante la clase.","Si el descuento de los primeros 10 aplica también a OS.","Revisar el riesgo del precio de referencia de USD 3.000.","Plazo del regalo 4: solo en la clase o hasta 48 hs después.","A1 (llamado al avatar): conseguir la captura real del Ads Manager con métricas malas.","A3: permiso del alumno o tapar nombre y foto del mensaje.","O2: validar con un dueño real («50 palos y no te pagás un sueldo»).","Confirmar «facturo $275M por mes con 53% de margen» y el CPA de $75.000."];
+const RISK=["Nunca «churn cero» ni «plata garantizada»: decir «predecible, estable».","«Casi nadie lo hace en Argentina» va en primera persona: «casi ninguna marca que veo».","Toda cifra con su prueba: las de Manu se muestran en el panel; las del lead se dicen como objetivo, nunca como garantía."];
 /* Formatos sacados de los anuncios activos de la cuenta de referencia (orden por impresiones) */
 const ADURL=id=>"https://www.facebook.com/ads/library/?id="+id;
 const FMT2={
@@ -350,7 +350,9 @@ const MAP={
  M3:[{f:"piz",refs:["v02"],open:"(Dibuja vos y la otra marca) Hay marcas que pueden pagar el triple por un cliente que vos.",b:{l:["VOS","sad"],m:"x3 por cliente",r:["OTRA MARCA","happy"]}}],
  M4:[{f:"pod",refs:["v05"],sub:"Si vas a arrancar",open:"Si vas a arrancar en ecommerce en 2027, no arranques como se arrancaba hace cinco años."}],
  M5:[{f:"bn",refs:["v13"],q:"«Naza, eso funciona en Estados Unidos»",open:"(B/N) «Naza, eso funciona en Estados Unidos.» (color) Es el modelo con el que escalaron las marcas de afuera."}],
- M6:[{f:"piz",refs:["v00"],open:"(Dibuja el último y el primero) En compra única el que entra último pierde. En suscripción el primero se queda con los clientes.",b:{l:["EL ÚLTIMO","sad"],m:"única / suscripción",r:["EL PRIMERO","happy"]}}]
+ M6:[{f:"piz",refs:["v00"],open:"(Dibuja el último y el primero) En compra única el que entra último pierde. En suscripción el primero se queda con los clientes.",b:{l:["EL ÚLTIMO","sad"],m:"única / suscripción",r:["EL PRIMERO","happy"]}}],
+ Q1:[{f:"pod",refs:["v10","v18"],sub:"Todos los mentores",card:["Clientes que me compran todos los meses","3.943"],open:"Todos los mentores te dicen que el mejor nicho es el de químicos. Pero nadie le saca el máximo provecho: un químico se termina y se vuelve a comprar."}],
+ Q2:[{f:"piz",refs:["v00","v02"],open:"(Dibuja al mentor y a vos) Mentor: «Testeá el nicho de químicos, que es el mejor de todos». Vos: no pegás ni un testeo en el nicho de químicos.",b:{l:["MENTOR","happy"],m:"químicos",r:["VOS","sad"]}}]
 };
 
 const h=(t,a={},...k)=>{const n=document.createElement(t);for(const[x,v]of Object.entries(a)){if(x==="class")n.className=v;else if(x==="text")n.textContent=v;else if(x==="style")n.style.cssText=v;else n.setAttribute(x,v)}for(const c of k)if(c!=null)n.append(c);return n};
@@ -393,7 +395,7 @@ function creative(a,c){
     h("div",{class:"fpill",style:"background:"+F.c},F.l,h("small",{text:"Basado en "+c.refs.length+(c.refs.length>1?" anuncios":" anuncio")})),
     h("div",{class:"link"}),
     h("div",{class:"cwrap"},phone(a,c),
-      h("div",{class:"cid"},h("span",{text:a.id+" · "+F.l}),sc?h("span",{class:"adapt",text:"Guion "+sc.n+" · adaptar"}):h("span",{class:"no",text:"Sin guion"})),
+      h("div",{class:"cid"},h("span",{text:a.id+" · "+F.l}),h("span",{class:"ok",text:"Guion listo"})),
       h("div",{class:"open"},h("b",{text:"Arranca así"}),c.open),refs))}
 function angleTree(a,bg){
   const cs=MAP[a.id]||[];
@@ -412,10 +414,14 @@ function painLane(p){
   const items=p.angles.length?p.angles.map(a=>angleTree({...a,av:p.av},AVC[p.av])):[h("div",{class:"empty",text:"Sin ángulos todavía. Decidir si es sub-avatar propio y si es el de la oferta de USD 800."})];
   return h("div",{class:"lane tree"},card,kids(46,items))}
 
-const allAngles=[...PAINS.flatMap(p=>p.angles.map(a=>({...a,av:p.av}))),...OPP];
+const QUIM=[
+ {id:"Q1",av:"Todos",hook:"Todos los mentores te dicen que el mejor nicho es el de químicos. Pero nadie le saca el máximo provecho.",bridge:"Un químico se termina y se vuelve a comprar: si le vendés una sola vez, desperdiciás lo mejor del nicho. Que te compre a vos todos los meses se llama modelo de suscripción."},
+ {id:"Q2",av:"Lite A",hook:"Mentor: «Testeá el nicho de químicos, que es el mejor de todos». Vos: no pegás ni un testeo en el nicho de químicos.",bridge:"El nicho está bien; el problema es testearlo como un producto de una sola venta. Un químico se gana en la segunda venta."}
+];
+const allAngles=[...PAINS.flatMap(p=>p.angles.map(a=>({...a,av:p.av}))),...OPP,...QUIM];
 const fmtCount={};for(const k in FMT2)fmtCount[k]=0;let totalCre=0;
 for(const a of allAngles)for(const c of MAP[a.id]||[]){fmtCount[c.f]++;totalCre++}
-document.getElementById("funnel").append(h("b",{text:String(PAINS.length)})," dolores + pilar → ",h("b",{text:String(allAngles.length)})," ángulos → ",h("b",{text:String(totalCre)})," creativos");
+document.getElementById("funnel").append(h("b",{text:String(PAINS.length)})," dolores + pilar + nicho → ",h("b",{text:String(allAngles.length)})," ángulos → ",h("b",{text:String(totalCre)})," creativos");
 
 /* Biblioteca de referencias */
 {
@@ -442,6 +448,11 @@ for(const av of ["Lite A","Lite B","OS"]){
   const card=h("div",{class:"note pilar"},h("div",{class:"k"},h("span",{text:"Pilar sin dolor"}),h("span",{text:"todos"})),h("h3",{text:"La suscripción como el modelo nuevo"}),h("p",{text:"Ecommerce, pero el mismo cliente te compra todos los meses. Se gana por el «cómo», no por el «cuánto»."}));
   const ol=h("ol");for(const[t]of PIEZAS)ol.append(h("li",{text:t}));card.append(ol,h("div",{class:"counts"},h("span",{text:OPP.length+" ángulos"}),h("span",{text:OPP.reduce((s,a)=>s+(MAP[a.id]||[]).length,0)+" creativos"})));
   W.append(h("section",{class:"frame"},h("div",{class:"ftitle"},"Pilar · modelo nuevo",h("small",{text:"narrativa en 5 piezas"})),h("div",{class:"lane tree"},card,kids(46,OPP.map(a=>angleTree(a,"var(--s-m)"))))));
+}
+{
+  const card=h("div",{class:"note pilar",style:"background:var(--s-pain)"},h("div",{class:"k"},h("span",{text:"Nicho"}),h("span",{text:"todos"})),h("h3",{text:"Químicos: el mejor nicho, mal aprovechado"}),h("p",{text:"Los mentores recomiendan el nicho de químicos, pero lo enseñan como cualquier producto de una sola venta. Un químico se termina y se vuelve a comprar."}),
+    h("div",{class:"counts"},h("span",{text:QUIM.length+" ángulos"}),h("span",{text:QUIM.reduce((s,a)=>s+(MAP[a.id]||[]).length,0)+" creativos"})));
+  W.append(h("section",{class:"frame"},h("div",{class:"ftitle"},"Nicho · químicos",h("small",{text:"ángulos Q1 y Q2"})),h("div",{class:"lane tree"},card,kids(46,QUIM.map(a=>angleTree(a,a.av==="Lite A"?AVC["Lite A"]:"var(--s-m)"))))));
 }
 {
   const rg=h("div",{class:"stickgrid"});
