@@ -58,7 +58,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A1-pod · Si apagaste más de 20 testeos…
 
-**Avatar:** Lite A · **Formato:** Llamado al avatar · **Duración:** ~87 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** Lite A · **Formato:** Llamado al avatar · **Duración:** ~89 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al que testea hace tiempo y apaga sin entender por qué
 - **Su dolor:** No aprende nada de cada testeo
@@ -81,12 +81,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo testear con criterio y qué medir antes de prender una campaña. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo testear con criterio y llegar a tu primer millón por día sin apostar tus ahorros. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## A1-piz · Si apagaste más de 20 testeos…
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~62 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~64 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que testea hace tiempo y apaga sin entender por qué
 - **Su dolor:** No aprende nada de cada testeo
@@ -111,12 +111,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro qué mide una marca en cada paso para no testear a ciegas. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro qué medir en cada paso para llegar a tu primer millón por día sin testear a ciegas. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## A2-piz · Sumá lo que gastaste en testeos
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~76 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~78 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al que testea hace meses, no pega un producto y viene de otras mentorías
 - **Su dolor:** Gastó plata y no aprendió nada
@@ -141,12 +141,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro por qué el winner no existe y cómo testear con criterio. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro por qué el winner no existe y cómo testear con criterio hasta tu primer millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## A3-bn · 40 testeos y le faltaba saber qué medía
 
-**Avatar:** Lite A · **Formato:** Objeción en blanco y negro · **Duración:** ~77 s · **Referencia:** [#13](https://www.facebook.com/ads/library/?id=2334587340642119)
+**Avatar:** Lite A · **Formato:** Objeción en blanco y negro · **Duración:** ~80 s · **Referencia:** [#13](https://www.facebook.com/ads/library/?id=2334587340642119)
 
 - **A quién le habla:** Al que cambia de producto cada vez que un testeo no anda
 - **Su dolor:** Cree que el problema es el producto
@@ -173,12 +173,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro qué tenés que medir para dejar de cambiar de producto a ciegas. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro qué tenés que medir para dejar de cambiar de producto y tener una marca que te venda todos los meses. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## A4-piz · Ya pagó una mentoría
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~77 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~79 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al que ya pagó una mentoría y sigue sin vender
 - **Su dolor:** Desconfía y cree que el problema es él
@@ -202,12 +202,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro el método que no depende de la suerte, con mis números abiertos. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro el método que no depende de la suerte, para que por fin vivas de tu ecommerce. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## A5-piz · Qué hacés el mes siguiente
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~68 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~69 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que pegó un producto y se le cayó al mes
 - **Su dolor:** Las ventas se caen y vuelve a empezar de cero
@@ -230,12 +230,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo quedarte con los clientes que ya conseguiste y venderles todos los meses. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo quedarte con tus clientes y venderles todos los meses, para que tu facturación deje de caerse. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## A6-piz · Los que venden autos
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~67 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~69 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al que desconfía de los mentores que muestran lifestyle
 - **Su dolor:** Le vendieron humo
@@ -258,12 +258,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro el panel de mis marcas mes por mes, sin autos. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro el panel de mis marcas mes por mes y cómo armar el tuyo para vivir de esto. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## B1-bn · Miedo a testear
 
-**Avatar:** Lite B · **Formato:** Objeción en blanco y negro · **Duración:** ~70 s · **Referencia:** [#10](https://www.facebook.com/ads/library/?id=1850193042832274)
+**Avatar:** Lite B · **Formato:** Objeción en blanco y negro · **Duración:** ~73 s · **Referencia:** [#10](https://www.facebook.com/ads/library/?id=1850193042832274)
 
 - **A quién le habla:** Al que arranca con sus ahorros y tiene miedo
 - **Su dolor:** Miedo a perder la plata que juntó
@@ -288,12 +288,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo elegir un producto con criterio antes de arriesgar tus ahorros. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo elegir un producto con criterio para que tus ahorros se conviertan en un ingreso de todos los meses. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## B2-pod · Tus ahorros no van a un winner
 
-**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~69 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
+**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~72 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
 
 - **A quién le habla:** Al que arranca con plata contada
 - **Su dolor:** Una sola bala: no le alcanza para testear hasta pegar
@@ -315,12 +315,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo hacer que cada venta te rinda más de una vez. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo hacer que cada venta te rinda más de una vez y llegar a tu primer millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## B3-pod · Un winner no te deja renunciar
 
-**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~67 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351) · [#11](https://www.facebook.com/ads/library/?id=1596314358918412)
+**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~68 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351) · [#11](https://www.facebook.com/ads/library/?id=1596314358918412)
 
 - **A quién le habla:** Al que quiere dejar el laburo
 - **Su dolor:** Un winner no le da la estabilidad de un sueldo
@@ -342,7 +342,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo armar un ingreso que entre todos los meses, como un sueldo. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo armar un ingreso que entre todos los meses para que puedas dejar tu laburo. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## B3-mesa · Un winner no te deja renunciar
@@ -370,12 +370,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo saber cuánto vas a cobrar el mes que viene antes de renunciar. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo saber cuánto vas a cobrar el mes que viene para renunciar tranquilo. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## B4-piz · Renunciar con fecha de vencimiento
 
-**Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~53 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
+**Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~54 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
 
 - **A quién le habla:** Al que piensa renunciar porque algo le está vendiendo
 - **Su dolor:** Lo que vende hoy se cae mañana
@@ -398,12 +398,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo quedarte con clientes que la competencia no te puede copiar. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo quedarte con clientes que nadie te puede copiar y renunciar sin fecha de vencimiento. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## B5-piz · Lo que tiene tu sueldo
 
-**Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~59 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~60 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que no se anima a largar el sueldo
 - **Su dolor:** No saber cuánto va a entrar el mes que viene
@@ -425,12 +425,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo arrancar cada mes con un piso de clientes que ya te compran. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo arrancar cada mes con un piso de clientes y cambiar tu sueldo por tu ecommerce. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## O1-pod · 6% de margen
 
-**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~73 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~72 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al dueño de marca con margen chico
 - **Su dolor:** Un día malo de pauta se come la semana
@@ -452,12 +452,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro dónde está el margen que te falta y cómo cobrar la segunda venta sin pauta. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro dónde está el margen que te falta y cómo escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## O1-piz · 6% de margen
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~61 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~63 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al dueño de marca con margen chico
 - **Su dolor:** Un día malo de pauta se come la semana
@@ -482,12 +482,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo cobrar la segunda, la tercera y la cuarta venta sin pagar pauta. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo cobrar la segunda, la tercera y la cuarta venta sin pauta y escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## O2-pod · 50 palos y sin sueldo
 
-**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~69 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~72 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al dueño que factura mucho y no le queda plata
 - **Su dolor:** Factura y no se puede pagar un sueldo
@@ -510,12 +510,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo pago $75.000 por cliente y me cierra igual. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo pago $75.000 por cliente y me cierra, para que escales a $100M por mes con margen. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## O3-mesa · Una semana sin creativos
 
-**Avatar:** OS · **Formato:** Objeción sentado en la mesa · **Duración:** ~58 s · **Referencia:** [#12](https://www.facebook.com/ads/library/?id=2391617454987642)
+**Avatar:** OS · **Formato:** Objeción sentado en la mesa · **Duración:** ~59 s · **Referencia:** [#12](https://www.facebook.com/ads/library/?id=2391617454987642)
 
 - **A quién le habla:** Al dueño que depende de subir creativos
 - **Su dolor:** Si no sube creativos, no vende
@@ -538,12 +538,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo vender sin depender de subir creativos todas las semanas. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo vender sin depender de subir creativos y escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## O4-piz · La cinta de correr
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~57 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~59 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
 
 - **A quién le habla:** Al dueño que renueva creativos todos los días
 - **Su dolor:** Vive en una cinta de correr
@@ -567,12 +567,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo bajarte de la cinta de correr de los creativos. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo bajarte de la cinta de correr de los creativos y escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## O5-bn · En Argentina nadie se suscribe
 
-**Avatar:** OS · **Formato:** Objeción en blanco y negro · **Duración:** ~54 s · **Referencia:** [#14](https://www.facebook.com/ads/library/?id=1471449361619515)
+**Avatar:** OS · **Formato:** Objeción en blanco y negro · **Duración:** ~55 s · **Referencia:** [#14](https://www.facebook.com/ads/library/?id=1471449361619515)
 
 - **A quién le habla:** Al dueño que cree que en Argentina nadie se suscribe
 - **Su dolor:** La objeción que lo frena
@@ -596,12 +596,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro mi panel completo y por qué en Argentina la gente sí se suscribe. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro mi panel completo y cómo pasar tu marca a este modelo para escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## O6-piz · Pago $75.000 por cliente y me cierra
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~70 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~74 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al dueño al que el CPA le sube todos los meses
 - **Su dolor:** El CPA le come el margen y apaga campañas
@@ -626,12 +626,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro por qué me cierra pagar $75.000 por cada cliente. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro por qué me cierra pagar $75.000 por cliente y cómo escalar a $100M por mes sin miedo al CPA. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## M1-piz · La forma que no se satura
 
-**Avatar:** Todos · **Formato:** Pizarra con personajes · **Duración:** ~63 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Todos · **Formato:** Pizarra con personajes · **Duración:** ~64 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que se cansó de productos que pegan y se caen
 - **Su dolor:** Todo lo que funciona se satura
@@ -654,12 +654,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo armar una forma de vender que se acumula en vez de saturarse. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo armar una forma de vender que se acumula y llegar a tu primer millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## M2-note · AG1, Grüns e IM8
 
-**Avatar:** Todos · **Formato:** Entrada + notebook con pruebas · **Duración:** ~53 s · **Referencia:** [#2](https://www.facebook.com/ads/library/?id=1021636126899933)
+**Avatar:** Todos · **Formato:** Entrada + notebook con pruebas · **Duración:** ~55 s · **Referencia:** [#2](https://www.facebook.com/ads/library/?id=1021636126899933)
 
 - **A quién le habla:** Al que quiere una marca que dure
 - **Su dolor:** Sus productos no perduran
@@ -682,12 +682,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo aplicar lo que hacen AG1, Grüns e IM8 a un ecommerce de químicos. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo aplicar lo de AG1, Grüns e IM8 a una marca de químicos de más de un millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## M3-piz · Pagar el triple por cliente
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~60 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~62 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al dueño al que la pauta le come todo
 - **Su dolor:** Paga cada vez más por cliente
@@ -711,12 +711,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo poder pagar más por cada cliente sin perder plata. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo poder pagar más por cada cliente y escalar a $100M por mes con margen. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## M4-pod · Arrancar en 2027
 
-**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~67 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
+**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~70 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
 
 - **A quién le habla:** Al que va a arrancar en 2027 con sus ahorros
 - **Su dolor:** Miedo a quemar los ahorros testeando a ciegas
@@ -737,12 +737,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo arrancar en 2027 con criterio y sin testear a ciegas. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo arrancar en 2027 con criterio y llegar a tu primer millón por día sin testear a ciegas. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## M5-bn · Eso funciona en Estados Unidos
 
-**Avatar:** Lite A + OS · **Formato:** Objeción en blanco y negro · **Duración:** ~58 s · **Referencia:** [#14](https://www.facebook.com/ads/library/?id=1471449361619515)
+**Avatar:** Lite A + OS · **Formato:** Objeción en blanco y negro · **Duración:** ~60 s · **Referencia:** [#14](https://www.facebook.com/ads/library/?id=1471449361619515)
 
 - **A quién le habla:** Al que cree que eso solo funciona afuera
 - **Su dolor:** La objeción «eso es de Estados Unidos»
@@ -766,12 +766,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro mi panel en Argentina y cómo armar esto con químicos desde el día uno. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro mi panel en Argentina y cómo armar una marca de químicos de más de un millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## M6-piz · El primero se queda con todos
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~59 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~62 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que siente que siempre llega tarde a los winners
 - **Su dolor:** Cuando llega, ya está saturado
@@ -794,12 +794,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo llegar primero a este modelo, antes de que se llene. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo llegar primero a este modelo y escalar a $100M por mes antes de que se llene. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## Q1-pod · El mejor nicho, mal aprovechado
 
-**Avatar:** Todos · **Formato:** Llamado al avatar · **Duración:** ~82 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** Todos · **Formato:** Llamado al avatar · **Duración:** ~85 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al que entró o quiere entrar al nicho de químicos porque se lo recomendaron
 - **Su dolor:** Lo vende como cualquier producto, una vez, y no le rinde lo que le prometieron
@@ -822,12 +822,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo sacarle el máximo provecho al nicho de químicos. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo sacarle el máximo provecho al nicho de químicos y facturar más de un millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## Q2-piz · Mentor: testeá químicos
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~73 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609) · [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~75 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609) · [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al que testea químicos porque un mentor le dijo que era el mejor nicho, y no pega
 - **Su dolor:** Le dijeron que era el mejor nicho y no pega ni un testeo
@@ -856,5 +856,5 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo testear químicos para ganar en la segunda venta, no en la primera. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo testear químicos para ganar en la segunda venta y llegar a tu primer millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
