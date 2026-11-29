@@ -1,6 +1,6 @@
 # Guiones de los anuncios · clase 15/12
 
-26 guiones, uno por cada ángulo y formato del board. Todos cierran con la promesa main. Las indicaciones entre corchetes no se dicen: se hacen o se editan.
+26 guiones, uno por cada ángulo y formato del board. Cada uno dice a quién le habla el hook, qué dolor tiene esa persona y hacia dónde va el cuerpo: el cuerpo desarrolla ese dolor y recién después llega al modelo de suscripción. Todos cierran con la promesa main. Las indicaciones entre corchetes no se dicen: se hacen o se editan.
 
 ## Cómo se graba cada formato
 
@@ -52,7 +52,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A1-pod · Si apagaste más de 20 testeos…
 
-**Avatar:** Lite A · **Formato:** Llamado al avatar · **Duración:** ~73 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** Lite A · **Formato:** Llamado al avatar · **Duración:** ~81 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+
+- **A quién le habla:** Al que testea hace tiempo y apaga sin entender por qué
+- **Su dolor:** No aprende nada de cada testeo
+- **Hacia dónde va el cuerpo:** Nadie le enseñó qué mirar → testear con criterio → el primer criterio es un producto que se recompra
 
 ### HOOK
 
@@ -61,12 +65,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### CUERPO
 
-«Un alumno me lo escribió así, textual: miles de testeos y ninguna explicación de por qué apagarlo.»  
-«Y no es falta de esfuerzo. Un testeo de tres días te dice una sola cosa: si alguien compró una vez.»  
-«Lo que hace que un negocio dure es que ese mismo cliente te vuelva a comprar. Y eso ningún testeo te lo mide.»  
-«Por eso yo elijo productos que se terminan, como los químicos, y armo la marca para que el cliente me compre todos los meses. Eso se llama modelo de suscripción.»  
+«Y no es tu culpa: nadie te enseñó qué mirar. Te dijeron: tirá el producto y si en tres días no vende, apagalo.»  
+«Eso no es un criterio, es una moneda. Cara, pegaste. Ceca, perdiste la plata y no sabés por qué.»  
+«Testear con criterio es saber, antes de prender la campaña, qué estás midiendo y qué número te dice que sigas o que apagues.»  
+«Y el primer filtro está antes del testeo: el producto. Si es algo que se termina y se vuelve a comprar, como un químico, no medís solo si alguien compra una vez: medís si ese cliente te puede comprar todos los meses. Eso se llama modelo de suscripción.»  
 [TARJETA: «3.943 clientes que me compran todos los meses»]  
-«Hoy tengo 3.943 clientes que me compran así. Y en Argentina casi nadie lo está haciendo.»  
+«Con ese criterio armé mis marcas: hoy 3.943 clientes me compran todos los meses.»  
 
 ### CTA
 
@@ -75,7 +79,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A1-piz · Si apagaste más de 20 testeos…
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~61 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~66 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+
+- **A quién le habla:** Al que testea hace tiempo y apaga sin entender por qué
+- **Su dolor:** No aprende nada de cada testeo
+- **Hacia dónde va el cuerpo:** Nadie le enseñó qué mirar → testear con criterio → el primer criterio es un producto que se recompra
 
 ### HOOK
 
@@ -84,14 +92,14 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### CUERPO
 
-[DIBUJA: del otro lado, muñequito «MARCA» contento]  
-«Y esta es la marca que no testea a ciegas.»  
-«La diferencia no es el producto. Vos medís si alguien compra una vez en tres días. Ella mide si ese cliente vuelve a comprar.»  
-[ESCRIBE: «1ª compra → 2ª compra»]  
-«La primera venta la pagás con pauta. La segunda casi no te cuesta nada.»  
-«Con un producto que se termina, como un químico, esa segunda compra llega sola todos los meses. Eso se llama modelo de suscripción.»  
+[DIBUJA: flechas «producto → 3 días → apagar», y vuelve al principio]  
+«Te enseñaron esto: producto, tres días, si no vende apagás. Y repetís.»  
+«Veinte veces lo mismo, y no sabés si el problema era el producto, la oferta, el anuncio o la página.»  
+[DIBUJA: del otro lado, «MARCA» contento con una lista: «producto · oferta · anuncio · página»]  
+«Esta marca testea con criterio: antes de gastar un peso sabe qué mide en cada paso.»  
+«Y arranca por el producto: elige algo que se termina y se vuelve a comprar, como un químico, porque ese cliente le puede comprar todos los meses. Eso se llama modelo de suscripción.»  
 [CAPTURA: panel de suscriptores]  
-«Así tengo 3.943 clientes que me compran todos los meses.»  
+«Así armé mis marcas: 3.943 clientes que me compran todos los meses.»  
 
 ### CTA
 
@@ -100,22 +108,27 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A2-piz · Sumá lo que gastaste en testeos
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~69 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~80 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+
+- **A quién le habla:** Al que testea hace meses, no pega un producto y viene de otras mentorías
+- **Su dolor:** Gastó plata y no aprendió nada
+- **Hacia dónde va el cuerpo:** Le enseñaron a testear sin criterio esperando un winner → el winner no existe → criterio, empezando por un producto que se recompra
 
 ### HOOK
 
 [ESCRIBE en grande: «-$$$»]  
-«Sumá todo lo que gastaste en testeos este año. Ahora decime qué aprendiste con esa plata.»  
+«Sumá todo lo que gastaste en testeos estos últimos tres meses. Ahora decime qué aprendiste con esa plata.»  
 
 ### CUERPO
 
 [DIBUJA: «VOS» triste, al lado escribe «APRENDIZAJE: 0»]  
-«Si la respuesta es nada, no sos el único. Es lo que más me escriben.»  
-«Esa plata compró ventas sueltas. Cada venta terminó ahí, y al otro día tuviste que salir a buscar a alguien nuevo.»  
-«Ahora pensalo con un químico, algo que se termina y hay que reponer: cada venta te deja un cliente que te vuelve a comprar el mes siguiente.»  
-«Eso se llama modelo de suscripción: la plata que ponés en pauta te deja clientes, no ventas sueltas.»  
+«Si la respuesta es nada, no es porque seas malo. Es porque te enseñaron a testear sin criterio.»  
+«Te dijeron que había que tirar productos hasta pegar un winner. Entonces cada testeo fue una apuesta: si no pegaba, apagabas y pasabas al siguiente sin saber por qué había fallado.»  
+[ESCRIBE: «WINNER» y lo tacha]  
+«El winner no existe. Lo que existe es un producto elegido con criterio y una forma de medir qué funciona y qué no.»  
+«Y el primer criterio es elegir algo que la gente consume y vuelve a comprar, como un químico. Ahí no buscás una venta que pegue: buscás un cliente que te compre todos los meses. Eso se llama modelo de suscripción.»  
 [CAPTURA: panel de suscriptores]  
-«Yo tengo 3.943 clientes que me compran así, y casi nadie en Argentina lo está usando.»  
+«Con ese criterio tengo 3.943 clientes que me compran todos los meses.»  
 
 ### CTA
 
@@ -124,7 +137,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A3-bn · 40 testeos y le faltaba saber qué medía
 
-**Avatar:** Lite A · **Formato:** Objeción en blanco y negro · **Duración:** ~68 s · **Referencia:** [#13](https://www.facebook.com/ads/library/?id=2334587340642119)
+**Avatar:** Lite A · **Formato:** Objeción en blanco y negro · **Duración:** ~80 s · **Referencia:** [#13](https://www.facebook.com/ads/library/?id=2334587340642119)
+
+- **A quién le habla:** Al que cambia de producto cada vez que un testeo no anda
+- **Su dolor:** Cree que el problema es el producto
+- **Hacia dónde va el cuerpo:** El problema es qué mide → medir si el cliente vuelve a comprar
 
 > ⚠ Caso real: pedir permiso o tapar nombre y foto del mensaje
 
@@ -137,11 +154,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### CUERPO
 
-«Cuarenta testeos. Cuarenta veces mirando el Ads Manager tres días y apagando.»  
-«Un testeo así mide una sola cosa: si alguien compra una vez. Pero un negocio no vive de la primera compra: vive de la segunda, la tercera, la cuarta.»  
-«Con productos que se terminan, como los químicos, podés hacer que ese cliente te compre todos los meses. Eso se llama modelo de suscripción.»  
+«Cuando un testeo no anda, la mayoría cambia de producto. Y hace exactamente lo mismo con el siguiente.»  
+«Pero si no sabés qué estás midiendo, el producto número 41 va a terminar igual que los otros 40.»  
+«Un testeo de tres días solo te dice si alguien compró una vez. No te dice si ese producto puede sostener un negocio.»  
+«Lo que hay que medir es si ese cliente te vuelve a comprar. Con productos que se terminan, como los químicos, eso se puede armar para que pase todos los meses. Eso se llama modelo de suscripción.»  
 [CAPTURA: panel de suscriptores]  
-«Es lo que hago en mis marcas: 3.943 clientes que me compran todos los meses. Y en Argentina ningún mentor te lo muestra con sus propias marcas.»  
+«Es lo que mido en mis marcas: 3.943 clientes que me compran todos los meses. Y en Argentina ningún mentor te lo muestra con sus propias marcas.»  
 
 ### CTA
 
@@ -150,7 +168,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A4-piz · Ya pagó una mentoría
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~73 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~81 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+
+- **A quién le habla:** Al que ya pagó una mentoría y sigue sin vender
+- **Su dolor:** Desconfía y cree que el problema es él
+- **Hacia dónde va el cuerpo:** El método dependía de la suerte → un método con criterio, con números a la vista
 
 ### HOOK
 
@@ -159,13 +181,13 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### CUERPO
 
-«Te dijeron que era cuestión de testear hasta pegar uno. Hiciste los módulos, testeaste, apagaste, volviste a testear.»  
-«Y cuando por fin pegó algo, al mes lo estaban vendiendo otros más barato.»  
-[ESCRIBE: «pegar ✗ · repetir ✓»]  
-«Buscar un winner es esperar que algo pegue. Lo que nadie te mostró es cómo hacer que el mismo cliente te compre todos los meses.»  
-«Con un químico, que se termina y se repone, eso se arma desde el día uno. Se llama modelo de suscripción, y es una cuenta que podés hacer antes de gastar un peso.»  
+«Te dijeron que era cuestión de testear hasta pegar uno. Hiciste todo lo que te pidieron, y no pegó.»  
+«Y seguramente pensaste que el problema eras vos. No: te enseñaron un método que depende de la suerte.»  
+[ESCRIBE: «suerte ✗ · criterio ✓»]  
+«Un método que funciona no depende de que algo pegue. Te dice qué producto elegir, por qué, y qué números mirar antes de gastar.»  
+«El mío arranca por elegir algo que se termina y se vuelve a comprar, como un químico, para que el mismo cliente te compre todos los meses. Eso se llama modelo de suscripción, y es una cuenta que podés hacer antes de gastar un peso.»  
 [CAPTURA: panel de suscriptores]  
-«Yo lo hago con 3.943 clientes. Te muestro los números, no una promesa.»  
+«No te pido que me creas: te muestro mis números. 3.943 clientes que me compran así.»  
 
 ### CTA
 
@@ -174,7 +196,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A5-piz · Qué hacés el mes siguiente
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~67 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~71 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+
+- **A quién le habla:** Al que pegó un producto y se le cayó al mes
+- **Su dolor:** Las ventas se caen y vuelve a empezar de cero
+- **Hacia dónde va el cuerpo:** Nadie le enseñó a quedarse con los clientes → la plata está en la segunda venta
 
 ### HOOK
 
@@ -184,11 +210,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CUERPO
 
 «Mes uno: pegaste, vendés, estás feliz. Mes dos: tres tiendas venden lo mismo más barato y tus ventas se caen.»  
-«Y volvés a empezar de cero, buscando otro producto.»  
+«Y volvés a empezar de cero, buscando otro producto, porque nadie te enseñó a quedarte con los clientes que ya conseguiste.»  
 [ESCRIBE: «2ª venta = 9x»]  
-«La plata está en el mes siguiente. Con mis números, la segunda venta al mismo cliente me deja nueve veces más que la primera, porque ya no pago pauta para conseguirla.»  
+«La plata está en el mes siguiente: con mis números, la segunda venta al mismo cliente me deja nueve veces más que la primera, porque no pago pauta para conseguirla.»  
 «Con un químico, que se termina y hay que reponer, esa segunda venta puede llegar sola todos los meses. Eso se llama modelo de suscripción.»  
-«Y casi nadie en Argentina lo está haciendo todavía.»  
+«Y casi nadie en Argentina lo está haciendo.»  
 
 ### CTA
 
@@ -197,7 +223,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A6-piz · Los que venden autos
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~63 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~71 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+
+- **A quién le habla:** Al que desconfía de los mentores que muestran lifestyle
+- **Su dolor:** Le vendieron humo
+- **Hacia dónde va el cuerpo:** Ellos muestran un día; Manu muestra todos los meses → el panel
 
 ### HOOK
 
@@ -207,11 +237,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CUERPO
 
 [DIBUJA: «VOS» triste del otro lado]  
-«Te muestran el auto, el viaje, la facturación de un día. Nunca te muestran qué pasa el mes siguiente.»  
-«Porque su modelo es el mismo que te enseñan: pegar un producto, exprimirlo y salir a buscar otro.»  
-«Yo te voy a mostrar otra cosa: números. Una marca de productos que se terminan, como los químicos, donde el mismo cliente te compra todos los meses. Eso se llama modelo de suscripción.»  
+«Te muestran el auto, el viaje y la facturación de un día buenísimo. Nunca te muestran el mes siguiente.»  
+«Porque lo que enseñan es pegar un producto, exprimirlo y salir a buscar otro. Y eso no se puede mostrar en un panel de doce meses.»  
+«Yo no te voy a mostrar un auto. Te voy a mostrar números de todos los meses.»  
 [CAPTURA: panel de suscriptores]  
-«3.943 clientes que me compran así. Sin auto, con el panel abierto.»  
+«3.943 clientes que me compran todos los meses. Con productos que se terminan, como los químicos, el mismo cliente vuelve: eso se llama modelo de suscripción. Y es lo que ningún mentor en Argentina te puede mostrar con sus propias marcas.»  
 
 ### CTA
 
@@ -220,7 +250,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## B1-bn · Miedo a testear
 
-**Avatar:** Lite B · **Formato:** Objeción en blanco y negro · **Duración:** ~67 s · **Referencia:** [#10](https://www.facebook.com/ads/library/?id=1850193042832274)
+**Avatar:** Lite B · **Formato:** Objeción en blanco y negro · **Duración:** ~74 s · **Referencia:** [#10](https://www.facebook.com/ads/library/?id=1850193042832274)
+
+- **A quién le habla:** Al que arranca con sus ahorros y tiene miedo
+- **Su dolor:** Miedo a perder la plata que juntó
+- **Hacia dónde va el cuerpo:** El riesgo no es testear, es salir sin criterio → elegir un producto que se recompra
 
 ### HOOK
 
@@ -231,12 +265,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### CUERPO
 
-«Si la plata que vas a poner es la que juntaste, testear como te enseñan es apostar.»  
-«Probás un producto, si no vende en tres días lo apagás, y la plata se fue. La mayoría quema sus ahorros así.»  
-«No necesitás que un producto explote. Necesitás que el que te compró te vuelva a comprar.»  
-«Con un químico, algo que se termina, ese cliente vuelve todos los meses. Eso se llama modelo de suscripción, y es la forma de arrancar sin depender de la suerte.»  
+«Si la plata que vas a poner es la que juntaste, testear como te enseñan es apostar: tirás un producto, si en tres días no vende lo apagás, y la plata se fue.»  
+«El miedo no es el problema. El problema es salir sin criterio.»  
+«Antes de testear tenés que saber qué producto elegir y por qué. Eso te baja el riesgo más que cualquier campaña.»  
+«Y el primer filtro es elegir algo que se termina y se vuelve a comprar, como un químico. No necesitás que explote: necesitás que el que te compró te vuelva a comprar todos los meses. Eso se llama modelo de suscripción.»  
 [CAPTURA: panel de suscriptores]  
-«Yo tengo 3.943 clientes que me compran así, y en Argentina casi nadie lo está usando.»  
+«Así armé mis marcas: 3.943 clientes que me compran todos los meses.»  
 
 ### CTA
 
@@ -245,7 +279,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## B2-pod · Tus ahorros no van a un winner
 
-**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~68 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
+**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~73 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
+
+- **A quién le habla:** Al que arranca con plata contada
+- **Su dolor:** Una sola bala: no le alcanza para testear hasta pegar
+- **Hacia dónde va el cuerpo:** Cada venta tiene que rendir más de una vez → cliente que compra todos los meses
 
 ### HOOK
 
@@ -253,12 +291,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### CUERPO
 
-«Buscar un winner es testear producto tras producto hasta que uno pegue. Con ahorros contados, se te acaba la plata antes.»  
-«Hay otra forma de arrancar: elegir con datos un producto que se termina y se vuelve a comprar, como un químico.»  
-«Así cada venta no termina ahí: te deja un cliente que te vuelve a comprar el mes siguiente. Eso se llama modelo de suscripción.»  
+«Buscar un winner es testear producto tras producto hasta que uno pegue. Con ahorros contados, se te termina la plata antes.»  
+«Y aunque pegue, a los dos meses te lo copian y volvés a empezar con menos plata.»  
+«Con plata limitada necesitás que cada venta te rinda más de una vez.»  
+«Eso pasa cuando elegís un producto que se termina y se vuelve a comprar, como un químico: la primera venta te deja un cliente que te compra todos los meses. Eso se llama modelo de suscripción.»  
 [TARJETA: «3.943 clientes que me compran todos los meses»]  
-«No necesitás ganarle a la primera venta. La ganancia llega con la segunda, la tercera y la cuarta.»  
-«En Argentina casi nadie arranca así. Por eso es el momento.»  
+«No necesitás ganarle a la primera venta: la ganancia llega con la segunda, la tercera y la cuarta. Así tengo 3.943 clientes.»  
 
 ### CTA
 
@@ -268,6 +306,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ## B3-pod · Un winner no te deja renunciar
 
 **Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~71 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351) · [#11](https://www.facebook.com/ads/library/?id=1596314358918412)
+
+- **A quién le habla:** Al que quiere dejar el laburo
+- **Su dolor:** Un winner no le da la estabilidad de un sueldo
+- **Hacia dónde va el cuerpo:** Lo que reemplaza un sueldo es plata que entra todos los meses
 
 ### HOOK
 
@@ -290,6 +332,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ## B3-mesa · Un winner no te deja renunciar
 
 **Avatar:** Lite B · **Formato:** Objeción sentado en la mesa · **Duración:** ~62 s · **Referencia:** [#18](https://www.facebook.com/ads/library/?id=1114350231648249)
+
+- **A quién le habla:** Al que quiere dejar el laburo
+- **Su dolor:** Un winner no le da la estabilidad de un sueldo
+- **Hacia dónde va el cuerpo:** Lo que reemplaza un sueldo es plata que entra todos los meses
 
 ### HOOK
 
@@ -314,6 +360,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 **Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~57 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
 
+- **A quién le habla:** Al que piensa renunciar porque algo le está vendiendo
+- **Su dolor:** Lo que vende hoy se cae mañana
+- **Hacia dónde va el cuerpo:** Las copias se llevan el producto, no a tus clientes
+
 ### HOOK
 
 [DIBUJA: «VOS + WINNER» contento]  
@@ -337,6 +387,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 **Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~62 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
+- **A quién le habla:** Al que no se anima a largar el sueldo
+- **Su dolor:** No saber cuánto va a entrar el mes que viene
+- **Hacia dónde va el cuerpo:** Un piso: clientes que compran todos los meses
+
 ### HOOK
 
 [DIBUJA: «SUELDO» contento · «vs» · «ECOMMERCE» con signo de pregunta]  
@@ -359,6 +413,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 **Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~75 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
+- **A quién le habla:** Al dueño de marca con margen chico
+- **Su dolor:** Un día malo de pauta se come la semana
+- **Hacia dónde va el cuerpo:** El margen está en la segunda venta (9 veces más)
+
 ### HOOK
 
 «Si facturás todos los meses con 6% de margen, un día malo de pauta se come la ganancia de la semana.»  
@@ -380,6 +438,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ## O1-piz · 6% de margen
 
 **Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~63 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+
+- **A quién le habla:** Al dueño de marca con margen chico
+- **Su dolor:** Un día malo de pauta se come la semana
+- **Hacia dónde va el cuerpo:** El margen está en la segunda venta (9 veces más)
 
 ### HOOK
 
@@ -406,6 +468,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 **Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~68 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
+- **A quién le habla:** Al dueño que factura mucho y no le queda plata
+- **Su dolor:** Factura y no se puede pagar un sueldo
+- **Hacia dónde va el cuerpo:** Le vende siempre a gente nueva → el margen está en el cliente que vuelve
+
 > ⚠ Hipótesis: ningún dueño de marca lo dijo con estas palabras
 
 ### HOOK
@@ -429,6 +495,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 **Avatar:** OS · **Formato:** Objeción sentado en la mesa · **Duración:** ~62 s · **Referencia:** [#12](https://www.facebook.com/ads/library/?id=2391617454987642)
 
+- **A quién le habla:** Al dueño que depende de subir creativos
+- **Su dolor:** Si no sube creativos, no vende
+- **Hacia dónde va el cuerpo:** El cliente que ya compra todos los meses no necesita un creativo nuevo
+
 ### HOOK
 
 [Lee del celular · fondo cortina azul]  
@@ -451,6 +521,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ## O4-piz · La cinta de correr
 
 **Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~61 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
+
+- **A quién le habla:** Al dueño que renueva creativos todos los días
+- **Su dolor:** Vive en una cinta de correr
+- **Hacia dónde va el cuerpo:** El suscriptor no pide creativos nuevos
 
 ### HOOK
 
@@ -476,6 +550,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 **Avatar:** OS · **Formato:** Objeción en blanco y negro · **Duración:** ~57 s · **Referencia:** [#14](https://www.facebook.com/ads/library/?id=1471449361619515)
 
+- **A quién le habla:** Al dueño que cree que en Argentina nadie se suscribe
+- **Su dolor:** La objeción que lo frena
+- **Hacia dónde va el cuerpo:** El panel real lo desarma
+
 ### HOOK
 
 [B/N]  
@@ -500,6 +578,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 **Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~61 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
+- **A quién le habla:** Al dueño al que el CPA le sube todos los meses
+- **Su dolor:** El CPA le come el margen
+- **Hacia dónde va el cuerpo:** Gana el que puede pagar más por cliente → $30.000 contra $90.000
+
 ### HOOK
 
 [ESCRIBE: «CPA $75.000»]  
@@ -522,6 +604,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ## M1-piz · La forma que no se satura
 
 **Avatar:** Todos · **Formato:** Pizarra con personajes · **Duración:** ~65 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+
+- **A quién le habla:** Al que se cansó de productos que pegan y se caen
+- **Su dolor:** Todo lo que funciona se satura
+- **Hacia dónde va el cuerpo:** Una forma de vender que se acumula en vez de saturarse
 
 ### HOOK
 
@@ -546,6 +632,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 **Avatar:** Todos · **Formato:** Entrada + notebook con pruebas · **Duración:** ~55 s · **Referencia:** [#2](https://www.facebook.com/ads/library/?id=1021636126899933)
 
+- **A quién le habla:** Al que quiere una marca que dure
+- **Su dolor:** Sus productos no perduran
+- **Hacia dónde va el cuerpo:** Cómo lo hicieron las marcas más grandes de afuera → acá casi nadie
+
 ### HOOK
 
 [Entra a cuadro, se sienta y abre la notebook]  
@@ -569,6 +659,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 **Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~58 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
+- **A quién le habla:** Al dueño al que la pauta le come todo
+- **Su dolor:** Paga cada vez más por cliente
+- **Hacia dónde va el cuerpo:** Otras marcas pagan el triple porque su cliente vuelve
+
 ### HOOK
 
 [DIBUJA: «VOS» triste y «OTRA MARCA» contenta, en el medio escribe «x3»]  
@@ -589,7 +683,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## M4-pod · Arrancar en 2027
 
-**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~67 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
+**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~71 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
+
+- **A quién le habla:** Al que va a arrancar en 2027 con sus ahorros
+- **Su dolor:** Miedo a quemar los ahorros testeando a ciegas
+- **Hacia dónde va el cuerpo:** Arrancar con criterio: producto que se recompra
 
 ### HOOK
 
@@ -597,11 +695,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### CUERPO
 
-«Hace cinco años arrancabas testeando productos hasta que uno pegaba. Hoy el CPM está caro, todos venden lo mismo y el que llega último pierde.»  
-«La forma nueva es elegir un producto que se termina y se vuelve a comprar, como un químico, y armarlo para que el cliente te compre todos los meses.»  
+«Hace cinco años arrancabas testeando productos hasta que uno pegaba. Hoy el CPM está caro, todos venden lo mismo y testear a ciegas te come los ahorros antes de que algo pegue.»  
+«La forma nueva arranca con criterio: elegir un producto que se termina y se vuelve a comprar, como un químico, y armarlo para que el cliente te compre todos los meses.»  
 «Eso se llama modelo de suscripción. Afuera ya es lo normal; acá recién empieza.»  
 [TARJETA: «3.943 clientes que me compran todos los meses»]  
-«Yo tengo 3.943 clientes así. El que entra primero se queda con los clientes.»  
+«Yo tengo 3.943 clientes así. Y el que entra primero se queda con los clientes.»  
 
 ### CTA
 
@@ -611,6 +709,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ## M5-bn · Eso funciona en Estados Unidos
 
 **Avatar:** Lite A + OS · **Formato:** Objeción en blanco y negro · **Duración:** ~60 s · **Referencia:** [#14](https://www.facebook.com/ads/library/?id=1471449361619515)
+
+- **A quién le habla:** Al que cree que eso solo funciona afuera
+- **Su dolor:** La objeción «eso es de Estados Unidos»
+- **Hacia dónde va el cuerpo:** El panel de Manu en Argentina
 
 ### HOOK
 
@@ -635,6 +737,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ## M6-piz · El primero se queda con todos
 
 **Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~58 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+
+- **A quién le habla:** Al que siente que siempre llega tarde a los winners
+- **Su dolor:** Cuando llega, ya está saturado
+- **Hacia dónde va el cuerpo:** En este modelo el primero se queda con los clientes
 
 ### HOOK
 
