@@ -487,7 +487,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## O2-pod · 50 palos y sin sueldo
 
-**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~67 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~68 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al dueño que factura mucho y no le queda plata
 - **Su dolor:** Factura y no se puede pagar un sueldo
@@ -504,8 +504,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «Es que cada mes le vendés a gente nueva. Y a la gente nueva la pagás con pauta, cada vez más cara.»  
 «El margen está en el cliente que vuelve: la segunda compra te deja nueve veces más que la primera, porque no la pagás con anuncios.»  
 «Con un químico, que se termina, podés hacer que ese cliente te compre todos los meses. Eso se llama modelo de suscripción.»  
-[TARJETA: «CPA: $75.000 · $275M por mes»]  
-«Yo hoy pago $75.000 por cada cliente y facturo $275M por mes. Me cierra porque ese cliente no me compra una vez: me compra todos los meses.»  
+[TARJETA: «CPA: $75.000 · $275M por mes · 53% de margen»]  
+«Yo hoy pago $75.000 por cada cliente y facturo $275M por mes con 53% de margen. Me cierra porque ese cliente no me compra una vez: me compra todos los meses.»  
 
 ### CTA
 
@@ -601,7 +601,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## O6-piz · Pago $75.000 por cliente y me cierra
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~68 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~69 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al dueño al que el CPA le sube todos los meses
 - **Su dolor:** El CPA le come el margen y apaga campañas
@@ -621,7 +621,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «El CPA va a seguir subiendo para todos. Gana el que puede pagar más por cada cliente, y para eso tu cliente tiene que volver.»  
 «Con un químico, que se termina, eso se arma. Se llama modelo de suscripción.»  
 [CAPTURA: panel de suscriptores]  
-«Así facturo $275M por mes, con 3.943 clientes que me compran todos los meses.»  
+«Así facturo $275M por mes con 53% de margen y 3.943 clientes que me compran todos los meses.»  
 
 ### CTA
 
@@ -687,7 +687,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## M3-piz · Pagar el triple por cliente
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~58 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~60 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al dueño al que la pauta le come todo
 - **Su dolor:** Paga cada vez más por cliente
@@ -706,7 +706,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «A mí me cierra porque ese cliente me compra todos los meses. Cada cliente vale más, entonces puedo pagar más para conseguirlo.»  
 «Eso se llama modelo de suscripción. Con un químico, que se termina, se puede instalar sin frenar lo que hoy vendés.»  
 [CAPTURA: panel de suscriptores]  
-«Así facturo $275M por mes.»  
+«Así facturo $275M por mes con 53% de margen.»  
 
 ### CTA
 
