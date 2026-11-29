@@ -1,6 +1,6 @@
 # Guiones de los anuncios · clase 15/12
 
-26 guiones, uno por cada ángulo y formato del board. Cada uno dice a quién le habla el hook, qué dolor tiene esa persona y hacia dónde va el cuerpo: el cuerpo desarrolla ese dolor y recién después llega al modelo de suscripción. Todos cierran con la promesa main. Las indicaciones entre corchetes no se dicen: se hacen o se editan.
+28 guiones: uno por cada ángulo y formato del board, más dos del nicho de químicos (Q1 y Q2). Cada uno dice a quién le habla el hook, qué dolor tiene esa persona y hacia dónde va el cuerpo: el cuerpo desarrolla ese dolor y recién después llega al modelo de suscripción. Todos cierran con la promesa main. Las indicaciones entre corchetes no se dicen: se hacen o se editan.
 
 ## Cómo se graba cada formato
 
@@ -758,4 +758,64 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 «El martes 15 de diciembre a las 18 hs doy una clase privada y gratis donde te muestro cómo construir un ecommerce de químicos de más de un millón por día, con clientes que te compran todos los meses y sin renovar creativos cada semana. Los que asisten se llevan el sistema de agentes que renueva tus creativos en automático. Anotate con el link de acá abajo.»  
+[EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
+
+## Q1-pod · El mejor nicho, mal aprovechado
+
+**Avatar:** Todos · **Formato:** Llamado al avatar · **Duración:** ~86 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+
+- **A quién le habla:** Al que entró o quiere entrar al nicho de químicos porque se lo recomendaron
+- **Su dolor:** Lo vende como cualquier producto, una vez, y no le rinde lo que le prometieron
+- **Hacia dónde va el cuerpo:** Es el mejor nicho porque se termina y se recompra → si vendés una vez, desperdiciás lo mejor → que te compre a vos todos los meses
+
+### HOOK
+
+«Todos los mentores te dicen que el mejor nicho es el de químicos. Pero nadie le saca el máximo provecho.»  
+
+### CUERPO
+
+«Y en algo tienen razón: es el mejor nicho. Lo que no te dicen es por qué.»  
+«Te lo enseñan como cualquier otro producto: lo testeás, si pega lo escalás, y le vendés una vez a cada cliente.»  
+«Pero un químico tiene algo que casi ningún otro producto tiene: se termina. El cliente lo usa, se le acaba y lo tiene que volver a comprar.»  
+«Si le vendés una sola vez, estás tirando lo mejor del nicho. Ese cliente va a volver a comprar el mes que viene: la pregunta es si te compra a vos o a otro.»  
+«Cuando armás tu marca para que ese cliente te compre a vos todos los meses, eso se llama modelo de suscripción. Y casi ninguna marca que veo en Argentina lo está haciendo.»  
+[TARJETA: «3.943 clientes que me compran todos los meses»]  
+«Yo tengo 3.943 clientes que me compran así.»  
+
+### CTA
+
+«El martes 15 de diciembre a las 18 hs doy una clase privada y gratis donde te muestro cómo construir un ecommerce de químicos de más de un millón por día, con clientes que te compran todos los meses y sin perder plata en testeos ni renovar creativos cada semana. Los que asisten se llevan tres regalos. Anotate con el link de acá abajo.»  
+[EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
+
+## Q2-piz · Mentor: testeá químicos
+
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~77 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609) · [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+
+- **A quién le habla:** Al que testea químicos porque un mentor le dijo que era el mejor nicho, y no pega
+- **Su dolor:** Le dijeron que era el mejor nicho y no pega ni un testeo
+- **Hacia dónde va el cuerpo:** El nicho está bien; el problema es testearlo como un producto de una sola venta → un químico se gana en la segunda venta
+
+### HOOK
+
+[DIBUJA: muñequito «MENTOR» contento]  
+«Mentor: “Testeá el nicho de químicos, que es el mejor de todos.”»  
+[DIBUJA: del otro lado, muñequito «VOS» triste]  
+«Vos: no pegás ni un testeo en el nicho de químicos.»  
+
+### CUERPO
+
+«El nicho está bien. El problema es cómo te enseñaron a testearlo.»  
+[ESCRIBE debajo de «VOS»: «3 días → ¿vendió? → apagar»]  
+«Lo testeás como cualquier producto: tres días, si no explotó lo apagás y probás otro químico.»  
+«Pero un químico no se gana en la primera venta. Se gana en la segunda, la tercera y la cuarta, cuando al cliente se le termina y lo vuelve a comprar.»  
+[ESCRIBE: «1ª venta $1.935 → 2ª venta $18.185»]  
+«Con mis números, la segunda venta al mismo cliente me deja nueve veces más que la primera.»  
+[DIBUJA: «VOS» ahora contento, con flechas «mes 1 → mes 2 → mes 3»]  
+«Cuando armás tu marca para que ese cliente te compre todos los meses, eso se llama modelo de suscripción. Así se le saca provecho al nicho.»  
+[CAPTURA: panel de suscriptores]  
+«3.943 clientes que me compran todos los meses.»  
+
+### CTA
+
+«El martes 15 de diciembre a las 18 hs doy una clase privada y gratis donde te muestro cómo construir un ecommerce de químicos de más de un millón por día, con clientes que te compran todos los meses y sin perder plata en testeos. Los que asisten se llevan el agente que filtra tu producto antes de testear. Anotate con el link de acá abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
