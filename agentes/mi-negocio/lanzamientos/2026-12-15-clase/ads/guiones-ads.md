@@ -58,21 +58,22 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A1-pod · Si apagaste más de 20 testeos…
 
-**Avatar:** Lite A · **Formato:** Llamado al avatar · **Duración:** ~89 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** Lite A · **Formato:** Llamado al avatar · **Duración:** ~77 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al que testea hace tiempo y apaga sin entender por qué
 - **Su dolor:** No aprende nada de cada testeo
 - **Hacia dónde va el cuerpo:** Nadie le enseñó qué mirar → testear con criterio → el primer criterio es un producto que se recompra
 
+> ⚠ Captura: tiene que ser de una campaña real (un testeo viejo de Manu o del equipo), con el nombre de la cuenta y del producto tapados. Que se vean: importe gastado, CTR por debajo del 1%, CPC alto, 0 compras y el costo por compra vacío.
+
 ### HOOK
 
-«Si apagaste más de 20 testeos y no sabés explicar por qué apagaste ninguno, no estuviste testeando: estuviste apostando tus ahorros a la ruleta.»  
-[TARJETA: «Testeos apagados: 20+»]  
+[CAPTURA desde el segundo 0, a pantalla casi completa: campaña real del Ads Manager con todas las métricas malas]  
+«Si tu último testeo se vio así y no sabés explicar por qué lo apagaste, no estuviste testeando: estuviste apostando tus ahorros a la ruleta.»  
 
 ### CUERPO
 
-«Y no es tu culpa: nadie te enseñó qué mirar. Te dijeron: tirá el producto y si en tres días no vende, apagalo.»  
-«Eso no es un criterio. Es poner todos tus ahorros a un número de la ruleta y esperar que caiga justo ahí. Si cae, pegaste el winner. Si no, la plata se fue y no sabés por qué.»  
+«Mirá esos números: CTR, CPC, costo por compra. Si no sabés cuál te dice que sigas y cuál que apagues, no es tu culpa: nadie te enseñó qué mirar.»  
 «Testear con criterio es saber, antes de prender la campaña, qué estás midiendo y qué número te dice que sigas o que apagues.»  
 «Y el primer filtro está antes del testeo: el producto. Si es algo que se termina y se vuelve a comprar, como un químico, no medís solo si alguien compra una vez: medís si ese cliente te puede comprar todos los meses. Eso se llama modelo de suscripción.»  
 [TARJETA: «3.943 clientes que me compran todos los meses»]  
