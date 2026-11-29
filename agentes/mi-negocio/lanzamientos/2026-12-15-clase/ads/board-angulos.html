@@ -1,0 +1,268 @@
+<title>Board ads clase 15/12</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: lienzo infinito tipo Miro con frames por avatar; cada dolor es una columna de stickies (dolor → frases → ángulos). */
+:root{
+  --canvas:#f2f3f6; --dot:#c9ccd6; --frame:#ffffff; --frame-line:#dcdfe7; --ink:#1d2230; --muted:#626a7d;
+  --bar:#ffffffee; --chip:#eef0f5; --accent:#3b5bfd;
+  --s-pain:#ffe066; --s-quote:#ffffff; --s-a:#bfe3ff; --s-b:#c8f2c2; --s-os:#ffd3b0; --s-new:#e3d6ff; --s-m:#ffd6e8; --s-risk:#ffc9c9; --s-todo:#fff4b8;
+  --note-ink:#1d2230; --flag:#b42318;
+  --font-ui:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --font-head:"Space Grotesk","Inter",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --canvas:#16181e; --dot:#2e323d; --frame:#1f222a; --frame-line:#323745; --ink:#e8eaf0; --muted:#9aa1b2; --bar:#1f222aee; --chip:#2a2e38; --accent:#7d93ff; color-scheme:dark}}
+:root[data-theme="dark"]{--canvas:#16181e; --dot:#2e323d; --frame:#1f222a; --frame-line:#323745; --ink:#e8eaf0; --muted:#9aa1b2; --bar:#1f222aee; --chip:#2a2e38; --accent:#7d93ff; color-scheme:dark}
+html,body{height:100%}
+body{background:var(--canvas);color:var(--ink);font-family:var(--font-ui);overflow:hidden;margin:0}
+.bar{position:fixed;left:0;right:0;top:0;z-index:20;background:var(--bar);backdrop-filter:blur(8px);border-bottom:1px solid var(--frame-line);
+  padding-top:calc(env(safe-area-inset-top,0px) + 8px);padding-bottom:8px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.bar h1{font-family:var(--font-head);font-size:16px;margin:0;white-space:nowrap}
+.filters{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-width:0}
+.filters span.lbl{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+button{font:inherit;cursor:pointer}
+.fbtn{border:1px solid var(--frame-line);background:var(--frame);color:var(--ink);border-radius:999px;padding:3px 10px;font-size:12px;display:inline-flex;gap:6px;align-items:center}
+.fbtn[aria-pressed="true"]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.fbtn i{width:9px;height:9px;border-radius:2px;display:inline-block}
+.fbtn b{font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.fbtn:focus-visible,.zoom button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.zoom{position:fixed;z-index:20;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;gap:4px;background:var(--bar);border:1px solid var(--frame-line);border-radius:10px;padding:4px;box-shadow:0 4px 14px #0002}
+.zoom button{border:0;background:transparent;color:var(--ink);width:34px;height:32px;border-radius:6px;font-size:16px}
+.zoom button:hover{background:var(--chip)}
+.zoom .pct{font-size:12px;width:46px;font-variant-numeric:tabular-nums}
+#vp{position:absolute;inset:0;cursor:grab;touch-action:none;background-image:radial-gradient(var(--dot) 1.2px,transparent 1.3px);background-size:24px 24px}
+#vp.drag{cursor:grabbing}
+#world{position:absolute;left:0;top:0;transform-origin:0 0;display:flex;flex-direction:column;gap:90px;padding:60px;width:max-content}
+.row{display:flex;gap:70px;align-items:flex-start}
+.frame{background:var(--frame);border:1px solid var(--frame-line);border-radius:6px;padding:28px 26px 30px;position:relative;box-shadow:0 1px 3px #0000000d}
+.frame>.ftitle{position:absolute;top:-30px;left:0;font-family:var(--font-head);font-weight:700;font-size:17px;color:var(--ink);white-space:nowrap}
+.frame>.ftitle small{font-family:var(--font-ui);font-weight:500;font-size:13px;color:var(--muted);margin-left:8px}
+.cols{display:flex;gap:34px;align-items:flex-start}
+.col{display:flex;flex-direction:column;gap:14px;width:300px;position:relative}
+.note{color:var(--note-ink);border-radius:3px;padding:14px 15px;box-shadow:0 2px 0 #0000000f,0 6px 14px #00000014;font-size:13.5px;line-height:1.42;position:relative;transition:opacity .15s,transform .15s}
+.note .k{font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;font-weight:700;opacity:.62;display:flex;justify-content:space-between;gap:8px}
+.note h3{font-family:var(--font-head);font-size:19px;line-height:1.2;margin:6px 0 6px;text-wrap:balance}
+.note p{margin:6px 0 0}
+.pain{background:var(--s-pain);transform:rotate(-.6deg)}
+.quote{background:var(--s-quote);font-style:italic;font-size:13px;border-left:4px solid #ffd43b;padding:9px 12px}
+.quote small{display:block;font-style:normal;font-size:11px;color:#626a7d;margin-top:3px}
+.quotes{display:flex;flex-direction:column;gap:7px}
+.angle .hook{font-family:var(--font-head);font-size:17px;font-weight:700;line-height:1.25;margin:7px 0 8px;text-wrap:pretty}
+.angle .br{font-size:12.5px;border-top:1px dashed #1d223040;padding-top:7px}
+.angle .br b{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.07em;opacity:.6;margin-bottom:2px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.chip{font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;background:#ffffffb3;border:1px solid #1d223026;display:inline-flex;gap:5px;align-items:center}
+.chip i{width:8px;height:8px;border-radius:2px}
+.chip.script{background:#1d2230;color:#fff;border-color:#1d2230}
+.flag{margin-top:8px;font-size:11.5px;font-weight:600;color:var(--flag);background:#fff5f5;border:1px solid #f4b4b4;border-radius:3px;padding:4px 7px}
+.connector{width:2px;height:16px;background:var(--frame-line);margin:-14px auto -14px;position:relative}
+.connector::after{content:"";position:absolute;left:-4px;bottom:-2px;border:5px solid transparent;border-top-color:var(--frame-line)}
+.dim{opacity:.16;transform:scale(.98)}
+.empty{border:2px dashed #8f78d6;border-radius:4px;padding:16px;font-size:13px;color:var(--muted);text-align:center}
+.av{width:220px}
+.info{width:300px}
+.info .big{font-family:var(--font-head);font-size:44px;font-weight:700;line-height:1}
+.legend .col{width:250px}
+.lg{display:flex;align-items:center;gap:10px;font-size:14px;padding:7px 0;border-bottom:1px solid var(--frame-line)}
+.lg i{width:14px;height:14px;border-radius:3px;flex:none}
+.lg span{flex:1}
+.lg b{font-variant-numeric:tabular-nums}
+.ladder{display:flex;gap:14px}
+.ladder .note{width:190px;background:var(--s-m)}
+.ladder .n{font-family:var(--font-head);font-size:28px;font-weight:700;opacity:.5}
+.script{width:310px;background:#fff;border-top:6px solid #1d2230}
+.script ol{margin:8px 0 0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.script li{font-size:12.5px}
+.script li b{font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;opacity:.6;display:block}
+.todo{background:var(--s-todo)} .risk{background:var(--s-risk)}
+.stickgrid{display:grid;grid-template-columns:repeat(2,250px);gap:14px}
+@media (prefers-reduced-motion:reduce){.note{transition:none}}
+</style>
+
+<div class="bar">
+  <h1>Ads clase privada 15/12</h1>
+  <div class="filters" id="fAv"><span class="lbl">Avatar</span></div>
+  <div class="filters" id="fFmt"><span class="lbl">Formato</span></div>
+</div>
+<div id="vp"><div id="world"></div></div>
+<div class="zoom">
+  <button id="zOut" aria-label="Alejar">−</button>
+  <button class="pct" id="zPct" aria-label="Ajustar a pantalla">100%</button>
+  <button id="zIn" aria-label="Acercar">+</button>
+  <button id="zFit" aria-label="Ver todo" title="Ver todo">⤢</button>
+</div>
+
+<script>
+const FMT={
+  cam:{l:"A cámara con título fijo",c:"#3b5bfd"},
+  alerta:{l:"Cartel de alerta",c:"#e03131"},
+  pizarra:{l:"Pizarra",c:"#2b8a3e"},
+  placas:{l:"Placas con números",c:"#e8590c"},
+  detras:{l:"Detrás de escena",c:"#7048e8"},
+  ia:{l:"Animación IA",c:"#0c8599"},
+  pantalla:{l:"Pantalla real",c:"#495057"}
+};
+const AVC={"Lite A":"var(--s-a)","Lite B":"var(--s-b)","OS":"var(--s-os)","Nuevo":"var(--s-new)","Todos":"var(--s-m)"};
+const AVATARS=[
+  {tag:"Lite A",name:"El que ya testeó",n:6,who:"Tiró testeos, a veces ya pagó otra mentoría, y no vendió o no sabe por qué no.",offer:"Genesis Lite · USD 2k"},
+  {tag:"Lite B",name:"El que arranca con sus ahorros",n:18,who:"Todavía no arrancó. Pone plata que juntó, tiene miedo de perderla y quiere dejar el sueldo.",offer:"Genesis Lite · USD 2k"},
+  {tag:"OS",name:"El que ya vende con su marca",n:3,who:"Factura, pero le queda poco y depende de seguir sacando creativos.",offer:"Genesis OS · USD 5k"},
+  {tag:"Nuevo",name:"Vende sin marca y no le dura",n:6,who:"Dropshipping, ingresos que van y vienen, productos que escalan y se caen. Todavía sin ángulos.",offer:"Sin definir (¿USD 800?)"}
+];
+const PAINS=[
+ {av:"Lite A",title:"Tiró plata en testeos y no aprendió nada",intro:"Apagó testeo tras testeo sin poder explicar por qué. La plata se fue sin dejar ni un aprendizaje.",
+  quotes:[["Miles de testeos y ninguna explicación de porque apagarlo","22/7"],["mandarse a ciegas significa perder plata, tiempo y frustrarse","27/6"],["tiré mi primer testeo y fue mal","18/8"],["Con cursos anteriores hicimos testeos, pero no han funcionado","17/9"]],
+  angles:[
+   {id:"A1",hook:"Si apagaste más de 20 testeos y no podés explicar por qué apagaste ninguno, estuviste tirando una moneda.",bridge:"Un testeo de 3 días mide si alguien compra una vez. Lo que hace una marca es la segunda compra, y eso se elige y se arma con la suscripción.",f:["cam","alerta"],script:"2"},
+   {id:"A2",hook:"Sumá todo lo que gastaste en testeos este año. Ahora decime qué aprendiste con esa plata.",bridge:"Esa plata compró ventas sueltas. Con un consumible con suscripción, cada venta te deja un cliente que vuelve a pagar.",f:["pizarra"]},
+   {id:"A3",hook:"Me escribió alguien con 40 testeos encima. No le faltaba producto: le faltaba saber qué estaba midiendo.",bridge:"Se mide la recompra, no los primeros 3 días.",f:["detras","cam"],flag:"Caso real: pedir permiso o contarlo sin datos que lo identifiquen"}]},
+ {av:"Lite A",title:"Ya pagó una mentoría y sigue sin vender",intro:"Ya no cree en nadie: se entra con que se reconozca, no con una promesa. Le vendieron que era cuestión de suerte.",
+  quotes:[["hice una mentoría pero las clases estaban flojas","24/7"],["hemos pasado por algunos cursos, hemos intentado avanzar pero no lo hemos conseguido","17/9"],["hay muchos que ofrecen una olucion magica","25/8"],["Aprendí un poco, pero no pude lograr vender","22/7"]],
+  angles:[
+   {id:"A4",hook:"Si ya pagaste una mentoría y seguís sin vender, el esfuerzo lo pusiste. Lo que te enseñaron fue a tener suerte.",bridge:"Buscar un winner es esperar que pegue. Una marca de consumible con suscripción es una cuenta que podés hacer antes de gastar un peso.",f:["cam","ia"],script:"3"},
+   {id:"A5",hook:"Te enseñaron a pegar un producto. Nunca te dijeron qué hacés el mes siguiente.",bridge:"El mes siguiente es donde está la plata: la recompra deja 9 veces la ganancia de la primera venta.",f:["pizarra"]},
+   {id:"A6",hook:"Este video les va a caer mal a los que venden autos para enseñar ecommerce.",bridge:"Ni autos ni winners: una marca que te cobra todos los meses, con los números a la vista.",f:["alerta"]}]},
+ {av:"Lite B",title:"Una sola bala",intro:"Pone plata que juntó. El miedo no es irracional: con el método de testear hasta pegar, lo más probable es quemarla.",
+  quotes:[["Tengo miedo de testear","27/6"],["sin perder tiempo ni dinero en el proceso","9/6"],["El miedo y la incertidumbre de saber si va a salir bien","25/6"],["Volví a capitalizarme para seguir aprendiendo","22/7"]],
+  angles:[
+   {id:"B1",hook:"Tenés miedo de testear y tenés razón.",bridge:"Testear es apostar. Con un consumible pensado para suscripción no necesitás que el producto explote: necesitás que el que compró vuelva.",f:["cam"]},
+   {id:"B2",hook:"Si la plata para arrancar es la que ahorraste, no la gastes buscando un winner.",bridge:"Con suscripción podés salir sin ganarle a la primera venta, porque cada venta deja un cliente que paga otra vez.",f:["pizarra"]}]},
+ {av:"Lite B",title:"Quiere dejar el sueldo, y un winner no reemplaza un sueldo",intro:"El puente más natural: lo que quiere es plata que entre todos los meses, y eso es literalmente una suscripción.",
+  quotes:[["dejar el laburo antes de 2027 para dedicarme 100% al ecom y que no sea solo un ingreso \"extra\"","25/8"],["El sueldo ya no alcanza","8/7"],["renuncie a mi laburo","24/7"],["Mi objetivo es poder vivir de esto","25/6"]],
+  angles:[
+   {id:"B3",hook:"Un winner no te deja renunciar. Te deja un buen mes.",bridge:"Lo que reemplaza un sueldo es plata que entra todos los meses: el mismo cliente te paga cada 4 semanas.",f:["cam"],script:"1"},
+   {id:"B4",hook:"Renunciar con un producto que vende es renunciar con fecha de vencimiento.",bridge:"Al producto que vende le salen competidores. El que ya está suscripto te sigue pagando.",f:["alerta"]},
+   {id:"B5",hook:"Tu sueldo tiene una sola cosa que tu ecommerce no tiene: sabés cuánto entra el mes que viene.",bridge:"Los suscriptores te dicen el piso del mes antes de que empiece.",f:["pizarra","placas"]}]},
+ {av:"OS",title:"Factura mucho y le queda poco",intro:"Factura millones y a fin de mes no queda plata, con un margen tan chico que un día malo se come la semana.",
+  quotes:[["Es cuestión de que pase un día y irme a pérdida","llamada · 6,59% de margen"],["quiero escalar, aprender a estabilozarme","30/6 · 700 mil a 1M por día"]],
+  angles:[
+   {id:"O1",hook:"Con 6% de margen, un día malo de pauta se come la ganancia de la semana.",bridge:"La primera venta te deja poco porque la pagaste con pauta. La segunda te deja casi todo: 9 veces más.",f:["placas","pizarra"],script:"4"},
+   {id:"O2",hook:"Facturás 50 palos por mes y a fin de mes no te podés pagar un sueldo.",bridge:"El margen está en la segunda compra, no en la primera.",f:["cam"],flag:"Hipótesis: ningún dueño lo dijo con estas palabras"}]},
+ {av:"OS",title:"La marca para cuando deja de sacar creativos",intro:"Si no renueva creativos, le sube el CPA. El negocio no funciona sin él produciendo todos los días.",
+  quotes:[["Cuando no renovamos nos suben los CPA","llamadas · los 4 que más pagaron"],["Mi producción de Creativos","20/6 · marca de 40-50M"],["La renovación de creativos y la investigación por detras","10/8 · 1M por día"],["creativos y escalado sin duda","14/9"]],
+  angles:[
+   {id:"O3",hook:"Hacé esta prueba: dejá de subir creativos una semana y mirá cuánto vendés.",bridge:"El suscriptor del segundo mes no necesita un creativo nuevo para volver a pagar.",f:["alerta"]},
+   {id:"O4",hook:"Si tenés que renovar creativos todos los días, no tenés un negocio: tenés una cinta de correr.",bridge:"Cada suscriptor que ya conseguiste no te pide un creativo el mes que viene.",f:["detras"]},
+   {id:"O5",hook:"Te dijeron que en Argentina nadie se suscribe. Este es el tablero de una marca que lo hace.",bridge:"3.943 suscriptores activos y 7,2% de cancelaciones, en Argentina.",f:["pantalla"],tag:"Objeción"},
+   {id:"O6",hook:"El CPA va a seguir subiendo. La pregunta es si tu cliente vale lo suficiente para pagarlo.",bridge:"Techo de $30.000 por cliente con compra única y $90.000 con suscripción, operando en $75.000.",f:["pizarra"]}]},
+ {av:"Nuevo",title:"Vende, pero no le dura",intro:"Ya vendió, incluso escaló productos, pero nada se sostiene. Encaja con \"el que ya vende pero no le dura\" del pizarrón del equipo.",
+  quotes:[["escalamos varios productos pero nunca perduramos en el tiempo","14/9"],["ingresos inconsistentes","25/8"],["se me cayo la operacion","13/8"],["El escalar de manera estable","13/8"]],angles:[]}
+];
+const PIEZAS=[["Qué cambió","Ya casi no queda producto virgen, el CPM y el CPA están caros y todos venden lo mismo."],["Por qué lo viejo se muere","Testear hasta pegar y vender una sola vez es venderle siempre a gente nueva. El winner se satura."],["El modelo nuevo","El mismo cliente paga todos los meses: techo de $30.000 por cliente con compra única y $90.000 con suscripción."],["La prueba","Afuera ya pasó (AG1, Grüns, IM8). En Argentina: 3.943 suscriptores activos y 7,2% de cancelaciones."],["Por qué ahora","La primera ola del ecommerce que se acumula. Con suscripción, el que entra primero se queda con la base."]];
+const OPP=[
+ {id:"M1",av:"Todos",hook:"Todas las olas del ecommerce se saturaron. Esta es la primera que se acumula.",bridge:"Pieza 5 · todos",f:["pizarra"],script:"5"},
+ {id:"M2",av:"Todos",hook:"AG1, Grüns e IM8 no te venden un producto: te cobran todos los meses.",bridge:"Pieza 4 · todos (viene de los ads del 19/10)",f:["placas","pantalla"]},
+ {id:"M3",av:"OS",hook:"Hay marcas que pueden pagar el triple por un cliente que vos. No tienen mejor producto: tienen otro modelo.",bridge:"Pieza 3 · OS",f:["pizarra"]},
+ {id:"M4",av:"Lite B",hook:"Si vas a arrancar en ecommerce en 2027, no arranques como se arrancaba hace cinco años.",bridge:"Piezas 1 y 2 · Lite B",f:["cam"]},
+ {id:"M5",av:"Lite A",av2:"OS",hook:"El modelo con el que escalaron las marcas de USD 100M de afuera casi nadie lo está usando en Argentina.",bridge:"Piezas 4 y 5 · Lite A y OS",f:["cam","pantalla"],flag:"\"Casi nadie\" hay que poder sostenerlo"},
+ {id:"M6",av:"OS",hook:"En compra única, el que entra último pierde. En suscripción, el que entra primero se queda con los clientes.",bridge:"Pieza 5 · OS",f:["pizarra"]}
+];
+const SCRIPTS=[
+ {n:"1",name:"Un buen mes",ang:"B3",av:"Lite B",f:"cam",len:"~45 s",beats:[["Hook","Un winner no te deja renunciar a tu laburo. Te deja un buen mes."],["Promesa","Plata que entra todos los meses, sin salir a buscarla de nuevo."],["Mecanismo","Un producto que se termina; el mismo cliente te paga cada cuatro semanas, como una cuota."],["Prueba","3.943 personas me pagan así, con 7,2% de cancelaciones."]]},
+ {n:"2",name:"La moneda",ang:"A1",av:"Lite A",f:"alerta",len:"~40 s",beats:[["Cartel","OJO SI APAGASTE MÁS DE 20 TESTEOS"],["Problema","«Miles de testeos y ninguna explicación de por qué apagarlo.» La plata se fue sin enseñarte nada."],["Mecanismo","Un testeo de 3 días mide una compra. Lo que hace vivir a una marca es la segunda."],["Identidad","Dejá de buscar el producto que pega y buscá el que se vuelve a comprar."]]},
+ {n:"3",name:"Te enseñaron a tener suerte",ang:"A4",av:"Lite A",f:"ia",len:"~35 s · 4 escenas",beats:[["Escena 1 · 6 s","Pibe de noche: certificado del curso en la pared, campañas apagadas en rojo."],["Escena 2 · 9 s","Sube producto, festeja, aparecen tres tiendas iguales, la curva cae."],["Escena 3 · 13 s","Un solo producto, calendario con tilde cada 4 semanas, contador de suscriptores."],["Escena 4 · 6 s","Cierra la compu tranquilo; fecha de la clase en pantalla."]]},
+ {n:"4",name:"Con 6% de margen",ang:"O1",av:"OS",f:"pizarra",len:"~60 s",beats:[["Hook","Escribe «6%» grande: un día malo de pauta se come la semana."],["Mecanismo","Ticket 69.800: primera venta deja $1.935, la segunda $18.185. Nueve veces más."],["Objeción","«En Argentina nadie se suscribe»: 3.943 activos, 7,2% de cancelaciones."],["CTA","Cómo pasar tu marca a suscripción sin frenar lo que hoy vendés."]]},
+ {n:"5",name:"La ola que se acumula",ang:"M1",av:"Lite B",f:"detras",len:"~60 s",beats:[["Formato","Manu en el escritorio le explica a alguien del equipo que pregunta en off."],["Idea","Dropshipping y winners se saturaron; con suscripción cada cliente se suma al anterior."],["Prueba","AG1, Grüns, IM8 afuera. Acá 3.943 suscriptores activos."],["Ojo","«Casi todas las marcas que veo» va en primera persona: no es dato de mercado."]]}
+];
+const PEND=["Hora de la clase y regalos del cierre (todos los guiones tienen [COMPLETAR]).","Qué promete la clase para cada avatar.","Oferta de USD 800: quién es y qué incluye.","Grupo «vende sin marca y no le dura» (6): ¿sub-avatar con ángulos propios? ¿es el de USD 800?","Nombre del mecanismo para Lite: «Método B.A.S.E.» u otro.","Más frases de dueños de marca (llamadas de venta) para reforzar OS.","Validar O2 con un dueño real."];
+const RISK=["Meta restringe oportunidades de negocio con ganancias rápidas: no juntar «oportunidad única» con montos de ganancia.","Nunca «churn cero» ni «plata garantizada»: decir «predecible, estable».","«Casi nadie lo hace en Argentina» no tiene datos (M5): el análisis es sobre mentores, no marcas.","Siempre con un número real: una oportunidad sin prueba suena a las que ya les vendieron."];
+
+const h=(t,a={},...k)=>{const n=document.createElement(t);for(const[x,v]of Object.entries(a)){if(x==="class")n.className=v;else if(x==="text")n.textContent=v;else if(x==="style")n.style.cssText=v;else n.setAttribute(x,v)}for(const c of k)if(c!=null)n.append(c);return n};
+const W=document.getElementById("world");
+const allAngles=[...PAINS.flatMap(p=>p.angles.map(a=>({...a,av:p.av}))),...OPP];
+const fmtCount={};for(const k in FMT)fmtCount[k]=0;for(const a of allAngles)for(const f of a.f)fmtCount[f]++;
+
+function chips(a){const c=h("div",{class:"chips"});for(const f of a.f)c.append(h("span",{class:"chip"},h("i",{style:"background:"+FMT[f].c}),FMT[f].l));if(a.script)c.append(h("span",{class:"chip script",text:"Guion "+a.script}));return c}
+function angleNote(a,bg){
+  const n=h("div",{class:"note angle","data-av":[a.av,a.av2].filter(Boolean).join(" "),"data-f":a.f.join(" "),style:"background:"+bg},
+    h("div",{class:"k"},h("span",{text:"Ángulo "+a.id+(a.tag?" · "+a.tag:"")}),h("span",{text:a.av+(a.av2?" + "+a.av2:"")})),
+    h("div",{class:"hook",text:"«"+a.hook+"»"}),
+    h("div",{class:"br"},h("b",{text:a.id[0]==="M"?"Pieza y avatar":"Puente a la suscripción"}),a.bridge));
+  if(a.flag)n.append(h("div",{class:"flag",text:"⚠ "+a.flag}));
+  n.append(chips(a));return n}
+function frame(title,sub,...kids){return h("section",{class:"frame"},h("div",{class:"ftitle"},title,sub?h("small",{text:sub}):null),...kids)}
+
+/* Fila 1: brief + avatares + formatos */
+const r1=h("div",{class:"row"});
+r1.append(frame("Clase privada · martes 15/12","adquisición",h("div",{class:"cols"},
+  h("div",{class:"col info"},
+    h("div",{class:"note",style:"background:#fff"},h("div",{class:"k",text:"Qué es"}),h("h3",{text:"Clase gratis y en vivo"}),h("p",{text:"Ecommerce, pero el mismo cliente te compra todos los meses. Se gana por el «cómo», no por el «cuánto»."})),
+    h("div",{class:"note",style:"background:#fff"},h("div",{class:"k",text:"CTA base (Lite)"}),h("p",{text:"«El martes 15 de diciembre doy una clase privada donde muestro cómo arrancar una marca así desde cero. Es gratis y en vivo: anotate con el link de acá abajo.»"}),h("div",{class:"flag",text:"[COMPLETAR hora y regalos]"}))),
+  h("div",{class:"col info"},
+    h("div",{class:"note",style:"background:#fff"},h("div",{class:"k",text:"Fuente"}),h("div",{class:"big",text:"34"}),h("p",{text:"personas del formulario de onboarding de Genesis OS (jun–sep 2026). 18 arrancaban de cero, 12 testeaban o vendían sin que les dure, 3 ya vendían con marca."})),
+    h("div",{class:"note",style:"background:var(--s-pain)"},h("div",{class:"k",text:"Filtro de un dolor"}),h("p",{text:"1. Lo dijo un cliente real. 2. Tiene momento, número o pérdida. 3. No le sirve a otro mentor cambiando una palabra. 4. Su salida es plata que se repite."}))))));
+const avCols=h("div",{class:"cols"});
+for(const a of AVATARS)avCols.append(h("div",{class:"note av",style:"background:"+AVC[a.tag]},h("div",{class:"k"},h("span",{text:a.tag}),h("span",{text:a.n+" pers."})),h("h3",{text:a.name}),h("p",{text:a.who}),h("p",{style:"font-weight:600",text:a.offer})));
+r1.append(frame("Avatares","cada ad le habla a uno solo",avCols));
+const lg=h("div",{class:"col"});
+for(const k in FMT)lg.append(h("div",{class:"lg"},h("i",{style:"background:"+FMT[k].c}),h("span",{text:FMT[k].l}),h("b",{text:fmtCount[k]})));
+lg.append(h("p",{style:"font-size:12px;color:var(--muted);margin:8px 0 0",text:allAngles.length+" ángulos en total. Varios se pueden grabar en dos formatos, por eso los conteos suman más."}));
+r1.append(h("section",{class:"frame legend"},h("div",{class:"ftitle"},"Formatos",h("small",{text:"ángulos por formato"})),lg));
+W.append(r1);
+
+/* Fila 2: dolores por avatar */
+const r2=h("div",{class:"row"});
+for(const av of ["Lite A","Lite B","OS","Nuevo"]){
+  const ps=PAINS.filter(p=>p.av===av);const cols=h("div",{class:"cols"});
+  for(const p of ps){
+    const col=h("div",{class:"col"});
+    col.append(h("div",{class:"note pain","data-av":av},h("div",{class:"k"},h("span",{text:"Dolor"}),h("span",{text:av})),h("h3",{text:p.title}),h("p",{text:p.intro})));
+    const q=h("div",{class:"quotes"});for(const[t,s]of p.quotes)q.append(h("div",{class:"note quote"},"«"+t+"»",h("small",{text:s})));col.append(q);
+    if(p.angles.length){for(const a of p.angles){col.append(h("div",{class:"connector"}));col.append(angleNote({...a,av},AVC[av]))}}
+    else col.append(h("div",{class:"empty",text:"Sin ángulos todavía. Decidir si es sub-avatar propio y si es el de la oferta de USD 800."}));
+    cols.append(col)}
+  const A=AVATARS.find(x=>x.tag===av);
+  r2.append(frame(av+" · "+A.name,ps.reduce((s,p)=>s+p.angles.length,0)+" ángulos",cols))}
+W.append(r2);
+
+/* Fila 3: pilar + guiones + riesgos */
+const r3=h("div",{class:"row"});
+const lad=h("div",{class:"ladder"});PIEZAS.forEach(([t,d],i)=>lad.append(h("div",{class:"note"},h("div",{class:"n",text:String(i+1)}),h("h3",{style:"font-size:16px",text:t}),h("p",{style:"font-size:12.5px",text:d}))));
+const oppGrid=h("div",{class:"cols",style:"flex-wrap:wrap;width:"+(3*300+2*34)+"px;margin-top:26px"});
+for(const a of OPP){const c=h("div",{class:"col"});c.append(angleNote(a,"var(--s-m)"));oppGrid.append(c)}
+r3.append(frame("Pilar sin dolor · la suscripción como modelo nuevo","narrativa en 5 piezas + 6 ángulos",h("div",{},lad,oppGrid)));
+const sc=h("div",{class:"cols",style:"flex-wrap:wrap;width:"+(2*310+34)+"px"});
+for(const s of SCRIPTS){const ol=h("ol");for(const[b,t]of s.beats)ol.append(h("li",{},h("b",{text:b}),t));
+  sc.append(h("div",{class:"note script","data-av":s.av,"data-f":s.f},h("div",{class:"k"},h("span",{text:"Guion "+s.n+" · "+s.len}),h("span",{text:s.av})),h("h3",{text:s.name}),
+  h("div",{class:"chips"},h("span",{class:"chip"},h("i",{style:"background:"+FMT[s.f].c}),FMT[s.f].l),h("span",{class:"chip",text:"Ángulo "+s.ang})),ol))}
+r3.append(frame("Guiones escritos","5 · distintos en avatar, ángulo y formato",sc));
+const rg=h("div",{class:"stickgrid"});
+for(const t of RISK)rg.append(h("div",{class:"note risk"},h("div",{class:"k",text:"Riesgo"}),h("p",{text:t})));
+for(const t of PEND)rg.append(h("div",{class:"note todo"},h("div",{class:"k",text:"Pendiente"}),h("p",{text:t})));
+r3.append(frame("Riesgos y pendientes","antes de lanzar",rg));
+W.append(r3);
+
+/* Filtros */
+const state={av:null,f:null};
+function apply(){document.querySelectorAll(".note[data-f],.note[data-av]").forEach(n=>{
+  const avs=(n.dataset.av||"").split(" "),fs=(n.dataset.f||"").split(" ");
+  const okA=!state.av||avs.includes(state.av)||avs.includes("Todos");
+  const okF=!state.f||(n.dataset.f!==undefined&&fs.includes(state.f));
+  n.classList.toggle("dim",!(okA&&okF))});
+  document.querySelectorAll(".fbtn").forEach(b=>b.setAttribute("aria-pressed",String(state[b.dataset.k]===b.dataset.v)))}
+function fb(k,v,label,color,count){const b=h("button",{class:"fbtn","data-k":k,"data-v":v,"aria-pressed":"false"},color?h("i",{style:"background:"+color}):null,label,count!=null?h("b",{text:String(count)}):null);
+  b.addEventListener("click",()=>{state[k]=state[k]===v?null:v;apply()});return b}
+const fAv=document.getElementById("fAv");for(const a of ["Lite A","Lite B","OS"])fAv.append(fb("av",a,a,AVC[a],allAngles.filter(x=>x.av===a||x.av2===a||x.av==="Todos").length));
+const fF=document.getElementById("fFmt");for(const k in FMT)fF.append(fb("f",k,FMT[k].l,FMT[k].c,fmtCount[k]));
+
+/* Pan y zoom */
+const vp=document.getElementById("vp"),pct=document.getElementById("zPct");let s=1,tx=0,ty=0;
+const set=()=>{W.style.transform=`translate(${tx}px,${ty}px) scale(${s})`;vp.style.backgroundPosition=`${tx}px ${ty}px`;vp.style.backgroundSize=`${24*s}px ${24*s}px`;pct.textContent=Math.round(s*100)+"%"};
+const zoomAt=(f,cx,cy)=>{const ns=Math.min(2.5,Math.max(.08,s*f));tx=cx-(cx-tx)*ns/s;ty=cy-(cy-ty)*ns/s;s=ns;set()};
+function fit(){const bar=document.querySelector(".bar").offsetHeight;const w=W.scrollWidth,hh=W.scrollHeight;s=Math.min(innerWidth/w,(innerHeight-bar)/hh)*.97;tx=(innerWidth-w*s)/2;ty=bar+((innerHeight-bar)-hh*s)/2;set()}
+function focusFirst(){const bar=document.querySelector(".bar").offsetHeight;s=innerWidth<700?.55:.8;tx=10;ty=bar+10;set()}
+vp.addEventListener("wheel",e=>{e.preventDefault();if(e.ctrlKey||e.metaKey)zoomAt(Math.exp(-e.deltaY*.01),e.clientX,e.clientY);else{tx-=e.deltaX;ty-=e.deltaY;set()}},{passive:false});
+const pts=new Map();let last=null,pinch=null;
+vp.addEventListener("pointerdown",e=>{vp.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});vp.classList.add("drag");last={x:e.clientX,y:e.clientY};pinch=null});
+vp.addEventListener("pointermove",e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(pts.size===2){const[a,b]=[...pts.values()];const d=Math.hypot(a.x-b.x,a.y-b.y),cx=(a.x+b.x)/2,cy=(a.y+b.y)/2;if(pinch){zoomAt(d/pinch.d,cx,cy);tx+=cx-pinch.cx;ty+=cy-pinch.cy;set()}pinch={d,cx,cy};return}
+  if(last){tx+=e.clientX-last.x;ty+=e.clientY-last.y;last={x:e.clientX,y:e.clientY};set()}});
+const up=e=>{pts.delete(e.pointerId);if(!pts.size){vp.classList.remove("drag");last=null;pinch=null}else{const p=[...pts.values()][0];last={x:p.x,y:p.y};pinch=null}};
+vp.addEventListener("pointerup",up);vp.addEventListener("pointercancel",up);
+document.getElementById("zIn").onclick=()=>zoomAt(1.25,innerWidth/2,innerHeight/2);
+document.getElementById("zOut").onclick=()=>zoomAt(.8,innerWidth/2,innerHeight/2);
+document.getElementById("zFit").onclick=fit;pct.onclick=()=>zoomAt(1/s,innerWidth/2,innerHeight/2);
+(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>innerWidth<700?focusFirst():fit());set();
+</script>
