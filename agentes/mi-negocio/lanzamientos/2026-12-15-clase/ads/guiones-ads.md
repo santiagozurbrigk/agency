@@ -58,7 +58,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A1-pod · Si apagaste más de 20 testeos…
 
-**Avatar:** Lite A · **Formato:** Llamado al avatar · **Duración:** ~78 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** Lite A · **Formato:** Llamado al avatar · **Duración:** ~87 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al que testea hace tiempo y apaga sin entender por qué
 - **Su dolor:** No aprende nada de cada testeo
@@ -66,13 +66,13 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### HOOK
 
-«Si apagaste más de 20 testeos y no sabés explicar por qué apagaste ninguno, estuviste tirando una moneda.»  
+«Si apagaste más de 20 testeos y no sabés explicar por qué apagaste ninguno, no estuviste testeando: estuviste apostando tus ahorros a la ruleta.»  
 [TARJETA: «Testeos apagados: 20+»]  
 
 ### CUERPO
 
 «Y no es tu culpa: nadie te enseñó qué mirar. Te dijeron: tirá el producto y si en tres días no vende, apagalo.»  
-«Eso no es un criterio, es una moneda. Cara, pegaste. Ceca, perdiste la plata y no sabés por qué.»  
+«Eso no es un criterio. Es poner todos tus ahorros a un número de la ruleta y esperar que caiga justo ahí. Si cae, pegaste el winner. Si no, la plata se fue y no sabés por qué.»  
 «Testear con criterio es saber, antes de prender la campaña, qué estás midiendo y qué número te dice que sigas o que apagues.»  
 «Y el primer filtro está antes del testeo: el producto. Si es algo que se termina y se vuelve a comprar, como un químico, no medís solo si alguien compra una vez: medís si ese cliente te puede comprar todos los meses. Eso se llama modelo de suscripción.»  
 [TARJETA: «3.943 clientes que me compran todos los meses»]  
