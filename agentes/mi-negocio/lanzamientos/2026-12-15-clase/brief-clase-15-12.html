@@ -1,0 +1,367 @@
+<title>Brief clase 15/12</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: brief de lanzamiento en una columna ancha, nav fija por secciones; la promesa abre como bloque de color, el resto son secciones con tablas y tarjetas por rol. */
+:root{
+  --bg:#f3f5f4; --paper:#ffffff; --ink:#121715; --muted:#5b6661; --line:#dde3e0; --soft:#eaf0ed;
+  --accent:#0f7a66; --accent-ink:#ffffff; --accent-soft:#dff2ec; --warn:#a15c00; --warn-soft:#fff1d6;
+  --lite:#2f5bea; --lite-soft:#e5ebff; --os:#c2410c; --os-soft:#ffe9dc; --all:#6d28d9; --all-soft:#efe6ff;
+  --font-ui:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --font-head:"Space Grotesk","Inter",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1312; --paper:#161b19; --ink:#e8eeeb; --muted:#97a39e; --line:#29312e; --soft:#1d2421;
+  --accent:#3fc7a8; --accent-ink:#06231c; --accent-soft:#163029; --warn:#f0b35a; --warn-soft:#2e2410;
+  --lite:#8aa4ff; --lite-soft:#1b2342; --os:#ff9a63; --os-soft:#3a2216; --all:#b79bff; --all-soft:#271d3d; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1312; --paper:#161b19; --ink:#e8eeeb; --muted:#97a39e; --line:#29312e; --soft:#1d2421;
+  --accent:#3fc7a8; --accent-ink:#06231c; --accent-soft:#163029; --warn:#f0b35a; --warn-soft:#2e2410;
+  --lite:#8aa4ff; --lite-soft:#1b2342; --os:#ff9a63; --os-soft:#3a2216; --all:#b79bff; --all-soft:#271d3d; color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-ui);font-size:15.5px;line-height:1.55}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--paper);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding-block:8px;scrollbar-width:none}
+nav a{flex:none;font-size:13px;font-weight:600;color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:6px;white-space:nowrap}
+nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--soft);outline:none}
+header{padding-block:40px 8px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:var(--font-head);font-size:clamp(30px,5vw,44px);line-height:1.05;margin:8px 0 12px;letter-spacing:-.01em;text-wrap:balance}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.facts li{font-size:13px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+.facts b{font-weight:700}
+section{padding-block:36px 8px}
+h2{font-family:var(--font-head);font-size:26px;line-height:1.15;margin:0 0 6px;text-wrap:balance}
+h3{font-family:var(--font-head);font-size:18px;margin:26px 0 8px}
+.lead{color:var(--muted);max-width:70ch;margin:0 0 18px}
+p{max-width:72ch}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.grid>*{min-width:0}
+
+/* Promesa */
+.promise{background:var(--accent);color:var(--accent-ink);border-radius:14px;padding:26px 26px 22px}
+.promise .eyebrow{color:inherit;opacity:.8}
+.promise blockquote{margin:10px 0 0;font-family:var(--font-head);font-size:clamp(20px,3vw,27px);line-height:1.25;font-weight:600;text-wrap:pretty}
+.promise .short{margin-top:14px;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--accent-ink) 25%,transparent);font-size:15px}
+.core{display:inline;background:color-mix(in srgb,var(--accent-ink) 16%,transparent);border-radius:4px;padding:0 4px}
+.rule{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px;font-size:14px}
+.rule span{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+.rule b{color:var(--accent)}
+
+/* Landings */
+.lv{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.lv .tag{font-family:var(--font-head);font-weight:700;font-size:22px;width:44px;height:44px;border-radius:10px;background:var(--soft);display:grid;place-items:center}
+.lv.main .tag{background:var(--accent);color:var(--accent-ink)}
+.lv h4{margin:0;font-family:var(--font-head);font-size:19px;line-height:1.25;text-wrap:pretty}
+.lv h4 mark{background:var(--accent-soft);color:inherit;border-radius:3px;padding:0 2px}
+.lv p{margin:8px 0 0;color:var(--muted)}
+.lv .tests{margin-top:10px;font-size:12.5px;font-weight:600;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:2px 9px;background:var(--soft);color:var(--muted)}
+.copy{font:inherit;font-size:12px;font-weight:600;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:6px;padding:3px 9px;cursor:pointer}
+.copy:hover{border-color:var(--accent)}
+.copy:focus-visible,nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Tablas */
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:600px}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--soft);font-weight:700}
+tr:last-child td{border-bottom:0}
+td.n{font-family:var(--font-head);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* Avatares */
+.av{border-top:4px solid var(--c)}
+.av .who{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.av h4{margin:0;font-family:var(--font-head);font-size:18px}
+.av .num{font-family:var(--font-head);font-size:28px;font-weight:700;color:var(--c);font-variant-numeric:tabular-nums}
+.av ul{margin:8px 0 0;padding-left:18px;font-size:14px}
+.av .off{margin-top:10px;font-size:12.5px;font-weight:700;color:var(--c)}
+.lite{--c:var(--lite);--cs:var(--lite-soft)} .os{--c:var(--os);--cs:var(--os-soft)} .all{--c:var(--all);--cs:var(--all-soft)}
+.ladder{display:grid;gap:8px;counter-reset:st}
+.step{display:grid;grid-template-columns:36px minmax(0,1.2fr) minmax(0,1fr);gap:12px;align-items:center;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:8px;padding:10px 14px}
+.step .k{font-family:var(--font-head);font-weight:700;font-size:20px;color:var(--c)}
+.step b{display:block}
+.step small{color:var(--muted);font-size:13px}
+@media (max-width:640px){.step{grid-template-columns:30px minmax(0,1fr)}.step>:last-child{grid-column:2}}
+
+/* Dolores */
+.pain{background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.pain>summary{list-style:none;cursor:pointer;padding:16px 18px;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center}
+.pain>summary::-webkit-details-marker{display:none}
+.pain>summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.pain h4{margin:0;font-family:var(--font-head);font-size:18px;line-height:1.2}
+.pain .meta{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.pain .chev{transition:transform .15s;color:var(--muted)}
+.pain[open] .chev{transform:rotate(90deg)}
+.pbody{padding:0 18px 18px;display:grid;gap:14px}
+.pbody>p{margin:0;color:var(--muted)}
+.quotes{display:flex;flex-wrap:wrap;gap:6px}
+.quotes q{font-size:13px;font-style:italic;background:var(--cs);border-radius:6px;padding:4px 9px;quotes:"«" "»"}
+.angles{display:grid;gap:8px}
+.ang{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;border-top:1px dashed var(--line);padding-top:10px}
+.ang .id{font-family:var(--font-head);font-weight:700;color:var(--c)}
+.ang .hook{font-weight:600}
+.ang .fm{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px}
+.flag{font-size:12.5px;color:var(--warn);background:var(--warn-soft);border-radius:6px;padding:3px 8px;display:inline-block;margin-top:5px}
+.empty{font-size:14px;color:var(--muted);border:1px dashed var(--line);border-radius:8px;padding:10px 12px}
+
+/* Narrativa */
+.formula{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.formula div{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px;position:relative}
+.formula b{display:block;font-family:var(--font-head);font-size:15px}
+.formula small{color:var(--muted);font-size:13px}
+.formula div:not(:last-child)::after{content:"→";position:absolute;right:-9px;top:50%;transform:translateY(-50%);color:var(--accent);font-weight:700;z-index:1}
+@media (max-width:700px){.formula{grid-template-columns:1fr 1fr}.formula div::after{display:none}}
+.mix{display:flex;height:34px;border-radius:8px;overflow:hidden;font-size:12.5px;font-weight:700}
+.mix div{display:flex;align-items:center;padding:0 10px;white-space:nowrap;overflow:hidden}
+.example{border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 8px 8px 0;padding:12px 16px;margin:14px 0;font-weight:500}
+.deck{display:grid;gap:8px}
+.tramo{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.tramo .t{font-family:var(--font-head);font-weight:700}
+.tramo .t small{display:block;font-family:var(--font-ui);font-weight:500;color:var(--muted);font-size:12.5px}
+.tramo ul{margin:4px 0 0;padding-left:18px}
+@media (max-width:560px){.tramo{grid-template-columns:1fr;gap:4px}}
+
+/* Regalos */
+.gift{position:relative}
+.gift .gn{font-family:var(--font-head);font-size:36px;font-weight:700;color:var(--accent);line-height:1}
+.gift h4{font-family:var(--font-head);font-size:18px;margin:8px 0 10px;line-height:1.25;text-wrap:balance}
+.gift dl{margin:0;display:grid;gap:8px;font-size:14px}
+.gift dt{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.gift dd{margin:0}
+.note{background:var(--warn-soft);border-radius:10px;padding:14px 16px;font-size:14px}
+.note b{color:var(--warn)}
+.todo{display:grid;gap:8px;padding:0;margin:0;list-style:none;counter-reset:t}
+.todo li{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px 14px 10px 44px;position:relative;counter-increment:t}
+.todo li::before{content:counter(t);position:absolute;left:14px;top:9px;font-family:var(--font-head);font-weight:700;color:var(--accent)}
+footer{padding-block:40px 60px;color:var(--muted);font-size:13px}
+</style>
+
+<nav aria-label="Secciones"><div class="wrap">
+  <a href="#promesa">Promesa</a><a href="#landings">Landings</a><a href="#para-quien">Para quién</a><a href="#dolores">Dolores y ángulos</a><a href="#narrativa">Narrativa</a><a href="#regalos">Regalos</a><a href="#pendientes">Pendientes</a>
+</div></nav>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">Brief de lanzamiento · Genesis</div>
+  <h1>Clase privada del 15 de diciembre</h1>
+  <ul class="facts">
+    <li><b>Martes 15/12 · 18 hs</b> (Argentina)</li>
+    <li>Gratis y en vivo</li>
+    <li>Mecanismo: <b>Método B.A.S.E.</b></li>
+    <li>Ofertas: Genesis Lite · Genesis OS</li>
+    <li>Sin garantía</li>
+  </ul>
+</header>
+
+<section id="promesa">
+  <h2>La promesa</h2>
+  <p class="lead">La dice Manu en todos los anuncios, de los dos avatares. Incluye lo que promete cada una de las tres landings, así el lead encuentra en la landing lo mismo que escuchó.</p>
+  <div class="promise">
+    <div class="eyebrow">Promesa main · versión completa</div>
+    <blockquote>«El martes 15 de diciembre a las 18 hs te muestro <span class="core">cómo construir un ecommerce de químicos de más de un millón por día</span>, con clientes que te compran todos los meses y sin perder plata en testeos ni renovar creativos cada semana. Se llama modelo de suscripción, y en Argentina casi nadie lo usa. Clase privada y gratis.»</blockquote>
+    <div class="short"><b>Versión corta</b> (títulos de anuncio y placas): Cómo construir un ecommerce de químicos de +$1M por día con clientes que te compran todos los meses.</div>
+  </div>
+  <div class="rule">
+    <span><b>Núcleo fijo</b> en anuncios y en las 3 landings: «Cómo construir un ecommerce de químicos de +$1M por día»</span>
+    <span><b>Cola variable:</b> una por versión de landing</span>
+  </div>
+</section>
+
+<section id="landings">
+  <h2>Las tres versiones de la landing</h2>
+  <p class="lead">Una sola landing para los dos avatares, con un test A/B/C. Solo cambian el headline y el subheadline; lo demás es igual en las tres.</p>
+  <div class="grid" id="lvs"></div>
+  <h3>Lo que es igual en las tres</h3>
+  <div class="grid g2">
+    <div class="card"><b>Tres bullets, uno por escalón</b>
+      <ul style="margin:8px 0 0;padding-left:18px">
+        <li>Cómo saber si un producto se puede testear antes de gastar en pauta</li>
+        <li>Cómo escalar sin renovar creativos cada semana ni depender del CPA</li>
+        <li>Qué es el modelo de suscripción y por qué casi nadie lo usa en Argentina</li>
+      </ul></div>
+    <div class="card"><b>El resto de la página</b>
+      <ul style="margin:8px 0 0;padding-left:18px">
+        <li>Prueba en la primera pantalla: «3.943 personas me compran todos los meses»</li>
+        <li>Los tres regalos, «para todos los que asisten a la clase»</li>
+        <li>Martes 15/12, 18 hs (Argentina)</li>
+        <li>Sin oferta, sin precio y sin garantía</li>
+      </ul></div>
+  </div>
+  <h3>Cómo se corre el test</h3>
+  <p>Tráfico repartido en partes iguales, con los mismos anuncios. Métrica principal: registro. Secundarias: asistencia y aplicaciones por versión, porque un headline puede registrar más y traer menos gente calificada.</p>
+</section>
+
+<section id="para-quien">
+  <h2>Para quién es la clase</h2>
+  <p class="lead">Para los dos avatares en una misma clase: un paso a paso desde el más principiante hasta el que ya vende con marca. Cada uno se ve en un escalón y entiende hacia dónde va. Datos: 34 personas que ya compraron (formulario de onboarding).</p>
+  <div class="grid g3">
+    <div class="card av lite"><div class="who"><h4>Arranca de cero</h4><span class="num">18</span></div>
+      <ul><li>No sabe por dónde empezar</li><li>Pone sus ahorros y tiene miedo de perderlos</li><li>Quiere dejar el sueldo y vivir de esto</li></ul><div class="off">Genesis Lite</div></div>
+    <div class="card av lite"><div class="who"><h4>Ya testeó, sin resultado</h4><span class="num">6</span></div>
+      <ul><li>Tiró testeos sin saber por qué los apagaba</li><li>A veces ya pagó otra mentoría</li><li>No quiere más testear a ciegas</li></ul><div class="off">Genesis Lite</div></div>
+    <div class="card av all"><div class="who"><h4>Vende, pero no le dura</h4><span class="num">6</span></div>
+      <ul><li>Dropshipping o productos que escalan y se caen</li><li>Ingresos que van y vienen</li><li>Quiere algo estable</li></ul><div class="off">Lite u OS: se decide en la venta</div></div>
+    <div class="card av os"><div class="who"><h4>Ya vende con marca</h4><span class="num">3</span></div>
+      <ul><li>Factura pero le queda poco margen</li><li>Depende de renovar creativos</li><li>El CPA le sube todos los meses</li></ul><div class="off">Genesis OS</div></div>
+  </div>
+  <h3>La escalera de la clase</h3>
+  <div class="ladder" id="ladder"></div>
+  <h3>Qué oferta recibe cada uno</h3>
+  <p>Se decide en la venta, no en el marketing. En el triage y la llamada, el closer ve la situación del lead, la plata que tiene para invertir y su perfil, y ofrece <b>Genesis OS</b> o <b>Genesis Lite</b>. La oferta de USD 800 es solo para el que arranca de cero y no puede pagar Lite: no tiene nombre y no aparece en el marketing.</p>
+</section>
+
+<section id="dolores">
+  <h2>Dolores de cada avatar y ángulos del contenido</h2>
+  <p class="lead">Cada dolor sale de frases reales de clientes. Debajo, los ángulos que vamos a tocar en ads y contenido, con el formato en que se graban (tomado de los anuncios de referencia). Los guiones se corrigen cuando estén escritos.</p>
+  <div class="grid" id="pains"></div>
+  <h3>Pilar de oportunidad: el modelo de suscripción</h3>
+  <p>Ángulos aprobados. Abren con un deseo y la oportunidad lo responde.</p>
+  <div class="pain all" open><div class="pbody" style="padding-top:16px"><div class="angles" id="opp"></div></div></div>
+</section>
+
+<section id="narrativa">
+  <h2>La narrativa</h2>
+  <p class="lead">Todo lo que ve el lead antes de comprar se arma con lo que <b>cree que necesita</b>, con sus palabras. Lo que <b>realmente necesita</b> se entrega una vez adentro. Y a eso se suma la oportunidad: el modelo de suscripción, que en Argentina casi nadie usa y Manu puede mostrar con sus propios números.</p>
+
+  <h3>La fórmula del punto medio</h3>
+  <div class="formula">
+    <div><b>Lo que querés</b><small>Con sus palabras: algo que dure, no perder plata, no depender de los creativos</small></div>
+    <div><b>Existe una forma</b><small>Clientes que te compran todos los meses: eso se llama modelo de suscripción</small></div>
+    <div><b>Mis números</b><small>3.943 clientes · $275M por mes · 7,2% de bajas</small></div>
+    <div><b>Por qué ahora</b><small>En Argentina casi nadie lo usa: el que entra primero se queda con los clientes</small></div>
+  </div>
+  <div class="example">«Si querés saber cuánto vas a vender el mes que viene en vez de rezar por un winner, hay una forma que en Argentina casi nadie está usando: que el mismo cliente te compre todos los meses. Eso se llama modelo de suscripción, y yo tengo 3.943 personas que me compran así.»</div>
+
+  <div class="grid g2">
+    <div class="card"><b>Reglas</b>
+      <ol style="margin:8px 0 0;padding-left:20px;display:grid;gap:6px">
+        <li><b>El deseo va primero.</b> La oportunidad nunca abre sola.</li>
+        <li><b>Se explica simple y se le pone nombre:</b> «clientes que te compran todos los meses: eso se llama modelo de suscripción». Así el mercado aprende el término con Manu.</li>
+        <li><b>Toda oportunidad lleva su prueba:</b> el panel real de las marcas de Manu, sin nombrarlas.</li>
+        <li><b>El FOMO es de mercado:</b> el CPA sube, los winners se copian en un mes, y acá recién empieza.</li>
+        <li><b>Cifras exactas,</b> cada una con su prueba. Las del lead se dicen como objetivo, nunca como garantía.</li>
+      </ol></div>
+    <div class="card"><b>Fuera de la puerta</b>
+      <p style="margin:8px 0 0">Jerga técnica: MRR, LTV, CAC, churn, retención, recompra, «unidad de venta». Y «modelo de suscripción» solo, sin la explicación al lado.</p>
+      <p style="margin:12px 0 4px"><b>Qué se puede afirmar</b></p>
+      <ul style="margin:0;padding-left:18px;font-size:14px;display:grid;gap:4px">
+        <li>«Ningún mentor de ecommerce en Argentina te habla de esto»</li>
+        <li>«No conozco otro mentor en Argentina que te pueda mostrar su propio panel con suscriptores» (confirmado)</li>
+        <li>«Casi todas las marcas que veo le siguen vendiendo una sola vez a cada cliente» (en primera persona)</li>
+        <li>«Así escalaron AG1, Grüns e IM8»</li>
+      </ul></div>
+  </div>
+
+  <h3>Cuánto de cada cosa en el contenido</h3>
+  <div class="mix" role="img" aria-label="60% piezas de deseo, 30% de oportunidad, 10% de prueba">
+    <div style="width:60%;background:var(--lite-soft);color:var(--lite)">60% Deseo</div>
+    <div style="width:30%;background:var(--all-soft);color:var(--all)">30% Oportunidad</div>
+    <div style="width:10%;background:var(--accent-soft);color:var(--accent)">10% Prueba</div>
+  </div>
+  <p style="font-size:14px;color:var(--muted)">Las piezas de deseo cierran nombrando la oportunidad, así todas suman FOMO aunque solo un 30% abra con ella. Todos los anuncios cierran con la promesa main.</p>
+
+  <h3>Etapa por etapa</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Etapa</th><th>Qué hace</th></tr></thead>
+    <tbody>
+      <tr><td class="n">Anuncios</td><td>El hook le habla a su avatar (dolores y ángulos de arriba). El cierre es la promesa main para todos y mandan al test A/B/C. Sumar 2 o 3 anuncios de prueba con el panel: «esto es lo que ningún mentor en Argentina te puede mostrar».</td></tr>
+      <tr><td class="n">Landing</td><td>Una sola, tres versiones de headline. Bullets por escalón, prueba en la primera pantalla y regalos.</td></tr>
+      <tr><td class="n">Nutrición</td><td>Del 1 al 15/12 por WhatsApp, mails e historias: una creencia por día (tabla abajo). El día de la clase, la escalera de toques de <code>referencias/naza-grupo-whatsapp.md</code>.</td></tr>
+      <tr><td class="n">Clase</td><td>La escalera de avatares en tres tercios, con un pitch al final de cada uno (detalle abajo).</td></tr>
+      <tr><td class="n">Venta</td><td>La llamada abre con su situación y su deseo. El closer elige la oferta. La revisión se presenta como «revisamos tu producto juntos», no como «te migramos a suscripción». Sin garantía.</td></tr>
+      <tr><td class="n">Adentro</td><td>Se entrega lo que necesita: el consumible pensado para recompra, la suscripción instalada, los números, la retención.</td></tr>
+    </tbody></table></div>
+
+  <h3>Nutrición: una creencia por día</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Día</th><th>Lo que piensan</th><th>Lo que respondemos</th></tr></thead>
+    <tbody id="nut"></tbody></table></div>
+
+  <h3>La clase en vivo · 18 hs</h3>
+  <div class="deck" id="deck"></div>
+</section>
+
+<section id="regalos">
+  <h2>Los regalos</h2>
+  <p class="lead">Se llaman como algo tangible que el lead está buscando; adentro tienen lo que necesita.</p>
+  <h3>Para todos los que asisten a la clase</h3>
+  <div class="grid g3" id="gifts"></div>
+  <h3>Para los que compran</h3>
+  <div class="grid g2" id="buy"></div>
+  <div class="note" style="margin-top:14px"><b>Riesgo a revisar.</b> Mostrar Lite a USD 3.000 cuando nunca se cobró ese precio es un precio de referencia ficticio: puede chocar con las normas de defensa del consumidor y con lo que más valoró el avatar («lo más honesto»). Alternativa con el mismo efecto: «los primeros 10 se llevan un bonus de USD 1.000».</div>
+</section>
+
+<section id="pendientes">
+  <h2>Pendientes</h2>
+  <ol class="todo">
+    <li>Aprobar las versiones B y C de la landing y definir cuántos registros por versión antes de cortar el test (con unos 100 por versión ya se ve una diferencia grande).</li>
+    <li>Confirmar que el agente filtro de productos (regalo 1) y el sistema de agentes de creativos (regalo 3) existen y funcionan antes del 15/12.</li>
+    <li>Precio en pantalla durante la clase (el descuento obliga a mostrar al menos el de Lite).</li>
+    <li>Si el descuento de los primeros 10 aplica también a OS.</li>
+    <li>Revisar el riesgo del precio de referencia de USD 3.000.</li>
+    <li>Plazo del regalo 4: solo en la clase o hasta 48 hs después.</li>
+  </ol>
+</section>
+
+<footer>Armado el 29/11/2026 a partir del formulario de onboarding (34 respuestas), las bases del negocio, los lanzamientos del 19/10 y del 17/11 y los anuncios de referencia. Documento completo con fuentes: <code>mi-negocio/lanzamientos/2026-12-15-clase/narrativa-y-regalos.md</code>.</footer>
+</div>
+
+<script>
+const DATA={"pains":[{"av":"Lite A","title":"Tiró plata en testeos y no aprendió nada","intro":"Apagó testeo tras testeo sin poder explicar por qué. La plata se fue sin dejar ni un aprendizaje.","quotes":["Miles de testeos y ninguna explicación de porque apagarlo","mandarse a ciegas significa perder plata, tiempo y frustrarse","tiré mi primer testeo y fue mal","Con cursos anteriores hicimos testeos, pero no han funcionado"],"angles":[{"id":"A1","hook":"Si apagaste más de 20 testeos y no podés explicar por qué apagaste ninguno, estuviste tirando una moneda.","flag":null,"f":["Llamado al avatar","Pizarra con personajes"]},{"id":"A2","hook":"Sumá todo lo que gastaste en testeos este año. Ahora decime qué aprendiste con esa plata.","flag":null,"f":["Pizarra con personajes"]},{"id":"A3","hook":"Me escribió alguien con 40 testeos encima. No le faltaba producto: le faltaba saber qué estaba midiendo.","flag":"Caso real: pedir permiso o contarlo sin datos que lo identifiquen","f":["Objeción en blanco y negro"]}]},{"av":"Lite A","title":"Ya pagó una mentoría y sigue sin vender","intro":"Ya no cree en nadie: se entra con que se reconozca, no con una promesa. Le vendieron que era cuestión de suerte.","quotes":["hice una mentoría pero las clases estaban flojas","hemos pasado por algunos cursos, hemos intentado avanzar pero no lo hemos conseguido","hay muchos que ofrecen una olucion magica","Aprendí un poco, pero no pude lograr vender"],"angles":[{"id":"A4","hook":"Si ya pagaste una mentoría y seguís sin vender, el esfuerzo lo pusiste. Lo que te enseñaron fue a tener suerte.","flag":null,"f":["Pizarra con personajes"]},{"id":"A5","hook":"Te enseñaron a pegar un producto. Nunca te dijeron qué hacés el mes siguiente.","flag":null,"f":["Pizarra con personajes"]},{"id":"A6","hook":"Este video les va a caer mal a los que venden autos para enseñar ecommerce.","flag":null,"f":["Pizarra con personajes"]}]},{"av":"Lite B","title":"Una sola bala","intro":"Pone plata que juntó. El miedo no es irracional: con el método de testear hasta pegar, lo más probable es quemarla.","quotes":["Tengo miedo de testear","sin perder tiempo ni dinero en el proceso","El miedo y la incertidumbre de saber si va a salir bien","Volví a capitalizarme para seguir aprendiendo"],"angles":[{"id":"B1","hook":"Tenés miedo de testear y tenés razón.","flag":null,"f":["Objeción en blanco y negro"]},{"id":"B2","hook":"Si la plata para arrancar es la que ahorraste, no la gastes buscando un winner.","flag":null,"f":["Llamado al avatar"]}]},{"av":"Lite B","title":"Quiere dejar el sueldo, y un winner no reemplaza un sueldo","intro":"El puente más natural: lo que quiere es plata que entre todos los meses, y eso es literalmente una suscripción.","quotes":["dejar el laburo antes de 2027 para dedicarme 100% al ecom y que no sea solo un ingreso \"extra\"","El sueldo ya no alcanza","renuncie a mi laburo","Mi objetivo es poder vivir de esto"],"angles":[{"id":"B3","hook":"Un winner no te deja renunciar. Te deja un buen mes.","flag":null,"f":["Llamado al avatar","Objeción sentado en la mesa"]},{"id":"B4","hook":"Renunciar con un producto que vende es renunciar con fecha de vencimiento.","flag":null,"f":["Pizarra con personajes"]},{"id":"B5","hook":"Tu sueldo tiene una sola cosa que tu ecommerce no tiene: sabés cuánto entra el mes que viene.","flag":null,"f":["Pizarra con personajes"]}]},{"av":"OS","title":"Factura mucho y le queda poco","intro":"Factura millones y a fin de mes no queda plata, con un margen tan chico que un día malo se come la semana.","quotes":["Es cuestión de que pase un día y irme a pérdida","quiero escalar, aprender a estabilozarme"],"angles":[{"id":"O1","hook":"Con 6% de margen, un día malo de pauta se come la ganancia de la semana.","flag":null,"f":["Llamado al avatar","Pizarra con personajes"]},{"id":"O2","hook":"Facturás 50 palos por mes y a fin de mes no te podés pagar un sueldo.","flag":"Hipótesis: ningún dueño lo dijo con estas palabras","f":["Llamado al avatar"]}]},{"av":"OS","title":"La marca para cuando deja de sacar creativos","intro":"Si no renueva creativos, le sube el CPA. El negocio no funciona sin él produciendo todos los días.","quotes":["Cuando no renovamos nos suben los CPA","Mi producción de Creativos","La renovación de creativos y la investigación por detras","creativos y escalado sin duda"],"angles":[{"id":"O3","hook":"Hacé esta prueba: dejá de subir creativos una semana y mirá cuánto vendés.","flag":null,"f":["Objeción sentado en la mesa"]},{"id":"O4","hook":"Si tenés que renovar creativos todos los días, no tenés un negocio: tenés una cinta de correr.","flag":null,"f":["Pizarra con personajes"]},{"id":"O5","hook":"Te dijeron que en Argentina nadie se suscribe. Este es el tablero de una marca que lo hace.","flag":null,"f":["Objeción en blanco y negro"]},{"id":"O6","hook":"El CPA va a seguir subiendo. La pregunta es si tu cliente vale lo suficiente para pagarlo.","flag":null,"f":["Pizarra con personajes"]}]},{"av":"Nuevo","title":"Vende, pero no le dura","intro":"Ya vendió, incluso escaló productos, pero nada se sostiene. Encaja con \"el que ya vende pero no le dura\" del pizarrón del equipo.","quotes":["escalamos varios productos pero nunca perduramos en el tiempo","ingresos inconsistentes","se me cayo la operacion","El escalar de manera estable"],"angles":[]}],"opp":[{"id":"M1","f":["Pizarra con personajes"]},{"id":"M2","f":["Entrada + notebook con pruebas"]},{"id":"M3","f":["Pizarra con personajes"]},{"id":"M4","f":["Llamado al avatar"]},{"id":"M5","f":["Objeción en blanco y negro"]},{"id":"M6","f":["Pizarra con personajes"]}]};
+const h=(t,a={},...k)=>{const n=document.createElement(t);for(const[x,v]of Object.entries(a)){if(x==="class")n.className=v;else if(x==="text")n.textContent=v;else if(x==="html")n.innerHTML=v;else n.setAttribute(x,v)}for(const c of k)if(c!=null)n.append(c);return n};
+const CORE="Cómo construir un ecommerce de químicos de +$1M por día";
+const LV=[
+ {k:"A",main:true,tail:" sin perder plata en testeos ni renovar creativos cada semana",sub:"Los químicos se terminan y se vuelven a comprar. Te muestro cómo hacer que cada cliente que entra a tu ecommerce se convierta en un suscriptor que te compra todos los meses con el modelo de suscripción.",test:"El dolor: lo que quiere dejar de hacer"},
+ {k:"B",tail:" con clientes que te compran todos los meses",sub:"Un químico se termina y hay que reponerlo. En vez de salir a buscar clientes nuevos todos los días, hacés que el que ya te compró te vuelva a comprar solo, cada mes. Eso se llama modelo de suscripción, y te muestro cómo armarlo desde tu primer producto o en la marca que ya tenés.",test:"El deseo: algo estable"},
+ {k:"C",tail:" con el modelo que en Argentina casi nadie usa",sub:"Yo lo uso en mis marcas: 3.943 clientes me compran todos los meses y facturo $275M por mes. Se llama modelo de suscripción, y te muestro paso a paso cómo aplicarlo a un ecommerce de químicos, arranques de cero o ya vendas.",test:"La oportunidad y la prueba"}];
+function copyBtn(text){const b=h("button",{class:"copy",type:"button",text:"Copiar"});b.addEventListener("click",()=>{const done=()=>{b.textContent="Copiado";setTimeout(()=>b.textContent="Copiar",1500)};
+  try{navigator.clipboard.writeText(text).then(done,()=>sel(b))}catch(e){sel(b)}});return b}
+function sel(b){const card=b.closest(".lv");if(!card)return;const r=document.createRange();r.selectNodeContents(card.querySelector(".txt"));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Seleccionado"}
+const lvs=document.getElementById("lvs");
+for(const v of LV){const head=h("h4",{},h("mark",{text:CORE}),v.tail);
+  lvs.append(h("div",{class:"card lv"+(v.main?" main":"")},h("div",{class:"tag",text:v.k}),
+    h("div",{class:"txt"},head,h("p",{text:v.sub}),h("div",{class:"tests"},h("span",{class:"pill",text:(v.main?"Main · ":"")+"Pone a prueba: "+v.test}),copyBtn(CORE+v.tail+"\n\n"+v.sub)))))}
+
+const LAD=[["1","Elegir el producto","Arranca de cero","Saber por dónde empezar, no perder sus ahorros","lite"],["2","Validarlo y lanzarlo","Ya testeó sin resultado","Dejar de testear a ciegas","lite"],["3","Escalar estable","Vende, pero no le dura","Algo que dure","all"],["4","Escalar sin depender de los creativos","Ya vende con marca","Margen, creativos, CPA","os"],["5","Clientes que te compran todos los meses","Todos","Saber cuánto entra el mes que viene (modelo de suscripción)","all"]];
+const lad=document.getElementById("ladder");
+for(const[n,t,w,d,c]of LAD)lad.append(h("div",{class:"step "+c},h("span",{class:"k",text:n}),h("div",{},h("b",{text:t}),h("small",{text:w})),h("small",{text:"Cree que necesita: "+d})));
+
+const AVN={"Lite A":["El que ya testeó","lite"],"Lite B":["El que arranca con sus ahorros","lite"],"OS":["El que ya vende con su marca","os"],"Nuevo":["Vende, pero no le dura","all"]};
+const pains=document.getElementById("pains");
+function angRow(a,c){const fm=h("div",{class:"fm"});for(const f of a.f)fm.append(h("span",{class:"pill",text:f}));
+  const body=h("div",{},h("div",{class:"hook",text:"«"+a.hook+"»"}),fm);if(a.flag)body.append(h("span",{class:"flag",text:a.flag}));
+  return h("div",{class:"ang"},h("span",{class:"id",text:a.id}),body)}
+DATA.pains.forEach((p,i)=>{const[an,c]=AVN[p.av];
+  const d=h("details",{class:"pain "+c},h("summary",{},h("span",{class:"pill",style:"background:var(--cs);color:var(--c)",text:p.av==="Nuevo"?"Lite u OS":p.av}),h("div",{},h("h4",{text:p.title}),h("span",{class:"meta",text:an})),h("span",{class:"meta"},p.angles.length?p.angles.length+" ángulos ":"Sin ángulos ",h("span",{class:"chev",text:"›"}))));
+  if(i<2)d.open=true;
+  const q=h("div",{class:"quotes"});for(const t of p.quotes)q.append(h("q",{text:t}));
+  const an2=h("div",{class:"angles"});if(p.angles.length)for(const a of p.angles)an2.append(angRow(a,c));else an2.append(h("div",{class:"empty",text:"Sin ángulos propios: el que vende sin marca se ve en los ángulos de los otros avatares y la oferta se define en la venta."}));
+  d.append(h("div",{class:"pbody"},h("p",{text:p.intro}),q,an2));pains.append(d)});
+const OPPH={M1:"Si estás cansado de que cada producto que pega se te caiga al mes: hay una forma de vender que no se satura, y en Argentina casi nadie la usa.",M2:"Si querés una marca que dure, mirá cómo lo hicieron AG1, Grüns e IM8: el mismo cliente les compra todos los meses. Acá casi nadie lo hace todavía.",M3:"Si sentís que la pauta te come todo: hay marcas que pueden pagar el triple por cada cliente, porque ese cliente les compra todos los meses.",M4:"Si vas a arrancar en 2027 con tus ahorros, no lo hagas testeando a ciegas: hay una forma nueva que casi nadie en Argentina está usando.",M5:"Ningún mentor de ecommerce en Argentina te habla de esto, y es como escalaron las marcas más grandes de afuera.",M6:"Con un winner, el que llega último pierde. Con clientes que te compran todos los meses, el que llega primero se queda con todos. Hoy en Argentina estás a tiempo de ser el primero."};
+const opp=document.getElementById("opp");for(const o of DATA.opp)opp.append(angRow({id:o.id,hook:OPPH[o.id],f:o.f}));
+
+const NUT=[["1","«No sé por dónde empezar»","Hay un orden, y casi todos lo hacen al revés"],["2","«Tengo que encontrar un winner»","Un winner te deja un buen mes, no un negocio"],["3","«Primero testeo y después armo la marca»","Lo que elegís el día 1 decide si dura"],["4","«Tengo miedo de perder mis ahorros»","Tenés razón: así como se enseña, se pierden"],["5","«Ya pagué una mentoría y no me sirvió»","No era falta de esfuerzo"],["6","«Para vivir de esto tengo que vender más»","Tenés que saber cuánto entra el mes que viene"],["7","«Si fuera tan bueno, lo haría todo el mundo»","Afuera lo hacen las marcas más grandes; acá ningún mentor te lo muestra"],["8","«En Argentina nadie se suscribe»","Mi panel: 3.943 personas me compran todos los meses"],["9","«Ya voy a tener tiempo de probarlo»","Con un winner el último pierde; acá el primero se queda con los clientes"],["10 a 14","Recordatorios","Cada uno nombra un regalo y repite «lo que nadie te muestra»"]];
+const nut=document.getElementById("nut");for(const[d,a,b]of NUT)nut.append(h("tr",{},h("td",{class:"n",text:d}),h("td",{text:a}),h("td",{text:b})));
+
+const DECK=[["Apertura","min 0-10",["Promesa y regalos «para todos los que están acá».","«Si arrancás de cero, si ya tiraste testeos o si ya tenés una marca, hoy vas a ver en qué escalón estás y cuál es el siguiente.»","Se abre el loop: «les voy a mostrar algo que ningún mentor en Argentina les puede mostrar: el panel de mis propias marcas». Se muestra un pedazo."]],
+ ["La escalera","min 10-45",["Escalón 1: «No sé por dónde empezar» / «Tengo que encontrar un winner» → un winner pega una vez; buscás algo que se repita.","Escalón 2: «Tengo que testear más para aprender» → un testeo de 3 días mide una compra; la que importa es la segunda.","Escalón 3: «Primero me capitalizo y después armo la marca» → el producto que elegís ya es la marca.","Escalón 4: «Mi problema son los creativos» → el problema es venderle cada mes a gente nueva.","Primer pitch suave."]],
+ ["El escalón 5","min 45-70",["«Clientes que te compran todos los meses: eso se llama modelo de suscripción.»","La oportunidad: afuera ya pasó (AG1, Grüns, IM8); acá ningún mentor habla de esto.","La prueba: el panel completo de Manu y los casos de alumnos.","Por qué ahora: el CPA sube, los winners se copian, el primero se queda con los clientes.","El Método B.A.S.E., con entrada para el que arranca y para el que ya vende."]],
+ ["La oferta","min 70-90",["Un solo CTA: aplicar. El programa se define en la llamada.","«Me meto en tu tienda y decidimos juntos.»","«El paso a paso, desde tu primer producto hasta clientes que te compran todos los meses.»","«Para el que ya vende: escalar sin renovar creativos cada semana.»","Chat 1 a 1, encuentros semanales, proveedores, contador, abogados y agentes de IA.","Bonus de compra: revisión 1 a 1 y descuento para los primeros 10. Sin garantía."]],
+ ["Objeciones","Q&A",["«¿Esto es real?» · «Ya pagué otra mentoría» · «No sé nada de Meta» · «En Argentina nadie se suscribe» · «No tengo la plata ahora» (financiación)."]],
+ ["Cierre","final",["Entrega de los regalos 1, 2 y 3 a todos los asistentes."]]];
+const deck=document.getElementById("deck");for(const[t,m,li]of DECK){const ul=h("ul");for(const x of li)ul.append(h("li",{text:x}));deck.append(h("div",{class:"tramo"},h("div",{class:"t"},t,h("small",{text:m})),ul))}
+
+const GIFTS=[["1","El agente que filtra tu producto antes de testear","Le das un producto, te dice qué filtros le aplica y si lo podés testear o no.","Entre los filtros pesan si se termina y se vuelve a comprar, el margen de la segunda venta y si sirve para modelo de suscripción.","Confirmar que existe antes del 15/12"],
+ ["2","La estrategia para llegar a tu primer $1.000.000 de facturación por día, estable y con 30% de margen","El plan para facturar sin que se caiga.","El Método B.A.S.E.: el camino que termina en clientes que compran todos los meses (por eso es estable).",null],
+ ["3","El sistema de agentes que renueva tus creativos en automático","Más creativos sin producirlos todos los días.","Los agentes del campus, y la idea de que con clientes que vuelven a comprar dependés menos de los creativos.","Confirmar que existe antes del 15/12"]];
+const g=document.getElementById("gifts");for(const[n,t,a,b,f]of GIFTS){const c=h("div",{class:"card gift"},h("div",{class:"gn",text:n}),h("h4",{text:t}),h("dl",{},h("dt",{text:"Lo que cree que recibe"}),h("dd",{text:a}),h("dt",{text:"Lo que recibe de verdad"}),h("dd",{text:b})));if(f)c.append(h("span",{class:"flag",text:f}));g.append(c)}
+const BUY=[["4","Revisamos tu producto o tu tienda juntos, 1 a 1","Todos los que compran","Un diagnóstico donde aparece solo que su producto puede venderse todos los meses."],["5","USD 1.000 de descuento","Los primeros 10 que compran","Genesis Lite se presenta a USD 3.000 y queda en USD 2.000, su precio real."]];
+const bu=document.getElementById("buy");for(const[n,t,w,d]of BUY)bu.append(h("div",{class:"card gift"},h("div",{class:"gn",text:n}),h("h4",{text:t}),h("dl",{},h("dt",{text:"Para quién"}),h("dd",{text:w}),h("dt",{text:"Detalle"}),h("dd",{text:d}))));
+</script>
