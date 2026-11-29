@@ -108,49 +108,43 @@ El tramo 5 es la oportunidad (modelo de suscripción) y es el destino de todos: 
 - **Genesis OS** o **Genesis Lite**, según lo que califique. El que vende sin marca o al que no le dura una marca entra en cualquiera de las dos.
 - **La oferta de USD 800** solo al que arranca de cero y no puede pagar Lite. No tiene nombre y no aparece en ningún lugar del marketing.
 
-## La promesa y el test A/B/C de la landing
+## Las promesas y las dos landings
 
-**Decisión (29/11): una sola landing para los dos avatares, con tres versiones que compiten entre sí.** Los ads de los dos avatares mandan al mismo test.
+**Decisión (29/11, actualizada): dos landings, una por tipo de avatar.** Así el CTA de cada anuncio y el headline de su landing dicen lo mismo.
 
-### Cómo se mantiene la coherencia entre ad y landing
+- **Landing A · Genesis Lite (Lite A y Lite B).** Núcleo: «Cómo llegar a tu primer millón por día estable con un ecommerce de químicos».
+- **Landing B · Genesis OS.** Núcleo: «Cómo escalar tu ecommerce de químicos a $100M por mes».
 
-Si el ad promete una cosa y la landing abre con otra, el lead siente que entró a otro lado y baja el opt-in. Por eso las tres versiones comparten un **núcleo fijo** y cambian solo la **cola**:
+El núcleo es igual en el CTA de los anuncios de ese avatar y en los tres headlines de su landing. Cada versión cambia solo la cola.
 
-> **Núcleo (igual en los ads y en las 3 landings):** «Cómo construir un ecommerce de químicos de +$1M por día»
-> **Cola (una por versión):** lo que cambia es *cómo* se llega: sin testeos ni creativos (A), con clientes que te compran todos los meses (B) o con el modelo que casi nadie usa en Argentina (C).
+### Landing A · Genesis Lite
 
-Las primeras ocho palabras del headline son idénticas en las tres versiones y son las que Manu dice en todos los ads. Así cualquier ad cae en cualquier landing sin salto.
+Promesa para los CTA: «Te muestro cómo llegar a tu primer millón por día estable con un ecommerce de químicos, sin perder plata en testeos y con clientes que te compran todos los meses.»
 
-### La promesa main (la que va en los ads)
-
-Incluye las tres colas, para que cada versión de landing sea una parte de lo que el lead ya escuchó:
-
-**Versión completa** (para el CTA hablado y el copy del ad):
-> El martes 15 de diciembre a las 18 hs te muestro **cómo construir un ecommerce de químicos de más de un millón por día**, con clientes que te compran todos los meses y sin perder plata en testeos ni renovar creativos cada semana. Se llama modelo de suscripción, y en Argentina casi nadie lo usa. Clase privada y gratis.
-
-**Versión corta** (para títulos del ad o placas):
-> Cómo construir un ecommerce de químicos de +$1M por día con clientes que te compran todos los meses.
-
-### Las tres versiones de la landing
-
-| | Headline | Subheadline | Qué pone a prueba |
+| | Headline | Subheadline | Pone a prueba |
 |---|---|---|---|
-| **A** (main) | Cómo construir un ecommerce de químicos de +$1M por día sin perder plata en testeos ni renovar creativos cada semana | Los químicos se terminan y se vuelven a comprar. Te muestro cómo hacer que cada cliente que entra a tu ecommerce se convierta en un suscriptor que te compra todos los meses con el modelo de suscripción. | **El dolor:** lo que el lead quiere dejar de hacer (testear a ciegas en Lite, renovar creativos en OS) |
-| **B** | Cómo construir un ecommerce de químicos de +$1M por día con clientes que te compran todos los meses | Un químico se termina y hay que reponerlo. En vez de salir a buscar clientes nuevos todos los días, hacés que el que ya te compró te vuelva a comprar solo, cada mes. Eso se llama modelo de suscripción, y te muestro cómo armarlo desde tu primer producto o en la marca que ya tenés. | **El deseo:** algo estable, saber cuánto entra el mes que viene |
-| **C** | Cómo construir un ecommerce de químicos de +$1M por día con el modelo que en Argentina casi nadie usa | Yo lo uso en mis marcas: 3.943 clientes me compran todos los meses y facturo $275M por mes. Se llama modelo de suscripción, y te muestro paso a paso cómo aplicarlo a un ecommerce de químicos, arranques de cero o ya vendas. | **La oportunidad y la prueba:** el FOMO de algo nuevo, respaldado con el panel de Manu |
+| **A1** (main) | Cómo llegar a tu primer millón por día estable con un ecommerce de químicos, sin perder plata en testeos a ciegas | Los químicos se terminan y se vuelven a comprar. Te muestro cómo elegir el producto con criterio y hacer que cada cliente te compre todos los meses: eso se llama modelo de suscripción. | El dolor: testear a ciegas |
+| **A2** | Cómo llegar a tu primer millón por día estable con un ecommerce de químicos y vivir del ecom sin depender de un winner | Un químico se termina y hay que reponerlo. En vez de buscar clientes nuevos todos los días, hacés que el que ya te compró te vuelva a comprar solo, cada mes. Eso se llama modelo de suscripción, y te enseño a armarlo desde tu primer producto. | El deseo: vivir del ecom |
+| **A3** | Cómo llegar a tu primer millón por día estable con un ecommerce de químicos, con el modelo que en Argentina casi nadie usa | Yo lo uso en mis marcas: 3.943 clientes me compran todos los meses y facturo $275M por mes con 53% de margen. Se llama modelo de suscripción, y te muestro paso a paso cómo aplicarlo desde tu primer producto. | La oportunidad y la prueba |
 
-Las tres subheadlines tienen la misma estructura (por qué funciona con químicos → qué hacés distinto → «eso se llama modelo de suscripción» → para quién) y un largo parecido, para que el test mida el ángulo y no el largo del texto.
+### Landing B · Genesis OS
 
-### Cómo correr el test
+Promesa para los CTA: «Te muestro cómo escalar tu ecommerce de químicos a $100M por mes con clientes que te compran todos los meses, sin depender de renovar creativos ni de que el CPA te coma el margen.»
 
-- Mismo tráfico repartido en partes iguales entre A, B y C, con los mismos ads.
-- Todo lo demás de la landing es igual en las tres (bullets, regalos, prueba, formulario, fecha).
-- Métrica principal: opt-in (registro). Secundaria: asistencia a la clase y aplicaciones por versión, porque un headline puede registrar más pero traer menos gente calificada.
-- **[DECIDIR]** Cuántos registros por versión antes de cortar. Como referencia, con ~100 registros por versión ya se ve una diferencia grande; diferencias chicas necesitan más.
+| | Headline | Subheadline | Pone a prueba |
+|---|---|---|---|
+| **B1** (main) | Cómo escalar tu ecommerce de químicos a $100M por mes sin depender de renovar creativos todas las semanas | Con clientes que te compran todos los meses: eso se llama modelo de suscripción. Y si ya tenés una base de clientes, ahí están tus primeros suscriptores. Te muestro el panel real de mis marcas. | El dolor: los creativos |
+| **B2** | Cómo escalar tu ecommerce de químicos a $100M por mes sin que el CPA te coma el margen | Yo tengo $75.000 de CPA y facturo $275M por mes con 53% de margen. Me cierra porque cada cliente me compra todos los meses: el modelo de suscripción. Te muestro cómo pasar tu marca sin frenar lo que hoy vendés. | El dolor: el CPA y el margen |
+| **B3** | Cómo escalar tu ecommerce de químicos a $100M por mes con el modelo que en Argentina casi nadie usa | Pasé de $60M a $275M por mes con 53% de margen, con 3.943 clientes que me compran todos los meses. Se llama modelo de suscripción, y ningún mentor en Argentina te lo muestra con sus propias marcas. | La oportunidad y la prueba |
 
-### Las promesas anteriores
+### Qué anuncios van a cada landing
 
-Las nueve promesas con cifras de la versión 4 (tres para OS, tres para Lite y tres unificadas) quedan como banco para hooks de ads y para la apertura de la clase. Las cifras de Manu siguen siendo las mismas: $275M por mes (antes $60M), 3.943 clientes, 7,2% de bajas, segunda venta 9 veces más ($18.185 contra $1.935), $90.000 contra $30.000 por cliente.
+- **Landing A:** A1 a A6, B1 a B5, M4, Q2 y los que le hablan a todos (M1, M2, M5, Q1), que ya nombran los químicos y el millón por día.
+- **Landing B:** O1 a O6, M3 y M6. Sus CTA ya terminan en «escalar a $100M por mes».
+
+### Cómo correr los tests
+
+En cada landing, el tráfico de sus anuncios se reparte en partes iguales entre sus tres versiones. Métrica principal: registro. Secundarias: asistencia y aplicaciones por versión.
 
 ## Los regalos
 
@@ -286,7 +280,7 @@ Acá se entrega lo que necesita: el consumible pensado para recompra, la suscrip
 | Tema | Decisión |
 |---|---|
 | Para quién es la clase | Para los dos avatares, como una escalera del más principiante al que ya vende |
-| Promesa y landing | Una sola landing para los dos avatares, con test A/B/C de headline y subheadline. Núcleo fijo: «Cómo construir un ecommerce de químicos de +$1M por día». Los ads usan la promesa main |
+| Promesa y landings | Dos landings: A para Lite (núcleo «tu primer millón por día estable con un ecommerce de químicos») y B para OS (núcleo «escalar tu ecommerce de químicos a $100M por mes»), cada una con test A/B/C de headline |
 | Hora | Martes 15/12, 18 hs (Argentina) |
 | Regalos por asistir | 1 agente filtro de productos · 2 estrategia para el primer $1.000.000 por día estable con 30% de margen · 3 sistema de agentes que renueva tus creativos |
 | Regalos por comprar | 4 revisión 1 a 1 para todos · 5 USD 1.000 de descuento para los primeros 10 |
