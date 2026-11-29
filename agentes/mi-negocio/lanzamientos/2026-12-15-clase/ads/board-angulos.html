@@ -353,19 +353,36 @@ apply();
 /* Pan y zoom */
 const vp=document.getElementById("vp"),pct=document.getElementById("zPct");let s=1,tx=0,ty=0;
 const set=()=>{W.style.transform=`translate(${tx}px,${ty}px) scale(${s})`;vp.style.backgroundPosition=`${tx}px ${ty}px`;vp.style.backgroundSize=`${24*s}px ${24*s}px`;pct.textContent=Math.round(s*100)+"%"};
-const zoomAt=(f,cx,cy)=>{const ns=Math.min(2.5,Math.max(.08,s*f));tx=cx-(cx-tx)*ns/s;ty=cy-(cy-ty)*ns/s;s=ns;set()};
+const MINS=.08,MAXS=2.5,clampS=v=>Math.min(MAXS,Math.max(MINS,v));
+const zoomAt=(f,cx,cy)=>{const ns=clampS(s*f);tx=cx-(cx-tx)*ns/s;ty=cy-(cy-ty)*ns/s;s=ns;set()};
+/* Zoom animado: se acerca al objetivo con easing en vez de saltar */
+let anim=null;
+function zoomTo(target,cx,cy,ms=260){target=clampS(target);const s0=s,t0=performance.now();cancelAnimationFrame(anim);
+  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const step=now=>{const k=reduce?1:Math.min(1,(now-t0)/ms),e=1-Math.pow(1-k,3);const ns=s0+(target-s0)*e;zoomAt(ns/s,cx,cy);if(k<1)anim=requestAnimationFrame(step)};anim=requestAnimationFrame(step)}
+const LEVELS=[.08,.1,.12,.14,.17,.2,.23,.26,.3,.35,.4,.45,.5,.56,.63,.7,.8,.9,1,1.1,1.25,1.4,1.6,1.8,2,2.25,2.5];
+const nextLevel=dir=>dir>0?(LEVELS.find(l=>l>s*1.04)??MAXS):([...LEVELS].reverse().find(l=>l<s*.96)??MINS);
+let wheelTarget=null,wheelTimer=null;
 function fit(){const bar=document.querySelector(".bar").offsetHeight;const w=W.scrollWidth,hh=W.scrollHeight;s=Math.min(innerWidth/w,(innerHeight-bar)/hh)*.97;tx=(innerWidth-w*s)/2;ty=bar+((innerHeight-bar)-hh*s)/2;set()}
 function focusFirst(){const bar=document.querySelector(".bar").offsetHeight;s=innerWidth<700?.42:.62;tx=10;ty=bar+10;set()}
-vp.addEventListener("wheel",e=>{e.preventDefault();if(e.ctrlKey||e.metaKey)zoomAt(Math.exp(-e.deltaY*.01),e.clientX,e.clientY);else{tx-=e.deltaX;ty-=e.deltaY;set()}},{passive:false});
+vp.addEventListener("wheel",e=>{e.preventDefault();
+  const px=e.deltaMode===1?e.deltaY*16:e.deltaMode===2?e.deltaY*400:e.deltaY;
+  const mouseWheel=!e.ctrlKey&&e.deltaX===0&&(e.deltaMode!==0||Math.abs(px)>=50);
+  if(e.ctrlKey||e.metaKey){zoomAt(Math.exp(-Math.max(-40,Math.min(40,px))*.006),e.clientX,e.clientY)}
+  else if(mouseWheel){/* rueda del mouse: cada muesca acerca ~10%, animado */
+    if(wheelTarget==null)wheelTarget=s;wheelTarget=clampS(wheelTarget*Math.exp(-Math.sign(px)*Math.min(Math.abs(px),120)*.0009));
+    zoomTo(wheelTarget,e.clientX,e.clientY,200);clearTimeout(wheelTimer);wheelTimer=setTimeout(()=>wheelTarget=null,250)}
+  else{tx-=e.deltaX;ty-=e.deltaY;set()}},{passive:false});
 const pts=new Map();let last=null,pinch=null;
 vp.addEventListener("pointerdown",e=>{vp.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});vp.classList.add("drag");last={x:e.clientX,y:e.clientY};pinch=null});
 vp.addEventListener("pointermove",e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
-  if(pts.size===2){const[a,b]=[...pts.values()];const d=Math.hypot(a.x-b.x,a.y-b.y),cx=(a.x+b.x)/2,cy=(a.y+b.y)/2;if(pinch){zoomAt(d/pinch.d,cx,cy);tx+=cx-pinch.cx;ty+=cy-pinch.cy;set()}pinch={d,cx,cy};return}
+  if(pts.size===2){const[a,b]=[...pts.values()];const d=Math.hypot(a.x-b.x,a.y-b.y),cx=(a.x+b.x)/2,cy=(a.y+b.y)/2;if(pinch){zoomAt(Math.pow(d/pinch.d,.85),cx,cy);tx+=cx-pinch.cx;ty+=cy-pinch.cy;set()}pinch={d,cx,cy};return}
   if(last){tx+=e.clientX-last.x;ty+=e.clientY-last.y;last={x:e.clientX,y:e.clientY};set()}});
 const up=e=>{pts.delete(e.pointerId);if(!pts.size){vp.classList.remove("drag");last=null;pinch=null}else{const p=[...pts.values()][0];last={x:p.x,y:p.y};pinch=null}};
 vp.addEventListener("pointerup",up);vp.addEventListener("pointercancel",up);
-document.getElementById("zIn").onclick=()=>zoomAt(1.25,innerWidth/2,innerHeight/2);
-document.getElementById("zOut").onclick=()=>zoomAt(.8,innerWidth/2,innerHeight/2);
-document.getElementById("zFit").onclick=fit;pct.onclick=()=>zoomAt(1/s,innerWidth/2,innerHeight/2);
+document.getElementById("zIn").onclick=()=>zoomTo(nextLevel(1),innerWidth/2,innerHeight/2);
+document.getElementById("zOut").onclick=()=>zoomTo(nextLevel(-1),innerWidth/2,innerHeight/2);
+addEventListener("keydown",e=>{if(e.target.closest("input,textarea"))return;if(e.key==="+"||e.key==="=")zoomTo(nextLevel(1),innerWidth/2,innerHeight/2);else if(e.key==="-")zoomTo(nextLevel(-1),innerWidth/2,innerHeight/2);else if(e.key==="0")fit()});
+document.getElementById("zFit").onclick=fit;pct.onclick=()=>zoomTo(1,innerWidth/2,innerHeight/2);
 (document.fonts?document.fonts.ready:Promise.resolve()).then(focusFirst);set();
 </script>
