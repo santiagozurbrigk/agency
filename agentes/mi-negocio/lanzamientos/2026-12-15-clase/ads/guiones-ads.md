@@ -89,6 +89,16 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A1-piz · Si apagaste más de 20 testeos…
 
+### Antes de grabar · qué dejar dibujado en la pizarra
+
+- Izquierda: muñequito «VOS» triste
+- Al lado de «VOS»: flechas «producto → 3 días → apagar», con una flecha que vuelve al principio
+- Derecha: muñequito «MARCA» contento con la lista «producto · oferta · anuncio · página»
+
+**No lo dibujes antes · lo escribe Manu mientras graba:**
+
+- Debajo de «VOS»: «20 testeos ✗»
+
 **Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~85 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que testea hace tiempo y apaga sin entender por qué
@@ -122,6 +132,17 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## A2-piz · Sumá lo que gastaste en testeos
+
+### Antes de grabar · qué dejar dibujado en la pizarra
+
+- Arriba, en grande: «-$$$»
+- Muñequito «VOS» triste
+- La palabra «WINNER» (se tacha en vivo)
+
+**No lo dibujes antes · lo escribe Manu mientras graba:**
+
+- Al lado de «VOS»: «APRENDIZAJE: 0»
+- Tachar «WINNER»
 
 **Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~90 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
@@ -189,6 +210,13 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A4-piz · Ya pagó una mentoría
 
+### Antes de grabar · qué dejar dibujado en la pizarra
+
+- Izquierda: muñequito «VOS» triste
+- Flecha con «$$$» de «VOS» hacia «GURÚ»
+- Derecha: muñequito «GURÚ» contento
+- Abajo: «suerte ✗ · criterio ✓»
+
 **Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~82 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al que ya pagó una mentoría y sigue sin vender
@@ -220,6 +248,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A5-piz · Qué hacés el mes siguiente
 
+### Antes de grabar · qué dejar dibujado en la pizarra
+
+- Izquierda: muñequito «MES 1» contento
+- Flecha hacia la derecha: muñequito «MES 2» triste
+- Abajo: «1ª venta 5% · 2ª venta 45%»
+
 **Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~81 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que pegó un producto y se le cayó al mes
@@ -249,6 +283,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## A6-piz · Los que muestran autos
+
+### Antes de grabar · qué dejar dibujado en la pizarra
+
+- Izquierda: muñequito «GURÚ» contento al lado de un auto
+- Derecha: muñequito «VOS» triste
 
 **Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~80 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
@@ -401,6 +440,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## B4-piz · Pegaste un winner y creés que ya está
 
+### Antes de grabar · qué dejar dibujado en la pizarra
+
+- Izquierda: muñequito «VOS + WINNER» contento
+- Flecha con «1 mes después»
+- Derecha: muñequito «VOS» triste
+
 **Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~76 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
 
 - **A quién le habla:** Al que pegó un winner y cree que ya está
@@ -431,6 +476,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## B5-piz · Lo que tiene tu sueldo
+
+### Antes de grabar · qué dejar dibujado en la pizarra
+
+- Izquierda: muñequito «SUELDO» contento
+- En el medio: «vs»
+- Derecha: «ECOMMERCE» con un signo de pregunta
 
 **Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~76 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
@@ -491,6 +542,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## O1-piz · 10% de profit
+
+### Antes de grabar · qué dejar dibujado en la pizarra
+
+- Arriba, en grande: «10%»
+- Abajo a la izquierda: «1ª VENTA: 5%»
+- Abajo a la derecha: «2ª VENTA: 45%»
 
 **Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~80 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
@@ -586,6 +643,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## O4-piz · Tu marca depende de vos
 
+### Antes de grabar · qué dejar dibujado en la pizarra
+
+- Izquierda: muñequito «VOS» triste rodeado de celulares con anuncios
+- En el medio: «con creativos → vende · sin creativos → 0»
+- Derecha: muñequito «SUSCRIPTOR» contento
+
 **Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~69 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
 
 - **A quién le habla:** Al dueño que depende de subir creativos todos los días
@@ -646,6 +709,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## O6-piz · $50.000 de CPA y 40% de margen
 
+### Antes de grabar · qué dejar dibujado en la pizarra
+
+- Arriba, en grande: «CPA $50.000 · margen 40%»
+- Abajo: «1 cliente → mes 1, mes 2, mes 3…»
+
 **Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~88 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al dueño al que el CPA le come el margen
@@ -678,6 +746,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## M1-piz · Cada winner se cae al segundo mes
+
+### Antes de grabar · qué dejar dibujado en la pizarra
+
+- Izquierda: curva que sube y cae, con «WINNER» arriba
+- Derecha: curva que sube y sigue subiendo, con «SUSCRIPCIÓN» arriba
 
 **Avatar:** Todos · **Formato:** Pizarra con personajes · **Duración:** ~70 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
@@ -734,6 +807,16 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## M3-piz · El triple de CPA y rentables
+
+### Antes de grabar · qué dejar dibujado en la pizarra
+
+- Izquierda: muñequito «VOS» triste
+- Derecha: muñequito «OTRA MARCA» contento
+- Abajo: «CPA: $50.000»
+
+**No lo dibujes antes · lo escribe Manu mientras graba:**
+
+- En el medio, entre los dos: «CPA x3»
 
 **Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~83 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
@@ -824,6 +907,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## M6-piz · Con un producto winner, el último pierde
 
+### Antes de grabar · qué dejar dibujado en la pizarra
+
+- Izquierda: muñequito «EL ÚLTIMO» triste
+- Derecha: muñequito «EL PRIMERO» contento
+- Abajo: «CPA: $50.000»
+
 **Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~72 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que siente que siempre llega tarde a los winners
@@ -880,6 +969,14 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## Q2-piz · Mentor: testeá químicos
+
+### Antes de grabar · qué dejar dibujado en la pizarra
+
+- Izquierda: muñequito «MENTOR» contento
+- Derecha: muñequito «VOS» triste
+- Debajo de «VOS»: «3 días → ¿vendió? → apagar»
+- En otro sector: «1ª venta 5% · 2ª venta 45%»
+- Abajo: muñequito «VOS» contento con las flechas «mes 1 → mes 2 → mes 3»
 
 **Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~78 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609) · [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
