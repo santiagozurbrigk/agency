@@ -1,7 +1,7 @@
 <title>Guiones ads 15/12</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
 <style>
 /* Layout: guía de formatos arriba y una tarjeta por guion; dentro de cada tarjeta, HOOK / CUERPO / CTA como bloques separados con etiqueta grande. */
 :root{
@@ -81,6 +81,13 @@ h2{font-family:var(--font-head);font-size:24px;margin:34px 0 6px}
 .logic b{display:block;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 @media (max-width:700px){.logic{grid-template-columns:1fr}}
 .board{background:var(--dir-soft);border-top:1px solid var(--line);padding:12px 18px;font-size:14px}
+.board{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:6px 22px;align-items:start}
+.board .lists{min-width:0}
+.sk{grid-column:2;grid-row:1 / span 9;margin:0}
+.sk svg{width:100%;height:auto;display:block;background:#fff;border:3px solid #9aa3ad;border-radius:6px;box-shadow:inset 0 0 0 1px #e3e6ea}
+.sk figcaption{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.4}
+.sk figcaption i{display:inline-block;width:10px;height:10px;border-radius:2px;background:#e8590c;vertical-align:-1px;margin-right:4px}
+@media (max-width:760px){.board{grid-template-columns:1fr}.sk{grid-column:1;grid-row:auto;margin-top:10px}}
 .board b.live{margin-top:10px}
 .board b{display:block;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--dir);margin-bottom:4px}
 .board ul{margin:0;padding-left:18px}
@@ -195,7 +202,88 @@ const D={
    ],
    "boardLive": [
     "Debajo de «VOS»: «20 testeos ✗»"
-   ]
+   ],
+   "sketch": {
+    "h": 260,
+    "e": [
+     {
+      "t": "fig",
+      "x": 70,
+      "y": 45,
+      "m": "s",
+      "l": "VOS"
+     },
+     {
+      "t": "txt",
+      "x": 70,
+      "y": 192,
+      "v": "20 testeos ✗",
+      "s": 21,
+      "live": 1
+     },
+     {
+      "t": "txt",
+      "x": 205,
+      "y": 52,
+      "v": "producto",
+      "s": 20
+     },
+     {
+      "t": "arr",
+      "x1": 205,
+      "y1": 62,
+      "x2": 205,
+      "y2": 92
+     },
+     {
+      "t": "txt",
+      "x": 205,
+      "y": 112,
+      "v": "3 días",
+      "s": 20
+     },
+     {
+      "t": "arr",
+      "x1": 205,
+      "y1": 122,
+      "x2": 205,
+      "y2": 152
+     },
+     {
+      "t": "txt",
+      "x": 205,
+      "y": 172,
+      "v": "apagar",
+      "s": 20,
+      "c": "r"
+     },
+     {
+      "t": "path",
+      "d": "M240 168 Q285 110 245 50"
+     },
+     {
+      "t": "fig",
+      "x": 345,
+      "y": 45,
+      "m": "h",
+      "l": "MARCA"
+     },
+     {
+      "t": "txt",
+      "x": 345,
+      "y": 180,
+      "v": "producto · oferta",
+      "s": 18
+     },
+     {
+      "t": "txt",
+      "x": 345,
+      "y": 202,
+      "v": "anuncio · página",
+      "s": 18
+     }
+    ]
+   }
   },
   {
    "ctaText": "El martes 15 a las 18 hs, en una clase gratis, te muestro por qué el winner no existe y cómo testear con criterio para tu primer millón por día estable. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema que renueva tus creativos en automático. Anotate abajo.",
@@ -237,7 +325,50 @@ const D={
    "boardLive": [
     "Al lado de «VOS»: «APRENDIZAJE: 0»",
     "Tachar «WINNER»"
-   ]
+   ],
+   "sketch": {
+    "h": 260,
+    "e": [
+     {
+      "t": "txt",
+      "x": 220,
+      "y": 58,
+      "v": "-$$$",
+      "s": 48,
+      "c": "r"
+     },
+     {
+      "t": "fig",
+      "x": 90,
+      "y": 85,
+      "m": "s",
+      "l": "VOS"
+     },
+     {
+      "t": "txt",
+      "x": 270,
+      "y": 140,
+      "v": "APRENDIZAJE: 0",
+      "s": 22,
+      "live": 1
+     },
+     {
+      "t": "txt",
+      "x": 300,
+      "y": 222,
+      "v": "WINNER",
+      "s": 30
+     },
+     {
+      "t": "line",
+      "x1": 235,
+      "y1": 214,
+      "x2": 365,
+      "y2": 208,
+      "live": 1
+     }
+    ]
+   }
   },
   {
    "ctaText": "El martes 15 a las 18 hs, en una clase gratis, te muestro qué medir para dejar de cambiar de producto y tener una marca que te venda todos los meses. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema que renueva tus creativos en automático. Anotate abajo.",
@@ -309,7 +440,48 @@ const D={
     "Derecha: muñequito «GURÚ» contento",
     "Abajo: «suerte ✗ · criterio ✓»"
    ],
-   "boardLive": []
+   "boardLive": [],
+   "sketch": {
+    "h": 260,
+    "e": [
+     {
+      "t": "fig",
+      "x": 70,
+      "y": 50,
+      "m": "s",
+      "l": "VOS"
+     },
+     {
+      "t": "txt",
+      "x": 210,
+      "y": 85,
+      "v": "$$$",
+      "s": 26,
+      "c": "g"
+     },
+     {
+      "t": "arr",
+      "x1": 110,
+      "y1": 98,
+      "x2": 305,
+      "y2": 98
+     },
+     {
+      "t": "fig",
+      "x": 350,
+      "y": 50,
+      "m": "h",
+      "l": "GURÚ"
+     },
+     {
+      "t": "txt",
+      "x": 210,
+      "y": 230,
+      "v": "suerte ✗ · criterio ✓",
+      "s": 24
+     }
+    ]
+   }
   },
   {
    "ctaText": "El martes 15 a las 18 hs, en una clase gratis, te muestro cómo quedarte con tus clientes y venderles todos los meses, para que tu facturación deje de caerse. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema que renueva tus creativos en automático. Anotate abajo.",
@@ -346,7 +518,40 @@ const D={
     "Flecha hacia la derecha: muñequito «MES 2» triste",
     "Abajo: «1ª venta 5% · 2ª venta 45%»"
    ],
-   "boardLive": []
+   "boardLive": [],
+   "sketch": {
+    "h": 260,
+    "e": [
+     {
+      "t": "fig",
+      "x": 75,
+      "y": 50,
+      "m": "h",
+      "l": "MES 1"
+     },
+     {
+      "t": "arr",
+      "x1": 120,
+      "y1": 98,
+      "x2": 300,
+      "y2": 98
+     },
+     {
+      "t": "fig",
+      "x": 345,
+      "y": 50,
+      "m": "s",
+      "l": "MES 2"
+     },
+     {
+      "t": "txt",
+      "x": 210,
+      "y": 230,
+      "v": "1ª venta 5% · 2ª venta 45%",
+      "s": 24
+     }
+    ]
+   }
   },
   {
    "ctaText": "El martes 15 a las 18 hs, en una clase gratis, te muestro el panel de mis marcas mes por mes y cómo armar el tuyo para vivir de esto. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema que renueva tus creativos en automático. Anotate abajo.",
@@ -382,7 +587,31 @@ const D={
     "Izquierda: muñequito «GURÚ» contento al lado de un auto",
     "Derecha: muñequito «VOS» triste"
    ],
-   "boardLive": []
+   "boardLive": [],
+   "sketch": {
+    "h": 220,
+    "e": [
+     {
+      "t": "fig",
+      "x": 55,
+      "y": 45,
+      "m": "h",
+      "l": "GURÚ"
+     },
+     {
+      "t": "car",
+      "x": 150,
+      "y": 120
+     },
+     {
+      "t": "fig",
+      "x": 350,
+      "y": 45,
+      "m": "s",
+      "l": "VOS"
+     }
+    ]
+   }
   },
   {
    "ctaText": "El martes 15 a las 18 hs, en una clase gratis, te muestro cómo filtrar tu producto antes de testear para que tus ahorros se vuelvan un ingreso de todos los meses. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema que renueva tus creativos en automático. Anotate abajo.",
@@ -546,7 +775,40 @@ const D={
     "Flecha con «1 mes después»",
     "Derecha: muñequito «VOS» triste"
    ],
-   "boardLive": []
+   "boardLive": [],
+   "sketch": {
+    "h": 220,
+    "e": [
+     {
+      "t": "fig",
+      "x": 70,
+      "y": 45,
+      "m": "h",
+      "l": "VOS + WINNER"
+     },
+     {
+      "t": "txt",
+      "x": 210,
+      "y": 82,
+      "v": "1 mes después",
+      "s": 20
+     },
+     {
+      "t": "arr",
+      "x1": 120,
+      "y1": 95,
+      "x2": 300,
+      "y2": 95
+     },
+     {
+      "t": "fig",
+      "x": 350,
+      "y": 45,
+      "m": "s",
+      "l": "VOS"
+     }
+    ]
+   }
   },
   {
    "ctaText": "El martes 15 a las 18 hs, en una clase gratis, te muestro cómo arrancar cada mes con un piso de clientes y cambiar tu sueldo por tu ecommerce. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema que renueva tus creativos en automático. Anotate abajo.",
@@ -583,7 +845,41 @@ const D={
     "En el medio: «vs»",
     "Derecha: «ECOMMERCE» con un signo de pregunta"
    ],
-   "boardLive": []
+   "boardLive": [],
+   "sketch": {
+    "h": 220,
+    "e": [
+     {
+      "t": "fig",
+      "x": 70,
+      "y": 45,
+      "m": "h",
+      "l": "SUELDO"
+     },
+     {
+      "t": "txt",
+      "x": 210,
+      "y": 110,
+      "v": "vs",
+      "s": 34
+     },
+     {
+      "t": "txt",
+      "x": 345,
+      "y": 105,
+      "v": "?",
+      "s": 70,
+      "c": "r"
+     },
+     {
+      "t": "txt",
+      "x": 345,
+      "y": 165,
+      "v": "ECOMMERCE",
+      "s": 24
+     }
+    ]
+   }
   },
   {
    "ctaText": "El martes 15 a las 18 hs, en una clase gratis, te muestro dónde está el margen que te falta y cómo escalar a $100M por mes. Si asistís, te regalo el sistema que uso en mis marcas para que me renueve los creativos en automático todos los días, así tu marca deja de depender de que vos saques anuncios nuevos. Anotate abajo.",
@@ -655,7 +951,35 @@ const D={
     "Abajo a la izquierda: «1ª VENTA: 5%»",
     "Abajo a la derecha: «2ª VENTA: 45%»"
    ],
-   "boardLive": []
+   "boardLive": [],
+   "sketch": {
+    "h": 240,
+    "e": [
+     {
+      "t": "txt",
+      "x": 210,
+      "y": 95,
+      "v": "10%",
+      "s": 80,
+      "c": "r"
+     },
+     {
+      "t": "txt",
+      "x": 105,
+      "y": 195,
+      "v": "1ª VENTA: 5%",
+      "s": 24
+     },
+     {
+      "t": "txt",
+      "x": 315,
+      "y": 195,
+      "v": "2ª VENTA: 45%",
+      "s": 24,
+      "c": "g"
+     }
+    ]
+   }
   },
   {
    "ctaText": "El martes 15 a las 18 hs, en una clase gratis, te muestro cómo tengo $50.000 de CPA y soy rentable igual, para que escales a $100M por mes. Si asistís, te regalo el sistema que uso en mis marcas para que me renueve los creativos en automático todos los días, así tu marca deja de depender de que vos saques anuncios nuevos. Anotate abajo.",
@@ -752,7 +1076,62 @@ const D={
     "En el medio: «con creativos → vende · sin creativos → 0»",
     "Derecha: muñequito «SUSCRIPTOR» contento"
    ],
-   "boardLive": []
+   "boardLive": [],
+   "sketch": {
+    "h": 240,
+    "e": [
+     {
+      "t": "fig",
+      "x": 75,
+      "y": 65,
+      "m": "s",
+      "l": "VOS"
+     },
+     {
+      "t": "phone",
+      "x": 28,
+      "y": 45
+     },
+     {
+      "t": "phone",
+      "x": 122,
+      "y": 45
+     },
+     {
+      "t": "phone",
+      "x": 22,
+      "y": 125
+     },
+     {
+      "t": "phone",
+      "x": 128,
+      "y": 125
+     },
+     {
+      "t": "txt",
+      "x": 222,
+      "y": 105,
+      "v": "con creativos → vende",
+      "s": 21,
+      "c": "g"
+     },
+     {
+      "t": "txt",
+      "x": 222,
+      "y": 140,
+      "v": "sin creativos → 0",
+      "s": 21,
+      "c": "r"
+     },
+     {
+      "t": "fig",
+      "x": 355,
+      "y": 65,
+      "m": "h",
+      "l": "SUSCRIPTOR"
+     }
+    ]
+   }
   },
   {
    "ctaText": "El martes 15 a las 18 hs, en una clase gratis, te muestro mi panel completo y cómo pasar tu marca a este modelo para escalar a $100M por mes. Si asistís, te regalo el sistema que uso en mis marcas para que me renueve los creativos en automático todos los días, así tu marca deja de depender de que vos saques anuncios nuevos. Anotate abajo.",
@@ -822,7 +1201,34 @@ const D={
     "Arriba, en grande: «CPA $50.000 · margen 40%»",
     "Abajo: «1 cliente → mes 1, mes 2, mes 3…»"
    ],
-   "boardLive": []
+   "boardLive": [],
+   "sketch": {
+    "h": 220,
+    "e": [
+     {
+      "t": "txt",
+      "x": 210,
+      "y": 75,
+      "v": "CPA $50.000 · margen 40%",
+      "s": 32
+     },
+     {
+      "t": "line",
+      "x1": 60,
+      "y1": 95,
+      "x2": 360,
+      "y2": 92
+     },
+     {
+      "t": "txt",
+      "x": 210,
+      "y": 165,
+      "v": "1 cliente → mes 1, mes 2, mes 3…",
+      "s": 24,
+      "c": "g"
+     }
+    ]
+   }
   },
   {
    "ctaText": "El martes 15 a las 18 hs, en una clase gratis, te muestro cómo armar una forma de vender que se acumula para llegar a tu primer millón por día estable. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema que renueva tus creativos en automático. Anotate abajo.",
@@ -856,7 +1262,51 @@ const D={
     "Izquierda: curva que sube y cae, con «WINNER» arriba",
     "Derecha: curva que sube y sigue subiendo, con «SUSCRIPCIÓN» arriba"
    ],
-   "boardLive": []
+   "boardLive": [],
+   "sketch": {
+    "h": 240,
+    "e": [
+     {
+      "t": "txt",
+      "x": 110,
+      "y": 40,
+      "v": "WINNER",
+      "s": 24
+     },
+     {
+      "t": "axis",
+      "x": 30,
+      "y": 60,
+      "w": 160,
+      "h": 150
+     },
+     {
+      "t": "path",
+      "d": "M35 205 C70 200 85 75 110 75 C135 75 150 200 185 205",
+      "c": "r",
+      "noarrow": 1
+     },
+     {
+      "t": "txt",
+      "x": 310,
+      "y": 40,
+      "v": "SUSCRIPCIÓN",
+      "s": 24
+     },
+     {
+      "t": "axis",
+      "x": 230,
+      "y": 60,
+      "w": 160,
+      "h": 150
+     },
+     {
+      "t": "path",
+      "d": "M235 205 C280 190 300 160 320 130 C345 95 360 80 385 70",
+      "c": "g"
+     }
+    ]
+   }
   },
   {
    "ctaText": "El martes 15 a las 18 hs, en una clase gratis, te muestro cómo aplicar lo de AG1, Grüns e IM8 a tu ecom de químicos de +$1M por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema que renueva tus creativos en automático. Anotate abajo.",
@@ -926,7 +1376,41 @@ const D={
    ],
    "boardLive": [
     "En el medio, entre los dos: «CPA x3»"
-   ]
+   ],
+   "sketch": {
+    "h": 260,
+    "e": [
+     {
+      "t": "fig",
+      "x": 70,
+      "y": 50,
+      "m": "s",
+      "l": "VOS"
+     },
+     {
+      "t": "txt",
+      "x": 210,
+      "y": 105,
+      "v": "CPA x3",
+      "s": 30,
+      "live": 1
+     },
+     {
+      "t": "fig",
+      "x": 350,
+      "y": 50,
+      "m": "h",
+      "l": "OTRA MARCA"
+     },
+     {
+      "t": "txt",
+      "x": 210,
+      "y": 230,
+      "v": "CPA: $50.000",
+      "s": 26
+     }
+    ]
+   }
   },
   {
    "ctaText": "El martes 15 a las 18 hs, en una clase gratis, te muestro cómo arrancar en 2027 con criterio para llegar a tu primer millón por día estable. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema que renueva tus creativos en automático. Anotate abajo.",
@@ -1021,7 +1505,33 @@ const D={
     "Derecha: muñequito «EL PRIMERO» contento",
     "Abajo: «CPA: $50.000»"
    ],
-   "boardLive": []
+   "boardLive": [],
+   "sketch": {
+    "h": 250,
+    "e": [
+     {
+      "t": "fig",
+      "x": 70,
+      "y": 50,
+      "m": "s",
+      "l": "EL ÚLTIMO"
+     },
+     {
+      "t": "fig",
+      "x": 350,
+      "y": 50,
+      "m": "h",
+      "l": "EL PRIMERO"
+     },
+     {
+      "t": "txt",
+      "x": 210,
+      "y": 225,
+      "v": "CPA: $50.000",
+      "s": 26
+     }
+    ]
+   }
   },
   {
    "ctaText": "El martes 15 a las 18 hs, en una clase gratis, te muestro cómo sacarle el máximo provecho al nicho de químicos y facturar más de un millón por día. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema que renueva tus creativos en automático. Anotate abajo.",
@@ -1095,7 +1605,55 @@ const D={
     "En otro sector: «1ª venta 5% · 2ª venta 45%»",
     "Abajo: muñequito «VOS» contento con las flechas «mes 1 → mes 2 → mes 3»"
    ],
-   "boardLive": []
+   "boardLive": [],
+   "sketch": {
+    "h": 340,
+    "e": [
+     {
+      "t": "fig",
+      "x": 70,
+      "y": 35,
+      "m": "h",
+      "l": "MENTOR"
+     },
+     {
+      "t": "fig",
+      "x": 330,
+      "y": 35,
+      "m": "s",
+      "l": "VOS"
+     },
+     {
+      "t": "txt",
+      "x": 305,
+      "y": 170,
+      "v": "3 días → ¿vendió? → apagar",
+      "s": 19
+     },
+     {
+      "t": "txt",
+      "x": 210,
+      "y": 205,
+      "v": "1ª venta 5% · 2ª venta 45%",
+      "s": 22
+     },
+     {
+      "t": "fig",
+      "x": 85,
+      "y": 222,
+      "m": "h",
+      "l": "VOS"
+     },
+     {
+      "t": "txt",
+      "x": 275,
+      "y": 285,
+      "v": "mes 1 → mes 2 → mes 3",
+      "s": 24,
+      "c": "g"
+     }
+    ]
+   }
   }
  ],
  "cta": {
@@ -1189,6 +1747,28 @@ for(const k in D.fmt){const F=D.fmt[k];const ul=h("ul");for(const x of F.how)ul.
   const n=D.scripts.filter(s=>s.f===k).length;fm.append(h("div",{class:"fmt"},h("h3",{text:F.l+" · "+n+" guiones"}),ul,thumbs(F.refs)))}
 const cm=document.getElementById("common");for(const x of D.common)cm.append(h("li",{text:x}));
 const isDir=l=>/^\[.*\]$/.test(l.trim());
+
+const INK="#1f2328",LIVE="#e8590c",COL={r:"#d6336c",g:"#2b8a3e",b:"#1c64d0"};
+function sketch(sp){const W=420,H=sp.h;let o=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Boceto de la pizarra"><defs>`;
+ for(const [k,c] of [["i",INK],["l",LIVE],["r",COL.r],["g",COL.g]])o+=`<marker id="ah${k}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="${c}" stroke-width="2"/></marker>`;
+ o+=`</defs><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" font-family="Caveat, 'Comic Sans MS', cursive" font-weight="700">`;
+ const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+ for(const e of sp.e){const c=e.live?LIVE:(COL[e.c]||INK),mk=e.live?"l":(e.c&&COL[e.c]?e.c:"i"),da=e.live?' stroke-dasharray="7 6"':"";
+  if(e.t==="fig"){const{x,y}=e,hp=e.m==="h";
+   o+=`<g stroke="${INK}"><circle cx="${x}" cy="${y}" r="15"/><line x1="${x}" y1="${y+15}" x2="${x}" y2="${y+55}"/>`;
+   o+=hp?`<path d="M${x-24} ${y+14} L${x} ${y+28} L${x+24} ${y+14}"/>`:`<path d="M${x-20} ${y+50} L${x} ${y+28} L${x+20} ${y+50}"/>`;
+   o+=`<path d="M${x-16} ${y+88} L${x} ${y+55} L${x+16} ${y+88}"/>`;
+   o+=hp?`<path d="M${x-7} ${y+4} Q${x} ${y+11} ${x+7} ${y+4}" stroke="${COL.g}"/>`:`<path d="M${x-7} ${y+9} Q${x} ${y+2} ${x+7} ${y+9}" stroke="${COL.r}"/>`;
+   o+=`<circle cx="${x-5}" cy="${y-4}" r="1.2" fill="${INK}"/><circle cx="${x+5}" cy="${y-4}" r="1.2" fill="${INK}"/></g>`;
+   o+=`<text x="${x}" y="${y+112}" text-anchor="middle" font-size="22" fill="${INK}" stroke="none">${esc(e.l)}</text>`}
+  else if(e.t==="txt")o+=`<text x="${e.x}" y="${e.y}" text-anchor="middle" font-size="${e.s}" fill="${c}" stroke="none">${esc(e.v)}</text>`;
+  else if(e.t==="arr")o+=`<line x1="${e.x1}" y1="${e.y1}" x2="${e.x2}" y2="${e.y2}" stroke="${c}"${da} marker-end="url(#ah${mk})"/>`;
+  else if(e.t==="line")o+=`<line x1="${e.x1}" y1="${e.y1}" x2="${e.x2}" y2="${e.y2}" stroke="${c}"${da}/>`;
+  else if(e.t==="path")o+=`<path d="${e.d}" stroke="${c}"${da}${e.noarrow?"":` marker-end="url(#ah${mk})"`}/>`;
+  else if(e.t==="axis")o+=`<path d="M${e.x} ${e.y} L${e.x} ${e.y+e.h} L${e.x+e.w} ${e.y+e.h}" stroke="#868e96" stroke-width="2"/>`;
+  else if(e.t==="phone")o+=`<g stroke="${INK}" stroke-width="2.5"><rect x="${e.x-11}" y="${e.y-18}" width="22" height="36" rx="4"/><rect x="${e.x-6}" y="${e.y-11}" width="12" height="13" fill="${COL.b}" fill-opacity=".25" stroke="none"/><path d="M${e.x-4} ${e.y-4} L${e.x+3} ${e.y-8}"/></g>`;
+  else if(e.t==="car"){const{x,y}=e;o+=`<g stroke="${INK}"><path d="M${x-55} ${y+20} L${x-55} ${y} L${x-35} ${y-2} L${x-20} ${y-22} L${x+22} ${y-22} L${x+38} ${y-2} L${x+55} ${y} L${x+55} ${y+20} Z" fill="${COL.r}" fill-opacity=".15"/><circle cx="${x-30}" cy="${y+22}" r="10" fill="#fff"/><circle cx="${x+30}" cy="${y+22}" r="10" fill="#fff"/></g>`}}
+ return o+"</g></svg>"}
 function lines(arr){const out=[];for(const l of arr)out.push(isDir(l)?h("span",{class:"dir",text:l}):h("p",{class:"say",text:l}));return out}
 function plain(s){const j=a=>a.join("\n");return `${s.id} · ${s.title} (${s.av} · ${D.fmt[s.f].l})\nA quién le habla: ${s.who}\nSu dolor: ${s.pain}\nHacia dónde va: ${s.route}\n\nHOOK\n${j(s.hook)}\n\nCUERPO\n${j(s.body)}\n\nCTA\n${IPAD}\n«${s.ctaText}»\n${D.ctav}`}
 const list=document.getElementById("list");const cards=[];
@@ -1199,7 +1779,7 @@ for(const s of D.scripts){
   const how=h("div",{class:"how"},h("div",{},h("b",{text:"Cómo grabarlo · "+D.fmt[s.f].l}),(()=>{const u=h("ul");for(const x of D.fmt[s.f].how)u.append(h("li",{text:x}));return u})()),h("div",{},h("b",{text:"Referencia"}),thumbs(s.refs)));
   const card=h("article",{class:"sc","data-av":s.av,"data-f":s.f},
     h("div",{class:"sc-head"},h("span",{class:"sc-id",text:s.id.split("-")[0]}),h("span",{class:"sc-title",text:s.title}),h("span",{class:"pill",text:s.av}),h("span",{class:"pill f",text:D.fmt[s.f].l}),h("span",{class:"pill",text:"~"+s.sec+" s"}),btn),
-    (s.f==="piz"?(()=>{const box=h("div",{class:"board"},h("b",{text:"Antes de grabar · qué dejar dibujado en la pizarra"}));const u=h("ul");for(const x of s.board)u.append(h("li",{text:x}));box.append(u);if(s.boardLive&&s.boardLive.length){box.append(h("b",{class:"live",text:"No lo dibujes antes · lo escribe Manu mientras graba"}));const v=h("ul");for(const x of s.boardLive)v.append(h("li",{text:x}));box.append(v)}return box})():null),
+    (s.f==="piz"?(()=>{const box=h("div",{class:"board"});const ls=h("div",{class:"lists"},h("b",{text:"Antes de grabar · qué dejar dibujado en la pizarra"}));const u=h("ul");for(const x of s.board)u.append(h("li",{text:x}));ls.append(u);if(s.boardLive&&s.boardLive.length){ls.append(h("b",{class:"live",text:"No lo dibujes antes · lo escribe Manu mientras graba"}));const v=h("ul");for(const x of s.boardLive)v.append(h("li",{text:x}));ls.append(v)}box.append(ls);if(s.sketch){const fg=document.createElement("figure");fg.className="sk";fg.innerHTML=sketch(s.sketch)+`<figcaption>Ejemplo de cómo puede quedar. Las posiciones son de referencia.${s.boardLive&&s.boardLive.length?" <i></i>En naranja: lo escribe Manu en vivo.":""}</figcaption>`;box.append(fg)}return box})():null),
     how,
     
     h("div",{class:"logic"},h("div",{},h("b",{text:"A quién le habla"}),s.who),h("div",{},h("b",{text:"Su dolor"}),s.pain),h("div",{},h("b",{text:"Hacia dónde va el cuerpo"}),s.route)),
