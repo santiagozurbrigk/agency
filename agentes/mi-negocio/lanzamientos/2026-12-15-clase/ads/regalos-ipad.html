@@ -1,0 +1,239 @@
+<title>Regalos de la clase</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/* Una pantalla por regalo, pensada para el iPad apaisado frente a cámara: texto a la izquierda, maqueta de la herramienta a la derecha. Tema oscuro fijo para que no refleje en cámara. */
+:root{
+  --bg:#0d1117; --panel:#161c26; --panel2:#1e2633; --line:#2a3445;
+  --fg:#f3f5f9; --muted:#9aa7bb; --accent:#5b8cff; --gold:#ffc24b; --good:#3ecf8e; --bad:#ff6b6b;
+  --display:"Bricolage Grotesque","Inter",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+html,body{height:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);overflow:hidden;-webkit-user-select:none;user-select:none}
+.app{height:100%;display:flex;flex-direction:column;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{display:flex;align-items:center;gap:12px;padding-block:14px 6px;font-size:clamp(12px,1.3vw,15px);color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.top .date{margin-left:auto;color:var(--gold)}
+.tabs{display:flex;gap:6px}
+.tabs button{all:unset;cursor:pointer;padding:7px 12px;border-radius:999px;border:1px solid var(--line);color:var(--muted);font-size:clamp(11px,1.2vw,14px);letter-spacing:.06em}
+.tabs button[aria-current="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.stage{flex:1;min-height:0;position:relative}
+.slide{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(20px,3.5vw,48px);align-items:center;padding-block:8px 20px}
+.slide[hidden]{display:none!important}
+.copy{min-width:0;display:flex;flex-direction:column;gap:clamp(12px,1.8vh,20px)}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:clamp(12px,1.35vw,16px);color:var(--gold);letter-spacing:.06em;text-transform:uppercase}
+.tag b{display:grid;place-items:center;width:2em;height:2em;border-radius:50%;background:var(--gold);color:var(--bg);font-size:1.15em}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,4.3vw,56px);line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{font-size:clamp(15px,1.75vw,21px);line-height:1.4;color:var(--muted);margin:0;max-width:34ch}
+.inc{list-style:none;margin:0;padding:0;display:grid;gap:clamp(8px,1.2vh,12px)}
+.inc li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;font-size:clamp(14px,1.6vw,19px);line-height:1.35}
+.inc li::before{content:"";width:.55em;height:.55em;margin-top:.42em;border-radius:2px;background:var(--accent)}
+/* maquetas */
+.mock{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(14px,2vw,24px);box-shadow:0 30px 80px -30px #000;display:flex;flex-direction:column;gap:12px;max-height:100%;overflow:hidden}
+.mhead{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:clamp(11px,1.15vw,14px);color:var(--muted)}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--good);box-shadow:0 0 0 4px #3ecf8e22}
+.mhead .r{margin-left:auto}
+.bubble{background:var(--panel2);border-radius:14px;padding:12px 14px;font-size:clamp(13px,1.45vw,17px);line-height:1.4}
+.bubble.me{align-self:flex-end;background:var(--accent);color:#fff;max-width:85%}
+.check{display:grid;gap:8px}
+.ck{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;background:var(--panel2);border-radius:12px;padding:10px 12px;font-size:clamp(12px,1.35vw,16px)}
+.ck i{font-style:normal;font-weight:700;width:1.6em;height:1.6em;border-radius:50%;display:grid;place-items:center;font-size:.9em}
+.ck.ok i{background:#3ecf8e26;color:var(--good)}
+.ck.no i{background:#ff6b6b26;color:var(--bad)}
+.ck span:last-child{font-family:var(--mono);color:var(--muted);font-size:.9em}
+.verdict{display:flex;align-items:center;justify-content:space-between;gap:12px;border-radius:14px;padding:14px 16px;background:#3ecf8e1c;border:1px solid #3ecf8e55}
+.verdict b{font-family:var(--display);font-size:clamp(20px,2.6vw,32px);color:var(--good);letter-spacing:.02em}
+.verdict span{font-size:clamp(12px,1.3vw,15px);color:var(--muted);text-align:right}
+/* regalo 2 */
+.goal{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.goal b{font-family:var(--display);font-size:clamp(26px,3.8vw,48px);font-variant-numeric:tabular-nums}
+.goal span{color:var(--muted);font-size:clamp(12px,1.3vw,16px)}
+.chart{width:100%;height:auto;display:block}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.st{background:var(--panel2);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.st small{font-family:var(--mono);color:var(--gold);font-size:clamp(10px,1.05vw,13px)}
+.st p{margin:0;font-size:clamp(11px,1.25vw,15px);line-height:1.3;font-weight:600}
+/* regalo 3 */
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;position:relative}
+.ag{background:var(--panel2);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.ag small{font-family:var(--mono);color:var(--accent);font-size:clamp(10px,1.05vw,13px)}
+.ag p{margin:0;font-size:clamp(12px,1.3vw,15px);font-weight:600;line-height:1.3}
+.ag .bar{height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:4px}
+.ag .bar i{display:block;height:100%;width:100%;background:var(--good);transform-origin:left;animation:fill 2.6s ease-in-out infinite}
+.ag:nth-child(2) .bar i{animation-delay:.5s}.ag:nth-child(3) .bar i{animation-delay:1s}
+@keyframes fill{0%{transform:scaleX(.08)}60%,100%{transform:scaleX(1)}}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.cr{aspect-ratio:9/16;max-width:100%;border-radius:10px;position:relative;overflow:hidden;background:var(--panel2);border:1px solid var(--line)}
+.cr::before{content:"";position:absolute;inset:auto 10% 14% 10%;height:22%;border-radius:6px;background:linear-gradient(180deg,transparent,#ffffff14)}
+.cr .hd{position:absolute;left:8%;right:8%;top:10%;font-family:var(--display);font-weight:800;font-size:clamp(9px,1.05vw,13px);line-height:1.15}
+.cr .new{position:absolute;right:6px;bottom:6px;font-family:var(--mono);font-size:clamp(8px,.9vw,11px);background:var(--good);color:var(--bg);padding:2px 6px;border-radius:999px;font-weight:700}
+.c1{background:linear-gradient(160deg,#2b3d6b,#121a2b)}.c2{background:linear-gradient(160deg,#5a3a1a,#1d1410)}.c3{background:linear-gradient(160deg,#1f4d3d,#0f1a16)}.c4{background:linear-gradient(160deg,#4b2347,#170f17)}
+.today{display:flex;justify-content:space-between;align-items:center;gap:10px;font-family:var(--mono);font-size:clamp(11px,1.2vw,14px);color:var(--muted)}
+.today b{color:var(--good)}
+/* portada */
+.cover{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:clamp(16px,3vh,28px);padding-block:8px 20px}
+.cover[hidden]{display:none!important}
+.cover h1{font-size:clamp(30px,5vw,64px)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,18px)}
+.card{all:unset;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:clamp(14px,2vw,22px);display:flex;flex-direction:column;gap:10px;min-width:0}
+.card:focus-visible{outline:2px solid var(--accent)}
+.card .tag{font-size:clamp(11px,1.2vw,14px)}
+.card h2{font-family:var(--display);font-weight:800;font-size:clamp(17px,2.2vw,28px);line-height:1.08;margin:0;text-wrap:balance}
+.card p{margin:0;color:var(--muted);font-size:clamp(12px,1.35vw,16px);line-height:1.4}
+.foot{color:var(--muted);font-size:clamp(12px,1.3vw,15px)}
+.nav{display:flex;justify-content:center;gap:8px;padding-block:0 8px}
+.nav i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.nav i.on{background:var(--fg);width:22px;border-radius:4px}
+@media (max-width:760px),(orientation:portrait){
+  body{overflow:auto}
+  .stage{flex:none}
+  .slide,.cover{position:static;grid-template-columns:1fr;padding-block:8px 24px}
+  .cards{grid-template-columns:1fr}
+  .top .date{display:none}
+  .lead{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){.ag .bar i{animation:none}}
+</style>
+
+<div class="app">
+  <div class="top">
+    <div class="tabs" role="tablist" aria-label="Regalos">
+      <button type="button" data-go="todos">Los 3</button>
+      <button type="button" data-go="regalo-1">1</button>
+      <button type="button" data-go="regalo-2">2</button>
+      <button type="button" data-go="regalo-3">3</button>
+    </div>
+    <span class="date">Clase en vivo · martes 15/12 · 18 hs</span>
+  </div>
+
+  <div class="stage">
+    <!-- PORTADA -->
+    <section class="cover" id="todos" aria-label="Los tres regalos">
+      <span class="tag">Para todos los que asisten a la clase</span>
+      <h1>Si asistís, te llevás <em>estos 3 regalos</em></h1>
+      <div class="cards">
+        <button class="card" type="button" data-go="regalo-1"><span class="tag"><b>1</b>Agente</span><h2>El agente que filtra tu producto antes de testear</h2><p>Le pasás un producto y te dice si lo podés testear o no.</p></button>
+        <button class="card" type="button" data-go="regalo-2"><span class="tag"><b>2</b>Estrategia</span><h2>La estrategia para tu primer $1.000.000 por día</h2><p>Estable y con 30% de margen, paso por paso.</p></button>
+        <button class="card" type="button" data-go="regalo-3"><span class="tag"><b>3</b>Sistema</span><h2>El sistema que renueva tus creativos en automático</h2><p>El que uso en mis marcas, todos los días.</p></button>
+      </div>
+      <p class="foot">Se entregan al final de la clase, a todos los que estén conectados.</p>
+    </section>
+
+    <!-- REGALO 1 -->
+    <section class="slide" id="regalo-1" aria-label="Regalo 1" hidden>
+      <div class="copy">
+        <span class="tag"><b>1</b>Regalo para los que asisten</span>
+        <h1>El agente que <em>filtra tu producto</em> antes de testear</h1>
+        <p class="lead">Antes de poner un peso en Meta, le pasás el producto y te dice si vale la pena testearlo.</p>
+        <ul class="inc">
+          <li>Le aplica los mismos filtros que uso yo para elegir un producto</li>
+          <li>Te dice si se termina y se vuelve a comprar, y cada cuánto</li>
+          <li>Te calcula el margen de la primera venta y el de las siguientes</li>
+          <li>Te da un veredicto claro: testealo o descartalo</li>
+        </ul>
+      </div>
+      <div class="mock" aria-hidden="true">
+        <div class="mhead"><span class="dot"></span>Agente filtro de productos<span class="r">en línea</span></div>
+        <div class="bubble me">Quiero testear un magnesio en polvo. Lo vendo a $24.900.</div>
+        <div class="check">
+          <div class="ck ok"><i>✓</i><span>Se termina y se vuelve a comprar</span><span>cada 30 días</span></div>
+          <div class="ck ok"><i>✓</i><span>Margen de la primera venta</span><span>5%</span></div>
+          <div class="ck ok"><i>✓</i><span>Margen desde la segunda venta</span><span>45%</span></div>
+          <div class="ck ok"><i>✓</i><span>Sirve para que te compren todos los meses</span><span>sí</span></div>
+          <div class="ck no"><i>!</i><span>Competencia vendiendo lo mismo</span><span>alta</span></div>
+        </div>
+        <div class="verdict"><b>TESTEALO</b><span>4 de 5 filtros.<br>Armalo para que te compre todos los meses.</span></div>
+      </div>
+    </section>
+
+    <!-- REGALO 2 -->
+    <section class="slide" id="regalo-2" aria-label="Regalo 2" hidden>
+      <div class="copy">
+        <span class="tag"><b>2</b>Regalo para los que asisten</span>
+        <h1>La estrategia para tu <em>primer $1.000.000 por día</em></h1>
+        <p class="lead">Estable y con 30% de margen. El plan para que la facturación suba y no se caiga al mes siguiente.</p>
+        <ul class="inc">
+          <li>Qué hacer en cada etapa, desde el primer producto hasta el millón por día</li>
+          <li>Qué número mirar en cada paso para saber si seguir o cortar</li>
+          <li>Cómo hacer que el cliente te vuelva a comprar todos los meses</li>
+          <li>Es el Método B.A.S.E., el mismo que uso en mis marcas</li>
+        </ul>
+      </div>
+      <div class="mock" aria-hidden="true">
+        <div class="mhead"><span class="dot"></span>Método B.A.S.E. · plan de facturación<span class="r">30% de margen</span></div>
+        <div class="goal"><b>$1.000.000</b><span>por día, estable</span></div>
+        <svg class="chart" viewBox="0 0 520 170">
+          <g stroke="#2a3445" stroke-width="1"><line x1="0" y1="40" x2="520" y2="40"/><line x1="0" y1="90" x2="520" y2="90"/><line x1="0" y1="140" x2="520" y2="140"/></g>
+          <path d="M0 135 L40 95 L70 130 L100 85 L130 128 L160 100 L190 132" fill="none" stroke="#ff6b6b" stroke-width="3" stroke-linejoin="round" opacity=".75"/>
+          <text x="6" y="160" fill="#9aa7bb" font-family="Inter,sans-serif" font-size="13">Sin plan: sube y se cae</text>
+          <path d="M190 132 C260 125 300 100 350 78 C400 56 450 44 515 40" fill="none" stroke="#3ecf8e" stroke-width="4" stroke-linecap="round"/>
+          <path d="M190 132 C260 125 300 100 350 78 C400 56 450 44 515 40 L515 150 L190 150 Z" fill="#3ecf8e" fill-opacity=".1"/>
+          <circle cx="515" cy="40" r="6" fill="#3ecf8e"/>
+          <text x="512" y="26" text-anchor="end" fill="#f3f5f9" font-family="Inter,sans-serif" font-weight="700" font-size="14">$1M por día</text>
+        </svg>
+        <div class="steps">
+          <div class="st"><small>Etapa 1</small><p>Elegir el producto con criterio</p></div>
+          <div class="st"><small>Etapa 2</small><p>Testear midiendo lo que importa</p></div>
+          <div class="st"><small>Etapa 3</small><p>Clientes que compran todos los meses</p></div>
+          <div class="st"><small>Etapa 4</small><p>Escalar sin perder el margen</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGALO 3 -->
+    <section class="slide" id="regalo-3" aria-label="Regalo 3" hidden>
+      <div class="copy">
+        <span class="tag"><b>3</b>Regalo para los que asisten</span>
+        <h1>El sistema que <em>renueva tus creativos</em> en automático</h1>
+        <p class="lead">El que uso en mis marcas para que me renueve los creativos todos los días, sin que yo tenga que sacar anuncios nuevos.</p>
+        <ul class="inc">
+          <li>Investiga qué está funcionando en tu nicho</li>
+          <li>Escribe los guiones y los hooks de tus próximos anuncios</li>
+          <li>Arma los estáticos con IA, listos para subir</li>
+          <li>Tu marca deja de depender de que vos produzcas todos los días</li>
+        </ul>
+      </div>
+      <div class="mock" aria-hidden="true">
+        <div class="mhead"><span class="dot"></span>Sistema de creativos<span class="r">corriendo</span></div>
+        <div class="flow">
+          <div class="ag"><small>Agente 1</small><p>Investiga qué funciona</p><div class="bar"><i></i></div></div>
+          <div class="ag"><small>Agente 2</small><p>Escribe guiones y hooks</p><div class="bar"><i></i></div></div>
+          <div class="ag"><small>Agente 3</small><p>Arma los estáticos</p><div class="bar"><i></i></div></div>
+        </div>
+        <div class="today"><span>Creativos de hoy</span><b>4 nuevos · 06:00</b></div>
+        <div class="grid">
+          <div class="cr c1"><span class="hd">¿Te cansaste de recomprar cada mes?</span><span class="new">NUEVO</span></div>
+          <div class="cr c2"><span class="hd">Lo que nadie te dice de tu rutina</span><span class="new">NUEVO</span></div>
+          <div class="cr c3"><span class="hd">30 días después, esto pasó</span><span class="new">NUEVO</span></div>
+          <div class="cr c4"><span class="hd">Llega solo, todos los meses</span><span class="new">NUEVO</span></div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="nav" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+</div>
+
+<script>
+const ORDER=["todos","regalo-1","regalo-2","regalo-3"];
+const views=ORDER.map(id=>document.getElementById(id));
+const tabs=[...document.querySelectorAll(".tabs button")];
+const dots=[...document.querySelectorAll(".nav i")];
+let cur=0;
+function show(i){cur=(i+ORDER.length)%ORDER.length;views.forEach((v,k)=>v.hidden=k!==cur);
+  tabs.forEach((t,k)=>t.setAttribute("aria-current",k===cur?"true":"false"));dots.forEach((d,k)=>d.classList.toggle("on",k===cur));
+  if(location.hash.slice(1)!==ORDER[cur])history.replaceState(null,"","#"+ORDER[cur]);}
+function fromHash(){const i=ORDER.indexOf(location.hash.slice(1));show(i<0?0:i)}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)show(ORDER.indexOf(b.dataset.go))});
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key===" ")show(cur+1);if(e.key==="ArrowLeft")show(cur-1)});
+let sx=null;
+document.addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});
+document.addEventListener("touchend",e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));sx=null});
+window.addEventListener("hashchange",fromHash);
+fromHash();
+try{navigator.wakeLock&&navigator.wakeLock.request("screen").catch(()=>{})}catch(e){}
+</script>
