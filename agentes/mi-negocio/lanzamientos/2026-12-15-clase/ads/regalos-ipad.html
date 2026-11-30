@@ -81,6 +81,29 @@ svg.wires{position:absolute;inset:0;width:1120px;height:680px;overflow:visible;p
 .nav{position:absolute;bottom:calc(12px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);display:flex;gap:6px;background:var(--frame);border:1px solid var(--line);border-radius:999px;padding:8px 12px;box-shadow:0 6px 16px -10px #1b1f2a55;z-index:6}
 .nav i{width:8px;height:8px;border-radius:50%;background:#cfd4de}.nav i.on{background:var(--blue);width:22px;border-radius:4px}
 .zoom{position:absolute;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));background:var(--frame);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-family:var(--mono);font-size:12px;color:var(--muted);z-index:6}
+
+/* nodos de flujo */
+.fn{position:absolute;width:172px;height:74px;background:var(--frame);border:1.5px solid #c9ced8;border-radius:12px;display:grid;grid-template-columns:40px 1fr;gap:9px;align-items:center;padding:0 10px;box-shadow:0 2px 0 #1b1f2a14,0 10px 20px -14px #1b1f2a66;animation:exec 7s infinite}
+.fn .ic{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-family:var(--mono);font-weight:700;font-size:11px;color:#fff}
+.fn .tx{min-width:0;display:flex;flex-direction:column;gap:1px}
+.fn small{font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.fn b{font-size:13.5px;line-height:1.15;font-weight:800}
+.fn .pt{position:absolute;top:50%;width:11px;height:11px;margin-top:-5.5px;border-radius:50%;background:#fff;border:2px solid #9aa3b5}
+.fn .pt.l{left:-6.5px}.fn .pt.r{right:-6.5px}
+.fn .ok{position:absolute;top:-9px;right:-9px;width:22px;height:22px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:800;border:2px solid #fff;animation:okp 7s infinite}
+.fn.out{border-color:var(--green);border-width:2px}.fn.bad{border-color:#f5a3a3}
+@keyframes exec{0%,100%{border-color:#c9ced8;box-shadow:0 2px 0 #1b1f2a14,0 10px 20px -14px #1b1f2a66}4%{border-color:var(--blue);box-shadow:0 0 0 5px #4262ff33,0 10px 20px -14px #1b1f2a66}12%{border-color:#c9ced8;box-shadow:0 2px 0 #1b1f2a14,0 10px 20px -14px #1b1f2a66}}
+@keyframes okp{0%,3%{transform:scale(0)}7%{transform:scale(1.25)}10%,94%{transform:scale(1)}100%{transform:scale(0)}}
+.elab{font-family:var(--mono);font-size:11px;font-weight:700}
+.grp{position:absolute;border:2px dashed #c3c9d6;border-radius:16px;background:#ffffff66}
+.grp span{position:absolute;top:-12px;left:14px;background:var(--canvas);padding:0 8px;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.log{font-family:var(--mono);font-size:12px;line-height:1.55;color:#cfd6e4}
+.log div{white-space:nowrap;overflow:hidden;opacity:0;animation:logl 7s infinite}
+.log .t{color:#7d879a}.log .g{color:#5ee6a8}.log .b{color:#8fa6ff}.log .v{color:#c4a8ff}
+@keyframes logl{0%{opacity:0}3%,94%{opacity:1}100%{opacity:0}}
+.stat{display:flex;flex-direction:column;justify-content:center;gap:2px;padding:0 18px}
+.stat .num{font-size:34px}
+@media (prefers-reduced-motion:reduce){.fn .ok,.log div{transform:none;opacity:1}}
 @keyframes dash{to{stroke-dashoffset:-14}}
 @keyframes blink{50%{opacity:.25}}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -150,147 +173,18 @@ svg.wires{position:absolute;inset:0;width:1120px;height:680px;overflow:visible;p
   <div class="cur" data-path="80,600 300,250 700,420 900,600 500,620"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M2 2L20 10L11 12L8 21Z" fill="#4262ff" stroke="#fff" stroke-width="1.5"/></svg><span style="background:var(--blue)">Manu</span></div>
 </section>
 
-<!-- ============ REGALO 1 ============ -->
-<section class="cv" id="regalo-1" aria-label="Regalo 1" hidden>
-  <svg class="wires" viewBox="0 0 1120 680">
-    <defs><marker id="ar1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4262ff"/></marker>
-    <marker id="ag1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#12b76a"/></marker></defs>
-    <path class="wire b flow" d="M175 296 L175 342" marker-end="url(#ar1)"/>
-    <path class="wire b flow" d="M290 390 C318 390 312 228 336 228" marker-end="url(#ar1)"/>
-    <path class="wire b flow" d="M290 390 C318 390 312 538 336 566" marker-end="url(#ar1)"/>
-    <path class="wire g flow" d="M712 590 C750 590 750 612 786 612" marker-end="url(#ag1)"/>
-  </svg>
-  <div class="a" style="left:40px;top:24px;width:720px"><div class="tag"><b>REGALO 1</b>Agente de IA</div><div class="h1">El agente que <em>filtra tu producto</em> antes de testear</div></div>
-  <div class="a sk y" style="left:880px;top:26px;width:190px;height:104px;transform:rotate(3deg)">antes de gastar $1 en Meta</div>
-
-  <div class="a fr" style="left:40px;top:170px;width:700px;height:480px"><span class="ft">Flujo del agente</span></div>
-  <div class="a nd" style="left:60px;top:196px;width:230px;height:100px"><small>Input</small><b>Magnesio en polvo</b><span class="chip" style="align-self:flex-start">$24.900 · AR</span></div>
-  <div class="a nd run pulse" style="left:60px;top:346px;width:230px;height:96px"><small>Agente filtro</small><b style="display:flex;align-items:center;gap:8px"><span class="icon" style="width:30px;height:30px;font-size:17px;background:#f1ebff">🤖</span>Analizando…</b><span class="st">5 filtros</span></div>
-  <div class="a" style="left:60px;top:466px;width:230px;display:grid;gap:8px">
-    <div class="k">Lo que mira</div>
-    <div class="chip v">¿se termina?</div><div class="chip v">¿cada cuánto se repone?</div><div class="chip v">¿margen desde la 2ª venta?</div><div class="chip v">¿sirve para suscripción?</div>
-  </div>
-  <div class="a" style="left:340px;top:202px;width:372px;display:grid;gap:10px">
-    <div class="row"><span class="id">F1</span><span>Se termina y se vuelve a comprar</span><span class="val"></span><span class="ok" style="animation-delay:.2s">✓</span></div>
-    <div class="row"><span class="id">F2</span><span>Cada cuánto se repone</span><span class="val">30 días</span><span class="ok" style="animation-delay:.6s">✓</span></div>
-    <div class="row"><span class="id">F3</span><span>Margen 1ª venta</span><span class="val">5%</span><span class="ok" style="animation-delay:1s">✓</span></div>
-    <div class="row"><span class="id">F4</span><span>Margen desde la 2ª venta</span><span class="val">45%</span><span class="ok" style="animation-delay:1.4s">✓</span></div>
-    <div class="row"><span class="id">F5</span><span>Competencia</span><span class="val">alta</span><span class="ok w" style="animation-delay:1.8s">!</span></div>
-  </div>
-  <div class="a" style="left:340px;top:566px;width:372px;height:50px;border-radius:10px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-weight:800"><span class="k" style="color:#aab1c0">Resultado</span><span>4 de 5 filtros <span style="color:#5ee6a8">✓</span></span></div>
-
-  <div class="a fr" style="left:770px;top:170px;width:310px;height:200px"><span class="ft">Score del producto</span>
-    <svg class="a" style="left:18px;top:20px" width="160" height="160" viewBox="0 0 160 160"><circle cx="80" cy="80" r="62" fill="none" stroke="#eef0f4" stroke-width="18"/><circle cx="80" cy="80" r="62" fill="none" stroke="#12b76a" stroke-width="18" stroke-linecap="round" pathLength="100" stroke-dasharray="80 100" transform="rotate(-90 80 80)" class="ring"/><text x="80" y="88" text-anchor="middle" font-family="Plus Jakarta Sans" font-weight="800" font-size="34" fill="#1b1f2a">80</text><text x="80" y="108" text-anchor="middle" font-family="JetBrains Mono" font-size="11" fill="#6b7385">/ 100</text></svg>
-    <div class="a" style="left:190px;top:46px;width:110px;display:grid;gap:8px"><span class="k">Veredicto</span><span style="font-weight:800;font-size:18px;line-height:1.15">Apto para testear</span><span class="chip g" style="justify-self:start">+ suscripción</span></div>
-  </div>
-  <div class="a fr" style="left:770px;top:400px;width:310px;height:170px"><span class="ft">Margen por venta</span>
-    <div class="a" style="left:18px;top:20px;width:274px;display:grid;gap:14px">
-      <div><div style="display:flex;justify-content:space-between;font-weight:700;font-size:14px"><span>1ª venta</span><span class="num" style="color:var(--red)">5%</span></div><div style="height:16px;background:#f1f3f7;border-radius:8px;margin-top:6px;overflow:hidden"><div class="gx" style="width:11%;height:100%;background:var(--red);border-radius:8px"></div></div></div>
-      <div><div style="display:flex;justify-content:space-between;font-weight:700;font-size:14px"><span>2ª venta en adelante</span><span class="num" style="color:var(--green)">45%</span></div><div style="height:16px;background:#f1f3f7;border-radius:8px;margin-top:6px;overflow:hidden"><div class="gx" style="width:100%;height:100%;background:var(--green);border-radius:8px"></div></div></div>
-      <div class="k" style="text-transform:none;letter-spacing:0">la plata está en la que se repite</div>
-    </div>
-  </div>
-  <div class="a sk g big" style="left:790px;top:584px;width:170px;height:64px;transform:rotate(-3deg);color:#0b6b3f">TESTEALO ✓</div>
-  <div class="a sk o" style="left:980px;top:590px;width:110px;height:64px;transform:rotate(5deg);font-size:22px">sin apostar tu plata</div>
-  <div class="cur" data-path="600,250 420,420 560,600 880,300 950,480"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M2 2L20 10L11 12L8 21Z" fill="#8b5cf6" stroke="#fff" stroke-width="1.5"/></svg><span style="background:var(--violet)">Agente</span></div>
+<!-- ============ REGALOS COMO FLUJOS (se arman con JS desde FLOWS) ============ -->
+<section class="cv fl" id="regalo-1" data-w="1600" data-h="880" aria-label="Regalo 1" hidden>
+  <div class="a" style="left:30px;top:20px;width:1000px"><div class="tag"><b>REGALO 1</b>Agente de IA · flujo completo</div><div class="h1" style="font-size:50px">El agente que <em>filtra tu producto</em> antes de testear</div></div>
+  <div class="a sk y" style="left:1330px;top:18px;width:230px;height:112px;transform:rotate(3deg)">antes de gastar $1 en Meta</div>
 </section>
-
-<!-- ============ REGALO 2 ============ -->
-<section class="cv" id="regalo-2" aria-label="Regalo 2" hidden>
-  <svg class="wires" viewBox="0 0 1120 680">
-    <defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4262ff"/></marker></defs>
-    <path class="wire b flow" d="M300 580 L318 580" marker-end="url(#ar2)"/>
-    <path class="wire b flow" d="M558 580 L576 580" marker-end="url(#ar2)"/>
-    <path class="wire b flow" d="M816 580 L834 580" marker-end="url(#ar2)"/>
-  </svg>
-  <div class="a" style="left:40px;top:24px;width:760px"><div class="tag"><b>REGALO 2</b>Estrategia · Método B.A.S.E.</div><div class="h1">La estrategia para tu <em>primer $1.000.000 por día</em></div></div>
-  <div class="a sk y" style="left:860px;top:24px;width:210px;height:104px;transform:rotate(3deg)">estable = no se cae al mes siguiente</div>
-
-  <div class="a fr" style="left:40px;top:170px;width:640px;height:300px"><span class="ft">Facturación por día</span>
-    <svg class="a" style="left:0;top:0" width="640" height="300" viewBox="0 0 640 300">
-      <g font-family="JetBrains Mono" font-size="11" fill="#6b7385"><text x="16" y="44">$1M</text><text x="16" y="104">$750k</text><text x="16" y="164">$500k</text><text x="16" y="224">$250k</text></g>
-      <g stroke="#eef0f4" stroke-width="1.5"><line x1="70" y1="40" x2="620" y2="40"/><line x1="70" y1="100" x2="620" y2="100"/><line x1="70" y1="160" x2="620" y2="160"/><line x1="70" y1="220" x2="620" y2="220"/><line x1="70" y1="270" x2="620" y2="270" stroke="#d7dbe3"/></g>
-      <path d="M70 250 L110 205 L140 240 L175 190 L205 245 L240 200 L270 250 L300 215 L330 255" fill="none" stroke="#f04438" stroke-width="3" stroke-dasharray="6 6" opacity=".7"/>
-      <text x="80" y="292" font-family="JetBrains Mono" font-size="11" fill="#f04438">— sin estrategia: sube y se cae</text>
-      <path d="M70 262 C160 255 220 235 290 205 C360 175 420 130 480 98 C530 72 575 50 610 42 L610 270 L70 270Z" fill="#12b76a" fill-opacity=".1"/>
-      <path d="M70 262 C160 255 220 235 290 205 C360 175 420 130 480 98 C530 72 575 50 610 42" fill="none" stroke="#12b76a" stroke-width="4.5" stroke-linecap="round" pathLength="1" class="draw"/>
-      <g font-family="Plus Jakarta Sans" font-weight="800" font-size="12" fill="#1b1f2a">
-        <circle cx="290" cy="205" r="6" fill="#fff" stroke="#12b76a" stroke-width="3"/><text x="290" y="190" text-anchor="middle">$250k</text>
-        <circle cx="400" cy="150" r="6" fill="#fff" stroke="#12b76a" stroke-width="3"/><text x="400" y="135" text-anchor="middle">$500k</text>
-        <circle cx="500" cy="88" r="6" fill="#fff" stroke="#12b76a" stroke-width="3"/><text x="500" y="73" text-anchor="middle">$750k</text>
-        <circle cx="610" cy="42" r="9" fill="#12b76a"/></g>
-      <g><rect x="470" y="12" width="128" height="26" rx="13" fill="#1b1f2a"/><text x="534" y="30" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="12" fill="#fff">META $1M/DÍA</text></g>
-      <text x="420" y="292" font-family="JetBrains Mono" font-size="11" fill="#0b8a50">— con estrategia: estable</text>
-    </svg>
-  </div>
-  <div class="a fr" style="left:710px;top:170px;width:370px;height:140px"><span class="ft">Margen objetivo</span>
-    <svg class="a" style="left:16px;top:16px" width="170" height="110" viewBox="0 0 170 110"><path d="M15 95 A70 70 0 0 1 155 95" fill="none" stroke="#eef0f4" stroke-width="18" stroke-linecap="round"/><path d="M15 95 A70 70 0 0 1 155 95" fill="none" stroke="#f59e0b" stroke-width="18" stroke-linecap="round" pathLength="100" stroke-dasharray="30 100"/><text x="85" y="88" text-anchor="middle" font-family="Plus Jakarta Sans" font-weight="800" font-size="34" fill="#1b1f2a">30%</text></svg>
-    <div class="a" style="left:200px;top:26px;width:150px;display:grid;gap:6px"><span class="k">Margen neto</span><span style="font-weight:800;font-size:17px;line-height:1.2">Facturar más sin que se te coma la ganancia</span></div>
-  </div>
-  <div class="a fr" style="left:710px;top:340px;width:370px;height:130px"><span class="ft">Clientes por mes</span>
-    <svg class="a" style="left:16px;top:12px" width="220" height="106" viewBox="0 0 220 106">
-      <g><rect class="gy" x="6" y="64" width="22" height="34" fill="#cfd4de"/><rect class="gy" x="6" y="58" width="22" height="6" fill="#12b76a" style="animation-delay:.1s"/>
-      <rect class="gy" x="40" y="64" width="22" height="34" fill="#cfd4de"/><rect class="gy" x="40" y="48" width="22" height="16" fill="#12b76a" style="animation-delay:.2s"/>
-      <rect class="gy" x="74" y="64" width="22" height="34" fill="#cfd4de"/><rect class="gy" x="74" y="38" width="22" height="26" fill="#12b76a" style="animation-delay:.3s"/>
-      <rect class="gy" x="108" y="64" width="22" height="34" fill="#cfd4de"/><rect class="gy" x="108" y="28" width="22" height="36" fill="#12b76a" style="animation-delay:.4s"/>
-      <rect class="gy" x="142" y="64" width="22" height="34" fill="#cfd4de"/><rect class="gy" x="142" y="16" width="22" height="48" fill="#12b76a" style="animation-delay:.5s"/>
-      <rect class="gy" x="176" y="64" width="22" height="34" fill="#cfd4de"/><rect class="gy" x="176" y="4" width="22" height="60" fill="#12b76a" style="animation-delay:.6s"/></g>
-      <line x1="0" y1="98" x2="210" y2="98" stroke="#d7dbe3" stroke-width="1.5"/></svg>
-    <div class="a" style="left:248px;top:22px;display:grid;gap:8px;font-size:13px;font-weight:700"><span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#12b76a;margin-right:6px"></span>vuelven a comprar</span><span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#cfd4de;margin-right:6px"></span>nuevos</span></div>
-  </div>
-
-  <div class="a fr" style="left:40px;top:500px;width:1040px;height:150px"><span class="ft">Roadmap · 4 etapas</span></div>
-  <div class="a nd" style="left:60px;top:520px;width:240px;height:112px"><small>Etapa 1</small><b>Elegir el producto con criterio</b><span class="st">se repone ✓</span></div>
-  <div class="a nd" style="left:318px;top:520px;width:240px;height:112px"><small>Etapa 2</small><b>Testear midiendo lo que importa</b><span class="st">mirá la 2ª venta</span></div>
-  <div class="a nd run pulse" style="left:576px;top:520px;width:240px;height:112px"><small>Etapa 3</small><b>Clientes que te compran todos los meses</b><span class="st">modelo de suscripción</span></div>
-  <div class="a nd" style="left:834px;top:520px;width:226px;height:112px;border-color:var(--green);box-shadow:4px 4px 0 var(--green)"><small>Etapa 4</small><b>Escalar a $1M por día</b><span class="st">30% de margen</span></div>
-  <div class="cur" data-path="200,260 560,80 640,320 900,250 700,600 300,600"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M2 2L20 10L11 12L8 21Z" fill="#4262ff" stroke="#fff" stroke-width="1.5"/></svg><span style="background:var(--blue)">Manu</span></div>
+<section class="cv fl" id="regalo-2" data-w="1600" data-h="880" aria-label="Regalo 2" hidden>
+  <div class="a" style="left:30px;top:20px;width:1100px"><div class="tag"><b>REGALO 2</b>Estrategia · Método B.A.S.E. · flujo completo</div><div class="h1" style="font-size:50px">La estrategia para tu <em>primer $1.000.000 por día</em></div></div>
+  <div class="a sk y" style="left:1330px;top:18px;width:230px;height:112px;transform:rotate(3deg)">estable y con 30% de margen</div>
 </section>
-
-<!-- ============ REGALO 3 ============ -->
-<section class="cv" id="regalo-3" aria-label="Regalo 3" hidden>
-  <svg class="wires" viewBox="0 0 1120 680">
-    <defs><marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4262ff"/></marker></defs>
-    <path class="wire b" d="M234 270 L264 270" marker-end="url(#ar3)"/>
-    <path class="wire b" d="M434 270 L464 270" marker-end="url(#ar3)"/>
-    <path class="wire b" d="M634 270 L664 270" marker-end="url(#ar3)"/>
-    <path class="wire b" d="M834 270 L864 270" marker-end="url(#ar3)"/>
-  </svg>
-  <div class="a" style="left:40px;top:24px;width:740px"><div class="tag"><b>REGALO 3</b>Sistema de agentes</div><div class="h1">El sistema que <em>renueva tus creativos</em> en automático</div></div>
-  <div class="a sk p" style="left:860px;top:24px;width:210px;height:104px;transform:rotate(3deg)">el que uso en mis marcas, todos los días</div>
-
-  <div class="a fr" style="left:40px;top:170px;width:1040px;height:200px"><span class="ft">Pipeline · corre solo todos los días a las 06:00</span></div>
-  <div class="a nd" style="left:64px;top:208px;width:170px;height:124px"><small>Trigger</small><b>⏰ 06:00</b><span style="font-size:13px;color:var(--muted)">todos los días</span><span class="st">activo</span></div>
-  <div class="a nd" style="left:264px;top:208px;width:170px;height:124px"><small>Agente 1</small><b>Investiga qué funciona en tu nicho</b><span class="st">✓ listo</span></div>
-  <div class="a nd" style="left:464px;top:208px;width:170px;height:124px"><small>Agente 2</small><b>Escribe guiones y hooks</b><span class="st">✓ listo</span></div>
-  <div class="a nd run pulse" style="left:664px;top:208px;width:170px;height:124px"><small>Agente 3</small><b>Arma los estáticos con IA</b><span class="st">generando</span></div>
-  <div class="a nd" style="left:864px;top:208px;width:196px;height:124px;border-color:var(--green);box-shadow:4px 4px 0 var(--green)"><small>Output</small><b>Creativos listos para subir</b><span class="st">+6 hoy</span></div>
-  <span class="packet a" style="left:232px;top:264px;--d:30px"></span>
-  <span class="packet a" style="left:432px;top:264px;--d:30px;animation-delay:.6s"></span>
-  <span class="packet a" style="left:632px;top:264px;--d:30px;animation-delay:1.2s"></span>
-  <span class="packet a" style="left:832px;top:264px;--d:30px;animation-delay:1.8s;background:var(--green);box-shadow:0 0 0 5px #12b76a33"></span>
-
-  <div class="a fr" style="left:40px;top:400px;width:680px;height:250px"><span class="ft">Creativos de hoy</span>
-    <div class="a" style="left:18px;top:14px;right:18px;display:flex;justify-content:space-between;align-items:center"><span class="k">generados a las 06:00</span><span class="chip g"><span class="num" id="cnt">6</span> nuevos</span></div>
-    <div class="a" style="left:18px;top:50px;display:flex;gap:16px">
-      <div class="cr" style="background:linear-gradient(160deg,#4262ff,#8b5cf6)"><p>¿Te cansaste de recomprar cada mes?</p><i></i><em>NUEVO</em></div>
-      <div class="cr" style="background:linear-gradient(160deg,#f59e0b,#f04438);animation-delay:.3s"><p>Lo que nadie te dice de tu rutina</p><i></i><em>NUEVO</em></div>
-      <div class="cr" style="background:linear-gradient(160deg,#12b76a,#0e7c86);animation-delay:.6s"><p>30 días después, esto pasó</p><i></i><em>NUEVO</em></div>
-      <div class="cr" style="background:linear-gradient(160deg,#ec4899,#8b5cf6);animation-delay:.9s"><p>Llega solo, todos los meses</p><i></i><em>NUEVO</em></div>
-      <div class="cr" style="background:linear-gradient(160deg,#0ea5e9,#4262ff);animation-delay:1.2s"><p>Probé 3 marcas y me quedé con esta</p><i></i><em>NUEVO</em></div>
-      <div class="cr" style="background:linear-gradient(160deg,#f97316,#eab308);animation-delay:1.5s"><p>Por qué tu energía cae a las 15 hs</p><i></i><em>NUEVO</em></div>
-    </div>
-  </div>
-  <div class="a fr" style="left:750px;top:400px;width:330px;height:250px"><span class="ft">Esta semana</span>
-    <div class="a" style="left:18px;top:16px;display:grid;gap:2px"><span class="k">Creativos nuevos</span><span class="num" style="font-size:40px">42</span></div>
-    <svg class="a" style="left:18px;top:100px" width="294" height="110" viewBox="0 0 294 110">
-      <g fill="#4262ff"><rect class="gy" x="4" y="22" width="30" height="72" rx="4"/><rect class="gy" x="46" y="22" width="30" height="72" rx="4" style="animation-delay:.08s"/><rect class="gy" x="88" y="22" width="30" height="72" rx="4" style="animation-delay:.16s"/><rect class="gy" x="130" y="22" width="30" height="72" rx="4" style="animation-delay:.24s"/><rect class="gy" x="172" y="22" width="30" height="72" rx="4" style="animation-delay:.32s"/><rect class="gy" x="214" y="22" width="30" height="72" rx="4" style="animation-delay:.4s"/><rect class="gy" x="256" y="22" width="30" height="72" rx="4" fill="#12b76a" style="animation-delay:.48s"/></g>
-      <g font-family="JetBrains Mono" font-size="11" fill="#6b7385" text-anchor="middle"><text x="19" y="108">L</text><text x="61" y="108">M</text><text x="103" y="108">M</text><text x="145" y="108">J</text><text x="187" y="108">V</text><text x="229" y="108">S</text><text x="271" y="108">D</text></g>
-      <text x="4" y="12" font-family="JetBrains Mono" font-size="11" fill="#6b7385">6 por día</text>
-    </svg>
-    <div class="a" style="left:160px;top:30px"><span class="chip r">vos: 0 h grabando</span></div>
-  </div>
-  <div class="cur" data-path="300,560 150,280 560,240 760,280 960,300 900,540"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M2 2L20 10L11 12L8 21Z" fill="#8b5cf6" stroke="#fff" stroke-width="1.5"/></svg><span style="background:var(--violet)">Agente</span></div>
+<section class="cv fl" id="regalo-3" data-w="1600" data-h="880" aria-label="Regalo 3" hidden>
+  <div class="a" style="left:30px;top:20px;width:1100px"><div class="tag"><b>REGALO 3</b>Sistema de agentes · flujo completo</div><div class="h1" style="font-size:50px">El sistema que <em>renueva tus creativos</em> en automático</div></div>
+  <div class="a sk p" style="left:1330px;top:18px;width:230px;height:112px;transform:rotate(3deg)">el que uso en mis marcas, todos los días</div>
 </section>
 
     <div class="nav" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -299,17 +193,17 @@ svg.wires{position:absolute;inset:0;width:1120px;height:680px;overflow:visible;p
 </div>
 
 <script>
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const ORDER=["todos","regalo-1","regalo-2","regalo-3"];
 const stage=document.getElementById("stage");
 const views=ORDER.map(id=>document.getElementById(id));
 const tabs=[...document.querySelectorAll(".tabs button")];
 const dots=[...document.querySelectorAll(".nav i")];
 let cur=0;
-function fit(){const r=stage.getBoundingClientRect();const s=Math.min((r.width-24)/1120,(r.height-60)/680);
-  views.forEach(v=>v.style.transform=`scale(${s}) translate(-50%,-50%) translateY(-14px)`);
-  document.getElementById("zoom").textContent=Math.round(s*100)+"%"}
-function restart(v){v.querySelectorAll(".draw,.gy,.gx,.cr,.row .ok").forEach(el=>{el.style.animation="none";void el.getBoundingClientRect();el.style.animation=""})}
-function show(i){cur=(i+ORDER.length)%ORDER.length;views.forEach((v,k)=>v.hidden=k!==cur);restart(views[cur]);
+function fit(){const r=stage.getBoundingClientRect();let z=1;views.forEach((v,i)=>{const w=+(v.dataset.w||1120),h=+(v.dataset.h||680);v.style.width=w+"px";v.style.height=h+"px";const s=Math.min((r.width-24)/w,(r.height-60)/h);v.style.transform=`scale(${s}) translate(-50%,-50%) translateY(-14px)`;if(i===cur)z=s});
+  document.getElementById("zoom").textContent=Math.round(z*100)+"%"}
+function restart(v){v.querySelectorAll(".draw,.gy,.gx,.cr,.row .ok,.fn,.fn .ok,.log div").forEach(el=>{el.style.animation="none";void el.getBoundingClientRect();el.style.animation=""})}
+function show(i){cur=(i+ORDER.length)%ORDER.length;views.forEach((v,k)=>v.hidden=k!==cur);restart(views[cur]);fit();
   tabs.forEach((t,k)=>t.setAttribute("aria-current",k===cur?"true":"false"));dots.forEach((d,k)=>d.classList.toggle("on",k===cur));
   if(location.hash.slice(1)!==ORDER[cur])history.replaceState(null,"","#"+ORDER[cur])}
 function fromHash(){const i=ORDER.indexOf(location.hash.slice(1));show(i<0?0:i)}
@@ -320,11 +214,81 @@ stage.addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true})
 stage.addEventListener("touchend",e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));sx=null});
 window.addEventListener("hashchange",fromHash);window.addEventListener("resize",fit);
 /* cursores que se mueven por el tablero */
-const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 document.querySelectorAll(".cur").forEach(c=>{const P=c.dataset.path.split(" ").map(p=>p.split(",").map(Number));let k=0;
   c.style.transform=`translate(${P[0][0]}px,${P[0][1]}px)`;if(still)return;
   c.style.transition="transform 1.6s cubic-bezier(.45,.05,.3,1)";
   setInterval(()=>{k=(k+1)%P.length;c.style.transform=`translate(${P[k][0]}px,${P[k][1]}px)`},1900)});
+
+/* ---------- flujos ---------- */
+const TY={trigger:["#f59e0b","⚡"],cron:["#f59e0b","CRON"],http:["#0ea5e9","HTTP"],api:["#4262ff","API"],ia:["#8b5cf6","AI"],code:["#475467","{ }"],db:["#0e9384","DB"],if:["#f97316","IF"],sw:["#f97316","⑂"],merge:["#667085","⇉"],out:["#12b76a","✓"],bad:["#f04438","✕"],img:["#ec4899","IMG"],wa:["#12b76a","WA"],loop:["#db2777","↻"],sheet:["#0e9384","XLS"]};
+const W=172,H=74,COL=x=>30+x*196;
+const FLOWS={
+"regalo-1":{groups:[[220,190,360,470,"Recolección de datos"],[800,170,384,570,"5 filtros en paralelo"]],
+ n:[
+ ["in",0,355,"trigger","Webhook","Producto nuevo"],
+ ["norm",1,250,"code","Code","Normalizar datos"],["scr",1,460,"http","HTTP Request","Scrapear la tienda"],
+ ["lib",2,205,"api","Meta Ads Library","Quién lo vende hoy"],["tr",2,315,"api","Google Trends","Demanda 12 meses"],["ml",2,425,"http","MercadoLibre","Precios del mercado"],["prov",2,535,"db","Proveedores","Costo por unidad"],
+ ["mg",3,370,"merge","Merge","Unir todo"],
+ ["f1",4,185,"ia","AI · Filtro 1","¿Se termina y se recompra?"],["f2",4,295,"ia","AI · Filtro 2","Ciclo de reposición"],["f3",4,405,"code","Filtro 3","Margen 1ª venta"],["f4",4,515,"code","Filtro 4","Margen desde la 2ª"],["f5",4,625,"ia","AI · Filtro 5","Competencia"],
+ ["sc",5,405,"code","Code","Score ponderado"],["hist",5,560,"db","Supabase","Guardar historial"],
+ ["if",6,405,"if","IF","score ≥ 70"],
+ ["ok",7,250,"out","Output","TESTEALO"],["plan",7,370,"ia","AI","Plan de suscripción"],["no",7,525,"bad","Output","Descartar + motivo"],["wa",7,640,"wa","WhatsApp","Te avisa el resultado"]],
+ e:[["in","norm"],["in","scr"],["norm","lib"],["norm","tr"],["scr","ml"],["scr","prov"],["lib","mg"],["tr","mg"],["ml","mg"],["prov","mg"],["mg","f1"],["mg","f2"],["mg","f3"],["mg","f4"],["mg","f5"],["f1","sc"],["f2","sc"],["f3","sc"],["f4","sc"],["f5","sc"],["sc","hist"],["sc","if"],["if","ok","sí"],["if","plan","sí"],["if","no","no"],["no","wa"]],
+ log:[["b","POST /webhook/producto"],["","normalize → ok · 14 campos"],["b","GET ads-library · 37 anuncios activos"],["b","GET trends · demanda estable"],["v","AI filtro_1 → se termina: SÍ"],["v","AI filtro_2 → reposición: 30 días"],["","margen_1 = 5% · margen_2 = 45%"],["v","AI filtro_5 → competencia: alta"],["g","score = 80 → TESTEALO ✓"]],
+ stats:[["80","score"],["4/5","filtros"]]},
+"regalo-2":{groups:[[600,165,384,560,"4 etapas del Método B.A.S.E."]],
+ n:[
+ ["in",0,355,"trigger","Input","Tu facturación hoy"],["met",0,500,"sheet","Sheets","Tus números del mes"],
+ ["dx",1,420,"ia","AI · Diagnóstico","¿Dónde estás parado?"],
+ ["sw",2,420,"sw","Switch","¿En qué etapa?"],
+ ["e1a",3,180,"code","Etapa 1 · B","Elegir producto"],["e2a",3,310,"code","Etapa 2 · A","Testear con criterio"],["e3a",3,440,"code","Etapa 3 · S","Armar la suscripción"],["e4a",3,570,"code","Etapa 4 · E","Escalar presupuesto"],
+ ["e1b",4,180,"if","IF","¿Se recompra?"],["e2b",4,310,"code","Medir","Costo por 2ª venta"],["e3b",4,440,"ia","AI","Retención mes 2 y 3"],["e4b",4,570,"if","IF","Margen ≥ 30%"],
+ ["kpi",5,375,"merge","Merge","Tablero de KPIs"],["mrg",5,520,"code","Code","Margen neto diario"],
+ ["if",6,445,"if","IF","¿Facturación estable?"],
+ ["up",7,250,"out","Escalar","+20% presupuesto"],["goal",7,375,"out","Meta","$1M por día · 30%"],["fix",7,530,"bad","Ajustar","Oferta y precio"],["wk",7,645,"loop","Loop","Revisión semanal"]],
+ e:[["in","dx"],["met","dx"],["dx","sw"],["sw","e1a","1"],["sw","e2a","2"],["sw","e3a","3"],["sw","e4a","4"],["e1a","e1b"],["e2a","e2b"],["e3a","e3b"],["e4a","e4b"],["e1b","kpi"],["e2b","kpi"],["e3b","kpi"],["e4b","mrg"],["kpi","if"],["mrg","if"],["if","up","sí"],["if","goal","sí"],["if","fix","no"],["fix","wk"],["wk","dx","backL"]],
+ log:[["b","load facturacion_diaria · 30 días"],["v","AI diagnóstico → etapa 3"],["","switch → rama S · suscripción"],["v","AI retención → mes 2: OK"],["","margen_neto = 30,4%"],["","facturación: estable 21 días"],["g","IF estable → escalar +20%"],["g","meta $1.000.000/día · en curso ✓"]],
+ stats:[["$1M","por día"],["30%","margen"]]},
+"regalo-3":{groups:[[416,160,188,610,"Fuentes"],[808,165,384,520,"3 agentes de IA"]],
+ n:[
+ ["cr",0,300,"cron","Schedule","Todos los días 06:00"],["brand",0,470,"db","Supabase","Tu marca y producto"],
+ ["ins",1,215,"api","Meta Ads","Métricas de ayer"],["fat",1,345,"code","Code","Detectar fatiga"],["sel",1,505,"code","Code","Qué hace falta hoy"],
+ ["lib",2,185,"api","Ads Library","Competencia"],["tt",2,295,"api","TikTok","Creative Center"],["rev",2,405,"http","HTTP","Reseñas y comentarios"],["win",2,515,"db","Drive","Tus ganadores"],["vo",2,625,"http","HTTP","Encuestas de clientes"],
+ ["inv",3,405,"ia","AI · Agente 1","Investigador"],
+ ["gui",4,200,"ia","AI · Agente 2","Guiones y hooks"],["ang",4,330,"ia","AI","Ángulos por dolor"],["copy",4,460,"ia","AI","Copys y titulares"],["img",5,200,"img","AI · Agente 3","Estáticos"],["var",5,330,"img","AI","Variantes de hook"],["qa",5,460,"if","IF","Control de calidad"],
+ ["meta",6,265,"api","Meta Ads API","Subir a la cuenta"],["drv",6,400,"db","Drive","Guardar y versionar"],["off",6,560,"api","Meta Ads API","Apagar los cansados"],
+ ["out",7,265,"out","Output","+6 creativos hoy"],["wa",7,400,"wa","WhatsApp","Resumen del día"],["rep",7,560,"sheet","Sheets","Reporte de rendimiento"]],
+ e:[["cr","ins"],["cr","sel"],["brand","sel"],["ins","fat"],["fat","off"],["fat","lib"],["sel","tt"],["sel","rev"],["sel","win"],["sel","vo"],["lib","inv"],["tt","inv"],["rev","inv"],["win","inv"],["vo","inv"],["inv","gui"],["inv","ang"],["inv","copy"],["gui","img"],["ang","var"],["copy","qa"],["img","qa"],["var","qa"],["qa","meta","ok"],["qa","drv","ok"],["qa","gui","rehacer","back"],["meta","out"],["drv","wa"],["off","rep"]],
+ log:[["t","06:00:00 cron → start"],["b","GET insights · 2 anuncios con fatiga"],["b","GET ads-library · 120 anuncios"],["v","AI investigador → 5 ángulos"],["v","AI guionista → 12 hooks"],["v","AI estáticos → 6 piezas"],["","QA → 6/6 aprobadas"],["b","POST meta/ads · 6 subidos"],["g","06:04:12 · listo ✓ · 0 h tuyas"]],
+ stats:[["+6","creativos hoy"],["0 h","de tu tiempo"]]}
+};
+function buildFlow(id,F){const cv=document.getElementById(id);const pos={};
+ F.n.forEach(n=>pos[n[0]]={x:COL(n[1]),y:n[2]});
+ const NS="http://www.w3.org/2000/svg";const sv=document.createElementNS(NS,"svg");sv.setAttribute("class","wires");sv.setAttribute("viewBox","0 0 1600 880");sv.style.width="1600px";sv.style.height="880px";
+ sv.innerHTML='<defs><marker id="m'+id+'" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a93a6"/></marker></defs>';
+ for(const g of F.groups||[]){const d=document.createElement("div");d.className="grp";Object.assign(d.style,{left:g[0]+"px",top:g[1]+"px",width:g[2]+"px",height:g[3]+"px"});d.innerHTML="<span>"+g[4]+"</span>";cv.appendChild(d)}
+ F.e.forEach((e,i)=>{const a=pos[e[0]],b=pos[e[1]];const back=e.includes("back")||e.includes("backL");const lab=e[2]&&!["back","backL"].includes(e[2])?e[2]:"";const same=pos[e[0]].x===pos[e[1]].x;
+  const sx=a.x+W,sy=a.y+H/2,tx=b.x,ty=b.y+H/2;let d;
+  if(e.includes("backL")){const ly=a.y+H/2,cx=b.x+W/2;d=`M${a.x} ${ly} L${cx+30} ${ly} Q${cx} ${ly} ${cx} ${ly-30} L${cx} ${b.y+H}`}
+  else if(same){const cx=a.x+W/2;d=`M${cx} ${a.y+H} L${cx} ${b.y}`}
+  else if(back){const yb=Math.max(a.y,b.y)+H+58;d=`M${sx} ${sy} C${sx+70} ${sy} ${sx+70} ${yb} ${sx-40} ${yb} L${tx+40} ${yb} C${tx-70} ${yb} ${tx-70} ${ty} ${tx} ${ty}`}
+  else{const dx=Math.max(36,(tx-sx)/2);d=`M${sx} ${sy} C${sx+dx} ${sy} ${tx-dx} ${ty} ${tx} ${ty}`}
+  const col=back?"#db2777":(lab==="no"?"#f04438":(lab&&lab!=="rehacer"?"#12b76a":"#a3abbb"));
+  sv.insertAdjacentHTML("beforeend",`<path d="${d}" fill="none" stroke="${col}" stroke-width="2.2" ${back?'stroke-dasharray="7 6" class="flow"':''} marker-end="url(#m${id})"/>`);
+  if(!still)sv.insertAdjacentHTML("beforeend",`<circle r="4.5" fill="${back?"#db2777":"#4262ff"}"><animateMotion dur="${1.6+(i%3)*.3}s" begin="${(i*0.23)%2.4}s" repeatCount="indefinite" path="${d}"/></circle>`);
+  if(lab){const mx=e.includes("backL")?(a.x+b.x)/2+200:(sx+tx)/2,my=e.includes("backL")?a.y+H/2-8:back?Math.max(a.y,b.y)+H+52:(sy+ty)/2-6;sv.insertAdjacentHTML("beforeend",`<text class="elab" x="${mx}" y="${my}" text-anchor="middle" fill="${col}" stroke="#eef0f4" stroke-width="4" paint-order="stroke">${lab}</text>`)}});
+ cv.appendChild(sv);
+ F.n.forEach(n=>{const [k,c,y,ty,sm,bt]=n;const T=TY[ty];const el=document.createElement("div");el.className="fn"+(ty==="out"?" out":ty==="bad"?" bad":"");
+  el.style.left=COL(c)+"px";el.style.top=y+"px";const dl=(c*0.42).toFixed(2)+"s";el.style.animationDelay=dl;
+  el.innerHTML=`<span class="pt l"></span><span class="pt r"></span><span class="ic" style="background:${T[0]}">${T[1]}</span><span class="tx"><small>${sm}</small><b>${bt}</b></span><span class="ok" style="animation-delay:${dl};${ty==="bad"?"background:#98a2b3":""}">${ty==="bad"?"–":"✓"}</span>`;cv.appendChild(el)});
+ /* barra inferior: log + stats */
+ const ia=F.n.filter(n=>n[3]==="ia"||n[3]==="img").length,apis=F.n.filter(n=>["api","http"].includes(n[3])).length;
+ const fr=document.createElement("div");fr.className="a";Object.assign(fr.style,{left:"30px",top:"735px",width:"860px",height:"128px",background:"#151a24",borderRadius:"12px",padding:"10px 16px",overflow:"hidden"});
+ fr.innerHTML='<div class="k" style="color:#7d879a;margin-bottom:4px">Ejecución · en vivo</div><div class="log" style="columns:2;column-gap:28px">'+F.log.map((l,i)=>`<div class="${l[0]}" style="animation-delay:${(i*0.55).toFixed(2)}s">› ${l[1]}</div>`).join("")+"</div>";cv.appendChild(fr);
+ const st=[[F.n.length,"nodos"],[ia,"pasos con IA"],...(apis?[[apis,"APIs conectadas"]]:[[F.n.filter(n=>["if","sw"].includes(n[3])).length,"decisiones"]]),...F.stats];
+ const sb=document.createElement("div");sb.className="a fr";Object.assign(sb.style,{left:"910px",top:"735px",width:"660px",height:"128px",display:"grid",gridTemplateColumns:`repeat(${st.length},1fr)`});
+ sb.innerHTML=st.map((s,i)=>`<div class="stat" style="${i?"border-left:1px solid var(--line)":""}"><span class="num" style="${i>=3?"color:var(--green)":""}">${s[0]}</span><span class="k">${s[1]}</span></div>`).join("");cv.appendChild(sb)}
+for(const id in FLOWS)buildFlow(id,FLOWS[id]);
 fit();fromHash();
 try{navigator.wakeLock&&navigator.wakeLock.request("screen").catch(()=>{})}catch(e){}
 </script>
