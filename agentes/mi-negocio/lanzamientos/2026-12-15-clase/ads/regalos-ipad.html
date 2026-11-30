@@ -1,239 +1,330 @@
 <title>Regalos de la clase</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=JetBrains+Mono:wght@500;700&family=Caveat:wght@700&display=swap">
 <style>
-/* Una pantalla por regalo, pensada para el iPad apaisado frente a cámara: texto a la izquierda, maqueta de la herramienta a la derecha. Tema oscuro fijo para que no refleje en cámara. */
+/* Tablero estilo Miro: lienzo de puntos, frames blancos, stickies, conectores animados. Cada regalo es un tablero de 1120x680 que se escala para llenar el iPad. Tema claro fijo. */
 :root{
-  --bg:#0d1117; --panel:#161c26; --panel2:#1e2633; --line:#2a3445;
-  --fg:#f3f5f9; --muted:#9aa7bb; --accent:#5b8cff; --gold:#ffc24b; --good:#3ecf8e; --bad:#ff6b6b;
-  --display:"Bricolage Grotesque","Inter",system-ui,sans-serif;
-  --body:"Inter",system-ui,-apple-system,sans-serif;
+  --canvas:#eef0f4; --dot:#c9cdd6; --frame:#ffffff; --line:#d7dbe3; --ink:#1b1f2a; --muted:#6b7385;
+  --blue:#4262ff; --violet:#8b5cf6; --green:#12b76a; --red:#f04438; --amber:#f59e0b;
+  --y:#fff3a3; --pk:#ffc6e4; --gr:#c8f5d2; --bl:#cde4ff; --or:#ffd8b0;
+  --sans:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
-  color-scheme:dark;
+  --hand:"Caveat","Comic Sans MS",cursive;
+  color-scheme:light;
 }
+*,*::before,*::after{box-sizing:border-box}
 html,body{height:100%}
-body{background:var(--bg);color:var(--fg);font-family:var(--body);overflow:hidden;-webkit-user-select:none;user-select:none}
-.app{height:100%;display:flex;flex-direction:column;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.top{display:flex;align-items:center;gap:12px;padding-block:14px 6px;font-size:clamp(12px,1.3vw,15px);color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-weight:600}
-.top .date{margin-left:auto;color:var(--gold)}
-.tabs{display:flex;gap:6px}
-.tabs button{all:unset;cursor:pointer;padding:7px 12px;border-radius:999px;border:1px solid var(--line);color:var(--muted);font-size:clamp(11px,1.2vw,14px);letter-spacing:.06em}
-.tabs button[aria-current="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
-.tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.stage{flex:1;min-height:0;position:relative}
-.slide{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(20px,3.5vw,48px);align-items:center;padding-block:8px 20px}
-.slide[hidden]{display:none!important}
-.copy{min-width:0;display:flex;flex-direction:column;gap:clamp(12px,1.8vh,20px)}
-.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:clamp(12px,1.35vw,16px);color:var(--gold);letter-spacing:.06em;text-transform:uppercase}
-.tag b{display:grid;place-items:center;width:2em;height:2em;border-radius:50%;background:var(--gold);color:var(--bg);font-size:1.15em}
-h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,4.3vw,56px);line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h1 em{font-style:normal;color:var(--accent)}
-.lead{font-size:clamp(15px,1.75vw,21px);line-height:1.4;color:var(--muted);margin:0;max-width:34ch}
-.inc{list-style:none;margin:0;padding:0;display:grid;gap:clamp(8px,1.2vh,12px)}
-.inc li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;font-size:clamp(14px,1.6vw,19px);line-height:1.35}
-.inc li::before{content:"";width:.55em;height:.55em;margin-top:.42em;border-radius:2px;background:var(--accent)}
-/* maquetas */
-.mock{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(14px,2vw,24px);box-shadow:0 30px 80px -30px #000;display:flex;flex-direction:column;gap:12px;max-height:100%;overflow:hidden}
-.mhead{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:clamp(11px,1.15vw,14px);color:var(--muted)}
-.dot{width:10px;height:10px;border-radius:50%;background:var(--good);box-shadow:0 0 0 4px #3ecf8e22}
-.mhead .r{margin-left:auto}
-.bubble{background:var(--panel2);border-radius:14px;padding:12px 14px;font-size:clamp(13px,1.45vw,17px);line-height:1.4}
-.bubble.me{align-self:flex-end;background:var(--accent);color:#fff;max-width:85%}
-.check{display:grid;gap:8px}
-.ck{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;background:var(--panel2);border-radius:12px;padding:10px 12px;font-size:clamp(12px,1.35vw,16px)}
-.ck i{font-style:normal;font-weight:700;width:1.6em;height:1.6em;border-radius:50%;display:grid;place-items:center;font-size:.9em}
-.ck.ok i{background:#3ecf8e26;color:var(--good)}
-.ck.no i{background:#ff6b6b26;color:var(--bad)}
-.ck span:last-child{font-family:var(--mono);color:var(--muted);font-size:.9em}
-.verdict{display:flex;align-items:center;justify-content:space-between;gap:12px;border-radius:14px;padding:14px 16px;background:#3ecf8e1c;border:1px solid #3ecf8e55}
-.verdict b{font-family:var(--display);font-size:clamp(20px,2.6vw,32px);color:var(--good);letter-spacing:.02em}
-.verdict span{font-size:clamp(12px,1.3vw,15px);color:var(--muted);text-align:right}
-/* regalo 2 */
-.goal{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.goal b{font-family:var(--display);font-size:clamp(26px,3.8vw,48px);font-variant-numeric:tabular-nums}
-.goal span{color:var(--muted);font-size:clamp(12px,1.3vw,16px)}
-.chart{width:100%;height:auto;display:block}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.st{background:var(--panel2);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:4px;min-width:0}
-.st small{font-family:var(--mono);color:var(--gold);font-size:clamp(10px,1.05vw,13px)}
-.st p{margin:0;font-size:clamp(11px,1.25vw,15px);line-height:1.3;font-weight:600}
-/* regalo 3 */
-.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;position:relative}
-.ag{background:var(--panel2);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:4px;min-width:0}
-.ag small{font-family:var(--mono);color:var(--accent);font-size:clamp(10px,1.05vw,13px)}
-.ag p{margin:0;font-size:clamp(12px,1.3vw,15px);font-weight:600;line-height:1.3}
-.ag .bar{height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:4px}
-.ag .bar i{display:block;height:100%;width:100%;background:var(--good);transform-origin:left;animation:fill 2.6s ease-in-out infinite}
-.ag:nth-child(2) .bar i{animation-delay:.5s}.ag:nth-child(3) .bar i{animation-delay:1s}
-@keyframes fill{0%{transform:scaleX(.08)}60%,100%{transform:scaleX(1)}}
-.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
-.cr{aspect-ratio:9/16;max-width:100%;border-radius:10px;position:relative;overflow:hidden;background:var(--panel2);border:1px solid var(--line)}
-.cr::before{content:"";position:absolute;inset:auto 10% 14% 10%;height:22%;border-radius:6px;background:linear-gradient(180deg,transparent,#ffffff14)}
-.cr .hd{position:absolute;left:8%;right:8%;top:10%;font-family:var(--display);font-weight:800;font-size:clamp(9px,1.05vw,13px);line-height:1.15}
-.cr .new{position:absolute;right:6px;bottom:6px;font-family:var(--mono);font-size:clamp(8px,.9vw,11px);background:var(--good);color:var(--bg);padding:2px 6px;border-radius:999px;font-weight:700}
-.c1{background:linear-gradient(160deg,#2b3d6b,#121a2b)}.c2{background:linear-gradient(160deg,#5a3a1a,#1d1410)}.c3{background:linear-gradient(160deg,#1f4d3d,#0f1a16)}.c4{background:linear-gradient(160deg,#4b2347,#170f17)}
-.today{display:flex;justify-content:space-between;align-items:center;gap:10px;font-family:var(--mono);font-size:clamp(11px,1.2vw,14px);color:var(--muted)}
-.today b{color:var(--good)}
-/* portada */
-.cover{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:clamp(16px,3vh,28px);padding-block:8px 20px}
-.cover[hidden]{display:none!important}
-.cover h1{font-size:clamp(30px,5vw,64px)}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,18px)}
-.card{all:unset;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:clamp(14px,2vw,22px);display:flex;flex-direction:column;gap:10px;min-width:0}
-.card:focus-visible{outline:2px solid var(--accent)}
-.card .tag{font-size:clamp(11px,1.2vw,14px)}
-.card h2{font-family:var(--display);font-weight:800;font-size:clamp(17px,2.2vw,28px);line-height:1.08;margin:0;text-wrap:balance}
-.card p{margin:0;color:var(--muted);font-size:clamp(12px,1.35vw,16px);line-height:1.4}
-.foot{color:var(--muted);font-size:clamp(12px,1.3vw,15px)}
-.nav{display:flex;justify-content:center;gap:8px;padding-block:0 8px}
-.nav i{width:8px;height:8px;border-radius:50%;background:var(--line)}
-.nav i.on{background:var(--fg);width:22px;border-radius:4px}
-@media (max-width:760px),(orientation:portrait){
-  body{overflow:auto}
-  .stage{flex:none}
-  .slide,.cover{position:static;grid-template-columns:1fr;padding-block:8px 24px}
-  .cards{grid-template-columns:1fr}
-  .top .date{display:none}
-  .lead{max-width:none}
-}
-@media (prefers-reduced-motion:reduce){.ag .bar i{animation:none}}
+body{background:var(--canvas);color:var(--ink);font-family:var(--sans);overflow:hidden;-webkit-user-select:none;user-select:none}
+.app{height:100%;display:flex;flex-direction:column}
+.bar{display:flex;align-items:center;gap:10px;padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));background:var(--frame);border-bottom:1px solid var(--line);font-size:13px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800}
+.logo i{width:22px;height:22px;border-radius:6px;background:var(--amber);display:grid;place-items:center;font-style:normal;font-size:12px;color:#fff}
+.tabs{display:flex;gap:4px;margin-left:12px}
+.tabs button{all:unset;cursor:pointer;padding:6px 12px;border-radius:8px;color:var(--muted);font-weight:700}
+.tabs button[aria-current="true"]{background:#e8ecff;color:var(--blue)}
+.tabs button:focus-visible{outline:2px solid var(--blue)}
+.who{margin-left:auto;display:flex;align-items:center;gap:8px;color:var(--muted);font-family:var(--mono);font-size:12px}
+.av{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:11px;border:2px solid #fff;margin-left:-8px}
+.live{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:#fdecec;color:var(--red);font-weight:700}
+.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red);animation:blink 1.2s infinite}
+.stage{flex:1;min-height:0;position:relative;overflow:hidden;background-color:var(--canvas);background-image:radial-gradient(var(--dot) 1.2px,transparent 1.3px);background-size:22px 22px}
+.cv{position:absolute;left:50%;top:50%;width:1120px;height:680px;transform-origin:0 0}
+.cv[hidden]{display:none!important}
+.a{position:absolute}
+svg.wires{position:absolute;inset:0;width:1120px;height:680px;overflow:visible;pointer-events:none}
+.wire{fill:none;stroke:#8a93a6;stroke-width:2.2}
+.flow{stroke-dasharray:7 7;animation:dash 1s linear infinite}
+.wire.b{stroke:var(--blue)}.wire.g{stroke:var(--green)}
+/* tipografía de tablero */
+.tag{font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);display:flex;align-items:center;gap:8px}
+.tag b{background:var(--blue);color:#fff;border-radius:6px;padding:2px 8px}
+.h1{font-weight:800;font-size:44px;line-height:1.02;letter-spacing:-.025em;margin-top:8px}
+.h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--y) 62%)}
+/* frame Miro */
+.fr{background:var(--frame);border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 2px #1b1f2a0d,0 8px 24px -12px #1b1f2a26}
+.ft{position:absolute;top:-22px;left:2px;font-size:12px;color:var(--muted);font-weight:700;white-space:nowrap}
+.ft::before{content:"#";margin-right:4px;color:#aab1c0}
+/* stickies */
+.sk{padding:14px;font-family:var(--hand);font-size:26px;line-height:1.05;box-shadow:0 10px 18px -10px #1b1f2a55;display:flex;align-items:center;justify-content:center;text-align:center}
+.sk.y{background:var(--y)}.sk.p{background:var(--pk)}.sk.g{background:var(--gr)}.sk.b{background:var(--bl)}.sk.o{background:var(--or)}
+.sk.big{font-family:var(--sans);font-weight:800;font-size:30px;letter-spacing:.02em}
+/* nodos */
+.nd{background:var(--frame);border:2px solid var(--ink);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;box-shadow:4px 4px 0 var(--ink)}
+.nd small{font-family:var(--mono);font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.nd b{font-size:17px;line-height:1.2}
+.nd .st{margin-top:auto;display:inline-flex;align-self:flex-start;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:#e7f8ef;color:var(--green)}
+.nd.run{border-color:var(--blue);box-shadow:4px 4px 0 var(--blue)}
+.nd.run .st{background:#e8ecff;color:var(--blue)}
+.nd.run .st::before{content:"";width:8px;height:8px;border:2px solid currentColor;border-top-color:transparent;border-radius:50%;animation:spin .8s linear infinite}
+.icon{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-size:22px}
+.pulse{animation:pulse 1.8s ease-in-out infinite}
+/* filas de filtros */
+.row{display:grid;grid-template-columns:44px 1fr auto 34px;align-items:center;gap:10px;height:52px;padding:0 12px;border-radius:10px;background:#f6f7fa;border:1px solid var(--line);font-size:15px;font-weight:700}
+.row .id{font-family:var(--mono);font-size:12px;color:var(--violet);background:#f1ebff;border-radius:6px;padding:3px 6px;text-align:center}
+.row .val{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.row .ok{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;background:var(--green);transform:scale(0);animation:pop 6s infinite}
+.row .ok.w{background:var(--amber)}
+.chip{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:#f1f3f7;color:var(--ink)}
+.chip.g{background:#e7f8ef;color:#0b8a50}.chip.b{background:#e8ecff;color:var(--blue)}.chip.v{background:#f1ebff;color:var(--violet)}.chip.r{background:#fdecec;color:var(--red)}
+.k{font-family:var(--mono);font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.num{font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+/* cursores */
+.cur{position:absolute;left:0;top:0;pointer-events:none;z-index:5}
+.cur span{position:absolute;left:16px;top:18px;white-space:nowrap;color:#fff;font-size:12px;font-weight:700;padding:3px 8px;border-radius:6px 6px 6px 0}
+/* creativos */
+.cr{width:92px;height:164px;border-radius:10px;position:relative;overflow:hidden;opacity:0;animation:appear 7s infinite;box-shadow:0 6px 14px -8px #1b1f2a88}
+.cr p{position:absolute;left:8px;right:8px;top:10px;margin:0;color:#fff;font-weight:800;font-size:12px;line-height:1.15}
+.cr i{position:absolute;left:10%;right:10%;bottom:28px;height:44px;border-radius:8px;background:#ffffff33}
+.cr em{position:absolute;right:6px;bottom:6px;font-style:normal;font-family:var(--mono);font-size:9px;font-weight:700;background:#fff;color:var(--green);padding:2px 6px;border-radius:999px}
+.packet{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 5px #4262ff33;animation:travel 2.4s linear infinite}
+.nav{position:absolute;bottom:calc(12px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);display:flex;gap:6px;background:var(--frame);border:1px solid var(--line);border-radius:999px;padding:8px 12px;box-shadow:0 6px 16px -10px #1b1f2a55;z-index:6}
+.nav i{width:8px;height:8px;border-radius:50%;background:#cfd4de}.nav i.on{background:var(--blue);width:22px;border-radius:4px}
+.zoom{position:absolute;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));background:var(--frame);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-family:var(--mono);font-size:12px;color:var(--muted);z-index:6}
+@keyframes dash{to{stroke-dashoffset:-14}}
+@keyframes blink{50%{opacity:.25}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%,100%{box-shadow:4px 4px 0 var(--blue),0 0 0 0 #4262ff55}50%{box-shadow:4px 4px 0 var(--blue),0 0 0 12px #4262ff00}}
+@keyframes pop{0%{transform:scale(0)}8%{transform:scale(1.25)}12%,92%{transform:scale(1)}100%{transform:scale(0)}}
+@keyframes appear{0%{opacity:0;transform:translateY(12px) scale(.9)}8%,92%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes travel{from{transform:translateX(0)}to{transform:translateX(var(--d))}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes growx{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s ease-out .3s forwards}
+.gy{transform-origin:bottom;transform-box:fill-box;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}
+.gx{transform-origin:left;animation:growx 1.1s cubic-bezier(.2,.8,.2,1) .4s both}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important}.draw{stroke-dashoffset:0}.cr,.row .ok{opacity:1;transform:none}}
+@media (max-width:600px){.who,.logo span{display:none}.tabs{margin-left:0}}
 </style>
 
 <div class="app">
-  <div class="top">
-    <div class="tabs" role="tablist" aria-label="Regalos">
+  <div class="bar">
+    <div class="logo"><i>15</i><span>Clase privada · Regalos</span></div>
+    <div class="tabs" role="tablist" aria-label="Tableros">
       <button type="button" data-go="todos">Los 3</button>
-      <button type="button" data-go="regalo-1">1</button>
-      <button type="button" data-go="regalo-2">2</button>
-      <button type="button" data-go="regalo-3">3</button>
+      <button type="button" data-go="regalo-1">Regalo 1</button>
+      <button type="button" data-go="regalo-2">Regalo 2</button>
+      <button type="button" data-go="regalo-3">Regalo 3</button>
     </div>
-    <span class="date">Clase en vivo · martes 15/12 · 18 hs</span>
+    <div class="who"><span class="live">EN VIVO 15/12 · 18 HS</span><span class="av" style="background:var(--blue);margin-left:4px">M</span><span class="av" style="background:var(--violet)">IA</span></div>
   </div>
 
-  <div class="stage">
-    <!-- PORTADA -->
-    <section class="cover" id="todos" aria-label="Los tres regalos">
-      <span class="tag">Para todos los que asisten a la clase</span>
-      <h1>Si asistís, te llevás <em>estos 3 regalos</em></h1>
-      <div class="cards">
-        <button class="card" type="button" data-go="regalo-1"><span class="tag"><b>1</b>Agente</span><h2>El agente que filtra tu producto antes de testear</h2><p>Le pasás un producto y te dice si lo podés testear o no.</p></button>
-        <button class="card" type="button" data-go="regalo-2"><span class="tag"><b>2</b>Estrategia</span><h2>La estrategia para tu primer $1.000.000 por día</h2><p>Estable y con 30% de margen, paso por paso.</p></button>
-        <button class="card" type="button" data-go="regalo-3"><span class="tag"><b>3</b>Sistema</span><h2>El sistema que renueva tus creativos en automático</h2><p>El que uso en mis marcas, todos los días.</p></button>
-      </div>
-      <p class="foot">Se entregan al final de la clase, a todos los que estén conectados.</p>
-    </section>
+  <div class="stage" id="stage">
 
-    <!-- REGALO 1 -->
-    <section class="slide" id="regalo-1" aria-label="Regalo 1" hidden>
-      <div class="copy">
-        <span class="tag"><b>1</b>Regalo para los que asisten</span>
-        <h1>El agente que <em>filtra tu producto</em> antes de testear</h1>
-        <p class="lead">Antes de poner un peso en Meta, le pasás el producto y te dice si vale la pena testearlo.</p>
-        <ul class="inc">
-          <li>Le aplica los mismos filtros que uso yo para elegir un producto</li>
-          <li>Te dice si se termina y se vuelve a comprar, y cada cuánto</li>
-          <li>Te calcula el margen de la primera venta y el de las siguientes</li>
-          <li>Te da un veredicto claro: testealo o descartalo</li>
-        </ul>
-      </div>
-      <div class="mock" aria-hidden="true">
-        <div class="mhead"><span class="dot"></span>Agente filtro de productos<span class="r">en línea</span></div>
-        <div class="bubble me">Quiero testear un magnesio en polvo. Lo vendo a $24.900.</div>
-        <div class="check">
-          <div class="ck ok"><i>✓</i><span>Se termina y se vuelve a comprar</span><span>cada 30 días</span></div>
-          <div class="ck ok"><i>✓</i><span>Margen de la primera venta</span><span>5%</span></div>
-          <div class="ck ok"><i>✓</i><span>Margen desde la segunda venta</span><span>45%</span></div>
-          <div class="ck ok"><i>✓</i><span>Sirve para que te compren todos los meses</span><span>sí</span></div>
-          <div class="ck no"><i>!</i><span>Competencia vendiendo lo mismo</span><span>alta</span></div>
-        </div>
-        <div class="verdict"><b>TESTEALO</b><span>4 de 5 filtros.<br>Armalo para que te compre todos los meses.</span></div>
-      </div>
-    </section>
+<!-- ============ PORTADA ============ -->
+<section class="cv" id="todos" aria-label="Los tres regalos">
+  <svg class="wires" viewBox="0 0 1120 680">
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a93a6"/></marker>
+    <marker id="arb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4262ff"/></marker></defs>
+    <path class="wire" d="M145 330 L145 386" marker-end="url(#ar)"/>
+    <path class="wire b flow" d="M250 440 C290 440 280 245 326 245" marker-end="url(#arb)"/>
+    <path class="wire b flow" d="M250 440 C290 440 290 410 326 410" marker-end="url(#arb)"/>
+    <path class="wire b flow" d="M250 440 C290 440 280 575 326 575" marker-end="url(#arb)"/>
+  </svg>
+  <div class="a" style="left:40px;top:26px;width:820px"><div class="tag"><b>GRATIS</b>Para todos los que asisten a la clase</div><div class="h1" style="font-size:54px">Si asistís, te llevás <em>3 regalos</em></div></div>
+  <div class="a sk y" style="left:900px;top:22px;width:170px;height:110px;transform:rotate(3deg)">se entregan al final de la clase</div>
+  <div class="a nd" style="left:40px;top:262px;width:210px;height:68px"><small>Paso 1</small><b>Te anotás</b></div>
+  <div class="a nd run pulse" style="left:40px;top:390px;width:210px;height:100px"><small>Paso 2</small><b>Asistís a la clase en vivo</b><span class="st">martes 15 · 18 hs</span></div>
 
-    <!-- REGALO 2 -->
-    <section class="slide" id="regalo-2" aria-label="Regalo 2" hidden>
-      <div class="copy">
-        <span class="tag"><b>2</b>Regalo para los que asisten</span>
-        <h1>La estrategia para tu <em>primer $1.000.000 por día</em></h1>
-        <p class="lead">Estable y con 30% de margen. El plan para que la facturación suba y no se caiga al mes siguiente.</p>
-        <ul class="inc">
-          <li>Qué hacer en cada etapa, desde el primer producto hasta el millón por día</li>
-          <li>Qué número mirar en cada paso para saber si seguir o cortar</li>
-          <li>Cómo hacer que el cliente te vuelva a comprar todos los meses</li>
-          <li>Es el Método B.A.S.E., el mismo que uso en mis marcas</li>
-        </ul>
-      </div>
-      <div class="mock" aria-hidden="true">
-        <div class="mhead"><span class="dot"></span>Método B.A.S.E. · plan de facturación<span class="r">30% de margen</span></div>
-        <div class="goal"><b>$1.000.000</b><span>por día, estable</span></div>
-        <svg class="chart" viewBox="0 0 520 170">
-          <g stroke="#2a3445" stroke-width="1"><line x1="0" y1="40" x2="520" y2="40"/><line x1="0" y1="90" x2="520" y2="90"/><line x1="0" y1="140" x2="520" y2="140"/></g>
-          <path d="M0 135 L40 95 L70 130 L100 85 L130 128 L160 100 L190 132" fill="none" stroke="#ff6b6b" stroke-width="3" stroke-linejoin="round" opacity=".75"/>
-          <text x="6" y="160" fill="#9aa7bb" font-family="Inter,sans-serif" font-size="13">Sin plan: sube y se cae</text>
-          <path d="M190 132 C260 125 300 100 350 78 C400 56 450 44 515 40" fill="none" stroke="#3ecf8e" stroke-width="4" stroke-linecap="round"/>
-          <path d="M190 132 C260 125 300 100 350 78 C400 56 450 44 515 40 L515 150 L190 150 Z" fill="#3ecf8e" fill-opacity=".1"/>
-          <circle cx="515" cy="40" r="6" fill="#3ecf8e"/>
-          <text x="512" y="26" text-anchor="end" fill="#f3f5f9" font-family="Inter,sans-serif" font-weight="700" font-size="14">$1M por día</text>
-        </svg>
-        <div class="steps">
-          <div class="st"><small>Etapa 1</small><p>Elegir el producto con criterio</p></div>
-          <div class="st"><small>Etapa 2</small><p>Testear midiendo lo que importa</p></div>
-          <div class="st"><small>Etapa 3</small><p>Clientes que compran todos los meses</p></div>
-          <div class="st"><small>Etapa 4</small><p>Escalar sin perder el margen</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- REGALO 3 -->
-    <section class="slide" id="regalo-3" aria-label="Regalo 3" hidden>
-      <div class="copy">
-        <span class="tag"><b>3</b>Regalo para los que asisten</span>
-        <h1>El sistema que <em>renueva tus creativos</em> en automático</h1>
-        <p class="lead">El que uso en mis marcas para que me renueve los creativos todos los días, sin que yo tenga que sacar anuncios nuevos.</p>
-        <ul class="inc">
-          <li>Investiga qué está funcionando en tu nicho</li>
-          <li>Escribe los guiones y los hooks de tus próximos anuncios</li>
-          <li>Arma los estáticos con IA, listos para subir</li>
-          <li>Tu marca deja de depender de que vos produzcas todos los días</li>
-        </ul>
-      </div>
-      <div class="mock" aria-hidden="true">
-        <div class="mhead"><span class="dot"></span>Sistema de creativos<span class="r">corriendo</span></div>
-        <div class="flow">
-          <div class="ag"><small>Agente 1</small><p>Investiga qué funciona</p><div class="bar"><i></i></div></div>
-          <div class="ag"><small>Agente 2</small><p>Escribe guiones y hooks</p><div class="bar"><i></i></div></div>
-          <div class="ag"><small>Agente 3</small><p>Arma los estáticos</p><div class="bar"><i></i></div></div>
-        </div>
-        <div class="today"><span>Creativos de hoy</span><b>4 nuevos · 06:00</b></div>
-        <div class="grid">
-          <div class="cr c1"><span class="hd">¿Te cansaste de recomprar cada mes?</span><span class="new">NUEVO</span></div>
-          <div class="cr c2"><span class="hd">Lo que nadie te dice de tu rutina</span><span class="new">NUEVO</span></div>
-          <div class="cr c3"><span class="hd">30 días después, esto pasó</span><span class="new">NUEVO</span></div>
-          <div class="cr c4"><span class="hd">Llega solo, todos los meses</span><span class="new">NUEVO</span></div>
-        </div>
-      </div>
-    </section>
+  <div class="a fr" style="left:330px;top:180px;width:750px;height:130px"><span class="ft">Regalo 1 · Agente</span>
+    <div class="a icon" style="left:20px;top:22px;background:#f1ebff">🤖</div>
+    <div class="a" style="left:76px;top:20px;width:360px"><div style="font-weight:800;font-size:22px;line-height:1.15">El agente que filtra tu producto antes de testear</div><div style="color:var(--muted);font-size:14px;margin-top:6px">Le pasás un producto y te dice si testearlo o no.</div></div>
+    <div class="a" style="left:470px;top:18px;width:260px;display:grid;gap:5px">
+      <div class="chip g">✓ se vuelve a comprar</div><div class="chip g">✓ margen 2ª venta 45%</div><div class="chip" style="background:var(--green);color:#fff">TESTEALO · 4/5</div></div>
   </div>
-  <div class="nav" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="a fr" style="left:330px;top:345px;width:750px;height:130px"><span class="ft">Regalo 2 · Estrategia</span>
+    <div class="a icon" style="left:20px;top:22px;background:#e7f8ef">📈</div>
+    <div class="a" style="left:76px;top:20px;width:360px"><div style="font-weight:800;font-size:22px;line-height:1.15">La estrategia para tu primer $1.000.000 por día</div><div style="color:var(--muted);font-size:14px;margin-top:6px">Estable y con 30% de margen.</div></div>
+    <svg class="a" style="left:470px;top:16px" width="260" height="98" viewBox="0 0 260 98"><path d="M4 88 L40 70 L70 78 L105 55 L140 48 L175 32 L210 22 L252 10" fill="none" stroke="#12b76a" stroke-width="4" stroke-linecap="round" pathLength="1" class="draw"/><circle cx="252" cy="10" r="6" fill="#12b76a"/><text x="250" y="40" text-anchor="end" font-family="JetBrains Mono" font-weight="700" font-size="13" fill="#1b1f2a">$1M/día</text></svg>
+  </div>
+  <div class="a fr" style="left:330px;top:510px;width:750px;height:130px"><span class="ft">Regalo 3 · Sistema</span>
+    <div class="a icon" style="left:20px;top:22px;background:#e8ecff">⚙️</div>
+    <div class="a" style="left:76px;top:20px;width:370px"><div style="font-weight:800;font-size:22px;line-height:1.15">El sistema que renueva tus creativos en automático</div><div style="color:var(--muted);font-size:14px;margin-top:6px">El que uso en mis marcas, todos los días.</div></div>
+    <div class="a" style="left:470px;top:22px;display:flex;align-items:center;gap:8px">
+      <span class="chip b">06:00</span><span style="color:#8a93a6">→</span><span class="chip v">IA</span><span style="color:#8a93a6">→</span><span class="chip g">+6 creativos</span></div>
+    <div class="a" style="left:470px;top:66px;display:flex;gap:6px">
+      <div style="width:30px;height:46px;border-radius:5px;background:linear-gradient(160deg,#4262ff,#8b5cf6)"></div><div style="width:30px;height:46px;border-radius:5px;background:linear-gradient(160deg,#f59e0b,#f04438)"></div><div style="width:30px;height:46px;border-radius:5px;background:linear-gradient(160deg,#12b76a,#0e7c86)"></div><div style="width:30px;height:46px;border-radius:5px;background:linear-gradient(160deg,#ec4899,#8b5cf6)"></div><div style="width:30px;height:46px;border-radius:5px;background:linear-gradient(160deg,#0ea5e9,#4262ff)"></div><div style="width:30px;height:46px;border-radius:5px;background:linear-gradient(160deg,#f97316,#eab308)"></div></div>
+  </div>
+  <div class="a sk p" style="left:70px;top:540px;width:150px;height:84px;transform:rotate(-5deg);font-size:26px">¡te llevás los 3!</div>
+  <div class="cur" data-path="80,600 300,250 700,420 900,600 500,620"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M2 2L20 10L11 12L8 21Z" fill="#4262ff" stroke="#fff" stroke-width="1.5"/></svg><span style="background:var(--blue)">Manu</span></div>
+</section>
+
+<!-- ============ REGALO 1 ============ -->
+<section class="cv" id="regalo-1" aria-label="Regalo 1" hidden>
+  <svg class="wires" viewBox="0 0 1120 680">
+    <defs><marker id="ar1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4262ff"/></marker>
+    <marker id="ag1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#12b76a"/></marker></defs>
+    <path class="wire b flow" d="M175 296 L175 342" marker-end="url(#ar1)"/>
+    <path class="wire b flow" d="M290 390 C318 390 312 228 336 228" marker-end="url(#ar1)"/>
+    <path class="wire b flow" d="M290 390 C318 390 312 538 336 566" marker-end="url(#ar1)"/>
+    <path class="wire g flow" d="M712 590 C750 590 750 612 786 612" marker-end="url(#ag1)"/>
+  </svg>
+  <div class="a" style="left:40px;top:24px;width:720px"><div class="tag"><b>REGALO 1</b>Agente de IA</div><div class="h1">El agente que <em>filtra tu producto</em> antes de testear</div></div>
+  <div class="a sk y" style="left:880px;top:26px;width:190px;height:104px;transform:rotate(3deg)">antes de gastar $1 en Meta</div>
+
+  <div class="a fr" style="left:40px;top:170px;width:700px;height:480px"><span class="ft">Flujo del agente</span></div>
+  <div class="a nd" style="left:60px;top:196px;width:230px;height:100px"><small>Input</small><b>Magnesio en polvo</b><span class="chip" style="align-self:flex-start">$24.900 · AR</span></div>
+  <div class="a nd run pulse" style="left:60px;top:346px;width:230px;height:96px"><small>Agente filtro</small><b style="display:flex;align-items:center;gap:8px"><span class="icon" style="width:30px;height:30px;font-size:17px;background:#f1ebff">🤖</span>Analizando…</b><span class="st">5 filtros</span></div>
+  <div class="a" style="left:60px;top:466px;width:230px;display:grid;gap:8px">
+    <div class="k">Lo que mira</div>
+    <div class="chip v">¿se termina?</div><div class="chip v">¿cada cuánto se repone?</div><div class="chip v">¿margen desde la 2ª venta?</div><div class="chip v">¿sirve para suscripción?</div>
+  </div>
+  <div class="a" style="left:340px;top:202px;width:372px;display:grid;gap:10px">
+    <div class="row"><span class="id">F1</span><span>Se termina y se vuelve a comprar</span><span class="val"></span><span class="ok" style="animation-delay:.2s">✓</span></div>
+    <div class="row"><span class="id">F2</span><span>Cada cuánto se repone</span><span class="val">30 días</span><span class="ok" style="animation-delay:.6s">✓</span></div>
+    <div class="row"><span class="id">F3</span><span>Margen 1ª venta</span><span class="val">5%</span><span class="ok" style="animation-delay:1s">✓</span></div>
+    <div class="row"><span class="id">F4</span><span>Margen desde la 2ª venta</span><span class="val">45%</span><span class="ok" style="animation-delay:1.4s">✓</span></div>
+    <div class="row"><span class="id">F5</span><span>Competencia</span><span class="val">alta</span><span class="ok w" style="animation-delay:1.8s">!</span></div>
+  </div>
+  <div class="a" style="left:340px;top:566px;width:372px;height:50px;border-radius:10px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-weight:800"><span class="k" style="color:#aab1c0">Resultado</span><span>4 de 5 filtros <span style="color:#5ee6a8">✓</span></span></div>
+
+  <div class="a fr" style="left:770px;top:170px;width:310px;height:200px"><span class="ft">Score del producto</span>
+    <svg class="a" style="left:18px;top:20px" width="160" height="160" viewBox="0 0 160 160"><circle cx="80" cy="80" r="62" fill="none" stroke="#eef0f4" stroke-width="18"/><circle cx="80" cy="80" r="62" fill="none" stroke="#12b76a" stroke-width="18" stroke-linecap="round" pathLength="100" stroke-dasharray="80 100" transform="rotate(-90 80 80)" class="ring"/><text x="80" y="88" text-anchor="middle" font-family="Plus Jakarta Sans" font-weight="800" font-size="34" fill="#1b1f2a">80</text><text x="80" y="108" text-anchor="middle" font-family="JetBrains Mono" font-size="11" fill="#6b7385">/ 100</text></svg>
+    <div class="a" style="left:190px;top:46px;width:110px;display:grid;gap:8px"><span class="k">Veredicto</span><span style="font-weight:800;font-size:18px;line-height:1.15">Apto para testear</span><span class="chip g" style="justify-self:start">+ suscripción</span></div>
+  </div>
+  <div class="a fr" style="left:770px;top:400px;width:310px;height:170px"><span class="ft">Margen por venta</span>
+    <div class="a" style="left:18px;top:20px;width:274px;display:grid;gap:14px">
+      <div><div style="display:flex;justify-content:space-between;font-weight:700;font-size:14px"><span>1ª venta</span><span class="num" style="color:var(--red)">5%</span></div><div style="height:16px;background:#f1f3f7;border-radius:8px;margin-top:6px;overflow:hidden"><div class="gx" style="width:11%;height:100%;background:var(--red);border-radius:8px"></div></div></div>
+      <div><div style="display:flex;justify-content:space-between;font-weight:700;font-size:14px"><span>2ª venta en adelante</span><span class="num" style="color:var(--green)">45%</span></div><div style="height:16px;background:#f1f3f7;border-radius:8px;margin-top:6px;overflow:hidden"><div class="gx" style="width:100%;height:100%;background:var(--green);border-radius:8px"></div></div></div>
+      <div class="k" style="text-transform:none;letter-spacing:0">la plata está en la que se repite</div>
+    </div>
+  </div>
+  <div class="a sk g big" style="left:790px;top:584px;width:170px;height:64px;transform:rotate(-3deg);color:#0b6b3f">TESTEALO ✓</div>
+  <div class="a sk o" style="left:980px;top:590px;width:110px;height:64px;transform:rotate(5deg);font-size:22px">sin apostar tu plata</div>
+  <div class="cur" data-path="600,250 420,420 560,600 880,300 950,480"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M2 2L20 10L11 12L8 21Z" fill="#8b5cf6" stroke="#fff" stroke-width="1.5"/></svg><span style="background:var(--violet)">Agente</span></div>
+</section>
+
+<!-- ============ REGALO 2 ============ -->
+<section class="cv" id="regalo-2" aria-label="Regalo 2" hidden>
+  <svg class="wires" viewBox="0 0 1120 680">
+    <defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4262ff"/></marker></defs>
+    <path class="wire b flow" d="M300 580 L318 580" marker-end="url(#ar2)"/>
+    <path class="wire b flow" d="M558 580 L576 580" marker-end="url(#ar2)"/>
+    <path class="wire b flow" d="M816 580 L834 580" marker-end="url(#ar2)"/>
+  </svg>
+  <div class="a" style="left:40px;top:24px;width:760px"><div class="tag"><b>REGALO 2</b>Estrategia · Método B.A.S.E.</div><div class="h1">La estrategia para tu <em>primer $1.000.000 por día</em></div></div>
+  <div class="a sk y" style="left:860px;top:24px;width:210px;height:104px;transform:rotate(3deg)">estable = no se cae al mes siguiente</div>
+
+  <div class="a fr" style="left:40px;top:170px;width:640px;height:300px"><span class="ft">Facturación por día</span>
+    <svg class="a" style="left:0;top:0" width="640" height="300" viewBox="0 0 640 300">
+      <g font-family="JetBrains Mono" font-size="11" fill="#6b7385"><text x="16" y="44">$1M</text><text x="16" y="104">$750k</text><text x="16" y="164">$500k</text><text x="16" y="224">$250k</text></g>
+      <g stroke="#eef0f4" stroke-width="1.5"><line x1="70" y1="40" x2="620" y2="40"/><line x1="70" y1="100" x2="620" y2="100"/><line x1="70" y1="160" x2="620" y2="160"/><line x1="70" y1="220" x2="620" y2="220"/><line x1="70" y1="270" x2="620" y2="270" stroke="#d7dbe3"/></g>
+      <path d="M70 250 L110 205 L140 240 L175 190 L205 245 L240 200 L270 250 L300 215 L330 255" fill="none" stroke="#f04438" stroke-width="3" stroke-dasharray="6 6" opacity=".7"/>
+      <text x="80" y="292" font-family="JetBrains Mono" font-size="11" fill="#f04438">— sin estrategia: sube y se cae</text>
+      <path d="M70 262 C160 255 220 235 290 205 C360 175 420 130 480 98 C530 72 575 50 610 42 L610 270 L70 270Z" fill="#12b76a" fill-opacity=".1"/>
+      <path d="M70 262 C160 255 220 235 290 205 C360 175 420 130 480 98 C530 72 575 50 610 42" fill="none" stroke="#12b76a" stroke-width="4.5" stroke-linecap="round" pathLength="1" class="draw"/>
+      <g font-family="Plus Jakarta Sans" font-weight="800" font-size="12" fill="#1b1f2a">
+        <circle cx="290" cy="205" r="6" fill="#fff" stroke="#12b76a" stroke-width="3"/><text x="290" y="190" text-anchor="middle">$250k</text>
+        <circle cx="400" cy="150" r="6" fill="#fff" stroke="#12b76a" stroke-width="3"/><text x="400" y="135" text-anchor="middle">$500k</text>
+        <circle cx="500" cy="88" r="6" fill="#fff" stroke="#12b76a" stroke-width="3"/><text x="500" y="73" text-anchor="middle">$750k</text>
+        <circle cx="610" cy="42" r="9" fill="#12b76a"/></g>
+      <g><rect x="470" y="12" width="128" height="26" rx="13" fill="#1b1f2a"/><text x="534" y="30" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="12" fill="#fff">META $1M/DÍA</text></g>
+      <text x="420" y="292" font-family="JetBrains Mono" font-size="11" fill="#0b8a50">— con estrategia: estable</text>
+    </svg>
+  </div>
+  <div class="a fr" style="left:710px;top:170px;width:370px;height:140px"><span class="ft">Margen objetivo</span>
+    <svg class="a" style="left:16px;top:16px" width="170" height="110" viewBox="0 0 170 110"><path d="M15 95 A70 70 0 0 1 155 95" fill="none" stroke="#eef0f4" stroke-width="18" stroke-linecap="round"/><path d="M15 95 A70 70 0 0 1 155 95" fill="none" stroke="#f59e0b" stroke-width="18" stroke-linecap="round" pathLength="100" stroke-dasharray="30 100"/><text x="85" y="88" text-anchor="middle" font-family="Plus Jakarta Sans" font-weight="800" font-size="34" fill="#1b1f2a">30%</text></svg>
+    <div class="a" style="left:200px;top:26px;width:150px;display:grid;gap:6px"><span class="k">Margen neto</span><span style="font-weight:800;font-size:17px;line-height:1.2">Facturar más sin que se te coma la ganancia</span></div>
+  </div>
+  <div class="a fr" style="left:710px;top:340px;width:370px;height:130px"><span class="ft">Clientes por mes</span>
+    <svg class="a" style="left:16px;top:12px" width="220" height="106" viewBox="0 0 220 106">
+      <g><rect class="gy" x="6" y="64" width="22" height="34" fill="#cfd4de"/><rect class="gy" x="6" y="58" width="22" height="6" fill="#12b76a" style="animation-delay:.1s"/>
+      <rect class="gy" x="40" y="64" width="22" height="34" fill="#cfd4de"/><rect class="gy" x="40" y="48" width="22" height="16" fill="#12b76a" style="animation-delay:.2s"/>
+      <rect class="gy" x="74" y="64" width="22" height="34" fill="#cfd4de"/><rect class="gy" x="74" y="38" width="22" height="26" fill="#12b76a" style="animation-delay:.3s"/>
+      <rect class="gy" x="108" y="64" width="22" height="34" fill="#cfd4de"/><rect class="gy" x="108" y="28" width="22" height="36" fill="#12b76a" style="animation-delay:.4s"/>
+      <rect class="gy" x="142" y="64" width="22" height="34" fill="#cfd4de"/><rect class="gy" x="142" y="16" width="22" height="48" fill="#12b76a" style="animation-delay:.5s"/>
+      <rect class="gy" x="176" y="64" width="22" height="34" fill="#cfd4de"/><rect class="gy" x="176" y="4" width="22" height="60" fill="#12b76a" style="animation-delay:.6s"/></g>
+      <line x1="0" y1="98" x2="210" y2="98" stroke="#d7dbe3" stroke-width="1.5"/></svg>
+    <div class="a" style="left:248px;top:22px;display:grid;gap:8px;font-size:13px;font-weight:700"><span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#12b76a;margin-right:6px"></span>vuelven a comprar</span><span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#cfd4de;margin-right:6px"></span>nuevos</span></div>
+  </div>
+
+  <div class="a fr" style="left:40px;top:500px;width:1040px;height:150px"><span class="ft">Roadmap · 4 etapas</span></div>
+  <div class="a nd" style="left:60px;top:520px;width:240px;height:112px"><small>Etapa 1</small><b>Elegir el producto con criterio</b><span class="st">se repone ✓</span></div>
+  <div class="a nd" style="left:318px;top:520px;width:240px;height:112px"><small>Etapa 2</small><b>Testear midiendo lo que importa</b><span class="st">mirá la 2ª venta</span></div>
+  <div class="a nd run pulse" style="left:576px;top:520px;width:240px;height:112px"><small>Etapa 3</small><b>Clientes que te compran todos los meses</b><span class="st">modelo de suscripción</span></div>
+  <div class="a nd" style="left:834px;top:520px;width:226px;height:112px;border-color:var(--green);box-shadow:4px 4px 0 var(--green)"><small>Etapa 4</small><b>Escalar a $1M por día</b><span class="st">30% de margen</span></div>
+  <div class="cur" data-path="200,260 560,80 640,320 900,250 700,600 300,600"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M2 2L20 10L11 12L8 21Z" fill="#4262ff" stroke="#fff" stroke-width="1.5"/></svg><span style="background:var(--blue)">Manu</span></div>
+</section>
+
+<!-- ============ REGALO 3 ============ -->
+<section class="cv" id="regalo-3" aria-label="Regalo 3" hidden>
+  <svg class="wires" viewBox="0 0 1120 680">
+    <defs><marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4262ff"/></marker></defs>
+    <path class="wire b" d="M234 270 L264 270" marker-end="url(#ar3)"/>
+    <path class="wire b" d="M434 270 L464 270" marker-end="url(#ar3)"/>
+    <path class="wire b" d="M634 270 L664 270" marker-end="url(#ar3)"/>
+    <path class="wire b" d="M834 270 L864 270" marker-end="url(#ar3)"/>
+  </svg>
+  <div class="a" style="left:40px;top:24px;width:740px"><div class="tag"><b>REGALO 3</b>Sistema de agentes</div><div class="h1">El sistema que <em>renueva tus creativos</em> en automático</div></div>
+  <div class="a sk p" style="left:860px;top:24px;width:210px;height:104px;transform:rotate(3deg)">el que uso en mis marcas, todos los días</div>
+
+  <div class="a fr" style="left:40px;top:170px;width:1040px;height:200px"><span class="ft">Pipeline · corre solo todos los días a las 06:00</span></div>
+  <div class="a nd" style="left:64px;top:208px;width:170px;height:124px"><small>Trigger</small><b>⏰ 06:00</b><span style="font-size:13px;color:var(--muted)">todos los días</span><span class="st">activo</span></div>
+  <div class="a nd" style="left:264px;top:208px;width:170px;height:124px"><small>Agente 1</small><b>Investiga qué funciona en tu nicho</b><span class="st">✓ listo</span></div>
+  <div class="a nd" style="left:464px;top:208px;width:170px;height:124px"><small>Agente 2</small><b>Escribe guiones y hooks</b><span class="st">✓ listo</span></div>
+  <div class="a nd run pulse" style="left:664px;top:208px;width:170px;height:124px"><small>Agente 3</small><b>Arma los estáticos con IA</b><span class="st">generando</span></div>
+  <div class="a nd" style="left:864px;top:208px;width:196px;height:124px;border-color:var(--green);box-shadow:4px 4px 0 var(--green)"><small>Output</small><b>Creativos listos para subir</b><span class="st">+6 hoy</span></div>
+  <span class="packet a" style="left:232px;top:264px;--d:30px"></span>
+  <span class="packet a" style="left:432px;top:264px;--d:30px;animation-delay:.6s"></span>
+  <span class="packet a" style="left:632px;top:264px;--d:30px;animation-delay:1.2s"></span>
+  <span class="packet a" style="left:832px;top:264px;--d:30px;animation-delay:1.8s;background:var(--green);box-shadow:0 0 0 5px #12b76a33"></span>
+
+  <div class="a fr" style="left:40px;top:400px;width:680px;height:250px"><span class="ft">Creativos de hoy</span>
+    <div class="a" style="left:18px;top:14px;right:18px;display:flex;justify-content:space-between;align-items:center"><span class="k">generados a las 06:00</span><span class="chip g"><span class="num" id="cnt">6</span> nuevos</span></div>
+    <div class="a" style="left:18px;top:50px;display:flex;gap:16px">
+      <div class="cr" style="background:linear-gradient(160deg,#4262ff,#8b5cf6)"><p>¿Te cansaste de recomprar cada mes?</p><i></i><em>NUEVO</em></div>
+      <div class="cr" style="background:linear-gradient(160deg,#f59e0b,#f04438);animation-delay:.3s"><p>Lo que nadie te dice de tu rutina</p><i></i><em>NUEVO</em></div>
+      <div class="cr" style="background:linear-gradient(160deg,#12b76a,#0e7c86);animation-delay:.6s"><p>30 días después, esto pasó</p><i></i><em>NUEVO</em></div>
+      <div class="cr" style="background:linear-gradient(160deg,#ec4899,#8b5cf6);animation-delay:.9s"><p>Llega solo, todos los meses</p><i></i><em>NUEVO</em></div>
+      <div class="cr" style="background:linear-gradient(160deg,#0ea5e9,#4262ff);animation-delay:1.2s"><p>Probé 3 marcas y me quedé con esta</p><i></i><em>NUEVO</em></div>
+      <div class="cr" style="background:linear-gradient(160deg,#f97316,#eab308);animation-delay:1.5s"><p>Por qué tu energía cae a las 15 hs</p><i></i><em>NUEVO</em></div>
+    </div>
+  </div>
+  <div class="a fr" style="left:750px;top:400px;width:330px;height:250px"><span class="ft">Esta semana</span>
+    <div class="a" style="left:18px;top:16px;display:grid;gap:2px"><span class="k">Creativos nuevos</span><span class="num" style="font-size:40px">42</span></div>
+    <svg class="a" style="left:18px;top:100px" width="294" height="110" viewBox="0 0 294 110">
+      <g fill="#4262ff"><rect class="gy" x="4" y="22" width="30" height="72" rx="4"/><rect class="gy" x="46" y="22" width="30" height="72" rx="4" style="animation-delay:.08s"/><rect class="gy" x="88" y="22" width="30" height="72" rx="4" style="animation-delay:.16s"/><rect class="gy" x="130" y="22" width="30" height="72" rx="4" style="animation-delay:.24s"/><rect class="gy" x="172" y="22" width="30" height="72" rx="4" style="animation-delay:.32s"/><rect class="gy" x="214" y="22" width="30" height="72" rx="4" style="animation-delay:.4s"/><rect class="gy" x="256" y="22" width="30" height="72" rx="4" fill="#12b76a" style="animation-delay:.48s"/></g>
+      <g font-family="JetBrains Mono" font-size="11" fill="#6b7385" text-anchor="middle"><text x="19" y="108">L</text><text x="61" y="108">M</text><text x="103" y="108">M</text><text x="145" y="108">J</text><text x="187" y="108">V</text><text x="229" y="108">S</text><text x="271" y="108">D</text></g>
+      <text x="4" y="12" font-family="JetBrains Mono" font-size="11" fill="#6b7385">6 por día</text>
+    </svg>
+    <div class="a" style="left:160px;top:30px"><span class="chip r">vos: 0 h grabando</span></div>
+  </div>
+  <div class="cur" data-path="300,560 150,280 560,240 760,280 960,300 900,540"><svg width="22" height="22" viewBox="0 0 22 22"><path d="M2 2L20 10L11 12L8 21Z" fill="#8b5cf6" stroke="#fff" stroke-width="1.5"/></svg><span style="background:var(--violet)">Agente</span></div>
+</section>
+
+    <div class="nav" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="zoom" id="zoom">100%</div>
+  </div>
 </div>
 
 <script>
 const ORDER=["todos","regalo-1","regalo-2","regalo-3"];
+const stage=document.getElementById("stage");
 const views=ORDER.map(id=>document.getElementById(id));
 const tabs=[...document.querySelectorAll(".tabs button")];
 const dots=[...document.querySelectorAll(".nav i")];
 let cur=0;
-function show(i){cur=(i+ORDER.length)%ORDER.length;views.forEach((v,k)=>v.hidden=k!==cur);
+function fit(){const r=stage.getBoundingClientRect();const s=Math.min((r.width-24)/1120,(r.height-60)/680);
+  views.forEach(v=>v.style.transform=`scale(${s}) translate(-50%,-50%) translateY(-14px)`);
+  document.getElementById("zoom").textContent=Math.round(s*100)+"%"}
+function restart(v){v.querySelectorAll(".draw,.gy,.gx,.cr,.row .ok").forEach(el=>{el.style.animation="none";void el.getBoundingClientRect();el.style.animation=""})}
+function show(i){cur=(i+ORDER.length)%ORDER.length;views.forEach((v,k)=>v.hidden=k!==cur);restart(views[cur]);
   tabs.forEach((t,k)=>t.setAttribute("aria-current",k===cur?"true":"false"));dots.forEach((d,k)=>d.classList.toggle("on",k===cur));
-  if(location.hash.slice(1)!==ORDER[cur])history.replaceState(null,"","#"+ORDER[cur]);}
+  if(location.hash.slice(1)!==ORDER[cur])history.replaceState(null,"","#"+ORDER[cur])}
 function fromHash(){const i=ORDER.indexOf(location.hash.slice(1));show(i<0?0:i)}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)show(ORDER.indexOf(b.dataset.go))});
 document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key===" ")show(cur+1);if(e.key==="ArrowLeft")show(cur-1)});
 let sx=null;
-document.addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});
-document.addEventListener("touchend",e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));sx=null});
-window.addEventListener("hashchange",fromHash);
-fromHash();
+stage.addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});
+stage.addEventListener("touchend",e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));sx=null});
+window.addEventListener("hashchange",fromHash);window.addEventListener("resize",fit);
+/* cursores que se mueven por el tablero */
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+document.querySelectorAll(".cur").forEach(c=>{const P=c.dataset.path.split(" ").map(p=>p.split(",").map(Number));let k=0;
+  c.style.transform=`translate(${P[0][0]}px,${P[0][1]}px)`;if(still)return;
+  c.style.transition="transform 1.6s cubic-bezier(.45,.05,.3,1)";
+  setInterval(()=>{k=(k+1)%P.length;c.style.transform=`translate(${P[k][0]}px,${P[k][1]}px)`},1900)});
+fit();fromHash();
 try{navigator.wakeLock&&navigator.wakeLock.request("screen").catch(()=>{})}catch(e){}
 </script>
