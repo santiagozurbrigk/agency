@@ -58,7 +58,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A1-pod · Buen CTR, buen CPC y cero ventas
 
-**Avatar:** Lite A · **Formato:** Llamado al avatar · **Duración:** ~79 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** Lite A · **Formato:** Llamado al avatar · **Duración:** ~87 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al que testea hace tiempo y apaga sin entender por qué
 - **Su dolor:** Tuvo buenas métricas y no vendió, y no entiende por qué
@@ -75,6 +75,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 «El anuncio funcionaba y aun así no vendiste. Si no sabés qué te dice cada número, no es tu culpa: nadie te enseñó qué mirar.»  
 «Testear con criterio es saber, antes de prender la campaña, qué estás midiendo y qué número te dice que sigas o que apagues.»  
+[CAPTURA: dashboard de alumno · $10,4M · 32,5% de margen]  
+«Así testeó un alumno que arrancó de cero, y llegó a facturar $10,4M en un día con 32% de margen.»  
 «Y el primer filtro está antes del testeo: cómo lo vas a vender. Si el producto se termina, como un químico, armás tu marca con modelo de suscripción: el cliente se suscribe una vez y se le cobra solo todos los meses. Ahí no medís si alguien compra una vez: medís si te va a comprar todos los meses.»  
 [TARJETA: «3.943 clientes que me compran todos los meses»]  
 «Con ese criterio armé mis marcas: hoy 3.943 clientes me compran todos los meses.»  
@@ -87,7 +89,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A1-piz · Si apagaste más de 20 testeos…
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~75 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~85 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que testea hace tiempo y apaga sin entender por qué
 - **Su dolor:** No aprende nada de cada testeo
@@ -106,6 +108,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 [SEÑALA (ya dibujado): del otro lado, «MARCA» contento con una lista: «producto · oferta · anuncio · página»]  
 [CAPTURAS: landing y producto de una marca ya escalada de referencia (AG1, Grüns o IM8)]  
 «Esta marca testeó con criterio: antes de gastar un peso supo qué medir en cada paso. Y de ahí escaló.»  
+[CAPTURA: dashboard de alumno · $5,9M · 30,8% de margen]  
+«Y no hace falta ser una marca yankee: un alumno que arrancó de cero, testeando así, llegó a $5,9M en un día con 30% de margen.»  
 «Y no arrancó buscando un producto que pegue: arrancó armando su marca con modelo de suscripción, para que cada cliente le compre todos los meses.»  
 «Funciona así: tu cliente se suscribe una vez, se le cobra solo todos los meses y el producto le llega a su casa sin que tenga que volver a comprarlo.»  
 [CAPTURA: panel de suscriptores]  
@@ -119,7 +123,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A2-piz · Sumá lo que gastaste en testeos
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~85 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~90 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al que testea hace meses, no pega un producto y viene de otras mentorías
 - **Su dolor:** Gastó plata y no aprendió nada
@@ -134,9 +138,11 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 [SEÑALA (ya dibujado): «VOS» triste, al lado escribe «APRENDIZAJE: 0»]  
 «Si la respuesta es nada, no es porque seas malo. Es porque te enseñaron a testear sin criterio.»  
-«Te dijeron que había que tirar productos hasta pegar un winner. Entonces cada testeo fue una apuesta: si no pegaba, apagabas y pasabas al siguiente sin saber por qué había fallado.»  
+«Te dijeron que había que tirar productos hasta pegar un winner. Entonces cada testeo fue una apuesta: si no pegaba, apagabas y pasabas al siguiente.»  
 [REMARCA (ya escrito): «WINNER» y lo tacha]  
 «El winner no existe. Lo que existe es un producto elegido con criterio y una forma de medir qué funciona y qué no.»  
+[CAPTURA: dashboard de alumno · $1,7M · 43,6% de margen]  
+«Un alumno que arrancó de cero, sin pegar ningún winner, hizo $1,7M en un día con 43% de margen.»  
 «Y el primer criterio no es el producto: es cómo lo vendés. Con un químico, que se termina, armás tu marca con modelo de suscripción: el cliente se suscribe una vez y se le cobra solo todos los meses. Ahí no buscás una venta que pegue: buscás un cliente que te compre todos los meses.»  
 [CAPTURA: panel de suscriptores]  
 «Con ese criterio tengo 3.943 clientes que me compran todos los meses.»  
@@ -149,7 +155,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A3-bn · 40 testeos y le faltaba saber qué medía
 
-**Avatar:** Lite A · **Formato:** Objeción en blanco y negro · **Duración:** ~82 s · **Referencia:** [#13](https://www.facebook.com/ads/library/?id=2334587340642119)
+**Avatar:** Lite A · **Formato:** Objeción en blanco y negro · **Duración:** ~87 s · **Referencia:** [#13](https://www.facebook.com/ads/library/?id=2334587340642119)
 
 - **A quién le habla:** Al que cambia de producto cada vez que un testeo no anda
 - **Su dolor:** Cree que el problema es el producto
@@ -169,6 +175,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «Cuando un testeo no anda, la mayoría cambia de producto. Y hace exactamente lo mismo con el siguiente.»  
 «Pero si no sabés qué estás midiendo, el producto número 41 va a terminar igual que los otros 40.»  
 «Un testeo de tres días solo te dice si el producto, aunque sea, se vende. No te dice si puede sostener un negocio a largo plazo o si se te va a caer en el segundo mes.»  
+[CAPTURA: dashboard de alumno · $6,1M · 32,9% de margen]  
+«Un alumno que aprendió a medir esto llegó a $6,1M en un día.»  
 «Lo que hay que medir es si ese cliente te vuelve a comprar. Con un químico lo armás para que pase todos los meses: el cliente se suscribe a tu marca y se le cobra solo. Eso es el modelo de suscripción.»  
 [CAPTURA: panel de suscriptores]  
 «Es lo que mido en mis marcas: 3.943 clientes que me compran todos los meses.»  
@@ -181,7 +189,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A4-piz · Ya pagó una mentoría
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~82 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~83 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al que ya pagó una mentoría y sigue sin vender
 - **Su dolor:** Desconfía y cree que el problema es él
@@ -198,7 +206,9 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «Y seguramente pensaste que el problema eras vos, pero no: te enseñaron un método que depende de la suerte.»  
 [REMARCA (ya escrito): «suerte ✗ · criterio ✓»]  
 «Un método que funciona no depende de un winner. Te dice qué producto elegir, por qué, y qué números mirar antes de salir a testear.»  
-«El mío no arranca buscando un producto que pegue: arranca por cómo lo vas a vender. Con modelo de suscripción, el cliente se suscribe una vez y se le cobra solo todos los meses. Y es una cuenta que podés hacer antes de gastar un peso.»  
+[CAPTURA: resumen del alumno · $6,6M · 24,5% de margen · marca del dashboard tapada]  
+«Con este método, un alumno que arrancó de cero facturó $6,6M en un día.»  
+«El mío no arranca buscando un producto que pegue: arranca por cómo lo vas a vender. Con modelo de suscripción, el cliente se suscribe una vez y se le cobra solo todos los meses.»  
 [CAPTURA: panel de suscriptores]  
 «No te pido que me creas: te muestro mis números. 3.943 clientes que me compran con este modelo.»  
 
@@ -210,7 +220,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A5-piz · Qué hacés el mes siguiente
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~75 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~82 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que pegó un producto y se le cayó al mes
 - **Su dolor:** Las ventas se caen y vuelve a empezar de cero
@@ -225,6 +235,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 «Mes uno: pegaste, vendés, estás feliz. Mes dos: tres tiendas venden lo mismo más barato y tus ventas se caen.»  
 «Y volvés a empezar de cero, buscando otro producto, porque nadie te enseñó a quedarte con los clientes que ya conseguiste.»  
+[CAPTURA: dashboard de alumno · $9,5M · 33% de margen]  
+«Un alumno que dejó de buscar productos que peguen llegó a $9,5M en un día con 33% de margen.»  
 [REMARCA (ya escrito): «1ª venta 5% · 2ª venta 45%»]  
 «La plata está en el mes siguiente: en mi marca, la primera venta me deja 5% de margen por el CPA. La segunda, sin pagar CPA, me deja 45%.»  
 «Con un químico, que se termina y hay que reponer, esa segunda venta puede llegar sola todos los meses si aplicás el modelo de suscripción: el cliente se suscribe una vez y se le cobra solo cada mes.»  
@@ -238,7 +250,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A6-piz · Los que muestran autos
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~73 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~81 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al que desconfía de los mentores que muestran lifestyle
 - **Su dolor:** Le vendieron humo
@@ -257,6 +269,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «Yo no te voy a mostrar un auto. Te voy a mostrar números de todos los meses.»  
 [CAPTURA: panel de suscriptores]  
 «3.943 clientes que me compran todos los meses: se suscribieron una vez y se les cobra solo cada mes. Eso es el modelo de suscripción, y es lo que ningún mentor en Argentina te puede mostrar con sus propias marcas.»  
+[CAPTURA: dashboard de alumno · $6,4M · 30,5% de margen]  
+«Y te muestro los de mis alumnos: uno que arrancó de cero hizo $6,4M en un día con 30% de margen.»  
 
 ### CTA
 
@@ -266,7 +280,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## B1-bn · Miedo a testear
 
-**Avatar:** Lite B · **Formato:** Objeción en blanco y negro · **Duración:** ~74 s · **Referencia:** [#10](https://www.facebook.com/ads/library/?id=1850193042832274)
+**Avatar:** Lite B · **Formato:** Objeción en blanco y negro · **Duración:** ~78 s · **Referencia:** [#10](https://www.facebook.com/ads/library/?id=1850193042832274)
 
 - **A quién le habla:** Al que arranca con sus ahorros y tiene miedo
 - **Su dolor:** Miedo a perder la plata que juntó
@@ -284,6 +298,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «Si la plata que vas a poner es la que juntaste, testear como te enseñan es apostar: tirás un producto, si en tres días no vende lo apagás, y la plata se fue.»  
 «El miedo no es el problema. El problema es salir sin criterio.»  
 «Antes de poner un peso, yo paso cada producto por un filtro: un agente que me dice si conviene testearlo o no.»  
+[CAPTURA: dashboard de alumno · $2,3M en un día]  
+«Así arrancó un alumno desde cero, y ya hace días de $2,3M.»  
 «Y lo que pasa el filtro lo vendo con modelo de suscripción: el cliente se suscribe una vez y se le cobra solo todos los meses. No necesitás que explote: necesitás que el que te compró te siga comprando.»  
 [CAPTURA: panel de suscriptores]  
 «Así armé mis marcas: 3.943 clientes que me compran todos los meses.»  
@@ -296,7 +312,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## B2-pod · Tus ahorros no van a un winner
 
-**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~75 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
+**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~83 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
 
 - **A quién le habla:** Al que arranca con plata contada
 - **Su dolor:** Una sola bala: no le alcanza para testear hasta pegar
@@ -311,6 +327,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «Buscar un winner es testear producto tras producto hasta que uno pegue. Con ahorros contados, se te termina la plata antes.»  
 «Y aunque lo pegues, a los dos meses te lo copian y volvés a empezar con menos plata.»  
 «Con plata limitada necesitás que cada venta te rinda más de una vez.»  
+[CAPTURA: dashboard de alumno · $18,3M · 23% de margen]  
+«Un alumno que arrancó de cero, sin depender de un winner, llegó a $18,3M en un día con 23% de margen.»  
 «Eso pasa cuando armás tu marca con modelo de suscripción: con un químico, que se termina, el cliente se suscribe una vez y se le cobra solo todos los meses. La primera venta te deja un cliente, no una venta suelta.»  
 [TARJETA: «3.943 clientes que me compran todos los meses»]  
 «No necesitás ganarle a la primera venta: la ganancia llega con la segunda, la tercera y la cuarta. Así tengo 3.943 clientes.»  
@@ -323,7 +341,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## B3-pod · Vivir del ecom con un winner
 
-**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~74 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351) · [#11](https://www.facebook.com/ads/library/?id=1596314358918412)
+**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~83 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351) · [#11](https://www.facebook.com/ads/library/?id=1596314358918412)
 
 - **A quién le habla:** Al que quiere vivir del ecom
 - **Su dolor:** Un winner no le da estabilidad
@@ -338,6 +356,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «La mayoría de los que me escriben quieren eso: dejar de depender de un winner, armar una marca a largo plazo y vivir de esto.»  
 «Testean, pega uno y sienten que ya está. Y al mes otros venden lo mismo más barato y las ventas se caen.»  
 «Lo que da seguridad y estabilidad es plata que entra todos los meses, sin salir a buscarla de nuevo.»  
+[CAPTURA: 1 de noviembre · 810 órdenes · $45M]  
+«Un alumno que arrancó de cero hoy vive de su marca: el 1 de noviembre hizo 810 órdenes y $45M en un solo día.»  
 «Con un químico, que se termina, el cliente se suscribe una vez y se le cobra solo cada cuatro semanas. Eso es el modelo de suscripción: se parece más a cobrar una cuota que a vender un producto.»  
 [TARJETA: «3.943 clientes · 7,2% de bajas»]  
 «Yo tengo 3.943 personas que me compran así, con 7,2% de bajas.»  
@@ -350,7 +370,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## B3-mesa · Vivir del ecom con un winner
 
-**Avatar:** Lite B · **Formato:** Objeción sentado en la mesa · **Duración:** ~75 s · **Referencia:** [#18](https://www.facebook.com/ads/library/?id=1114350231648249)
+**Avatar:** Lite B · **Formato:** Objeción sentado en la mesa · **Duración:** ~80 s · **Referencia:** [#18](https://www.facebook.com/ads/library/?id=1114350231648249)
 
 - **A quién le habla:** Al que quiere vivir del ecom con un winner
 - **Su dolor:** Un winner le da un buen mes, no estabilidad
@@ -367,6 +387,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 «Te lo digo porque lo veo todas las semanas: pega un producto, te ilusionás, y al mes te lo copian.»  
 «Lo que te deja vivir de esto es saber cuánto vas a vender el mes que viene.»  
+[CAPTURA: dashboard de alumno · $17,8M · 23,9% de margen]  
+«Un alumno que arrancó de cero hoy tiene días de $17,8M con 24% de margen.»  
 «Eso pasa cuando tus clientes te compran todos los meses. Con un químico, que se termina y hay que reponer, se puede. Se llama modelo de suscripción.»  
 «Funciona así: tu cliente se suscribe una vez, se le cobra solo todos los meses y el producto le llega a su casa sin que tenga que volver a comprarlo.»  
 «Yo tengo 3.943 clientes así. Y casi ninguna marca que veo en Argentina lo está haciendo.»  
@@ -379,7 +401,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## B4-piz · Pegaste un winner y creés que ya está
 
-**Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~70 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
+**Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~77 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
 
 - **A quién le habla:** Al que pegó un winner y cree que ya está
 - **Su dolor:** Lo que vende hoy se cae mañana
@@ -395,6 +417,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 [REMARCA (ya escrito): «1 mes después» y señala: «VOS» triste]  
 «Un mes después te salen competidores, te baja el precio, el CPA te sale más caro y las ventas se van para abajo.»  
 «Al producto que vende le salen copias. Al cliente que ya te compra todos los meses, no.»  
+[CAPTURA: dashboard de alumno · $34,2M en un día]  
+«Un alumno que arrancó de cero, sin depender de un winner, ya hace días de $34,2M.»  
 «Con un químico, que se termina, podés hacer que cada cliente se quede comprándote todos los meses. Eso se llama modelo de suscripción.»  
 «Funciona así: tu cliente se suscribe una vez, se le cobra solo todos los meses y el producto le llega a su casa sin que tenga que volver a comprarlo.»  
 [CAPTURA: panel de suscriptores]  
@@ -408,7 +432,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## B5-piz · Lo que tiene tu sueldo
 
-**Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~72 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~77 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que no se anima a largar el sueldo
 - **Su dolor:** No saber cuánto va a entrar el mes que viene
@@ -423,6 +447,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 «Por eso da miedo largar el laburo. En el ecommerce como te lo enseñaron, cada mes arranca en cero.»  
 «Pero se puede saber. Si tus clientes te compran todos los meses, el mes arranca con un piso: ya sabés cuántos te van a comprar.»  
+[CAPTURA: dashboard de alumno · $16,2M en un día]  
+«Un alumno que arrancó de cero ya hace días de $16,2M.»  
 «Con productos que se terminan, como los químicos, eso se arma. Se llama modelo de suscripción.»  
 «Funciona así: tu cliente se suscribe una vez, se le cobra solo todos los meses y el producto le llega a su casa sin que tenga que volver a comprarlo.»  
 [CAPTURA: panel de suscriptores]  
@@ -436,7 +462,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## O1-pod · 10% de profit
 
-**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~80 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~89 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al dueño de marca con 10% de profit
 - **Su dolor:** Un día que sube el CPA le come el margen
@@ -449,7 +475,9 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### CUERPO
 
-«Es lo que les pasa a la mayoría de las marcas que veo: facturan bien, y cada noche, cuando abren el Ads Manager para ver cómo les fue el día, rezan para que el CPA no se haya disparado.»  
+«Es lo que les pasa a la mayoría de las marcas que veo: cada noche abren el Ads Manager para ver cómo les fue el día y rezan para que el CPA no se haya disparado.»  
+[CAPTURA: antes y después del margen de una marca cliente, sin nombre ni producto]  
+«A una marca que trabaja conmigo le pasaba exactamente eso: perdía plata con cada venta. Nos metimos en sus números y hoy tiene 40% de margen.»  
 «El margen que falta no está en la primera venta. Está en la segunda.»  
 [TARJETA: «1ª venta: 5% de margen · 2ª venta: 45%»]  
 «En mi marca, la primera venta me deja 5% de margen por el CPA. La segunda, al mismo cliente y sin pagar CPA, me deja 45%.»  
@@ -464,7 +492,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## O1-piz · 10% de profit
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~68 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~78 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al dueño de marca con 10% de profit
 - **Su dolor:** Un día que sube el CPA le come el margen
@@ -483,6 +511,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 [REMARCA (ya escrito): «2ª VENTA: 45%»]  
 «La segunda, al mismo cliente y sin pagar CPA: 45%.»  
 «El problema es que en compra única el cliente se olvida de vos y esa segunda nunca llega.»  
+[CAPTURA: antes y después del margen de una marca cliente, sin nombre ni producto]  
+«A una marca que trabaja conmigo le pasaba eso: perdía plata con cada venta. Nos metimos en sus números y hoy tiene 40% de margen.»  
 «Con modelo de suscripción, con cobro automático todos los meses, la segunda, la tercera y la cuarta se cobran solas.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 [CAPTURA: panel de suscriptores]  
@@ -496,7 +526,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## O2-pod · 50 palos y sin sueldo
 
-**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~78 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~85 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al dueño que factura mucho y no le queda plata
 - **Su dolor:** Factura y no se puede pagar un sueldo
@@ -511,6 +541,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CUERPO
 
 «Es que cada mes le vendés a gente nueva. Y a la gente nueva la pagás con pauta, cada vez más cara.»  
+[CAPTURA: dashboard · margen +25% · ganancia +49% contra el período anterior]  
+«Una marca que trabaja conmigo subió su margen un 25% y su ganancia un 49% en el mismo período.»  
 «El margen está en el cliente que vuelve: en mi marca, la primera venta me deja 5% de margen por el CPA y la segunda, sin pagar CPA, 45%.»  
 «Con modelo de suscripción, el cliente se suscribe y se le cobra en automático todos los meses.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
@@ -614,7 +646,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## O6-piz · $50.000 de CPA y 40% de margen
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~80 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~85 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al dueño al que el CPA le come el margen
 - **Su dolor:** Con un CPA alto apaga campañas
@@ -632,6 +664,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 [REMARCA (ya escrito): «1 cliente → mes 1, mes 2, mes 3…»]  
 «Lo que me cuesta conseguirlo lo recupero con las compras que vienen después, sin volver a pagar pauta.»  
 «El CPA va a seguir subiendo para todos. Gana el que puede bancarse un CPA más alto, y para eso tu cliente tiene que volver.»  
+[CAPTURA: dashboard de alumno · $10,4M · 32,5% de margen]  
+«Un alumno que trabaja así tiene 32% de margen en días de $10,4M.»  
 «Con modelo de suscripción, el cliente se suscribe y se le cobra en automático todos los meses.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 [CAPTURA: panel de suscriptores]  
@@ -701,7 +735,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## M3-piz · El triple de CPA y rentables
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~74 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~80 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al dueño al que el CPA le come el margen
 - **Su dolor:** Paga cada vez más por cliente
@@ -718,6 +752,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 [REMARCA (ya escrito): «CPA: $50.000»]  
 «Te doy mi caso: hoy tengo $50.000 de CPA. Para la mayoría, eso es apagar la campaña.»  
 «A mí me cierra porque ese cliente me compra todos los meses. Cada cliente vale más, entonces me banco un CPA más alto y sigo siendo rentable.»  
+[CAPTURA: dashboard de alumno · $1,7M · 43,6% de margen]  
+«Y no soy solo yo: un alumno que arrancó de cero trabaja con 43% de margen.»  
 «Eso es el modelo de suscripción: el cliente se suscribe y se le cobra en automático todos los meses. Y se instala sin frenar lo que hoy vendés.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 [CAPTURA: panel de suscriptores]  
@@ -731,7 +767,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## M4-pod · Arrancar en 2027
 
-**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~71 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
+**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~78 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
 
 - **A quién le habla:** Al que va a arrancar en 2027 con sus ahorros
 - **Su dolor:** Miedo a quemar los ahorros testeando a ciegas
@@ -745,6 +781,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 «Hace cinco años arrancabas testeando productos hasta que uno pegaba. Hoy el CPM está caro, todos venden lo mismo y testear a ciegas te come los ahorros antes de que algo pegue.»  
 «La forma nueva arranca con criterio: armar tu marca para que el cliente se suscriba una vez y se le cobre solo todos los meses. Con un químico, que se termina y se repone, encaja perfecto.»  
+[CAPTURA: dashboard de alumno · $1,7M · 43,6% de margen]  
+«Así arrancó un alumno desde cero, y llegó a $1,7M en un día con 43% de margen.»  
 «Eso es el modelo de suscripción. Afuera ya es lo normal; acá recién empieza.»  
 [TARJETA: «3.943 clientes que me compran todos los meses»]  
 «Yo tengo 3.943 clientes así. Y el que entra primero se queda con los clientes.»  

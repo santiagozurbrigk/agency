@@ -1,5 +1,13 @@
 # Testimonios de alumnos (capturas)
 
+## Regla de uso (30/11/2026)
+
+- **Se pueden usar todas las capturas**, las de José y las que no tienen nombre. Son de clientes reales; los nombres faltan porque no se anotaron al juntarlas, no porque sean dudosas.
+- **José se puede usar como alumno:** fue cliente y sigue siendo cliente, además de ser parte del equipo.
+- **Ninguna es de modelo de suscripción.** Son alumnos que arrancaron de cero y lograron ese número sin depender de un winner. Sirven como prueba en todo lo que no necesite prueba de suscripción: testear con criterio, arrancar de cero, vivir del ecom, margen. **Nunca como prueba del modelo de suscripción**; esa prueba es solo el panel de Manu.
+- En las piezas se nombran como «un alumno que arrancó de cero» o «una marca que trabaja conmigo», sin nombre de marca ni producto.
+- La idea es usarlos al máximo: en este nicho son la prueba más fuerte.
+
 Guardadas el 03/11/2026. Montos en pesos argentinos, tal como salen en las capturas.
 
 | Archivo | De quién | Qué muestra |
