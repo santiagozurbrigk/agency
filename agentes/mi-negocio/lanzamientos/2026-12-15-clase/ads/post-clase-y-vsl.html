@@ -1,0 +1,194 @@
+<title>Post-clase y VSL 15/12</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Documento de guiones: columna única de lectura, tarjetas por anuncio; naranja = indicación, tinta = lo que se dice. */
+:root{--bg:#f6f7f9;--card:#fff;--fg:#17191f;--muted:#5d6472;--line:#e2e5ea;--acc:#3557e0;--dir:#a3540f;--dir-soft:#fff4e3;--ok:#1d8a52;--ok-soft:#e6f6ee;--h:"Space Grotesk",Inter,system-ui,sans-serif;--b:Inter,system-ui,-apple-system,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111318;--card:#1a1d24;--fg:#eceef2;--muted:#9aa2b1;--line:#2b303a;--acc:#7f9bff;--dir:#f0a95b;--dir-soft:#2a2116;--ok:#57d394;--ok-soft:#16281f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111318;--card:#1a1d24;--fg:#eceef2;--muted:#9aa2b1;--line:#2b303a;--acc:#7f9bff;--dir:#f0a95b;--dir-soft:#2a2116;--ok:#57d394;--ok-soft:#16281f;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--b);font-size:16px;line-height:1.55}
+.w{max-width:880px;margin:0 auto;padding-block:32px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font-family:var(--h);font-size:clamp(28px,5vw,40px);line-height:1.1;margin:0 0 8px;text-wrap:balance}
+h2{font-family:var(--h);font-size:24px;margin:44px 0 6px}
+h3{font-family:var(--h);font-size:19px;margin:0}
+.sub{color:var(--muted);margin:0 0 20px;max-width:65ch}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+nav a{color:var(--acc);text-decoration:none;font-weight:600;font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}
+ul.r{margin:8px 0 0;padding-left:20px;max-width:70ch}ul.r li{margin:4px 0}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-top:16px;overflow:hidden}
+.hd{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.id{font-family:var(--h);font-weight:700;color:var(--acc)}
+.pill{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.copy{margin-left:auto;font:inherit;font-size:13px;font-weight:600;color:var(--acc);background:none;border:1px solid var(--line);border-radius:8px;padding:5px 10px;cursor:pointer}
+.copy:focus-visible{outline:2px solid var(--acc)}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 18px;padding:12px 18px;background:var(--bg);font-size:14px}
+.meta b{display:block;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.body{padding:14px 18px 18px}
+.say{margin:0 0 10px;font-size:17px}
+.dir{display:block;margin:0 0 10px;font-size:14px;color:var(--dir);background:var(--dir-soft);border-radius:6px;padding:4px 8px}
+.blk{font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--muted);margin:14px 0 6px}
+.blk:first-child{margin-top:0}
+.proof{padding:10px 18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.ok{display:inline-block;font-size:12px;font-weight:600;color:var(--ok);background:var(--ok-soft);border-radius:999px;padding:2px 9px}
+.note{background:var(--dir-soft);border-radius:12px;padding:12px 16px;margin-top:14px;font-size:15px}
+code{font-size:.9em;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:1px 5px}
+ol.r{margin:8px 0 0;padding-left:22px;max-width:70ch}ol.r li{margin:6px 0}
+.sc h3{font-size:17px}.sc .body{padding-top:16px}
+</style>
+<div class="w">
+<h1>Post-clase y VSL · clase 15/12</h1>
+<nav><a href="#datos-que-usan">Datos que usan</a><a href="#anuncios-post-clase">Anuncios post-clase</a><a href="#vsl-de-registro">VSL de registro</a><a href="#vsl-de-la-thank-you-page">VSL de la thank you page</a><a href="#para-completar-antes-de-grabar">Para completar antes de grabar</a></nav>
+<p class="sub" style="margin:10px 0">3 anuncios post-clase, el VSL de la página de registro (con una apertura para cada landing) y el VSL de la thank you page. Lo que está entre corchetes no se dice: es lo que se hace con la cámara o lo que pone edición.</p>
+<h2 id="datos-que-usan">Datos que usan</h2>
+<div class="tbl"><table><tr><th>Dato</th><th>Qué se usa</th><th>Estado</th></tr><tr><td>Clase</td><td>Martes 15 de diciembre, 18 hs de Argentina, por Zoom. En vivo, privada y gratis.</td><td>Confirmado</td></tr><tr><td>Regalos 1 a 3</td><td>Agente filtro de productos · estrategia para tu primer millón por día · sistema que renueva tus creativos. Solo para los que estén en vivo.</td><td>Confirmado (30/11)</td></tr><tr><td>Repetición</td><td>Hay. Se manda por el grupo de WhatsApp y por historias.</td><td>Confirmado</td></tr><tr><td>Cierre de la venta</td><td>Viernes 18 de diciembre.</td><td>Confirmado · falta la hora</td></tr><tr><td>Bonus de compra</td><td>Regalo 4: revisamos tu producto o tu tienda juntos, 1 a 1, para todos los que entran. Regalo 5: USD 1.000 de descuento para los primeros 10.</td><td>De la narrativa</td></tr><tr><td>Cómo se entra</td><td>Se aplica con un formulario y el equipo contacta. Qué oferta recibe cada uno se decide en la llamada, no en el anuncio.</td><td>De la narrativa</td></tr><tr><td>Números</td><td>275 millones por mes · 40% de margen · 3.943 clientes que compran todos los meses · 7,2% de bajas · 5% en la primera venta y 45% desde la segunda · $50.000 por cliente.</td><td>Los mismos de todos los ads</td></tr></table></div>
+<h2 id="anuncios-post-clase">Anuncios post-clase · 3 piezas</h2>
+<p class="sub" style="margin:10px 0">Corren del martes 15/12 a la noche (después de la clase) hasta el cierre del viernes 18/12. Un anuncio, un paso. El copy va completo en el caption; el creativo es un selfie corto de Manu diciendo lo mismo, o una placa con la captura.</p>
+<div class="tbl"><table><tr><th></th><th>AD 1 · Aplicación</th><th>AD 2 · Repetición</th><th>AD 3 · Último día</th></tr><tr><td>Para quién</td><td>Los que estuvieron en la clase y no aplicaron</td><td>Los anotados que no entraron (excluir asistentes y aplicados)</td><td>Todos los anotados que no aplicaron</td></tr><tr><td>Qué pide</td><td>Aplicar</td><td>Mirar la repetición</td><td>Aplicar antes de que cierre</td></tr><tr><td>Cuándo</td><td>Miércoles 16 al viernes 18</td><td>Miércoles 16 al viernes 18</td><td>Solo el viernes 18</td></tr><tr><td>Destino</td><td><code>[LINK APLICACIÓN]</code></td><td><code>[LINK REPETICIÓN]</code></td><td><code>[LINK APLICACIÓN]</code></td></tr></table></div>
+<article class="sc"><div class="hd"><h3>AD 1 · Aplicación (selfie, 40–50 s)</h3><button class="copy" type="button">Copiar</button></div><div class="body">
+<p class="sub" style="margin:10px 0"><b>Look:</b> remera negra · escritorio de frente · con la compu y el panel abiertos</p>
+<p class="say">Estuviste en la clase y todavía no aplicaste. Te hablo a vos.</p>
+<p class="say">Lo que viste el martes no es teoría. Es lo que hago en mis marcas: 275 millones por mes, con 3.943 clientes que me compran todos los meses.</p>
+<span class="dir">[Edición: panel de suscriptores]</span>
+<p class="say">Y lo que viste de los alumnos tampoco: 10,4 millones en un día con un 32% de margen, arrancando de cero.</p>
+<span class="dir">[Edición: dashboard del alumno · $10,4M · 32,5%]</span>
+<p class="say">En Génesis lo aplicás en tu marca, conmigo al lado y con los números de tu tienda. No te lo armo yo: lo armás vos, paso por paso, y yo me meto en tu tienda con vos.</p>
+<p class="say">Los que entran se llevan una revisión 1 a 1 de su producto o su tienda. Y los primeros 10, USD 1.000 de descuento.</p>
+<p class="say">Cierra este viernes 18. Cuando digo que cierra, cierra.</p>
+<p class="say">Si no querés seguir arrancando cada mes de cero, tocá acá abajo y completá la aplicación. Mi equipo te contacta.</p>
+</div></article>
+<article class="sc"><div class="hd"><h3>AD 2 · Repetición (selfie, 35–45 s)</h3><button class="copy" type="button">Copiar</button></div><div class="body">
+<p class="sub" style="margin:10px 0"><b>Look:</b> buzo gris · balcón · sin auriculares</p>
+<p class="say">Te anotaste a la clase del martes y no pudiste entrar. Tranqui: la dejé grabada.</p>
+<p class="say">Ahí muestro cómo hago 275 millones por mes con un 40% de margen. Y por qué en la primera venta gano un 5%, pero desde la segunda gano un 45%.</p>
+<p class="say">Eso es el modelo de suscripción: el mismo cliente te compra todos los meses. En Argentina casi nadie vende así todavía.</p>
+<p class="say">La oferta que di al final de la clase sigue abierta hasta este viernes 18. Después se cierra.</p>
+<p class="say">Mirala ahora, antes del viernes. Tocá acá abajo.</p>
+</div></article>
+<article class="sc"><div class="hd"><h3>AD 3 · Último día (selfie o placa, 20–30 s)</h3><button class="copy" type="button">Copiar</button></div><div class="body">
+<p class="sub" style="margin:10px 0"><b>Look:</b> camisa clara · escritorio a la espalda</p>
+<p class="say">Hoy viernes 18 cierra Génesis.</p>
+<p class="say">Si estuviste en la clase o viste la repetición, ya sabés lo que hay adentro.</p>
+<p class="say">Hoy es el último día para aplicar. Y los primeros 10 que entran se llevan USD 1.000 de descuento.</p>
+<p class="say">Tocá acá abajo y completá la aplicación. Mi equipo te contacta hoy.</p>
+<p class="sub" style="margin:10px 0"><b>Placa (si va como imagen):</b></p>
+<div class="tbl"><table><tr><th>Elemento</th><th>Texto</th></tr><tr><td>Titular</td><td><b>HOY CIERRA GÉNESIS</b></td></tr><tr><td>Bajada</td><td>La aplicación cierra este viernes 18</td></tr><tr><td>Debajo</td><td>Revisión 1 a 1 de tu tienda para todos los que entran</td></tr><tr><td>Botón</td><td><b>APLICÁ ACÁ</b></td></tr></table></div>
+</div></article>
+<h2 id="vsl-de-registro">VSL de registro · ~4 min</h2>
+<p class="sub" style="margin:10px 0">Uno solo para las dos landings. Lo único que cambia es la apertura (Bloque 1): se graban las dos y cada landing usa la suya. Del Bloque 2 en adelante es igual.</p>
+<p class="sub" style="margin:10px 0"><b>Look:</b> remera negra lisa · escritorio de frente · plano medio, mirando a cámara</p>
+<article class="sc"><div class="hd"><h3>Bloque 1 · Apertura (versión A · landing Lite)</h3><button class="copy" type="button">Copiar</button></div><div class="body">
+<p class="say">Llegaste al lugar correcto.</p>
+<p class="say">El martes 15 de diciembre te muestro cómo llegar a tu primer millón por día estable con un ecommerce de químicos.</p>
+<p class="say">Paso a paso, con mis números reales.</p>
+<p class="say">Sin "miles de testeos y ninguna explicación de por qué apagarlo".</p>
+<p class="say">Sin "mandarte a ciegas y perder plata, tiempo y frustrarte".</p>
+<p class="say">Y sin "no saber por dónde empezar".</p>
+<p class="say">Quedate hasta el final. Te cuento qué vas a ver en la clase.</p>
+</div></article>
+<article class="sc"><div class="hd"><h3>Bloque 1 · Apertura (versión B · landing OS)</h3><button class="copy" type="button">Copiar</button></div><div class="body">
+<p class="say">Llegaste al lugar correcto.</p>
+<p class="say">El martes 15 de diciembre te muestro cómo escalar tu ecommerce de químicos a 100 millones por mes.</p>
+<p class="say">Paso a paso, con mis números reales.</p>
+<p class="say">Sin "cuando no renovamos, nos suben los CPA".</p>
+<p class="say">Sin depender de tu "producción de creativos".</p>
+<p class="say">Y sin volver a decir "escalamos varios productos, pero nunca perduramos".</p>
+<p class="say">Quedate hasta el final. Te cuento qué vas a ver en la clase.</p>
+</div></article>
+<article class="sc"><div class="hd"><h3>Bloque 2 · Quién soy</h3><button class="copy" type="button">Copiar</button></div><div class="body">
+<p class="say">Soy Manu. Mis marcas facturan 275 millones por mes, con un 40% de margen.</p>
+<p class="say">Y tienen 3.943 clientes que me compran todos los meses. En Argentina.</p>
+<span class="dir">[En pantalla: captura de la facturación del mes y panel de suscriptores, con la marca y el producto tapados]</span>
+</div></article>
+<article class="sc"><div class="hd"><h3>Bloque 3 · La pieza que falta</h3><button class="copy" type="button">Copiar</button></div><div class="body">
+<p class="say">Ya sé lo que probaste.</p>
+<p class="say">Testeaste producto tras producto. Subiste la pauta. Cambiaste creativos.</p>
+<p class="say">Capaz hasta pagaste una mentoría que te enseñó a buscar un winner.</p>
+<p class="say">Y la cadena es siempre la misma. Pegás un producto, lo escalás, te salen competidores.</p>
+<p class="say">Te suben los CPM, por ende te suben los CPA. Y dejás de ser rentable.</p>
+<p class="say">No es que hiciste algo mal.</p>
+<p class="say">Te falta una pieza. Una que nadie te mostró con números reales.</p>
+<p class="say">Esa pieza te la muestro el martes, en vivo.</p>
+</div></article>
+<article class="sc"><div class="hd"><h3>Bloque 4 · Big idea + mecanismo</h3><button class="copy" type="button">Copiar</button></div><div class="body">
+<p class="say">Todos te dicen lo mismo: buscá un winner y bajá el CPA.</p>
+<p class="say">Y es exactamente al revés.</p>
+<p class="say">No ganás vendiendo una vez. Ganás con el cliente que te compra todos los meses.</p>
+<p class="say">En la primera venta yo gano un 5%. Desde la segunda, un 45%. La plata está ahí.</p>
+<p class="say">Eso se llama modelo de suscripción. Y en Argentina casi nadie vende así todavía.</p>
+<p class="say">Por eso puedo pagar 50.000 pesos por cada cliente, mucho más que mi competencia, y seguir con un 40% de margen.</p>
+<p class="say">Lo que hice para llegar ahí tiene nombre: el Método B.A.S.E.</p>
+<p class="say">Lo probé primero en mis marcas. Y el martes te lo muestro paso a paso.</p>
+</div></article>
+<article class="sc"><div class="hd"><h3>Bloque 5 · Qué te llevás</h3><button class="copy" type="button">Copiar</button></div><div class="body">
+<p class="say">En la clase:</p>
+<p class="say">Vas a ver qué producto elegir antes de gastar un peso en pauta, para no testear más a ciegas.</p>
+<p class="say">Vas a entender por qué la segunda venta vale más que la primera, y qué mirar en cada testeo.</p>
+<p class="say">Vas a descubrir cómo hago que el mismo cliente me compre todos los meses, con mis números en pantalla.</p>
+<p class="say">Y vas a salir sabiendo en qué escalón estás hoy y cuál es el siguiente. Arranques de cero o ya factures.</p>
+</div></article>
+<article class="sc"><div class="hd"><h3>Bloque 6 · En vivo, ahora y gratis</h3><button class="copy" type="button">Copiar</button></div><div class="body">
+<p class="say">La clase es el martes 15 de diciembre, a las 18 de Argentina.</p>
+<p class="say">En vivo, privada y gratis.</p>
+<p class="say">¿Por qué en vivo? Porque abro mis números en pantalla y te muestro cada paso, en orden.</p>
+<p class="say">Es lo mismo que veo 1 a 1 con las marcas que trabajan conmigo. Esta vez lo muestro abierto.</p>
+<p class="say">Y a los que estén en vivo les regalo tres cosas.</p>
+<span class="dir">[En pantalla: la página de los regalos, una pantalla por regalo, mientras Manu los nombra]</span>
+<p class="say">El agente que filtra tus productos antes de testear.</p>
+<p class="say">La estrategia para tu primer millón por día, estable y con 30% de margen.</p>
+<p class="say">Y el sistema que uso en mis marcas para que me renueve los creativos en automático todos los días.</p>
+<p class="say">Los regalos son solo para los que estén en vivo.</p>
+</div></article>
+<article class="sc"><div class="hd"><h3>Bloque 7 · CTA</h3><button class="copy" type="button">Copiar</button></div><div class="body">
+<p class="say">Completá el formulario que está abajo de este video. Te lleva menos de 30 segundos.</p>
+<p class="say">Poné bien tu WhatsApp, porque por ahí te llega todo.</p>
+<p class="say">Cuando termines, vas a ver una página con un solo paso: entrar al grupo de WhatsApp de los anotados. No la cierres sin entrar.</p>
+<p class="say">Ahí te llega el link de Zoom de la clase, el martes, 15 minutos antes de arrancar.</p>
+<p class="say">Es privada: si no te anotás, no podés entrar.</p>
+<p class="say">Te espero el martes 15 a las 18.</p>
+<p class="sub" style="margin:10px 0"><b>Notas de edición:</b></p>
+<ul class="r"><li>Banda fija arriba todo el video: <b>MARTES 15/12 · 18 HS · EN VIVO</b>.</li><li>«MARTES 15 DE DICIEMBRE» en grande cada vez que Manu dice la fecha.</li><li>Cortes a pantalla: facturación y panel (Bloque 2), la cuenta 5% → 45% escrita (Bloque 4), la página de los regalos (Bloque 6). En todas las capturas, marca y producto tapados.</li><li>En el Bloque 7, flecha hacia abajo al formulario e ícono de WhatsApp.</li></ul>
+</div></article>
+<h2 id="vsl-de-la-thank-you-page">VSL de la thank you page · ~1 min 30 s</h2>
+<p class="sub" style="margin:10px 0">Un solo trabajo: que entre al grupo de WhatsApp. No hay mail que confirmar: todo llega por el grupo. Sirve para las dos landings.</p>
+<p class="sub" style="margin:10px 0"><b>Look:</b> buzo gris liso · escritorio a la espalda · distinto del VSL de registro, así se nota que es otro video</p>
+<article class="sc"><div class="hd"><h3>0:00 – 0:15 · Felicitaciones + mitad de camino</h3><button class="copy" type="button">Copiar</button></div><div class="body">
+<p class="say">Bien ahí. Ya te anotaste a la clase del martes 15.</p>
+<p class="say">Pero ojo: todavía no estás adentro.</p>
+<p class="say">Te falta un solo paso, y te lleva diez segundos. No cierres esta página sin hacerlo.</p>
+</div></article>
+<article class="sc"><div class="hd"><h3>0:15 – 0:50 · El grupo de WhatsApp</h3><button class="copy" type="button">Copiar</button></div><div class="body">
+<p class="say">Tocá el botón de acá abajo y entrá al grupo de WhatsApp.</p>
+<p class="say">¿Por qué importa? Porque el link de Zoom de la clase no te llega por mail. Te llega por el grupo, el martes, 15 minutos antes de arrancar.</p>
+<p class="say">Si no estás en el grupo, te quedás afuera.</p>
+<p class="say">Y en estos días te voy pasando ahí lo que uso en mis marcas, para que llegues a la clase con la cabeza lista.</p>
+<p class="say">Y te dejo un regalo solo para los del grupo: [REGALO DEL GRUPO].</p>
+<span class="dir">[Si no hay regalo del grupo, cortá esta última frase]</span>
+</div></article>
+<article class="sc"><div class="hd"><h3>0:50 – 1:20 · Los regalos de la clase + lo que está en juego</h3><button class="copy" type="button">Copiar</button></div><div class="body">
+<p class="say">La clase es el martes 15 de diciembre, a las 18 de Argentina. En vivo.</p>
+<p class="say">Y si estás en vivo, te llevás los tres regalos. Los tenés acá abajo.</p>
+<p class="say">Son solo para los que estén en vivo.</p>
+<p class="say">Anotarte y no entrar al grupo es como tirar otro testeo a ciegas.</p>
+<p class="say">Hacés lo mismo de siempre, y te comés el mismo resultado.</p>
+</div></article>
+<article class="sc"><div class="hd"><h3>1:20 – 1:45 · Cierre paso a paso</h3><button class="copy" type="button">Copiar</button></div><div class="body">
+<p class="say">Entonces, dos cosas.</p>
+<p class="say">Uno: tocá el botón y entrá al grupo de WhatsApp.</p>
+<p class="say">Dos: agendalo en tu calendario con el otro botón, así el martes no se te pasa.</p>
+<p class="say">Y listo. Ya estás adentro.</p>
+<p class="say">Nos vemos el martes 15 a las 18. Te espero.</p>
+<p class="sub" style="margin:10px 0"><b>Headline de la página (opciones):</b></p>
+<ol class="r"><li>«Todavía no estás adentro: te falta un paso»</li><li>«Tu lugar está a 10 segundos de quedar confirmado»</li></ol>
+<p class="sub" style="margin:10px 0"><b>Antes de publicar:</b></p>
+<ul class="r"><li>Botón grande al grupo nuevo de WhatsApp y botón de Google Calendar (martes 15/12, 18 hs de Argentina).</li><li>Debajo del video, los 3 regalos con el texto «Solo para los que estén en vivo».</li><li>Medir desde el primer día: % que entra al grupo (miembros ÷ anotados) y play rate del video.</li></ul>
+</div></article>
+<h2 id="para-completar-antes-de-grabar">Para completar antes de grabar</h2>
+<ol class="r"><li><b>Hora del cierre del viernes 18</b> (AD 1, AD 2 y AD 3 dicen «viernes 18» sin hora).</li><li><b>Regalo del grupo de WhatsApp</b> (VSL de la thank you). En el 17/11 fue la Cuenta del CPA. Si no hay, se corta la frase.</li><li><b>Links:</b> <code>[LINK APLICACIÓN]</code> y <code>[LINK REPETICIÓN]</code> para los anuncios post-clase.</li><li><b>El descuento de USD 1.000:</b> la narrativa marca el riesgo de mostrar un precio de referencia que nunca se cobra. Los anuncios dicen «USD 1.000 de descuento para los primeros 10», sin mostrar precio. Si Manu prefiere la alternativa («los primeros 10 se llevan un bonus de USD 1.000»), se cambia en AD 1 y AD 3.</li><li><b>Hasta cuándo queda la repetición:</b> los anuncios asumen que hasta el viernes 18. Si se baja antes, el AD 2 se apaga con ella.</li></ol>
+</div>
+<script>document.addEventListener("click",ev=>{const b=ev.target.closest(".copy");if(!b)return;const card=b.closest(".sc");const t=[...card.querySelectorAll(".body .say,.body .dir")].map(x=>x.classList.contains("dir")?x.textContent:"«"+x.textContent+"»").join("\n");const done=m=>{b.textContent=m;setTimeout(()=>b.textContent="Copiar",1500)};try{navigator.clipboard.writeText(card.querySelector("h3").textContent+"\n"+t).then(()=>done("Copiado"),()=>done("No se pudo copiar"))}catch(e){done("No se pudo copiar")}});</script>

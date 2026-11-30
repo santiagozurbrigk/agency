@@ -267,5 +267,3 @@ Sábado 12/12 18:00 → martes 15/12 18:00. Campaña aparte, 1 conjunto, Reconoc
 - Dashboard · $10,4M · 32,5% (05)
 - Captura de las cancelaciones (7,2%)
 - Página de los regalos (iPad) para la imagen 2 y los videos
-
-**Para confirmar:** que los regalos se entregan solo a los que estén en vivo (lo dicen N10, el reminder 1 y la imagen 2).
