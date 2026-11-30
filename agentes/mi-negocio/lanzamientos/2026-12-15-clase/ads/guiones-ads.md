@@ -270,7 +270,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 - **A quién le habla:** Al que arranca con sus ahorros y tiene miedo
 - **Su dolor:** Miedo a perder la plata que juntó
-- **Hacia dónde va el cuerpo:** El riesgo no es testear, es salir sin criterio → elegir un producto que se recompra
+- **Hacia dónde va el cuerpo:** El riesgo no es testear, es salir sin criterio → filtrar el producto con un agente antes de poner plata → venderlo con modelo de suscripción
 
 ### HOOK
 
@@ -283,15 +283,15 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 «Si la plata que vas a poner es la que juntaste, testear como te enseñan es apostar: tirás un producto, si en tres días no vende lo apagás, y la plata se fue.»  
 «El miedo no es el problema. El problema es salir sin criterio.»  
-«Antes de testear tenés que saber qué producto elegir y por qué. Eso te baja el riesgo más que cualquier campaña.»  
-«Y el primer filtro es elegir algo que se termina y se vuelve a comprar, como un químico. No necesitás que explote: necesitás que el que te compró te vuelva a comprar todos los meses. Eso se llama modelo de suscripción.»  
+«Antes de poner un peso, yo paso cada producto por un filtro: un agente que me dice si conviene testearlo o no.»  
+«Y lo que pasa el filtro lo vendo con modelo de suscripción: el cliente se suscribe una vez y se le cobra solo todos los meses. No necesitás que explote: necesitás que el que te compró te siga comprando.»  
 [CAPTURA: panel de suscriptores]  
 «Así armé mis marcas: 3.943 clientes que me compran todos los meses.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo elegir un producto con criterio para que tus ahorros se conviertan en un ingreso de todos los meses. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo filtrar tu producto antes de testear para que tus ahorros se vuelvan un ingreso de todos los meses. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## B2-pod · Tus ahorros no van a un winner
