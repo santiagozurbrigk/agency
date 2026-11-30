@@ -80,6 +80,9 @@ h2{font-family:var(--font-head);font-size:24px;margin:34px 0 6px}
 .logic div{background:var(--paper);padding:10px 18px;font-size:13.5px}
 .logic b{display:block;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
 @media (max-width:700px){.logic{grid-template-columns:1fr}}
+.board{background:var(--dir-soft);border-top:1px solid var(--line);padding:12px 18px;font-size:14px}
+.board b{display:block;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--dir);margin-bottom:4px}
+.board ul{margin:0;padding-left:18px}
 .flag{margin:0 18px 14px;font-size:13px;font-weight:600;color:var(--warn);background:var(--warn-soft);border-radius:8px;padding:6px 10px}
 .empty{padding:30px;text-align:center;color:var(--muted)}
 footer{padding-block:10px 50px;color:var(--muted);font-size:13px}
@@ -138,6 +141,7 @@ for(const s of D.scripts){
   const card=h("article",{class:"sc","data-av":s.av,"data-f":s.f},
     h("div",{class:"sc-head"},h("span",{class:"sc-id",text:s.id.split("-")[0]}),h("span",{class:"sc-title",text:s.title}),h("span",{class:"pill",text:s.av}),h("span",{class:"pill f",text:D.fmt[s.f].l}),h("span",{class:"pill",text:"~"+s.sec+" s"}),btn),
     how,
+    (s.f==="piz"?(()=>{const it=[...s.hook,...s.body].filter(l=>/^\[(SEÑALA|REMARCA)/.test(l)).map(l=>l.replace(/^\[[^:]*:\s*/,"").replace(/\]$/,""));const u=h("ul");for(const x of it)u.append(h("li",{text:x}));return h("div",{class:"board"},h("b",{text:"Antes de grabar · qué dejar dibujado en la pizarra"}),u)})():null),
     h("div",{class:"logic"},h("div",{},h("b",{text:"A quién le habla"}),s.who),h("div",{},h("b",{text:"Su dolor"}),s.pain),h("div",{},h("b",{text:"Hacia dónde va el cuerpo"}),s.route)),
     h("div",{class:"part hook"},h("div",{class:"lab",text:"HOOK"}),h("div",{class:"txt"},...lines(s.hook))),
     h("div",{class:"part body"},h("div",{class:"lab",text:"CUERPO"}),h("div",{class:"txt"},...lines(s.body))),
