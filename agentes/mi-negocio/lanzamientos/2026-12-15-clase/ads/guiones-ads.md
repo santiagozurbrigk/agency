@@ -6,9 +6,9 @@
 
 ### Pizarra con personajes
 
-- De pie al lado de una pizarra blanca, marcador en mano, plano medio.
-- Mientras habla, dibuja muñequitos: «vos» de un lado y «el otro» del otro, con caras tristes o contentas, y escribe números o palabras clave.
-- Las indicaciones [DIBUJA] y [ESCRIBE] del guion dicen qué va en la pizarra en cada momento.
+- De pie al lado de una pizarra blanca, plano medio.
+- La pizarra se dibuja entera antes de grabar (muñequitos, flechas y números). Durante la toma Manu señala y remarca con el marcador lo que indica el guion, así no pierde ritmo dibujando.
+- Las indicaciones [SEÑALA] y [REMARCA] dicen qué parte de la pizarra marcar en cada momento.
 
 Referencias: [#1](https://www.facebook.com/ads/library/?id=1377240604331609) · [#3](https://www.facebook.com/ads/library/?id=1177004904861688) · [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
 
@@ -56,38 +56,38 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 - Duración de referencia: entre 50 y 85 segundos, como los anuncios de la cuenta de referencia.
 - Cada vez que aparece «modelo de suscripción», va después de la explicación simple. Nunca solo.
 
-## A1-pod · Si apagaste más de 20 testeos…
+## A1-pod · Buen CTR, buen CPC y cero ventas
 
-**Avatar:** Lite A · **Formato:** Llamado al avatar · **Duración:** ~77 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** Lite A · **Formato:** Llamado al avatar · **Duración:** ~79 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al que testea hace tiempo y apaga sin entender por qué
-- **Su dolor:** No aprende nada de cada testeo
+- **Su dolor:** Tuvo buenas métricas y no vendió, y no entiende por qué
 - **Hacia dónde va el cuerpo:** Nadie le enseñó qué mirar → testear con criterio → el primer criterio es un producto que se recompra
 
-> ⚠ Captura: tiene que ser de una campaña real (un testeo viejo de Manu o del equipo), con el nombre de la cuenta y del producto tapados. Que se vean: importe gastado, CTR por debajo del 1%, CPC alto, 0 compras y el costo por compra vacío.
+> ⚠ Captura: campaña real (un testeo viejo de Manu o del equipo), con el nombre de la cuenta y del producto tapados. Que se vean: buen CTR (más de 2%), CPC bajo, importe gastado y 0 compras. Se agrega en edición.
 
 ### HOOK
 
-[CAPTURA desde el segundo 0, a pantalla casi completa: campaña real del Ads Manager con todas las métricas malas]  
-«Si tu último testeo se vio así y no sabés explicar por qué lo apagaste, no estuviste testeando: estuviste apostando tu plata.»  
+[CAPTURA desde el segundo 0, a pantalla casi completa: campaña real del Ads Manager con buen CTR, CPC bajo y 0 compras]  
+«Si tu último testeo tuvo buen CTR, buen CPC y cero ventas, no estuviste testeando: estuviste apostando tu plata.»  
 
 ### CUERPO
 
-«Mirá esos números: CTR, CPC, costo por compra. Si no sabés cuál te dice que sigas y cuál que apagues, no es tu culpa: nadie te enseñó qué mirar.»  
+«El anuncio funcionaba y aun así no vendiste. Si no sabés qué te dice cada número, no es tu culpa: nadie te enseñó qué mirar.»  
 «Testear con criterio es saber, antes de prender la campaña, qué estás midiendo y qué número te dice que sigas o que apagues.»  
-«Y el primer filtro está antes del testeo: el producto. Si es algo que se termina y se vuelve a comprar, como un químico, no medís solo si alguien compra una vez: medís si ese cliente te puede comprar todos los meses. Eso se llama modelo de suscripción.»  
+«Y el primer filtro está antes del testeo: cómo lo vas a vender. Si el producto se termina, como un químico, armás tu marca con modelo de suscripción: el cliente se suscribe una vez y se le cobra solo todos los meses. Ahí no medís si alguien compra una vez: medís si te va a comprar todos los meses.»  
 [TARJETA: «3.943 clientes que me compran todos los meses»]  
 «Con ese criterio armé mis marcas: hoy 3.943 clientes me compran todos los meses.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo testear con criterio para llegar a tu primer millón por día estable sin apostar tu plata. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro qué mirar en cada testeo para llegar a tu primer millón por día estable sin apostar tu plata. Si asistís, te regalo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema de agentes que renueva tus creativos en automático. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## A1-piz · Si apagaste más de 20 testeos…
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~77 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~75 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que testea hace tiempo y apaga sin entender por qué
 - **Su dolor:** No aprende nada de cada testeo
@@ -95,18 +95,18 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### HOOK
 
-[DIBUJA: muñequito «VOS» triste, abajo escribe «20 testeos ✗»]  
+[SEÑALA (ya dibujado): muñequito «VOS» triste, abajo escribe «20 testeos ✗»]  
 «Este sos vos: veinte testeos apagados y ni idea de por qué.»  
 
 ### CUERPO
 
-[DIBUJA: flechas «producto → 3 días → apagar», y vuelve al principio]  
+[SEÑALA (ya dibujado): flechas «producto → 3 días → apagar», y vuelve al principio]  
 «Te enseñaron esto: producto, tres días, si no vende apagás. Y repetís.»  
 «Veinte veces lo mismo, y no sabés si el problema era el producto, la oferta, el anuncio o la página.»  
-[DIBUJA: del otro lado, «MARCA» contento con una lista: «producto · oferta · anuncio · página»]  
+[SEÑALA (ya dibujado): del otro lado, «MARCA» contento con una lista: «producto · oferta · anuncio · página»]  
 [CAPTURAS: landing y producto de una marca ya escalada de referencia (AG1, Grüns o IM8)]  
 «Esta marca testeó con criterio: antes de gastar un peso supo qué medir en cada paso. Y de ahí escaló.»  
-«Y arrancó por el producto: eligió algo que se termina y se vuelve a comprar, porque ese cliente le puede comprar todos los meses. Eso se llama modelo de suscripción.»  
+«Y no arrancó buscando un producto que pegue: arrancó armando su marca con modelo de suscripción, para que cada cliente le compre todos los meses.»  
 «Funciona así: tu cliente se suscribe una vez, se le cobra solo todos los meses y el producto le llega a su casa sin que tenga que volver a comprarlo.»  
 [CAPTURA: panel de suscriptores]  
 «Así armé mis marcas: 3.943 clientes que me compran todos los meses.»  
@@ -119,7 +119,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A2-piz · Sumá lo que gastaste en testeos
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~80 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~85 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al que testea hace meses, no pega un producto y viene de otras mentorías
 - **Su dolor:** Gastó plata y no aprendió nada
@@ -127,17 +127,17 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### HOOK
 
-[ESCRIBE en grande: «-$$$»]  
+[REMARCA (ya escrito, en grande): «-$$$»]  
 «Sumá todo lo que gastaste en testeos estos últimos tres meses. Ahora decime qué aprendiste con esa plata.»  
 
 ### CUERPO
 
-[DIBUJA: «VOS» triste, al lado escribe «APRENDIZAJE: 0»]  
+[SEÑALA (ya dibujado): «VOS» triste, al lado escribe «APRENDIZAJE: 0»]  
 «Si la respuesta es nada, no es porque seas malo. Es porque te enseñaron a testear sin criterio.»  
 «Te dijeron que había que tirar productos hasta pegar un winner. Entonces cada testeo fue una apuesta: si no pegaba, apagabas y pasabas al siguiente sin saber por qué había fallado.»  
-[ESCRIBE: «WINNER» y lo tacha]  
+[REMARCA (ya escrito): «WINNER» y lo tacha]  
 «El winner no existe. Lo que existe es un producto elegido con criterio y una forma de medir qué funciona y qué no.»  
-«Y el primer criterio es elegir algo que la gente consume y vuelve a comprar, como un químico. Ahí no buscás una venta que pegue: buscás un cliente que te compre todos los meses. Eso se llama modelo de suscripción.»  
+«Y el primer criterio no es el producto: es cómo lo vendés. Con un químico, que se termina, armás tu marca con modelo de suscripción: el cliente se suscribe una vez y se le cobra solo todos los meses. Ahí no buscás una venta que pegue: buscás un cliente que te compre todos los meses.»  
 [CAPTURA: panel de suscriptores]  
 «Con ese criterio tengo 3.943 clientes que me compran todos los meses.»  
 
@@ -149,7 +149,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A3-bn · 40 testeos y le faltaba saber qué medía
 
-**Avatar:** Lite A · **Formato:** Objeción en blanco y negro · **Duración:** ~85 s · **Referencia:** [#13](https://www.facebook.com/ads/library/?id=2334587340642119)
+**Avatar:** Lite A · **Formato:** Objeción en blanco y negro · **Duración:** ~82 s · **Referencia:** [#13](https://www.facebook.com/ads/library/?id=2334587340642119)
 
 - **A quién le habla:** Al que cambia de producto cada vez que un testeo no anda
 - **Su dolor:** Cree que el problema es el producto
@@ -169,9 +169,9 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «Cuando un testeo no anda, la mayoría cambia de producto. Y hace exactamente lo mismo con el siguiente.»  
 «Pero si no sabés qué estás midiendo, el producto número 41 va a terminar igual que los otros 40.»  
 «Un testeo de tres días solo te dice si el producto, aunque sea, se vende. No te dice si puede sostener un negocio a largo plazo o si se te va a caer en el segundo mes.»  
-«Lo que hay que medir es si ese cliente te vuelve a comprar. Con productos que se terminan, como los químicos, eso se puede armar para que pase todos los meses. Eso se llama modelo de suscripción.»  
+«Lo que hay que medir es si ese cliente te vuelve a comprar. Con un químico lo armás para que pase todos los meses: el cliente se suscribe a tu marca y se le cobra solo. Eso es el modelo de suscripción.»  
 [CAPTURA: panel de suscriptores]  
-«Es lo que mido en mis marcas: 3.943 clientes que me compran todos los meses. Y en Argentina ningún mentor te lo muestra con sus propias marcas.»  
+«Es lo que mido en mis marcas: 3.943 clientes que me compran todos los meses.»  
 
 ### CTA
 
@@ -189,16 +189,16 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### HOOK
 
-[DIBUJA: «VOS» triste, flecha con «$$$» hacia «GURÚ» contento]  
+[SEÑALA (ya dibujado): «VOS» triste, flecha con «$$$» hacia «GURÚ» contento]  
 «Si ya pagaste una mentoría y seguís sin vender, el esfuerzo lo pusiste vos. Lo que te enseñaron fue a tener suerte.»  
 
 ### CUERPO
 
-«Te dijeron que era cuestión de testear hasta pegar un winner. Hiciste todo lo que te pidieron, y no pegó.»  
+«Te dijeron que era cuestión de testear hasta pegar un winner. Hiciste todo lo que te pidieron, y no lo pegaste.»  
 «Y seguramente pensaste que el problema eras vos, pero no: te enseñaron un método que depende de la suerte.»  
-[ESCRIBE: «suerte ✗ · criterio ✓»]  
+[REMARCA (ya escrito): «suerte ✗ · criterio ✓»]  
 «Un método que funciona no depende de un winner. Te dice qué producto elegir, por qué, y qué números mirar antes de salir a testear.»  
-«El mío arranca por elegir algo que se termina y se vuelve a comprar, como un químico, para que el mismo cliente te compre todos los meses. Eso se llama modelo de suscripción, y es una cuenta que podés hacer antes de gastar un peso.»  
+«El mío no arranca buscando un producto que pegue: arranca por cómo lo vas a vender. Con modelo de suscripción, el cliente se suscribe una vez y se le cobra solo todos los meses. Y es una cuenta que podés hacer antes de gastar un peso.»  
 [CAPTURA: panel de suscriptores]  
 «No te pido que me creas: te muestro mis números. 3.943 clientes que me compran con este modelo.»  
 
@@ -210,7 +210,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A5-piz · Qué hacés el mes siguiente
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~70 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~75 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que pegó un producto y se le cayó al mes
 - **Su dolor:** Las ventas se caen y vuelve a empezar de cero
@@ -218,16 +218,16 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### HOOK
 
-[DIBUJA: «MES 1» contento → «MES 2» triste]  
+[SEÑALA (ya dibujado): «MES 1» contento → «MES 2» triste]  
 «Te enseñaron a pegar un producto. Nunca te dijeron qué hacés el mes siguiente.»  
 
 ### CUERPO
 
 «Mes uno: pegaste, vendés, estás feliz. Mes dos: tres tiendas venden lo mismo más barato y tus ventas se caen.»  
 «Y volvés a empezar de cero, buscando otro producto, porque nadie te enseñó a quedarte con los clientes que ya conseguiste.»  
-[ESCRIBE: «2ª venta = 9x»]  
-«La plata está en el mes siguiente: con mis números, la segunda venta al mismo cliente me deja nueve veces más que la primera, porque no pago pauta para conseguirla.»  
-«Con un químico, que se termina y hay que reponer, esa segunda venta puede llegar sola todos los meses si aplicás el modelo de suscripción.»  
+[REMARCA (ya escrito): «1ª venta 5% · 2ª venta 45%»]  
+«La plata está en el mes siguiente: en mi marca, la primera venta me deja 5% de margen por el CPA. La segunda, sin pagar CPA, me deja 45%.»  
+«Con un químico, que se termina y hay que reponer, esa segunda venta puede llegar sola todos los meses si aplicás el modelo de suscripción: el cliente se suscribe una vez y se le cobra solo cada mes.»  
 «Y casi nadie en Argentina lo está haciendo.»  
 
 ### CTA
@@ -238,7 +238,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## A6-piz · Los que muestran autos
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~72 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~73 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al que desconfía de los mentores que muestran lifestyle
 - **Su dolor:** Le vendieron humo
@@ -246,17 +246,17 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### HOOK
 
-[DIBUJA: «GURÚ» contento al lado de un auto]  
+[SEÑALA (ya dibujado): «GURÚ» contento al lado de un auto]  
 «Este video les va a caer mal a los que muestran autos para venderte cursos de ecommerce.»  
 
 ### CUERPO
 
-[DIBUJA: «VOS» triste del otro lado]  
-«Te muestran el auto, el viaje y la facturación de un día buenísimo. Nunca te muestran el mes siguiente.»  
+[SEÑALA (ya dibujado): «VOS» triste del otro lado]  
+«Te muestran el auto, la ropa de marca, el viaje y la facturación de un día buenísimo. Nunca te muestran el mes siguiente.»  
 «Porque lo que enseñan detrás del auto es pegar un producto, exprimirlo y salir a buscar otro. Y eso no se puede mostrar en un panel de doce meses.»  
 «Yo no te voy a mostrar un auto. Te voy a mostrar números de todos los meses.»  
 [CAPTURA: panel de suscriptores]  
-«3.943 clientes que me compran todos los meses. Con productos que se terminan, como los químicos, el mismo cliente vuelve: eso se llama modelo de suscripción. Y es lo que ningún mentor en Argentina te puede mostrar con sus propias marcas.»  
+«3.943 clientes que me compran todos los meses: se suscribieron una vez y se les cobra solo cada mes. Eso es el modelo de suscripción, y es lo que ningún mentor en Argentina te puede mostrar con sus propias marcas.»  
 
 ### CTA
 
@@ -296,7 +296,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## B2-pod · Tus ahorros no van a un winner
 
-**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~73 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
+**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~75 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
 
 - **A quién le habla:** Al que arranca con plata contada
 - **Su dolor:** Una sola bala: no le alcanza para testear hasta pegar
@@ -309,9 +309,9 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CUERPO
 
 «Buscar un winner es testear producto tras producto hasta que uno pegue. Con ahorros contados, se te termina la plata antes.»  
-«Y aunque pegue, a los dos meses te lo copian y volvés a empezar con menos plata.»  
+«Y aunque lo pegues, a los dos meses te lo copian y volvés a empezar con menos plata.»  
 «Con plata limitada necesitás que cada venta te rinda más de una vez.»  
-«Eso pasa cuando elegís un producto que se termina y se vuelve a comprar, como un químico: la primera venta te deja un cliente que te compra todos los meses. Eso se llama modelo de suscripción.»  
+«Eso pasa cuando armás tu marca con modelo de suscripción: con un químico, que se termina, el cliente se suscribe una vez y se le cobra solo todos los meses. La primera venta te deja un cliente, no una venta suelta.»  
 [TARJETA: «3.943 clientes que me compran todos los meses»]  
 «No necesitás ganarle a la primera venta: la ganancia llega con la segunda, la tercera y la cuarta. Así tengo 3.943 clientes.»  
 
@@ -323,7 +323,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## B3-pod · Vivir del ecom con un winner
 
-**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~72 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351) · [#11](https://www.facebook.com/ads/library/?id=1596314358918412)
+**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~74 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351) · [#11](https://www.facebook.com/ads/library/?id=1596314358918412)
 
 - **A quién le habla:** Al que quiere vivir del ecom
 - **Su dolor:** Un winner no le da estabilidad
@@ -338,7 +338,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «La mayoría de los que me escriben quieren eso: dejar de depender de un winner, armar una marca a largo plazo y vivir de esto.»  
 «Testean, pega uno y sienten que ya está. Y al mes otros venden lo mismo más barato y las ventas se caen.»  
 «Lo que da seguridad y estabilidad es plata que entra todos los meses, sin salir a buscarla de nuevo.»  
-«Con un químico, que se termina, el mismo cliente te compra cada cuatro semanas. Eso se llama modelo de suscripción: se parece más a cobrar una cuota que a vender un producto.»  
+«Con un químico, que se termina, el cliente se suscribe una vez y se le cobra solo cada cuatro semanas. Eso es el modelo de suscripción: se parece más a cobrar una cuota que a vender un producto.»  
 [TARJETA: «3.943 clientes · 7,2% de bajas»]  
 «Yo tengo 3.943 personas que me compran así, con 7,2% de bajas.»  
 
@@ -350,7 +350,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## B3-mesa · Vivir del ecom con un winner
 
-**Avatar:** Lite B · **Formato:** Objeción sentado en la mesa · **Duración:** ~74 s · **Referencia:** [#18](https://www.facebook.com/ads/library/?id=1114350231648249)
+**Avatar:** Lite B · **Formato:** Objeción sentado en la mesa · **Duración:** ~75 s · **Referencia:** [#18](https://www.facebook.com/ads/library/?id=1114350231648249)
 
 - **A quién le habla:** Al que quiere vivir del ecom con un winner
 - **Su dolor:** Un winner le da un buen mes, no estabilidad
@@ -359,7 +359,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### HOOK
 
 [Lee del celular]  
-«Manu, quiero vivir del ecom con un winner.»  
+«Manu, quiero pegar un winner para vivir del ecom.»  
 [A cámara]  
 «Un winner no te deja vivir del ecom. Te deja un buen mes.»  
 
@@ -379,7 +379,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## B4-piz · Pegaste un winner y creés que ya está
 
-**Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~67 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
+**Avatar:** Lite B · **Formato:** Pizarra con personajes · **Duración:** ~70 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
 
 - **A quién le habla:** Al que pegó un winner y cree que ya está
 - **Su dolor:** Lo que vende hoy se cae mañana
@@ -387,13 +387,13 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### HOOK
 
-[DIBUJA: «VOS + WINNER» contento]  
+[SEÑALA (ya dibujado): «VOS + WINNER» contento]  
 «Si pegaste un winner y creés que ya vivís del ecom, estás equivocado.»  
 
 ### CUERPO
 
-[ESCRIBE: «1 mes después» y DIBUJA: «VOS» triste]  
-«Un mes después: competidores, precio más bajo, CPA más caro. Y las ventas, para abajo.»  
+[REMARCA (ya escrito): «1 mes después» y señala: «VOS» triste]  
+«Un mes después te salen competidores, te baja el precio, el CPA te sale más caro y las ventas se van para abajo.»  
 «Al producto que vende le salen copias. Al cliente que ya te compra todos los meses, no.»  
 «Con un químico, que se termina, podés hacer que cada cliente se quede comprándote todos los meses. Eso se llama modelo de suscripción.»  
 «Funciona así: tu cliente se suscribe una vez, se le cobra solo todos los meses y el producto le llega a su casa sin que tenga que volver a comprarlo.»  
@@ -416,7 +416,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### HOOK
 
-[DIBUJA: «SUELDO» contento · «vs» · «ECOMMERCE» con signo de pregunta]  
+[SEÑALA (ya dibujado): «SUELDO» contento · «vs» · «ECOMMERCE» con signo de pregunta]  
 «Tu sueldo tiene una sola cosa que tu ecommerce no tiene: sabés cuánto entra el mes que viene.»  
 
 ### CUERPO
@@ -436,7 +436,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## O1-pod · 10% de profit
 
-**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~82 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~80 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al dueño de marca con 10% de profit
 - **Su dolor:** Un día que sube el CPA le come el margen
@@ -451,20 +451,20 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 «Es lo que les pasa a la mayoría de las marcas que veo: facturan bien, y cada noche, cuando abren el Ads Manager para ver cómo les fue el día, rezan para que el CPA no se haya disparado.»  
 «El margen que falta no está en la primera venta. Está en la segunda.»  
-[TARJETA: «1ª venta $1.935 · 2ª venta $18.185»]  
-«Con mis números: la primera venta me deja $1.935. La segunda al mismo cliente, sin pagar pauta, $18.185. Nueve veces más.»  
-«En compra única casi nunca llegás a esa segunda. Con clientes que te compran todos los meses, llega sola. Eso se llama modelo de suscripción, y con un químico, que se termina, se instala sin frenar lo que hoy vendés.»  
+[TARJETA: «1ª venta: 5% de margen · 2ª venta: 45%»]  
+«En mi marca, la primera venta me deja 5% de margen por el CPA. La segunda, al mismo cliente y sin pagar CPA, me deja 45%.»  
+«En compra única casi nunca llegás a esa segunda. Con modelo de suscripción, con cobro automático todos los meses, la segunda, la tercera y la cuarta llegan solas, y se instala sin frenar lo que hoy vendés.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro dónde está el margen que te falta y cómo escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro dónde está el margen que te falta y cómo escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, para que tu marca deje de depender de que vos saques anuncios nuevos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## O1-piz · 10% de profit
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~72 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~68 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al dueño de marca con 10% de profit
 - **Su dolor:** Un día que sube el CPA le come el margen
@@ -473,17 +473,17 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### HOOK
 
 [CAPTURA desde el primer segundo hasta que termina el hook: métrica de margen de Scalafy en 9%]  
-[ESCRIBE en grande: «10%»]  
+[REMARCA (ya escrito, en grande): «10%»]  
 «Con 10% de profit, un día que te suba el CPA te come todo el margen.»  
 
 ### CUERPO
 
-[ESCRIBE: «1ª VENTA $1.935»]  
-«Mirá por qué. Ticket de $69.800. La primera venta la pagaste con pauta: te quedan $1.935.»  
-[ESCRIBE: «2ª VENTA $18.185»]  
-«Segunda venta al mismo cliente, sin pauta: $18.185. Nueve veces más.»  
+[REMARCA (ya escrito): «1ª VENTA: 5%»]  
+«Mirá por qué. La primera venta la pagaste con CPA: te deja 5% de margen.»  
+[REMARCA (ya escrito): «2ª VENTA: 45%»]  
+«La segunda, al mismo cliente y sin pagar CPA: 45%.»  
 «El problema es que en compra única el cliente se olvida de vos y esa segunda nunca llega.»  
-«Con clientes que te compran todos los meses, la segunda, la tercera y la cuarta se cobran solas. Eso se llama modelo de suscripción.»  
+«Con modelo de suscripción, con cobro automático todos los meses, la segunda, la tercera y la cuarta se cobran solas.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 [CAPTURA: panel de suscriptores]  
 «Así trabajo con 3.943 clientes. Y en Argentina ningún mentor te lo muestra con sus propias marcas.»  
@@ -491,12 +491,12 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo cobrar la segunda, la tercera y la cuarta venta sin pauta y escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo cobrar la segunda, la tercera y la cuarta venta sin pauta y escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, para que tu marca deje de depender de que vos saques anuncios nuevos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## O2-pod · 50 palos y sin sueldo
 
-**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~80 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** OS · **Formato:** Llamado al avatar · **Duración:** ~78 s · **Referencia:** [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al dueño que factura mucho y no le queda plata
 - **Su dolor:** Factura y no se puede pagar un sueldo
@@ -511,21 +511,21 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CUERPO
 
 «Es que cada mes le vendés a gente nueva. Y a la gente nueva la pagás con pauta, cada vez más cara.»  
-«El margen está en el cliente que vuelve: la segunda compra te deja nueve veces más que la primera, porque no la pagás con anuncios.»  
-«Con un químico, que se termina, podés hacer que ese cliente te compre todos los meses. Eso se llama modelo de suscripción.»  
+«El margen está en el cliente que vuelve: en mi marca, la primera venta me deja 5% de margen por el CPA y la segunda, sin pagar CPA, 45%.»  
+«Con modelo de suscripción, el cliente se suscribe y se le cobra en automático todos los meses.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
-[TARJETA: «CPA: $75.000 · $275M por mes · 53% de margen»]  
-«Yo hoy tengo $75.000 de CPA y facturo $275M por mes con 53% de margen. Me cierra porque ese cliente no me compra una vez: me compra todos los meses.»  
+[TARJETA: «CPA: $50.000 · $275M por mes · 40% de margen»]  
+«Yo hoy tengo $50.000 de CPA y facturo $275M por mes con 40% de margen. Me cierra porque ese cliente no me compra una vez: me compra todos los meses.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo tengo $75.000 de CPA y soy rentable igual, para que escales a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo tengo $50.000 de CPA y soy rentable igual, para que escales a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, para que tu marca deje de depender de que vos saques anuncios nuevos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## O3-mesa · Un día sin creativos
 
-**Avatar:** OS · **Formato:** Objeción sentado en la mesa · **Duración:** ~67 s · **Referencia:** [#12](https://www.facebook.com/ads/library/?id=2391617454987642)
+**Avatar:** OS · **Formato:** Objeción sentado en la mesa · **Duración:** ~66 s · **Referencia:** [#12](https://www.facebook.com/ads/library/?id=2391617454987642)
 
 - **A quién le habla:** Al dueño que depende de subir creativos
 - **Su dolor:** Si no sube creativos, no vende
@@ -541,20 +541,20 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CUERPO
 
 «Si las ventas se caen, no tenés un negocio: tenés una máquina de producir creativos.»  
-«Pasa porque cada mes le vendés a gente nueva, y a la gente nueva hay que convencerla con anuncios nuevos.»  
+«Pasa porque para vender necesitás llegar a gente nueva, y para llegar a gente nueva tenés que renovar creativos.»  
 «El cliente que ya te compra todos los meses no necesita un creativo nuevo para volver a pagar.»  
-«Con un químico, que se termina, eso se instala. Se llama modelo de suscripción, y yo lo hago con 3.943 clientes.»  
+«Con modelo de suscripción, ese cliente se suscribe y se le cobra en automático todos los meses. Yo lo hago con 3.943 clientes.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo vender sin depender de subir creativos y escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo vender sin depender de subir creativos y escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, para que tu marca deje de depender de que vos saques anuncios nuevos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## O4-piz · Tu marca depende de vos
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~71 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~66 s · **Referencia:** [#5](https://www.facebook.com/ads/library/?id=1155830500173401)
 
 - **A quién le habla:** Al dueño que depende de subir creativos todos los días
 - **Su dolor:** Si para dos días, las ventas se caen
@@ -562,16 +562,16 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### HOOK
 
-[DIBUJA: «VOS» triste rodeado de celulares con anuncios]  
+[SEÑALA (ya dibujado): «VOS» triste rodeado de celulares con anuncios]  
 «Si dejás de subir creativos dos días y se te caen las ventas, tu marca no depende de tu producto: depende de vos.»  
 
 ### CUERPO
 
-[ESCRIBE: «con creativos → vende · sin creativos → 0»]  
+[REMARCA (ya escrito): «con creativos → vende · sin creativos → 0»]  
 «Cada semana más creativos, más investigación, más CPA. Y el día que parás, la marca para con vos.»  
-[DIBUJA: «SUSCRIPTOR» contento]  
+[SEÑALA (ya dibujado): «SUSCRIPTOR» contento]  
 «Ahora mirá este: el cliente que ya te compra todos los meses. No necesita un creativo nuevo para volver a pagar.»  
-«Con productos que se terminan, como los químicos, podés pasar a tus clientes a comprarte todos los meses. Eso se llama modelo de suscripción.»  
+«Con modelo de suscripción, tus clientes se suscriben y se les cobra en automático todos los meses.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 [CAPTURA: panel de suscriptores]  
 «Así tengo 3.943 clientes, y no dependen de que yo saque un anuncio nuevo.»  
@@ -579,7 +579,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo hacer que tu marca venda aunque no subas creativos y escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo hacer que tu marca venda aunque no subas creativos y escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, para que tu marca deje de depender de que vos saques anuncios nuevos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## O5-bn · En Argentina nadie se suscribe
@@ -602,50 +602,50 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 [TARJETA: «3.943 suscriptores activos · 7,2% de bajas»]  
 «3.943 personas que me compran todos los meses. 7,2% de bajas. En Argentina.»  
 «Lo que pasa es que casi nadie lo ofrece bien. Y si nadie lo ofrece, nadie se suscribe.»  
-«Clientes que te compran todos los meses: eso se llama modelo de suscripción. Afuera así escalaron AG1, Grüns e IM8.»  
+«Modelo de suscripción: el cliente se suscribe y se le cobra en automático todos los meses. Afuera así escalaron AG1, Grüns e IM8.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 «Acá ningún mentor te lo muestra con sus propias marcas. Yo te muestro el panel.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro mi panel completo y cómo pasar tu marca a este modelo para escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro mi panel completo y cómo pasar tu marca a este modelo para escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, para que tu marca deje de depender de que vos saques anuncios nuevos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
-## O6-piz · $75.000 de CPA y 53% de margen
+## O6-piz · $50.000 de CPA y 40% de margen
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~81 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~80 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al dueño al que el CPA le come el margen
 - **Su dolor:** Con un CPA alto apaga campañas
-- **Hacia dónde va el cuerpo:** Manu tiene $75.000 de CPA y 53% de margen → porque el cliente vuelve todos los meses
+- **Hacia dónde va el cuerpo:** Manu tiene $50.000 de CPA y 40% de margen → porque el cliente vuelve todos los meses
 
 ### HOOK
 
-[ESCRIBE en grande: «CPA $75.000 · margen 53%»]  
-«Tengo $75.000 de CPA y aun así gano con 53% de margen.»  
+[REMARCA (ya escrito, en grande): «CPA $50.000 · margen 40%»]  
+«Tengo $50.000 de CPA y aun así gano con 40% de margen.»  
 
 ### CUERPO
 
 «Si vos tuvieras ese CPA, seguramente apagás la campaña. Vendiéndole una sola vez a cada cliente, no hay forma de que te cierre.»  
 «A mí me cierra porque ese cliente no me compra una vez: me compra todos los meses.»  
-[ESCRIBE: «1 cliente → mes 1, mes 2, mes 3…»]  
+[REMARCA (ya escrito): «1 cliente → mes 1, mes 2, mes 3…»]  
 «Lo que me cuesta conseguirlo lo recupero con las compras que vienen después, sin volver a pagar pauta.»  
 «El CPA va a seguir subiendo para todos. Gana el que puede bancarse un CPA más alto, y para eso tu cliente tiene que volver.»  
-«Con un químico, que se termina, eso se arma. Se llama modelo de suscripción.»  
+«Con modelo de suscripción, el cliente se suscribe y se le cobra en automático todos los meses.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 [CAPTURA: panel de suscriptores]  
-«Así facturo $275M por mes con 53% de margen y 3.943 clientes que me compran todos los meses.»  
+«Así facturo $275M por mes con 40% de margen y 3.943 clientes que me compran todos los meses.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo sostengo $75.000 de CPA con 53% de margen y cómo escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo sostengo $50.000 de CPA con 40% de margen y cómo escalar a $100M por mes. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, para que tu marca deje de depender de que vos saques anuncios nuevos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## M1-piz · Cada winner se cae al segundo mes
 
-**Avatar:** Todos · **Formato:** Pizarra con personajes · **Duración:** ~65 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
+**Avatar:** Todos · **Formato:** Pizarra con personajes · **Duración:** ~70 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609)
 
 - **A quién le habla:** Al que se cansó de productos que pegan y se caen
 - **Su dolor:** Todo lo que funciona se satura
@@ -653,15 +653,15 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### HOOK
 
-[DIBUJA: curva que sube y cae, arriba «WINNER»]  
+[SEÑALA (ya dibujado): curva que sube y cae, arriba «WINNER»]  
 «Si estás cansado de que cada winner se te caiga al segundo mes: hay una forma de vender que no se satura, y en Argentina casi nadie la usa.»  
 
 ### CUERPO
 
 «Pasó con el dropshipping y pasó con el producto ganador. Algo funciona, entra todo el mundo, sube el CPM y el último pierde.»  
-[DIBUJA: curva que sube y sigue subiendo, arriba «SUSCRIPCIÓN»]  
+[SEÑALA (ya dibujado): curva que sube y sigue subiendo, arriba «SUSCRIPCIÓN»]  
 «Con clientes que te compran todos los meses pasa al revés: cada cliente se suma al anterior.»  
-«Eso se llama modelo de suscripción. Con productos que se terminan, como los químicos, el que entra primero se queda con los clientes, y eso no te lo copia nadie.»  
+«Eso es el modelo de suscripción: el cliente se suscribe una vez y se le cobra solo todos los meses. Con productos que se terminan, como los químicos, el que entra primero se queda con los clientes, y eso no te lo copia nadie.»  
 [CAPTURA: panel de suscriptores]  
 «Yo tengo 3.943 clientes así.»  
 
@@ -673,7 +673,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## M2-note · Que tu ecom de químicos dure
 
-**Avatar:** Todos · **Formato:** Entrada + notebook con pruebas · **Duración:** ~55 s · **Referencia:** [#2](https://www.facebook.com/ads/library/?id=1021636126899933)
+**Avatar:** Todos · **Formato:** Entrada + notebook con pruebas · **Duración:** ~58 s · **Referencia:** [#2](https://www.facebook.com/ads/library/?id=1021636126899933)
 
 - **A quién le habla:** Al que quiere una marca que dure
 - **Su dolor:** Sus productos no perduran
@@ -688,10 +688,10 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 [PANTALLA: páginas de AG1, Grüns e IM8]  
 «No te venden un producto. Te cobran todos los meses.»  
-«El mismo cliente les compra cada mes, sin que tengan que salir a buscarlo de nuevo. Eso se llama modelo de suscripción.»  
+«El cliente se suscribe una vez y se le cobra solo cada mes, sin que tengan que salir a buscarlo de nuevo. Eso es el modelo de suscripción.»  
 «Afuera así escalaron las marcas más grandes. Acá casi nadie lo hace todavía.»  
 [PANTALLA: panel de suscriptores de Manu]  
-«Yo lo aplico en mis marcas: 3.943 clientes. Y con químicos, que se terminan y se reponen, funciona igual.»  
+«Yo lo aplico en mis marcas en Argentina: 3.943 clientes. Y con químicos, que se terminan y se reponen, funciona igual.»  
 
 ### CTA
 
@@ -701,7 +701,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## M3-piz · El triple de CPA y rentables
 
-**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~73 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** OS · **Formato:** Pizarra con personajes · **Duración:** ~74 s · **Referencia:** [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al dueño al que el CPA le come el margen
 - **Su dolor:** Paga cada vez más por cliente
@@ -709,29 +709,29 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### HOOK
 
-[DIBUJA: «VOS» triste y «OTRA MARCA» contenta, en el medio escribe «CPA x3»]  
+[SEÑALA (ya dibujado): «VOS» triste y «OTRA MARCA» contenta, en el medio escribe «CPA x3»]  
 «Si sentís que el CPA te come todo el margen: hay marcas que pueden pagar el triple de CPA que vos y ser rentables.»  
 
 ### CUERPO
 
 «No tienen mejor producto ni mejores creativos. Tienen otro modelo.»  
-[ESCRIBE: «CPA: $75.000»]  
-«Te doy mi caso: hoy tengo $75.000 de CPA. Para la mayoría, eso es apagar la campaña.»  
+[REMARCA (ya escrito): «CPA: $50.000»]  
+«Te doy mi caso: hoy tengo $50.000 de CPA. Para la mayoría, eso es apagar la campaña.»  
 «A mí me cierra porque ese cliente me compra todos los meses. Cada cliente vale más, entonces me banco un CPA más alto y sigo siendo rentable.»  
-«Eso se llama modelo de suscripción. Con un químico, que se termina, se puede instalar sin frenar lo que hoy vendés.»  
+«Eso es el modelo de suscripción: el cliente se suscribe y se le cobra en automático todos los meses. Y se instala sin frenar lo que hoy vendés.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 [CAPTURA: panel de suscriptores]  
-«Así facturo $275M por mes con 53% de margen.»  
+«Así facturo $275M por mes con 40% de margen.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo bancarte el triple de CPA y escalar a $100M por mes siendo rentable. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo bancarte el triple de CPA y escalar a $100M por mes siendo rentable. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, para que tu marca deje de depender de que vos saques anuncios nuevos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## M4-pod · Arrancar en 2027
 
-**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~69 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
+**Avatar:** Lite B · **Formato:** Llamado al avatar · **Duración:** ~71 s · **Referencia:** [#6](https://www.facebook.com/ads/library/?id=1097721133306351)
 
 - **A quién le habla:** Al que va a arrancar en 2027 con sus ahorros
 - **Su dolor:** Miedo a quemar los ahorros testeando a ciegas
@@ -744,8 +744,8 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 ### CUERPO
 
 «Hace cinco años arrancabas testeando productos hasta que uno pegaba. Hoy el CPM está caro, todos venden lo mismo y testear a ciegas te come los ahorros antes de que algo pegue.»  
-«La forma nueva arranca con criterio: elegir un producto que se termina y se vuelve a comprar, como un químico, y armarlo para que el cliente te compre todos los meses.»  
-«Eso se llama modelo de suscripción. Afuera ya es lo normal; acá recién empieza.»  
+«La forma nueva arranca con criterio: armar tu marca para que el cliente se suscriba una vez y se le cobre solo todos los meses. Con un químico, que se termina y se repone, encaja perfecto.»  
+«Eso es el modelo de suscripción. Afuera ya es lo normal; acá recién empieza.»  
 [TARJETA: «3.943 clientes que me compran todos los meses»]  
 «Yo tengo 3.943 clientes así. Y el que entra primero se queda con los clientes.»  
 
@@ -757,7 +757,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## M5-bn · Solo funciona en Estados Unidos
 
-**Avatar:** Lite A + OS · **Formato:** Objeción en blanco y negro · **Duración:** ~62 s · **Referencia:** [#14](https://www.facebook.com/ads/library/?id=1471449361619515)
+**Avatar:** Lite A + OS · **Formato:** Objeción en blanco y negro · **Duración:** ~64 s · **Referencia:** [#14](https://www.facebook.com/ads/library/?id=1471449361619515)
 
 - **A quién le habla:** Al que cree que el modelo de suscripción solo funciona afuera
 - **Su dolor:** La objeción «eso es de Estados Unidos»
@@ -772,7 +772,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### CUERPO
 
-«Que el mismo cliente te compre todos los meses: eso es el modelo de suscripción. Y sí, afuera lo hacen AG1, Grüns e IM8.»  
+«Que el cliente se suscriba una vez y se le cobre solo todos los meses: eso es el modelo de suscripción. Y sí, afuera lo hacen AG1, Grüns e IM8.»  
 «Pero también funciona acá.»  
 [CAPTURA: panel de suscriptores]  
 «Mi panel: 3.943 clientes en Argentina, 7,2% de bajas.»  
@@ -794,28 +794,28 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### HOOK
 
-[DIBUJA: «EL ÚLTIMO» triste]  
+[SEÑALA (ya dibujado): «EL ÚLTIMO» triste]  
 «Con un producto winner, el que llega último pierde.»  
 
 ### CUERPO
 
 «Pegás un producto, al mes tenés diez vendiendo lo mismo, y el último en entrar paga el CPM más caro.»  
-[DIBUJA: «EL PRIMERO» contento]  
+[SEÑALA (ya dibujado): «EL PRIMERO» contento]  
 «Con clientes que te compran todos los meses pasa al revés: el que llega primero se queda con todos.»  
-[ESCRIBE: «CPA: $75.000»]  
-«Yo hoy tengo $75.000 de CPA y no me preocupa: ese cliente me compra todos los meses, y no se lo lleva la competencia.»  
-«Eso se llama modelo de suscripción. Hoy en Argentina estás a tiempo de ser el primero: casi ninguna marca que veo lo está haciendo.»  
+[REMARCA (ya escrito): «CPA: $50.000»]  
+«Yo hoy tengo $50.000 de CPA y no me preocupa: ese cliente me compra todos los meses, y no se lo lleva la competencia.»  
+«Eso es el modelo de suscripción: cobro automático todos los meses. Hoy en Argentina estás a tiempo de ser el primero: casi ninguna marca que veo lo está haciendo.»  
 «Y si ya tenés una base de clientes, ahí están tus primeros suscriptores: no tenés que salir a buscarlos de cero.»  
 
 ### CTA
 
 [CORTE · Abre los regalos en el iPad. Mientras nombra cada uno, da vuelta el iPad y lo muestra a cámara]  
-«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo llegar primero a este modelo y escalar a $100M por mes antes de que se llene. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, la estrategia para tu primer millón por día y el agente que filtra tus productos antes de testear. Anotate abajo.»  
+«El martes 15 a las 18 hs, en una clase gratis, te muestro cómo llegar primero a este modelo y escalar a $100M por mes antes de que se llene. Si asistís, te regalo el sistema de agentes que renueva tus creativos en automático, para que tu marca deje de depender de que vos saques anuncios nuevos. Anotate abajo.»  
 [EN PANTALLA: «15 de Diciembre» en naranja y flecha hacia el botón]
 
 ## Q1-pod · El mejor nicho, mal aprovechado
 
-**Avatar:** Todos · **Formato:** Llamado al avatar · **Duración:** ~86 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
+**Avatar:** Todos · **Formato:** Llamado al avatar · **Duración:** ~87 s · **Referencia:** [#11](https://www.facebook.com/ads/library/?id=1596314358918412) · [#19](https://www.facebook.com/ads/library/?id=3519091148276206)
 
 - **A quién le habla:** Al que entró o quiere entrar al nicho de químicos porque se lo recomendaron
 - **Su dolor:** Lo vende como cualquier producto, una vez, y no le rinde lo que le prometieron
@@ -831,7 +831,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 «Te lo enseñan como cualquier otro producto: lo testeás, si pega lo escalás, y le vendés una vez a cada cliente.»  
 «Pero un químico tiene algo que casi ningún otro producto tiene: se termina. El cliente lo usa, se le acaba y lo tiene que volver a comprar.»  
 «Si le vendés una sola vez, estás tirando lo mejor del nicho. Ese cliente va a volver a comprar el mes que viene: la pregunta es si te compra a vos o a otro.»  
-«Cuando armás tu marca para que ese cliente te compre a vos todos los meses, eso se llama modelo de suscripción. Y casi ninguna marca que veo en Argentina lo está haciendo.»  
+«Cuando armás tu marca con modelo de suscripción, ese cliente te compra una vez y se le debita solo todos los meses, en automático. Y casi ninguna marca que veo en Argentina lo está haciendo.»  
 [TARJETA: «3.943 clientes que me compran todos los meses»]  
 «Yo tengo 3.943 clientes que me compran así.»  
 
@@ -843,7 +843,7 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ## Q2-piz · Mentor: testeá químicos
 
-**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~76 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609) · [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
+**Avatar:** Lite A · **Formato:** Pizarra con personajes · **Duración:** ~79 s · **Referencia:** [#1](https://www.facebook.com/ads/library/?id=1377240604331609) · [#3](https://www.facebook.com/ads/library/?id=1177004904861688)
 
 - **A quién le habla:** Al que testea químicos porque un mentor le dijo que era el mejor nicho, y no pega
 - **Su dolor:** Le dijeron que era el mejor nicho y no pega ni un testeo
@@ -851,21 +851,21 @@ Referencias: [#2](https://www.facebook.com/ads/library/?id=1021636126899933) · 
 
 ### HOOK
 
-[DIBUJA: muñequito «MENTOR» contento]  
+[SEÑALA (ya dibujado): muñequito «MENTOR» contento]  
 «Mentor: “Testeá el nicho de químicos, que es el mejor de todos.”»  
-[DIBUJA: del otro lado, muñequito «VOS» triste]  
+[SEÑALA (ya dibujado): del otro lado, muñequito «VOS» triste]  
 «Vos: no pegás ni un testeo en el nicho de químicos.»  
 
 ### CUERPO
 
 «El nicho está bien. El problema es cómo te enseñaron a testearlo.»  
-[ESCRIBE debajo de «VOS»: «3 días → ¿vendió? → apagar»]  
+[REMARCA (ya escrito debajo de «VOS»): «3 días → ¿vendió? → apagar»]  
 «Lo testeás como cualquier producto: tres días, si no explotó lo apagás y probás otro químico.»  
 «Pero un químico no se gana en la primera venta. Se gana en la segunda, la tercera y la cuarta, cuando al cliente se le termina y lo vuelve a comprar.»  
-[ESCRIBE: «1ª venta $1.935 → 2ª venta $18.185»]  
-«Con mis números, la segunda venta al mismo cliente me deja nueve veces más que la primera.»  
-[DIBUJA: «VOS» ahora contento, con flechas «mes 1 → mes 2 → mes 3»]  
-«Cuando armás tu marca para que ese cliente te compre todos los meses, eso se llama modelo de suscripción. Así se le saca provecho al nicho.»  
+[REMARCA (ya escrito): «1ª venta 5% · 2ª venta 45%»]  
+«En mi marca, la primera venta me deja 5% de margen por el CPA. La segunda, sin pagar CPA, me deja 45%.»  
+[SEÑALA (ya dibujado): «VOS» ahora contento, con flechas «mes 1 → mes 2 → mes 3»]  
+«Cuando armás tu marca con modelo de suscripción, ese cliente te compra una vez y se le debita solo todos los meses. Así se le saca provecho al nicho.»  
 [CAPTURA: panel de suscriptores]  
 «3.943 clientes que me compran todos los meses.»  
 
