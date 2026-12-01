@@ -92,11 +92,12 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
 .node:focus{outline:2px solid var(--pc,#444);outline-offset:2px;border-radius:10px}
 .node-top{display:flex;align-items:flex-start;gap:9px}
 .node-icon{
-  font-size:16px;line-height:1;flex-shrink:0;
+  font-size:9px;font-weight:700;line-height:1;flex-shrink:0;
   width:28px;height:28px;border-radius:7px;
   background:color-mix(in srgb,var(--pc,#444) 15%,transparent);
   display:flex;align-items:center;justify-content:center;
-  margin-top:1px;
+  color:color-mix(in srgb,var(--pc,#444) 80%,white);
+  margin-top:1px;letter-spacing:-.01em;
 }
 .node-text{flex:1;min-width:0}
 .node h3{font-size:12px;font-weight:600;color:var(--fg);line-height:1.35;margin-bottom:2px}
@@ -258,7 +259,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   <div class="fb" style="width:230px">
     <div class="node" data-ex="igReel" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">📱</div>
+        <div class="node-icon">CTA</div>
         <div class="node-text">
           <h3>CTA con keyword única</h3>
           <p>Cada reel o historia tiene su propia keyword en el CTA</p>
@@ -274,7 +275,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   <div class="fb" style="width:260px">
     <div class="node" data-ex="mcDetect" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">🔑</div>
+        <div class="node-icon">KW</div>
         <div class="node-text">
           <h3>Detecta keyword → registra entrada</h3>
           <p>entry_keyword + entry_content_id + entry_channel</p>
@@ -284,7 +285,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
     </div>
     <div class="node" data-ex="mcResource" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">📦</div>
+        <div class="node-icon">RSC</div>
         <div class="node-text">
           <h3>Envía recurso + califica</h3>
           <p>Responde con el recurso prometido y pregunta de cualificación</p>
@@ -294,7 +295,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
     </div>
     <div class="node dec" data-ex="mcCal" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">⚡</div>
+        <div class="node-icon">?</div>
         <div class="node-text">
           <h3>¿Responde? ¿Califica?</h3>
           <p>Consumible + interés → setter</p>
@@ -310,7 +311,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   <div class="fb" style="width:230px">
     <div class="node" data-ex="igBio" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">💬</div>
+        <div class="node-icon">BIO</div>
         <div class="node-text">
           <h3>Bio · DM con SUSCRIPCIONES</h3>
           <p>Keyword fija desde la bio de Instagram</p>
@@ -326,7 +327,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   <div class="fb" style="width:260px">
     <div class="node" data-ex="mcDetectBio" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">🔑</div>
+        <div class="node-icon">KW</div>
         <div class="node-text">
           <h3>Detecta SUSCRIPCIONES → registra entrada</h3>
           <p>entry_keyword = SUSCRIPCIONES · entry_channel = ig_bio</p>
@@ -336,7 +337,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
     </div>
     <div class="node" data-ex="mcResourceBio" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">📦</div>
+        <div class="node-icon">RSC</div>
         <div class="node-text">
           <h3>Envía recurso de bienvenida</h3>
           <p>Recurso de la bio + pregunta de calificación</p>
@@ -346,7 +347,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
     </div>
     <div class="node dec" data-ex="mcCal" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">⚡</div>
+        <div class="node-icon">?</div>
         <div class="node-text">
           <h3>¿Responde? ¿Califica?</h3>
           <p>Consumible + interés → setter</p>
@@ -362,7 +363,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   <div class="fb" style="width:230px">
     <div class="node" data-ex="ytEntrada" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">▶️</div>
+        <div class="node-icon">UTM</div>
         <div class="node-text">
           <h3>UTM único por video</h3>
           <p>Descripción del video → link UTM → DM de Instagram</p>
@@ -378,7 +379,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   <div class="fb" style="width:260px">
     <div class="node" data-ex="ytWa" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">🔗</div>
+        <div class="node-icon">DM</div>
         <div class="node-text">
           <h3>Lead llega por DM con contexto del video</h3>
           <p>El UTM identifica el video antes del primer mensaje desde la cuenta de Manu</p>
@@ -396,7 +397,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   <div class="fb" style="width:280px">
     <div class="node" data-ex="setterAsign" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">👤</div>
+        <div class="node-icon">SET</div>
         <div class="node-text">
           <h3>Notificación con contexto completo</h3>
           <p>Canal, keyword/video, recurso enviado y consumido</p>
@@ -408,114 +409,148 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   </div>
 </div>
 
-<!-- ══ Setting ══ -->
-<div class="frame" id="f-setting" style="--pc:var(--setting)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setting · 6 pasos</span></div>
-  <div class="fb" style="width:300px">
+<!-- ══ Setting · 6 pasos ══ -->
+<div class="frame" id="f-s1" style="--pc:var(--setting)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setting · 1</span></div>
+  <div class="fb" style="width:220px">
     <div class="node" data-ex="s1" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">👋</div>
-        <div class="node-text"><h3>1 · Apertura</h3><p>Referencia el contenido por el que entró</p></div>
+        <div class="node-icon">01</div>
+        <div class="node-text"><h3>Apertura</h3><p>Referencia el contenido por el que entró</p></div>
       </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
+      <div class="roles"><span class="badge b-manu">Manu</span></div>
     </div>
+  </div>
+</div>
+
+<div class="frame" id="f-s2" style="--pc:var(--setting)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setting · 2</span></div>
+  <div class="fb" style="width:220px">
     <div class="node" data-ex="s2" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">🔍</div>
-        <div class="node-text"><h3>2 · Discovery</h3><p>¿Consumible? ¿Capital? Calificación directa.</p></div>
+        <div class="node-icon">02</div>
+        <div class="node-text"><h3>Discovery</h3><p>E-commerce, producto, calificación directa</p></div>
       </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
+      <div class="roles"><span class="badge b-manu">Manu</span></div>
     </div>
+  </div>
+</div>
+
+<div class="frame" id="f-s3" style="--pc:var(--setting)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setting · 3</span></div>
+  <div class="fb" style="width:220px">
     <div class="node" data-ex="s3" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">🩹</div>
-        <div class="node-text"><h3>3 · Problema + Consecuencia</h3><p>GAP actual → objetivo. Costo de no moverse.</p></div>
+        <div class="node-icon">03</div>
+        <div class="node-text"><h3>Situación actual</h3><p>Pedidos, margen, canal. Números del negocio.</p></div>
       </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
+      <div class="roles"><span class="badge b-manu">Manu</span></div>
     </div>
+  </div>
+</div>
+
+<div class="frame" id="f-s4" style="--pc:var(--setting)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setting · 4</span></div>
+  <div class="fb" style="width:220px">
     <div class="node" data-ex="s4" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">💡</div>
-        <div class="node-text"><h3>4 · Solución</h3><p>Empatía → caso similar → micro-consultoría</p></div>
+        <div class="node-icon">04</div>
+        <div class="node-text"><h3>Dolor + consecuencia</h3><p>GAP actual → objetivo. Costo de no moverse.</p></div>
       </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
+      <div class="roles"><span class="badge b-manu">Manu</span></div>
     </div>
+  </div>
+</div>
+
+<div class="frame" id="f-s5" style="--pc:var(--setting)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setting · 5</span></div>
+  <div class="fb" style="width:220px">
     <div class="node" data-ex="s5" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">📅</div>
-        <div class="node-text"><h3>5 · Pitch + Agenda</h3><p>Best/worst case + "¿mañana o pasado?"</p></div>
+        <div class="node-icon">05</div>
+        <div class="node-text"><h3>Solución + caso similar</h3><p>Empatía → caso por subavatar → pitch</p></div>
+      </div>
+      <div class="roles"><span class="badge b-manu">Manu</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="frame" id="f-s6" style="--pc:var(--setting)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setting · 6</span></div>
+  <div class="fb" style="width:220px">
+    <div class="node" data-ex="s6" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">06</div>
+        <div class="node-text"><h3>Pitch + Agenda</h3><p>24h + 1h antes. Brief completo al closer.</p></div>
+      </div>
+      <div class="roles"><span class="badge b-manu">Manu</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ Pre-Call ══ -->
+<div class="frame" id="f-pcdec" style="--pc:var(--precall)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Pre-Call · Decision</span></div>
+  <div class="fb" style="width:240px">
+    <div class="node dec" data-ex="precallDec" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">?</div>
+        <div class="node-text"><h3>¿Fricción del lead?</h3><p>Evalúa la resistencia durante el setting</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="frame" id="f-push" style="--pc:var(--precall)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Push · baja fricción</span></div>
+  <div class="fb" style="width:260px">
+    <div class="node" data-ex="push1" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">TEL</div>
+        <div class="node-text"><h3>Llamada fría 10-15 min</h3><p>Setter llama para calentar antes del cierre</p></div>
       </div>
       <div class="roles"><span class="badge b-setter">Setter</span></div>
     </div>
-    <div class="node" data-ex="s6" tabindex="0">
+    <div class="node" data-ex="push2" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">🔁</div>
-        <div class="node-text"><h3>6 · Recordatorio + Handoff</h3><p>24h + 1h antes. Brief completo al closer.</p></div>
+        <div class="node-icon">GUI</div>
+        <div class="node-text"><h3>Guion · 8 secciones</h3><p>Apertura → Contexto → GAP → Solución → Agenda → Objeción</p></div>
+      </div>
+      <div class="roles"><span class="badge b-setter">Setter</span></div>
+    </div>
+    <div class="node" data-ex="push3" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">AUD</div>
+        <div class="node-text"><h3>Audio post-llamada</h3><p>Resume + link de Calendly confirmado</p></div>
       </div>
       <div class="roles"><span class="badge b-setter">Setter</span></div>
     </div>
   </div>
 </div>
 
-<!-- ══ Pre-Call ══ -->
-<div class="frame" id="f-precall" style="--pc:var(--precall)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Pre-Call</span></div>
-  <div class="fb">
-    <div class="node dec" data-ex="precallDec" tabindex="0" style="margin-bottom:12px">
+<div class="frame" id="f-soft" style="--pc:var(--nutri)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Soft · alta fricción</span></div>
+  <div class="fb" style="width:260px">
+    <div class="node" data-ex="soft1" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">🎯</div>
-        <div class="node-text"><h3>¿Fricción del lead?</h3><p>Evalúa la resistencia durante el setting</p></div>
+        <div class="node-icon">NO</div>
+        <div class="node-text"><h3>Sin llamada fría</h3><p>Solo texto/audio por Instagram DM</p></div>
       </div>
+      <div class="roles"><span class="badge b-setter">Setter</span></div>
     </div>
-    <div class="cols2" style="min-width:540px">
-      <div>
-        <div class="col-label" style="--clr:var(--precall)">Push · baja fricción</div>
-        <div class="node" data-ex="push1" tabindex="0">
-          <div class="node-top">
-            <div class="node-icon">📞</div>
-            <div class="node-text"><h3>Llamada fría 10-15 min</h3><p>Setter llama para calentar antes del cierre</p></div>
-          </div>
-          <div class="roles"><span class="badge b-setter">Setter</span></div>
-        </div>
-        <div class="node" data-ex="push2" tabindex="0">
-          <div class="node-top">
-            <div class="node-icon">📋</div>
-            <div class="node-text"><h3>Guion · 8 secciones</h3><p>Apertura → Contexto → GAP → Solución → Agenda → Objeción</p></div>
-          </div>
-          <div class="roles"><span class="badge b-setter">Setter</span></div>
-        </div>
-        <div class="node" data-ex="push3" tabindex="0">
-          <div class="node-top">
-            <div class="node-icon">🎙️</div>
-            <div class="node-text"><h3>Audio post-llamada</h3><p>Resume + link de Calendly confirmado</p></div>
-          </div>
-          <div class="roles"><span class="badge b-setter">Setter</span></div>
-        </div>
+    <div class="node" data-ex="soft2" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">AUD</div>
+        <div class="node-text"><h3>Audio post-agenda</h3><p>Felicita + explica qué esperar en la llamada</p></div>
       </div>
-      <div>
-        <div class="col-label" style="--clr:var(--nutri)">Soft · alta fricción</div>
-        <div class="node" data-ex="soft1" tabindex="0">
-          <div class="node-top">
-            <div class="node-icon">🚫</div>
-            <div class="node-text"><h3>Sin llamada fría</h3><p>Solo texto/audio por Instagram DM</p></div>
-          </div>
-          <div class="roles"><span class="badge b-setter">Setter</span></div>
-        </div>
-        <div class="node" data-ex="soft2" tabindex="0">
-          <div class="node-top">
-            <div class="node-icon">🎧</div>
-            <div class="node-text"><h3>Audio post-agenda</h3><p>Felicita + explica qué esperar en la llamada</p></div>
-          </div>
-          <div class="roles"><span class="badge b-setter">Setter</span></div>
-        </div>
-        <div class="node" data-ex="soft3" tabindex="0">
-          <div class="node-top">
-            <div class="node-icon">👥</div>
-            <div class="node-text"><h3>Grupo de acceso anticipado</h3><p>Grupo privado — pre-valor 48h antes</p></div>
-          </div>
-          <div class="roles"><span class="badge b-setter">Setter</span></div>
-        </div>
+      <div class="roles"><span class="badge b-setter">Setter</span></div>
+    </div>
+    <div class="node" data-ex="soft3" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">GRP</div>
+        <div class="node-text"><h3>Grupo de acceso anticipado</h3><p>Grupo privado — pre-valor 48h antes</p></div>
       </div>
+      <div class="roles"><span class="badge b-setter">Setter</span></div>
     </div>
   </div>
 </div>
@@ -526,28 +561,28 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   <div class="fb" style="width:300px">
     <div class="node" data-ex="n1" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">🎬</div>
+        <div class="node-icon">VSL</div>
         <div class="node-text"><h3>Recurso 1 · VSL del avatar</h3><p>Mata: <em>"¿Esto funciona?"</em></p></div>
       </div>
       <div class="roles"><span class="badge b-setter">Setter</span></div>
     </div>
     <div class="node" data-ex="n2" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">⭐</div>
+        <div class="node-icon">TST</div>
         <div class="node-text"><h3>Recurso 2 · Testimonio mismo punto</h3><p>Mata: <em>"¿Para alguien como YO?"</em></p></div>
       </div>
       <div class="roles"><span class="badge b-setter">Setter</span></div>
     </div>
     <div class="node" data-ex="n3" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">🩺</div>
+        <div class="node-icon">RSC</div>
         <div class="node-text"><h3>Recurso 3 · Problema puntual</h3><p>Mata: <em>"¿Entienden MI problema?"</em></p></div>
       </div>
       <div class="roles"><span class="badge b-setter">Setter</span></div>
     </div>
     <div class="node" data-ex="n4" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">✅</div>
+        <div class="node-icon">24H</div>
         <div class="node-text"><h3>Chequeo 24h antes</h3><p>¿Consumió los recursos? Brief para el closer.</p></div>
       </div>
       <div class="roles"><span class="badge b-setter">Setter</span></div>
@@ -562,21 +597,21 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   <div class="fb" style="width:280px">
     <div class="node" data-ex="ll1" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">🎙️</div>
+        <div class="node-icon">APE</div>
         <div class="node-text"><h3>Apertura con contexto</h3><p>Closer llega con el brief completo del setter</p></div>
       </div>
       <div class="roles"><span class="badge b-closer">Closer</span></div>
     </div>
     <div class="node" data-ex="ll2" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">🧮</div>
+        <div class="node-icon">ROI</div>
         <div class="node-text"><h3>Matemática en la cuenta</h3><p>¿Cuánto vale resolver esto? ROI a 12 meses.</p></div>
       </div>
       <div class="roles"><span class="badge b-closer">Closer</span></div>
     </div>
     <div class="node" data-ex="ll3" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">🤝</div>
+        <div class="node-icon">PRO</div>
         <div class="node-text"><h3>Propuesta como pregunta</h3><p>"¿Tiene sentido que trabajemos juntos?"</p></div>
       </div>
       <div class="roles"><span class="badge b-closer">Closer</span></div>
@@ -590,14 +625,14 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   <div class="fb">
     <div class="node dec" data-ex="cierreDec" tabindex="0" style="margin-bottom:12px">
       <div class="node-top">
-        <div class="node-icon">💰</div>
+        <div class="node-icon">?</div>
         <div class="node-text"><h3>¿Decisión del lead?</h3><p>1 follow-up a 24h máximo</p></div>
       </div>
     </div>
     <div class="cols3" style="min-width:520px">
       <div class="node" data-ex="cOs" tabindex="0">
         <div class="node-top">
-          <div class="node-icon">🚀</div>
+          <div class="node-icon">OS</div>
           <div class="node-text"><h3>Genesis OS</h3><p>USD 5.000 · 4 meses · Done-With-You</p></div>
         </div>
         <div class="node-note" style="margin-top:4px">consumible + capital</div>
@@ -605,14 +640,14 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
       </div>
       <div class="node" data-ex="cLite" tabindex="0">
         <div class="node-top">
-          <div class="node-icon">✨</div>
+          <div class="node-icon">LT</div>
           <div class="node-text"><h3>Genesis Lite</h3><p>USD 2.000 · Solo en llamada</p></div>
         </div>
         <div class="roles"><span class="badge b-closer">Closer</span></div>
       </div>
       <div class="node" data-ex="cProx" tabindex="0">
         <div class="node-top">
-          <div class="node-icon">⏳</div>
+          <div class="node-icon">PRX</div>
           <div class="node-text"><h3>Próximo ciclo</h3><p>No es el momento · nurture</p></div>
         </div>
         <div class="roles"><span class="badge b-setter">Setter</span></div>
@@ -668,8 +703,8 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   <button class="tbtn" onclick="goFrame('l3-entry')">YouTube</button>
   <div id="tb-sep"></div>
   <button class="tbtn" onclick="goFrame('f-setter')">Setter</button>
-  <button class="tbtn" onclick="goFrame('f-setting')">Setting</button>
-  <button class="tbtn" onclick="goFrame('f-precall')">Pre-Call</button>
+  <button class="tbtn" onclick="goFrame('f-s1')">Setting</button>
+  <button class="tbtn" onclick="goFrame('f-pcdec')">Pre-Call</button>
   <button class="tbtn" onclick="goFrame('f-nutri')">Nutrición</button>
   <button class="tbtn" onclick="goFrame('f-llamada')">Llamada</button>
   <button class="tbtn" onclick="goFrame('f-cierre')">Cierre</button>
@@ -1029,31 +1064,41 @@ Con Genesis Lite trabajamos el Paso 1 del B.A.S.E. — tu primer flujo de suscri
 Mientras tanto te voy a ir mandando contenido de Manu para que cuando sea el momento, llegues con todo el contexto."`}
 };
 
-const RL={auto:'🤖 ManyChat / Auto',setter:'👤 Setter',closer:'🎯 Closer',manu:'🧑‍💼 Manu',yt:'▶️ YouTube'};
+const RL={auto:'ManyChat / Auto',setter:'Setter',closer:'Closer',manu:'Manu',yt:'YouTube'};
 const RC={auto:'b-auto',setter:'b-setter',closer:'b-closer',manu:'b-manu',yt:'b-yt'};
 
 const FC={
   'l1-entry':'--ig','l1-mc':'--mc',
   'l2-entry':'--bio','l2-mc':'--bio',
   'l3-entry':'--yt','l3-wa':'--yt',
-  'f-setter':'--setter','f-setting':'--setting',
-  'f-precall':'--precall','f-nutri':'--nutri',
-  'f-llamada':'--llamada','f-cierre':'--cierre','f-trk':'--trk'
+  'f-setter':'--setter',
+  'f-s1':'--setting','f-s2':'--setting','f-s3':'--setting',
+  'f-s4':'--setting','f-s5':'--setting','f-s6':'--setting',
+  'f-pcdec':'--precall','f-push':'--precall','f-soft':'--nutri',
+  'f-nutri':'--nutri','f-llamada':'--llamada','f-cierre':'--cierre','f-trk':'--trk'
 };
 
 const WIRE_DEFS=[
-  {from:'l1-entry',  fromSide:'right',to:'l1-mc',    toSide:'left',  ca:'--ig',    cb:'--mc'},
-  {from:'l2-entry',  fromSide:'right',to:'l2-mc',    toSide:'left',  ca:'--bio',   cb:'--bio'},
-  {from:'l3-entry',  fromSide:'right',to:'l3-wa',    toSide:'left',  ca:'--yt',    cb:'--yt'},
-  {from:'l1-mc',     fromSide:'right',to:'f-setter', toSide:'left',  ca:'--mc',    cb:'--setter'},
-  {from:'l2-mc',     fromSide:'right',to:'f-setter', toSide:'left',  ca:'--bio',   cb:'--setter'},
-  {from:'l3-wa',     fromSide:'right',to:'f-setter', toSide:'left',  ca:'--yt',    cb:'--setter'},
-  {from:'f-setter',  fromSide:'right',to:'f-setting',toSide:'left',  ca:'--setter',cb:'--setting'},
-  {from:'f-setting', fromSide:'right',to:'f-precall',toSide:'left',  ca:'--setting',cb:'--precall'},
-  {from:'f-precall', fromSide:'right',to:'f-nutri',  toSide:'left',  ca:'--precall',cb:'--nutri'},
-  {from:'f-nutri',   fromSide:'right',to:'f-llamada',toSide:'left',  ca:'--nutri', cb:'--llamada'},
+  {from:'l1-entry',  fromSide:'right',to:'l1-mc',    toSide:'left',  ca:'--ig',     cb:'--mc'},
+  {from:'l2-entry',  fromSide:'right',to:'l2-mc',    toSide:'left',  ca:'--bio',    cb:'--bio'},
+  {from:'l3-entry',  fromSide:'right',to:'l3-wa',    toSide:'left',  ca:'--yt',     cb:'--yt'},
+  {from:'l1-mc',     fromSide:'right',to:'f-setter', toSide:'left',  ca:'--mc',     cb:'--setter'},
+  {from:'l2-mc',     fromSide:'right',to:'f-setter', toSide:'left',  ca:'--bio',    cb:'--setter'},
+  {from:'l3-wa',     fromSide:'right',to:'f-setter', toSide:'left',  ca:'--yt',     cb:'--setter'},
+  {from:'f-setter',  fromSide:'right',to:'f-s1',     toSide:'left',  ca:'--setter', cb:'--setting'},
+  {from:'f-s1',      fromSide:'right',to:'f-s2',     toSide:'left',  ca:'--setting',cb:'--setting'},
+  {from:'f-s2',      fromSide:'right',to:'f-s3',     toSide:'left',  ca:'--setting',cb:'--setting'},
+  {from:'f-s3',      fromSide:'right',to:'f-s4',     toSide:'left',  ca:'--setting',cb:'--setting'},
+  {from:'f-s4',      fromSide:'right',to:'f-s5',     toSide:'left',  ca:'--setting',cb:'--setting'},
+  {from:'f-s5',      fromSide:'right',to:'f-s6',     toSide:'left',  ca:'--setting',cb:'--setting'},
+  {from:'f-s6',      fromSide:'right',to:'f-pcdec',  toSide:'left',  ca:'--setting',cb:'--precall'},
+  {from:'f-pcdec',   fromSide:'right',to:'f-push',   toSide:'left',  ca:'--precall',cb:'--precall'},
+  {from:'f-pcdec',   fromSide:'right',to:'f-soft',   toSide:'left',  ca:'--precall',cb:'--nutri'},
+  {from:'f-push',    fromSide:'right',to:'f-nutri',  toSide:'left',  ca:'--precall',cb:'--nutri'},
+  {from:'f-soft',    fromSide:'right',to:'f-nutri',  toSide:'left',  ca:'--nutri',  cb:'--nutri'},
+  {from:'f-nutri',   fromSide:'right',to:'f-llamada',toSide:'left',  ca:'--nutri',  cb:'--llamada'},
   {from:'f-llamada', fromSide:'right',to:'f-cierre', toSide:'left',  ca:'--llamada',cb:'--cierre'},
-  {from:'f-cierre',  fromSide:'right',to:'f-trk',    toSide:'left',  ca:'--cierre',cb:'--trk'},
+  {from:'f-cierre',  fromSide:'right',to:'f-trk',    toSide:'left',  ca:'--cierre', cb:'--trk'},
 ];
 
 // ═══════════════════════════
@@ -1096,40 +1141,47 @@ function gh(id){return fr(id)?.offsetHeight||220}
 function gw(id){return fr(id)?.offsetWidth||280}
 
 function layout(){
-  const GH=70, GL=50; // gap horizontal between lane frames, gap lane vertical
+  const GH=60, GV=30;
   const hL1=Math.max(gh('l1-entry'),gh('l1-mc'));
   const hL2=Math.max(gh('l2-entry'),gh('l2-mc'));
   const hL3=Math.max(gh('l3-entry'),gh('l3-wa'));
   const X0=100;
-  const y1=60;
-  const y2=y1+hL1+GL;
-  const y3=y2+hL2+GL;
+  const y1=60, y2=y1+hL1+50, y3=y2+hL2+50;
 
-  // Lane frames
   pl('l1-entry',X0,y1); pl('l1-mc',X0+gw('l1-entry')+GH,y1);
   pl('l2-entry',X0,y2); pl('l2-mc',X0+gw('l2-entry')+GH,y2);
   pl('l3-entry',X0,y3); pl('l3-wa',X0+gw('l3-entry')+GH,y3);
 
-  // Lane strip backgrounds
   const PAD=20,LPAD=70;
   const rm=Math.max(X0+gw('l1-entry')+GH+gw('l1-mc'),X0+gw('l2-entry')+GH+gw('l2-mc'),X0+gw('l3-entry')+GH+gw('l3-wa'));
   setStrip('ls1','lt1',X0-LPAD,y1-PAD,rm-X0+LPAD+PAD,hL1+PAD*2,'var(--ig)');
   setStrip('ls2','lt2',X0-LPAD,y2-PAD,rm-X0+LPAD+PAD,hL2+PAD*2,'var(--bio)');
   setStrip('ls3','lt3',X0-LPAD,y3-PAD,rm-X0+LPAD+PAD,hL3+PAD*2,'var(--yt)');
 
-  // Setter: centered between all lanes
   const totalH=(y3+hL3)-y1;
   const cy=y1+totalH/2;
   const sx=rm+110;
-  const sy=cy-gh('f-setter')/2;
-  pl('f-setter',sx,sy);
+  pl('f-setter',sx,cy-gh('f-setter')/2);
 
-  // Shared flow
-  const sharedCY=sy+gh('f-setter')/2;
-  let cx=sx+gw('f-setter')+70;
-  ['f-setting','f-precall','f-nutri','f-llamada','f-cierre','f-trk'].forEach(id=>{
-    pl(id,cx,sharedCY-gh(id)/2);
-    cx+=gw(id)+70;
+  let stepX=sx+gw('f-setter')+GH;
+  ['f-s1','f-s2','f-s3','f-s4','f-s5','f-s6'].forEach(id=>{
+    pl(id,stepX,cy-gh(id)/2);
+    stepX+=gw(id)+GH;
+  });
+
+  const pcdecX=stepX;
+  pl('f-pcdec',pcdecX,cy-gh('f-pcdec')/2);
+  const branchX=pcdecX+gw('f-pcdec')+GH;
+  pl('f-push',branchX,cy-gh('f-push')-GV);
+  pl('f-soft',branchX,cy+GV);
+
+  const nutriX=branchX+Math.max(gw('f-push'),gw('f-soft'))+GH;
+  pl('f-nutri',nutriX,cy-gh('f-nutri')/2);
+
+  let cx=nutriX+gw('f-nutri')+GH;
+  ['f-llamada','f-cierre','f-trk'].forEach(id=>{
+    pl(id,cx,cy-gh(id)/2);
+    cx+=gw(id)+GH;
   });
   drawWires();drawMinimap();
 }
@@ -1272,7 +1324,10 @@ let STEPS=[],cur=0;
 function buildSteps(){
   STEPS=[];
   const order=['l1-entry','l1-mc','l2-entry','l2-mc','l3-entry','l3-wa',
-               'f-setter','f-setting','f-precall','f-nutri','f-llamada','f-cierre','f-trk'];
+               'f-setter',
+               'f-s1','f-s2','f-s3','f-s4','f-s5','f-s6',
+               'f-pcdec','f-push','f-soft',
+               'f-nutri','f-llamada','f-cierre','f-trk'];
   order.forEach(id=>{
     const f=fr(id);if(!f) return;
     f.querySelectorAll('.node').forEach(n=>STEPS.push({el:n,frame:f,ex:n.dataset.ex}));
