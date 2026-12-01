@@ -22,7 +22,10 @@
 | Adquisición (28 anuncios, v2) | https://docs.google.com/document/d/1heTSWMmf-cdn0islFp050EI7Lidh0X5FQBokX8Auenc |
 | Nutrición (N10 a N14) | https://docs.google.com/document/d/1zpP4XukkGlIVoB6R2Gp4tiv3e0guunnGzFVVXD5YlDQ |
 | Reminder (2 videos) | https://docs.google.com/document/d/10sb2SFzGcmrI_5aq0TlX2o9vPyNOVOrGvtEbz_Raeuc |
-| VSL de registro y de thank you | https://docs.google.com/document/d/1YzfeOhJ4eqnG7uxCj_Aultk5fygJigDhKLWO1r_az3I |
+| Post-clase (3 anuncios) | https://docs.google.com/document/d/1UifCjH66PLCpVWLQcBCFD9wwqmMVSpXwg6FQHCSHxxY |
+| VSL de registro | https://docs.google.com/document/d/19dGK4RoIO101-b0LVDVQ8hCxqVew17c3RShqGSj0K8I |
+| VSL de la thank you | https://docs.google.com/document/d/1j-wX6dinb9LuoBiwwW0-3mcApHZj12FrPX91nF0pNf0 |
+| (Viejo: los dos VSL juntos, reemplazado por los dos de arriba) | https://docs.google.com/document/d/1YzfeOhJ4eqnG7uxCj_Aultk5fygJigDhKLWO1r_az3I |
 
 Los guiones de los Google Docs son copias. Si se cambia un guion, se cambia primero el artifact (la fuente) y después se arma un teleprompter nuevo.
 
