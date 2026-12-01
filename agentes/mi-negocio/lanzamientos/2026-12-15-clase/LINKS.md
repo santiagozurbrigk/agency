@@ -20,6 +20,7 @@
 | Qué | Link |
 |---|---|
 | Adquisición (28 anuncios, v2) | https://docs.google.com/document/d/1heTSWMmf-cdn0islFp050EI7Lidh0X5FQBokX8Auenc |
+| **Todo junto: nutrición, reminder, VSL de registro, VSL de thank you y post-clase** | https://docs.google.com/document/d/10H2gwnBSE2G1Brugajs_o4T5CiGdfvNeCiaIawa_Rm0 |
 | Nutrición (N10 a N14) | https://docs.google.com/document/d/1zpP4XukkGlIVoB6R2Gp4tiv3e0guunnGzFVVXD5YlDQ |
 | Reminder (2 videos) | https://docs.google.com/document/d/10sb2SFzGcmrI_5aq0TlX2o9vPyNOVOrGvtEbz_Raeuc |
 | Post-clase (3 anuncios) | https://docs.google.com/document/d/1UifCjH66PLCpVWLQcBCFD9wwqmMVSpXwg6FQHCSHxxY |
