@@ -1,6 +1,6 @@
 # Post-clase y VSL · clase 15/12
 
-3 anuncios post-clase, el VSL de la página de registro (con una apertura para cada landing) y el VSL de la thank you page. Lo que está entre corchetes no se dice: es lo que se hace con la cámara o lo que pone edición.
+3 anuncios post-clase, el VSL de la página de registro (con una apertura para cada landing, grabado con 2 cámaras) y el VSL de la thank you page. Lo que está entre corchetes no se dice: es lo que se hace con la cámara o lo que pone edición.
 
 ## Datos que usan
 
@@ -67,95 +67,164 @@ Corren del martes 15/12 a la noche (después de la clase) hasta el cierre del vi
 | Debajo | Revisión 1 a 1 de tu tienda para todos los que entran |
 | Botón | **APLICÁ ACÁ** |
 
-## VSL de registro · ~4 min
+## VSL de registro · ~5 min · 2 cámaras
 
-Uno solo para las dos landings. Lo único que cambia es la apertura (Bloque 1): se graban las dos y cada landing usa la suya. Del Bloque 2 en adelante es igual.
+Versión 2 (01/12). Copia la estructura del VSL de la landing de Limitless (webinarbylimitless.com/registro, la versión «hook» que hoy está en el test), bloque por bloque y con los mismos cambios de cámara, aplicada a nuestro caso. Reemplaza a la versión 1 de este documento (queda en el historial del repo).
 
-**Look:** remera negra lisa · escritorio de frente · plano medio, mirando a cámara
+**Cómo se graba (igual que el de referencia):**
 
-### Bloque 1 · Apertura (versión A · landing Lite)
+| | Cámara A · frontal | Cámara B · lateral |
+|---|---|---|
+| Encuadre | Plano medio de frente. Manu sentado, con la notebook abierta adelante y a la vista, en la parte de abajo del cuadro. | Más cerrado, de 3/4 desde un costado (a unos 45°). La notebook casi no se ve. |
+| Dónde mira Manu | Siempre a esta cámara. | No la mira: se ve a Manu hablándole a la cámara A, de costado. |
+| Cuándo se usa | Las promesas, los números y el CTA final. | Las explicaciones, las comparaciones y los casos. |
 
-> Llegaste al lugar correcto.
-> El martes 15 de diciembre te muestro cómo llegar a tu primer millón por día estable con un ecommerce de químicos.
-> Paso a paso, con mis números reales.
-> Sin "miles de testeos y ninguna explicación de por qué apagarlo".
-> Sin "mandarte a ciegas y perder plata, tiempo y frustrarte".
-> Y sin "no saber por dónde empezar".
-> Quedate hasta el final. Te cuento qué vas a ver en la clase.
+- Las dos cámaras graban la toma completa al mismo tiempo; en edición se elige cuál va en cada momento. Las indicaciones `[CAM A]` y `[CAM B]` de abajo copian el orden del video de referencia.
+- Fondo liso de un color fuerte de la marca, iluminado parejo, y remera lisa con el logo chico (en el de referencia: fondo naranja y remera negra).
+- Edición: se corta cada 3 a 10 segundos. Casi la mitad del video son **gráficos a pantalla completa** sobre fondo oscuro (`[GRÁFICO: …]`). Sobre las tomas de cámara van **textos animados al costado de Manu** (`[TEXTO: …]`). Subtítulos todo el video.
+- Banda fija arriba: **MARTES 15/12 · 18 HS · EN VIVO**.
+- Los tiempos de cada bloque son los del video de referencia, para que el editor lo use de guía de ritmo.
 
-### Bloque 1 · Apertura (versión B · landing OS)
+### Bloque 1 · Promesa + los «sin» (0:00 – 0:15)
 
-> Llegaste al lugar correcto.
-> El martes 15 de diciembre te muestro cómo escalar tu ecommerce de químicos a 100 millones por mes.
-> Paso a paso, con mis números reales.
-> Sin "cuando no renovamos, nos suben los CPA".
-> Sin depender de tu "producción de creativos".
-> Y sin volver a decir "escalamos varios productos, pero nunca perduramos".
-> Quedate hasta el final. Te cuento qué vas a ver en la clase.
+`[CAM A]`
+> **Versión A (landing Lite):** Llegar a tu primer millón por día estable con un ecommerce de químicos, solamente aplicando el modelo de suscripción.
+> **Versión B (landing OS):** Escalar tu ecommerce de químicos a 100 millones por mes, solamente aplicando el modelo de suscripción.
+`[GRÁFICO: una tarjeta por cada «sin», con su ícono: «Sin buscar un winner» · «Sin renovar creativos todos los días» · «Sin testear a ciegas»]`
+> Sin depender de un winner, sin renovar creativos todos los días y sin testear a ciegas.
+`[CAM A · TEXTO: «Sin romper nada de lo que ya te vende»]`
+> Y muy importante: sin romper nada de lo que hoy ya te vende.
 
-### Bloque 2 · Quién soy
+### Bloque 2 · Quién soy + prueba (0:15 – 0:37)
 
-> Soy Manu. Mis marcas facturan 275 millones por mes, con un 40% de margen.
-> Y tienen 3.943 clientes que me compran todos los meses. En Argentina.
-`[En pantalla: captura de la facturación del mes y panel de suscriptores, con la marca y el producto tapados]`
+`[GRÁFICO: captura de la facturación del mes, con «+$275M por mes» grande al lado]`
+> Mi nombre es Manu y hoy facturo 275 millones por mes con mis marcas, con un 40% de margen.
+`[CAM A · TEXTO: «3.943 clientes que me compran todos los meses»]`
+> Con 3.943 clientes que me compran todos los meses. En Argentina.
+`[GRÁFICO: panel de suscriptores, con marca y producto tapados]`
+> Y lo logré haciendo lo mismo que hacen las marcas más grandes de Estados Unidos.
 
-### Bloque 3 · La pieza que falta
+### Bloque 3 · Qué vas a ver en este video (0:37 – 0:47)
 
-> Ya sé lo que probaste.
-> Testeaste producto tras producto. Subiste la pauta. Cambiaste creativos.
-> Capaz hasta pagaste una mentoría que te enseñó a buscar un winner.
-> Y la cadena es siempre la misma. Pegás un producto, lo escalás, te salen competidores.
-> Te suben los CPM, por ende te suben los CPA. Y dejás de ser rentable.
-> No es que hiciste algo mal.
-> Te falta una pieza. Una que nadie te mostró con números reales.
-> Esa pieza te la muestro el martes, en vivo.
+`[CAM B · TEXTO: «Tu primer millón por día · con clientes que te compran todos los meses»]`
+> Y en los siguientes 60 segundos te muestro cómo replicarlo en tu marca, sin importar si arrancás de cero o ya facturás 50 millones por mes.
 
-### Bloque 4 · Big idea + mecanismo
+### Bloque 4 · La diferencia y la trampa (0:47 – 1:06)
 
-> Todos te dicen lo mismo: buscá un winner y bajá el CPA.
-> Y es exactamente al revés.
-> No ganás vendiendo una vez. Ganás con el cliente que te compra todos los meses.
-> En la primera venta yo gano un 5%. Desde la segunda, un 45%. La plata está ahí.
-> Eso se llama modelo de suscripción. Y en Argentina casi nadie vende así todavía.
-> Por eso puedo pagar 50.000 pesos por cada cliente, mucho más que mi competencia, y seguir con un 40% de margen.
-> Lo que hice para llegar ahí tiene nombre: el Método B.A.S.E.
-> Lo probé primero en mis marcas. Y el martes te lo muestro paso a paso.
+`[GRÁFICO: «LA DIFERENCIA» · dos cajas: «Ecommerce que escala» / «Ecommerce que no»]`
+> Pero antes, te explico la diferencia entre un ecommerce que escala y uno que no.
+`[CAM A]`
+> La mayoría piensa que para escalar necesita encontrar un winner nuevo,
+`[GRÁFICO: calendario lleno de creativos nuevos, uno por día]`
+> o sacar creativos nuevos todas las semanas.
+`[CAM B · TEXTO en lista: «Nuevo producto · Nuevos creativos · Nueva campaña · Bajar el CPA»]`
+> Nuevo producto, nuevos creativos, nueva campaña, bajar el CPA.
+`[GRÁFICO: «LA TRAMPA»]`
+> Y no. Esa es la trampa en la que cae casi todo el mercado.
 
-### Bloque 5 · Qué te llevás
+### Bloque 5 · El cambio de idea (1:06 – 1:34)
 
-> En la clase:
-> Vas a ver qué producto elegir antes de gastar un peso en pauta, para no testear más a ciegas.
-> Vas a entender por qué la segunda venta vale más que la primera, y qué mirar en cada testeo.
-> Vas a descubrir cómo hago que el mismo cliente me compre todos los meses, con mis números en pantalla.
-> Y vas a salir sabiendo en qué escalón estás hoy y cuál es el siguiente. Arranques de cero o ya factures.
+`[CAM B]`
+> Cada winner te dura menos y cada creativo te rinde menos. El problema nunca fue el producto ni el creativo.
+> Grabate esto en la cabeza.
+`[GRÁFICO: dos íconos, «Tus creativos» y «Tu CPA», con «son un espejo de tu modelo»]`
+> Tus creativos y tu CPA son un espejo de tu modelo de negocio.
+`[CAM A · TEXTO: «Modelo ✓ → creativos ✓ · CPA ✓»]`
+> Si tu modelo es bueno, podés pagar más por cada cliente y tus creativos rinden.
+`[GRÁFICO: «Creativos: no venden» · «CPA: no cierra» · abajo, grande, «NO ES CULPA DE ELLOS»]`
+> Ahora, si tus creativos no venden o tu CPA no cierra, no es culpa de ellos. Estás usando el modelo equivocado: le vendés una sola vez a cada cliente.
 
-### Bloque 6 · En vivo, ahora y gratis
+### Bloque 6 · Los que ganan en Estados Unidos (1:34 – 2:24)
 
-> La clase es el martes 15 de diciembre, a las 18 de Argentina.
-> En vivo, privada y gratis.
-> ¿Por qué en vivo? Porque abro mis números en pantalla y te muestro cada paso, en orden.
-> Es lo mismo que veo 1 a 1 con las marcas que trabajan conmigo. Esta vez lo muestro abierto.
-> Y a los que estén en vivo les regalo tres cosas.
-`[En pantalla: la página de los regalos, una pantalla por regalo, mientras Manu los nombra]`
-> El agente que filtra tus productos antes de testear.
-> La estrategia para tu primer millón por día, estable y con 30% de margen.
-> Y el sistema que uso en mis marcas para que me renueve los creativos en automático todos los días.
-> Los regalos son solo para los que estén en vivo.
+`[CAM B · TEXTO: «Las marcas que más plata hacen»]`
+> Y ahí está la diferencia de las marcas que más plata hacen: el modelo que eligen para escalar.
+`[GRÁFICO: capturas de las páginas de AG1, Grüns e IM8 en mosaico]`
+> AG1, Grüns, IM8: las que hacen millones en Estados Unidos venden con suscripción.
+`[CAM B]`
+> Es más, mirá el caso de AG1.
+`[GRÁFICO: el logo de AG1 en el centro, con círculos que se abren]`
+> Si AG1 le vendiera una sola vez a cada cliente, todos los meses tendría que salir a buscar clientes nuevos,
+`[CAM A · TEXTO: «CPA cada vez más caro · creativos sin parar»]`
+> pagando cada vez más CPA y sacando creativos sin parar.
+`[GRÁFICO: muchos puntos que entran a una caja «Suscripción · cobro automático todos los meses»]`
+> Ahora, ¿qué pasa si ese mismo cliente se suscribe una vez y se le cobra solo, todos los meses?
+`[CAM A · TEXTO en lista: «Se suscribe una vez» · «Se le cobra solo cada mes» · «Le llega a su casa»]`
+> Le llega a su casa sin volver a comprarlo. Y vos no volvés a pagar un anuncio para venderle.
+`[GRÁFICO: los clientes se van sumando mes a mes, «CADA CLIENTE SE SUMA AL ANTERIOR»]`
+> Exacto: cada cliente se suma al anterior, en vez de empezar de cero cada mes.
 
-### Bloque 7 · CTA
+### Bloque 7 · Lo que cambia (2:24 – 2:37)
 
-> Completá el formulario que está abajo de este video. Te lleva menos de 30 segundos.
-> Poné bien tu WhatsApp, porque por ahí te llega todo.
-> Cuando termines, vas a ver una página con un solo paso: entrar al grupo de WhatsApp de los anotados. No la cierres sin entrar.
-> Ahí te llega el link de Zoom de la clase, el martes, 15 minutos antes de arrancar.
-> Es privada: si no te anotás, no podés entrar.
-> Te espero el martes 15 a las 18.
+`[CAM A · TEXTO con barra que se llena: «Podés pagar más por cliente»]`
+> Y no solo dejás de depender de un winner: podés pagar más por cada cliente que tu competencia. Y tu mes arranca con un piso.
 
-**Notas de edición:**
-- Banda fija arriba todo el video: **MARTES 15/12 · 18 HS · EN VIVO**.
-- «MARTES 15 DE DICIEMBRE» en grande cada vez que Manu dice la fecha.
-- Cortes a pantalla: facturación y panel (Bloque 2), la cuenta 5% → 45% escrita (Bloque 4), la página de los regalos (Bloque 6). En todas las capturas, marca y producto tapados.
-- En el Bloque 7, flecha hacia abajo al formulario e ícono de WhatsApp.
+### Bloque 8 · No hace falta ser AG1 (2:37 – 2:50)
+
+`[CAM A]`
+> Y no necesitás ser AG1. Yo hago exactamente lo mismo en Argentina, y funciona igual.
+`[GRÁFICO: dos tarjetas, «1ª venta · 5%» y «2ª venta · 45%», y abajo «CPA $50.000 · margen 40%»]`
+> En la primera venta gano un 5%; desde la segunda, un 45%. Pago 50.000 pesos por cliente y tengo un 40% de margen.
+
+### Bloque 9 · Lo más importante (2:50 – 3:20)
+
+`[CAM B]`
+> Pero eso no es todo. Ahora viene lo más importante.
+`[GRÁFICO: círculos que se abren]`
+> Al contrario de lo que piensan, en Argentina la gente sí se suscribe.
+`[CAM B]`
+> Tengo 3.943 clientes, con un 7,2% de bajas.
+`[GRÁFICO: «Los químicos se terminan» → «se reponen» → «todos los meses»]`
+> Y con un químico, que se termina y hay que reponer, se arma desde tu primer producto.
+`[CAM A · TEXTO: «Sin romper nada de lo que ya vendés»]`
+> Y si ya vendés, no rompés nada: lo sumás arriba.
+
+### Bloque 10 · Casos (3:20 – 3:52)
+
+`[CAM B]`
+> Eso mismo hizo José, que trabaja conmigo.
+`[GRÁFICO: captura de José del 1 de noviembre · «810 pedidos · +$45M en un día»]`
+> Ordenó su marca y un domingo hizo 810 pedidos y 45 millones en un solo día.
+`[CAM B · al costado, la captura de un alumno]`
+> Y un alumno que arrancó de cero, sin depender de un winner,
+`[GRÁFICO: dashboard del alumno · «+$10,4M en un día · 32% de margen»]`
+> hizo 10,4 millones en un día con un 32% de margen.
+
+### Bloque 11 · Qué te llevás el martes (3:52 – 4:26)
+
+`[CAM A · TEXTO con ícono de calendario: «Martes 15 · 18 hs»]`
+> Así que el martes 15 te voy a revelar todo.
+`[GRÁFICO: «Paso 1 de 3» · el Método B.A.S.E.]`
+> Primero, el Método B.A.S.E.: qué producto elegir, qué medir en cada testeo y cómo hacer que el cliente te compre todos los meses.
+`[GRÁFICO: «Paso 2 de 3» · los 3 regalos (la página del iPad)]`
+> Segundo, los regalos para los que estén en vivo: el agente que filtra tus productos, la estrategia para tu primer millón por día y el sistema que me renueva los creativos en automático.
+`[GRÁFICO: «Paso 3 de 3»]`
+> Y tercero, cómo aplicarlo en tu marca, arranques de cero o ya factures.
+
+### Bloque 12 · CTA (4:26 – 4:40)
+
+`[CAM B · TEXTO: botón «Registrate gratis» con flecha hacia abajo]`
+> Así que si querés dejar de buscar winners y de renovar creativos todos los días, registrate gratis en el formulario de abajo y te llevás el acceso a la clase privada.
+> Nos vemos el martes 15 a las 18. Te espero adentro.
+
+**Qué se copió y qué se cambió respecto del de referencia:**
+
+| Bloque | En el de referencia | En el nuestro |
+|---|---|---|
+| 1 | «Generar entre 30.000 y 100.000 dólares al mes extras con webinars», con 3 «sin» y «sin romper nada» | La promesa de cada landing con el modelo de suscripción, con 3 «sin» y «sin romper nada» |
+| 2 | Su facturación con una cuenta chica, más la agencia de EE.UU. | 275M por mes, 40% de margen y 3.943 clientes, en Argentina |
+| 3 | «En los siguientes 60 segundos… sin importar si tenés 3.000 o 300.000 seguidores» | Lo mismo: «sin importar si arrancás de cero o ya facturás 50 millones» |
+| 4 y 5 | La trampa: contenido nuevo y equipo de ventas. «Son un espejo de tu funnel» | La trampa: winner nuevo y creativos nuevos. «Son un espejo de tu modelo» |
+| 6 | Los que ganan en EE.UU. (Iman Gadzhi y otros) y el caso Iman | AG1, Grüns e IM8 y el caso AG1 |
+| 7 y 8 | Beneficios, y «no necesitás la audiencia de Iman: yo lo hago con menos de 3.000 seguidores» | Beneficios, y «no necesitás ser AG1: yo lo hago en Argentina», con 5% → 45% y $50.000 de CPA |
+| 9 | «Lo más importante»: se repite cada 7 días y no quema la audiencia | «Lo más importante»: en Argentina sí se suscriben, y se arma desde el primer producto |
+| 10 | Dos casos de alumnos (Migue y Ahilu) | José (45M en un día) y el alumno de 10,4M |
+| 11 | El martes revela 3 cosas: funnel, agentes y SOPs, cómo empezar | El martes: Método B.A.S.E., agentes y los 3 regalos, cómo aplicarlo |
+| 12 | «Si querés dejar de X y Y, registrate gratis…» | Igual |
+
+**Para tener en cuenta:**
+- Los casos de José y del alumno son prueba de margen y de arrancar de cero, no de suscripción. El guion no dice que usen suscripción.
+- En el Bloque 6 se mencionan AG1, Grüns e IM8 como ejemplos públicos. En los gráficos usar capturas de sus páginas, sin logos editados.
+- Para la versión A y la B, se graba dos veces solo la primera frase del Bloque 1. El resto es igual para las dos landings.
 
 ## VSL de la thank you page · ~1 min 30 s
 
