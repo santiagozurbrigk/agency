@@ -58,7 +58,7 @@ Comprobantes: Panel de suscriptores (3.943 · 7,2%) · Captura de la facturació
 `[Antes de grabar, dejá dibujada una tabla: arriba las columnas «MES 1 · MES 2 · MES 3 · MES 4». A la izquierda, dos filas: «COMPRA ÚNICA» y «SUSCRIPCIÓN». Las celdas vacías: los números los escribís en vivo.]`
 > Te hago la cuenta de un solo cliente, que es donde se entiende todo.
 `[SEÑALA la fila «COMPRA ÚNICA». Escribe «5%» en MES 1 y una cruz en MES 2, 3 y 4.]`
-> Con compra única pagás el anuncio, el cliente te compra y en esa venta te queda poco. En una de mis marcas, en la primera venta gano un 5%. El mes que viene ese cliente no está. Para vender de nuevo, otro anuncio.
+> Con compra única pagás el anuncio, el cliente te compra y en esa venta te queda poco profit. En una de mis marcas, en la primera venta gano un 5%. Y si el mes que viene ese cliente no está, para vender de nuevo necesito otro anuncio.
 `[SEÑALA la fila «SUSCRIPCIÓN». Escribe «5%» en MES 1.]`
 > Con suscripción la primera venta es igual: 5%. Pero en el mes 2 ese cliente te vuelve a pagar solo. Y ahí ya no pagás anuncio, entonces esa venta te deja un 45%.
 `[Escribe «45%» en MES 2, MES 3 y MES 4.]`
@@ -80,16 +80,16 @@ Comprobantes: Panel de suscriptores · Dashboard de alumno · $1,7M · 43,6% (07
 
 `[Antes de grabar, dejá dibujado: a la izquierda un muñequito «COMPETENCIA» triste con «1 venta» abajo; a la derecha un muñequito «VOS» contento con «mes 1 → mes 2 → mes 3…» abajo; arriba en el medio, en grande, «CPA $50.000».]`
 > «En Meta los clientes están carísimos.» Es lo que más escucho. Y es verdad, si le vendés una sola vez.
-> Mirá. Meta es una subasta: gana el que más puede pagar por un cliente.
+> Mirá. Meta es una subasta: gana el que más puede pagar por un cliente. O sea, el que más CPA puede pagar.
 `[SEÑALA «COMPETENCIA» y «1 venta».]`
 > Tu competencia le vende una sola vez. Entonces esa única compra tiene que pagar el anuncio entero. Si el anuncio sale caro, pierde plata y apaga.
 `[SEÑALA «VOS» y «mes 1 → mes 2 → mes 3…».]`
 > Con suscripción, ese mismo cliente te paga este mes, el que viene y el otro. Entonces podés pagar mucho más por traerlo.
 `[REMARCA «CPA $50.000».]`
-> Yo pago 50.000 pesos por cada cliente. Mucho más que la mayoría de las marcas que venden lo mismo que yo. Y aun así tengo un 40% de margen.
+> Yo pago 50.000 pesos por cada cliente, es decir, tengo 50.000 pesos de CPA. Mucho más que la mayoría de las marcas que venden lo mismo que yo. Y aun así tengo un 40% de margen.
 `[Edición: captura del costo por compra en el Ads Manager.]`
-> O sea: cuando a todos les sube el anuncio, ellos apagan y yo sigo. Y me quedo con los clientes que ellos no pueden pagar.
-> Y no hace falta ser una marca enorme para pensar así. José, que trabaja conmigo, hizo 810 pedidos y 45 millones en un solo día. Se metió en los números en serio, y por eso puede pisar el acelerador.
+> O sea: cuando a todos les sube el anuncio, ellos apagan y yo ahí agarro y escalo la pauta. Y me quedo con los clientes que ellos no pueden pagar.
+> Y no hace falta ser una marca enorme para pensar así. José, que trabaja conmigo, hizo 810 pedidos y 45 millones en un solo día. Se metió en los números en serio, y por eso pudo escalar tanto.
 `[Edición: captura de José del 1 de noviembre (810 órdenes · $45,0M).]`
 > En la clase te muestro cuánto podés pagar vos por cada cliente.
 > Ya estás adentro. Nos vemos ahí.
@@ -125,7 +125,7 @@ Comprobantes: Panel de suscriptores (3.943 · 7,2%) · Página de los regalos en
 **Para qué está:** Qué producto sirve para el modelo de suscripción, y que el regalo 1 es para él
 
 > «Ya tiré un montón de plata en testeos y no pegué ni uno.»
-> El problema no es que testeás poco. Es qué testeás. Te enseñaron a buscar un winner, algo que explote en Meta. Y el winner, si pega, te dura un mes.
+> El problema no es que testeás poco. Es qué testeás. Te enseñaron a buscar un winner, algo que explote en Meta. Y el winner, si lo pegás, te dura un mes.
 > Para el modelo de suscripción buscás otra cosa. Un producto que se termina y hay que reponer. Que se usa todos los días. Que te deje margen desde la segunda venta. Y que al cliente no le guste quedarse sin él. Por eso yo trabajo con químicos.
 > Con ese criterio el testeo deja de ser una apuesta. Sabés qué mirar antes de poner un peso.
 > Mirá lo que me mandan los alumnos que aprendieron a elegir así.
@@ -145,13 +145,13 @@ Comprobantes: Dashboard · $1,7M · 43,6% (07) · Dashboard · $9,5M · 33% (06)
 
 ## Reminder · 4 anuncios
 
-Sábado 12/12 18:00 → martes 15/12 18:00. Campaña aparte, 1 conjunto, Reconocimiento por impresiones, frecuencia 5 a 10. Audiencia: anotados + visitantes de las dos landings (30 días).
+Sábado 12/12 18:00 → martes 15/12 18:00. Campaña aparte, 1 conjunto, Reconocimiento por impresiones, frecuencia 5 a 10. Audiencia: solo los anotados (thank you pages, 30 días). Destino: la thank you page.
 
 **Reglas:**
 
 - La fecha va con todas las letras: «este MARTES 15, a las 18». Nunca «mañana» ni «faltan X horas»: los ads corren tres días.
 - Hay repetición, así que nunca «sin grabación» ni «única vez». La urgencia real es que la clase es privada y que los regalos son para los que estén en vivo.
-- Un solo llamado: anotarse en el link de abajo. Cero presentación.
+- Se le muestran solo a los que ya se anotaron: nunca «anotate». El llamado es agendarlo, entrar al grupo y aparecer en vivo. Cero presentación.
 - Mismos números que en nutrición y en adquisición.
 
 ### R1 · Video 1 · El regalo (~50–60 s)
@@ -165,12 +165,11 @@ Sábado 12/12 18:00 → martes 15/12 18:00. Campaña aparte, 1 conjunto, Reconoc
 
 **Qué + cuándo + dónde**
 
-> Este MARTES 15, a las 18, doy una clase privada y en vivo. Y a los que se anoten con el link de acá abajo les muestro el Método B.A.S.E. completo.
+> Este MARTES 15, a las 18, es la clase privada a la que te anotaste. Y ahí te muestro el Método B.A.S.E. completo.
 
 **Qué te llevás**
 
-> Cómo llegar a tu primer millón por día estable, sin perder plata en testeos.
-> Cómo escalar tu marca a 100 millones por mes.
+> Cómo llegar a tu primer millón por día estable, sin perder plata en testeos. Y si ya tenés marca y estás escalando, cómo llevarla a 100 millones por mes.
 `[Das vuelta el iPad con la portada de los regalos y pasás por cada uno mientras los nombrás.]`
 > Y si venís, te regalo tres cosas: el agente que filtra tus productos antes de testear, la estrategia para tu primer millón por día y el sistema que uso en mis marcas para que me renueve los creativos en automático todos los días.
 
@@ -180,11 +179,11 @@ Sábado 12/12 18:00 → martes 15/12 18:00. Campaña aparte, 1 conjunto, Reconoc
 
 **Urgencia**
 
-> Y es privada: si no te anotás, no entrás. Y los regalos son para los que estén en vivo.
+> Y los regalos son solo para los que estén en vivo. Si no entrás, te los perdés.
 
 **Cierre + CTA**
 
-> Este martes 15. Solo vos y yo. Anotate AHORA en el link de abajo. Este martes 15, a las 18, te espero EN VIVO. NO faltes.
+> Este martes 15. Solo vos y yo. Ya tenés tu lugar: agendalo y entrá al grupo, que por ahí te llega el link. Este martes 15, a las 18, te espero EN VIVO. NO faltes.
 
 ### R2 · Video 2 · La prueba (~55–60 s)
 
@@ -197,11 +196,11 @@ Sábado 12/12 18:00 → martes 15/12 18:00. Campaña aparte, 1 conjunto, Reconoc
 
 **Qué + cuándo + dónde**
 
-> Este MARTES 15, a las 18, doy una clase privada y en vivo. Y a los que se anoten con el link de acá abajo les muestro el método con el que lo hice: el Método B.A.S.E.
+> Este MARTES 15, a las 18, es la clase privada a la que te anotaste. Y ahí te muestro el método con el que lo hice: el Método B.A.S.E.
 
 **Qué te llevás**
 
-> Cómo llegar a tu primer millón por día estable, cómo escalar a 100 millones por mes, y tres regalos para los que vengan.
+> Cómo llegar a tu primer millón por día estable. Y si ya tenés marca, cómo escalarla a 100 millones por mes. Y tres regalos para los que vengan.
 
 **La prueba**
 
@@ -219,11 +218,11 @@ Sábado 12/12 18:00 → martes 15/12 18:00. Campaña aparte, 1 conjunto, Reconoc
 
 **Urgencia**
 
-> Y es privada: si no te anotás, no entrás.
+> Y los regalos son solo para los que estén en vivo.
 
 **Cierre + CTA**
 
-> Este martes 15. Solo vos y yo. Anotate AHORA en el link de abajo. Este martes 15, a las 18, te espero EN VIVO. NO faltes.
+> Este martes 15. Solo vos y yo. Ya tenés tu lugar: agendalo y entrá al grupo, que por ahí te llega el link. Este martes 15, a las 18, te espero EN VIVO. NO faltes.
 
 ### R3 · Imagen 1 · El cartel
 
@@ -233,8 +232,8 @@ Sábado 12/12 18:00 → martes 15/12 18:00. Campaña aparte, 1 conjunto, Reconoc
 | Bajada | **y cómo llegar a tu primer millón por día estable** |
 | Fecha y hora (bien grandes) | **MARTES 15 · 18 HS** |
 | Debajo de la fecha | **CLASE PRIVADA EN VIVO · GRATIS** |
-| Botón | **REGISTRATE ACÁ** |
-| Caption | Este martes 15, a las 18, te muestro en vivo cómo facturo $275M por mes con clientes que me compran todos los meses. Anotate en el link. |
+| Botón | **AGENDALO** |
+| Caption | Este martes 15, a las 18, te muestro en vivo cómo facturo $275M por mes con clientes que me compran todos los meses. Ya tenés tu lugar: agendalo. |
 | Para el diseñador | Manu de medio cuerpo, remera lisa, fondo oscuro. La fecha es lo más grande después del titular. De fondo y desenfocada, la captura de la facturación del mes. |
 
 ### R4 · Imagen 2 · La última oportunidad
@@ -244,8 +243,8 @@ Sábado 12/12 18:00 → martes 15/12 18:00. Campaña aparte, 1 conjunto, Reconoc
 | Titular | **LOS 3 REGALOS SON SOLO PARA LOS QUE ESTÉN EN VIVO** |
 | Debajo | **agente filtro de productos · estrategia para tu primer millón por día · sistema que renueva tus creativos** |
 | Fecha y hora | **ESTE MARTES 15 · 18 HS** |
-| Botón | **ANOTATE Y ENTRÁ EN VIVO** |
-| Caption | Este martes 15, a las 18, doy la clase privada y solo entran los que se anotaron. Y los 3 regalos se los llevan los que estén en vivo. |
+| Botón | **ENTRÁ EN VIVO** |
+| Caption | Este martes 15, a las 18, es la clase privada a la que te anotaste. Y los 3 regalos se los llevan los que estén en vivo. |
 | Para el diseñador | Las 3 pantallas de los regalos (la página del iPad) en mosaico. Titular arriba, fecha abajo, botón al pie. |
 
 ## Comprobantes

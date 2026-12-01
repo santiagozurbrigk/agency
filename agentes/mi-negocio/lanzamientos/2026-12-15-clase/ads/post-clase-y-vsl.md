@@ -163,7 +163,7 @@ Versión 2 (01/12). Copia la estructura del VSL de la landing de Limitless (webi
 `[CAM A]`
 > Y no necesitás ser AG1. Yo hago exactamente lo mismo en Argentina, y funciona igual.
 `[GRÁFICO: dos tarjetas, «1ª venta · 5%» y «2ª venta · 45%», y abajo «CPA $50.000 · margen 40%»]`
-> En la primera venta gano un 5%; desde la segunda, un 45%. Pago 50.000 pesos por cliente y tengo un 40% de margen.
+> En la primera venta gano un 5%; desde la segunda, un 45%. Pago 50.000 pesos por cliente, es decir, tengo 50.000 pesos de CPA, y aun así tengo un 40% de margen.
 
 ### Bloque 9 · Lo más importante (2:50 – 3:20)
 
