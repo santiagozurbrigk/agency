@@ -186,9 +186,9 @@ Los que hoy muestran su oficina de agentes no son la competencia: son los que va
 
 Cada semana tiene un tema que tocan los dos avatares desde su lado. Por semana: 4 de deseo, 2 de oportunidad y 1 de prueba. La semana 1 es la excepción: casi toda es de oportunidad, porque aprovecha la conversación de las oficinas de agentes mientras está viva. Cada reel lleva sus 3 a 5 trials, cada uno con otro ángulo del mismo dolor.
 
-### Semana 1 · «La oficina de agentes no te arregla el modelo»
+### Semana 1 · lunes 7 al domingo 13/12 · «La oficina de agentes no te arregla el modelo»
 
-La semana de la oportunidad. Hoy todo el nicho muestra su oficina virtual de agentes en Claude Code. Esta semana tomamos esa conversación antes que nadie y la llevamos a lo nuestro.
+La semana de la oportunidad, y la primera del orgánico. Tablero visual: https://claude.ai/artifact/81pCMqNfx2bXVCeEDYwFQC. Hoy todo el nicho muestra su oficina virtual de agentes en Claude Code. Esta semana tomamos esa conversación antes que nadie y la llevamos a lo nuestro.
 
 **El argumento de toda la semana:** los agentes hacen el trabajo más rápido. Pero si el trabajo es venderle una sola vez a cada cliente, perdés más rápido. Cuando todos tienen la oficina, el creativo deja de ser ventaja y gana el que puede pagar más por cada cliente.
 
@@ -196,13 +196,13 @@ La semana de la oportunidad. Hoy todo el nicho muestra su oficina virtual de age
 
 | Día | Avatar | Dolor | Ángulo del reel | Trials (un ángulo cada uno) | Palabra |
 |---|---|---|---|---|---|
-| Lun | Los dos | N2 + O1 | Armaste la oficina de agentes y tu margen sigue en 10% | Todos muestran su oficina virtual; nadie muestra su margen · Tenés 20 agentes y el mes sigue arrancando en cero · Si el trabajo es venderle una vez a cada cliente, los agentes te hacen perder más rápido · Lo que no te muestran del video de la oficina virtual | ROADMAP |
-| Mar | OS | N1 + O2 | Tu oficina saca 100 creativos por día. La de tu competencia también | Cuando todos tienen creativos de IA, gana el que paga más por cliente · Meta castiga los creativos parecidos · El 73% confía menos en un anuncio que parece hecho con IA · Tengo $50.000 de CPA y escalo cuando los demás apagan | CPA |
-| Mié | Lite | N2 + L1 | Antes de armar 30 agentes, armá un filtro | No necesitás 30 agentes: necesitás uno que te diga si testear o no · La oficina virtual no te elige el producto · Automatizaste los testeos a ciegas: ahora perdés plata en automático · El primer agente que armaría si arrancara de cero | FILTRO |
-| Jue | Los dos | Oportunidad (N1 + N2) | Lo que pasó en Estados Unidos con las oficinas de agentes, y lo que viene acá | Allá ya le pusieron nombre: brain fry · Los que vendían oficinas de agentes ahora venden otra cosa · La moda de los agentes se pasa; el modelo no · Lo que viene después de la oficina virtual | ROADMAP |
-| Vie | OS | N2 + O3 | Si tu oficina de agentes se apaga una semana, ¿cuánto vendés? | Cambiaste depender de vos por depender de tus agentes · Tus agentes se rompen sin avisar; tus suscriptores siguen pagando · El único «agente» que me factura solo: el cliente que me compra todos los meses · Cuánto te cuesta sostener la oficina por mes | CREATIVOS |
-| Sáb | Lite | N2 + L5 | Mirar oficinas virtuales no te va a hacer vivir del ecom | Armar agentes no es tener un negocio · Si no vendés, automatizar no te salva · Primero el modelo, después los agentes · Lo que te deja vivir del ecom es saber cuánto entra el mes que viene | MILLÓN |
-| Dom | Los dos | Prueba (N3) | Todo parece hecho con IA: este es mi panel, sin editar | Esto no lo genera ningún agente · 3.943 clientes que me compran todos los meses · Mi panel en vivo, no una captura armada | ROADMAP |
+| Lun 7 | Los dos | N2 + O1 | Armaste la oficina de agentes y tu margen sigue en 10% | Todos muestran su oficina virtual; nadie muestra su margen · Tenés 20 agentes y el mes sigue arrancando en cero · Si el trabajo es venderle una vez a cada cliente, los agentes te hacen perder más rápido · Lo que no te muestran del video de la oficina virtual | ROADMAP |
+| Mar 8 | OS | N1 + O2 | Tu oficina saca 100 creativos por día. La de tu competencia también | Cuando todos tienen creativos de IA, gana el que paga más por cliente · Meta castiga los creativos parecidos · El 73% confía menos en un anuncio que parece hecho con IA · Tengo $50.000 de CPA y escalo cuando los demás apagan | CPA |
+| Mié 9 | Lite | N2 + L1 | Antes de armar 30 agentes, armá un filtro | No necesitás 30 agentes: necesitás uno que te diga si testear o no · La oficina virtual no te elige el producto · Automatizaste los testeos a ciegas: ahora perdés plata en automático · El primer agente que armaría si arrancara de cero | FILTRO |
+| Jue 10 | Los dos | Oportunidad (N1 + N2) | Lo que pasó en Estados Unidos con las oficinas de agentes, y lo que viene acá | Allá ya le pusieron nombre: brain fry · Los que vendían oficinas de agentes ahora venden otra cosa · La moda de los agentes se pasa; el modelo no · Lo que viene después de la oficina virtual | ROADMAP |
+| Vie 11 | OS | N2 + O3 | Si tu oficina de agentes se apaga una semana, ¿cuánto vendés? | Cambiaste depender de vos por depender de tus agentes · Tus agentes se rompen sin avisar; tus suscriptores siguen pagando · El único «agente» que me factura solo: el cliente que me compra todos los meses · Cuánto te cuesta sostener la oficina por mes | CREATIVOS |
+| Sáb 12 | Lite | N2 + L5 | Mirar oficinas virtuales no te va a hacer vivir del ecom | Armar agentes no es tener un negocio · Si no vendés, automatizar no te salva · Primero el modelo, después los agentes · Lo que te deja vivir del ecom es saber cuánto entra el mes que viene | MILLÓN |
+| Dom 13 | Los dos | Prueba (N3) | Todo parece hecho con IA: este es mi panel, sin editar | Esto no lo genera ningún agente · 3.943 clientes que me compran todos los meses · Mi panel en vivo, no una captura armada | ROADMAP |
 
 **Para el reel del viernes:** el lead magnet es el sistema que renueva tus creativos. El ángulo no es «no uses agentes»: es que el sistema de Manu corre arriba de un modelo que no depende de los creativos.
 
@@ -213,7 +213,7 @@ Cada video se arma en este orden, y no se pasa al paso siguiente sin cerrar el a
 2. **El packaging:** la miniatura y el título.
 3. **El guion**, que se escribe recién cuando el packaging está aprobado y tiene que cumplir lo que prometen el título y la miniatura.
 
-**Video A · martes · para OS**
+**Video A · martes 8 · para OS**
 
 | Paso | Qué es |
 |---|---|
@@ -222,7 +222,7 @@ Cada video se arma en este orden, y no se pasa al paso siguiente sin cerrar el a
 | **2 · Miniatura (opciones)** | **A:** Manu a la izquierda, serio. A la derecha, una pantalla de oficina de agentes con muchos cuadritos y, encima, «20 AGENTES → 10% DE MARGEN» con el 10% en rojo. **B:** dos columnas, «100 creativos por día» tachado y «$50.000 de CPA · 40% margen» en verde, con Manu señalando la segunda. |
 | **3 · Lo que el guion tiene que cumplir** | Mostrar de verdad una oficina de agentes (la de Manu: el sistema de creativos), porque el título lo promete. Explicar por qué los creativos se vuelven commodity (Meta castiga los parecidos, la gente desconfía de lo que parece IA). Hacer la cuenta: 5% en la primera venta, 45% desde la segunda, $50.000 de CPA y 40% de margen. Cerrar con el VSL oculto en la descripción. |
 
-**Video B · viernes · para Lite (y sirve para OS)**
+**Video B · viernes 11 · para Lite (y sirve para OS)**
 
 | Paso | Qué es |
 |---|---|

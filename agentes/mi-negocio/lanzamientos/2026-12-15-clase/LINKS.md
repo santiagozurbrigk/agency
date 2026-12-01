@@ -12,6 +12,8 @@
 | Regalos para el iPad | https://claude.ai/artifact/VsSDiazRPBKB1QFJmLE33E | `ads/regalos-ipad.html` |
 | Nutrición y reminder | https://claude.ai/artifact/T8wt1qwCjH9VUNSJuxjHVu | `ads/nutricion-reminder.html` |
 | Post-clase y VSL | https://claude.ai/artifact/MTMWJmUufnv3nx13EfFrzH | `ads/post-clase-y-vsl.html` |
+| Tablero semana 1 del orgánico (7 al 13/12) | https://claude.ai/artifact/81pCMqNfx2bXVCeEDYwFQC | `../../evergreen/tablero-semana-1.html` |
+| Plan del orgánico evergreen | https://claude.ai/artifact/XDnR8iBJgWKqo17w5ij6yj | `../../evergreen/plan-contenido-organico.md` |
 
 ## Teleprompter (Google Docs, solo el texto que se dice)
 
