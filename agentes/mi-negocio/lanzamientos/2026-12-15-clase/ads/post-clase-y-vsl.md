@@ -8,9 +8,9 @@
 |---|---|---|
 | Clase | Martes 15 de diciembre, 18 hs de Argentina, por Zoom. En vivo, privada y gratis. | Confirmado |
 | Regalos 1 a 3 | Agente filtro de productos · estrategia para tu primer millón por día · sistema que renueva tus creativos. Solo para los que estén en vivo. | Confirmado (30/11) |
-| Repetición | Hay. Se manda por el grupo de WhatsApp y por historias. | Confirmado |
-| Cierre de la venta | Viernes 18 de diciembre. | Confirmado · falta la hora |
-| Bonus de compra | Regalo 4: revisamos tu producto o tu tienda juntos, 1 a 1, para todos los que entran. Regalo 5: USD 1.000 de descuento para los primeros 10. | De la narrativa |
+| Repetición | Hay, disponible hasta el cierre del viernes 18. Se manda por el grupo de WhatsApp y por historias. | Confirmado (01/12) |
+| Cierre de la venta | Viernes 18 de diciembre a las 23:59. | Confirmado (01/12) |
+| Bonus de compra | Regalo 4: revisamos tu producto o tu tienda juntos, 1 a 1, para todos los que entran. Regalo 5: un bonus de USD 1.000 para los primeros 10. | Confirmado (01/12) |
 | Cómo se entra | Se aplica con un formulario y el equipo contacta. Qué oferta recibe cada uno se decide en la llamada, no en el anuncio. | De la narrativa |
 | Números | 275 millones por mes · 40% de margen · 3.943 clientes que compran todos los meses · 7,2% de bajas · 5% en la primera venta y 45% desde la segunda · $50.000 por cliente. | Los mismos de todos los ads |
 
@@ -23,7 +23,7 @@ Corren del martes 15/12 a la noche (después de la clase) hasta el cierre del vi
 | Para quién | Los que estuvieron en la clase y no aplicaron | Los anotados que no entraron (excluir asistentes y aplicados) | Todos los anotados que no aplicaron |
 | Qué pide | Aplicar | Mirar la repetición | Aplicar antes de que cierre |
 | Cuándo | Miércoles 16 al viernes 18 | Miércoles 16 al viernes 18 | Solo el viernes 18 |
-| Destino | `[LINK APLICACIÓN]` | `[LINK REPETICIÓN]` | `[LINK APLICACIÓN]` |
+| Destino | dominio de la landing + `/aplication` | dominio de la landing + `/replay` | dominio de la landing + `/aplication` |
 
 ### AD 1 · Aplicación (selfie, 40–50 s)
 
@@ -35,8 +35,8 @@ Corren del martes 15/12 a la noche (después de la clase) hasta el cierre del vi
 > Y lo que viste de los alumnos tampoco: 10,4 millones en un día con un 32% de margen, arrancando de cero.
 `[Edición: dashboard del alumno · $10,4M · 32,5%]`
 > En Génesis lo aplicás en tu marca, conmigo al lado y con los números de tu tienda. No te lo armo yo: lo armás vos, paso por paso, y yo me meto en tu tienda con vos.
-> Los que entran se llevan una revisión 1 a 1 de su producto o su tienda. Y los primeros 10, USD 1.000 de descuento.
-> Cierra este viernes 18. Cuando digo que cierra, cierra.
+> Los que entran se llevan una revisión 1 a 1 de su producto o su tienda. Y los primeros 10, un bonus de USD 1.000.
+> Cierra este viernes 18 a las 23:59. Cuando digo que cierra, cierra.
 > Si no querés seguir arrancando cada mes de cero, tocá acá abajo y completá la aplicación. Mi equipo te contacta.
 
 ### AD 2 · Repetición (selfie, 35–45 s)
@@ -46,16 +46,16 @@ Corren del martes 15/12 a la noche (después de la clase) hasta el cierre del vi
 > Te anotaste a la clase del martes y no pudiste entrar. Tranqui: la dejé grabada.
 > Ahí muestro cómo hago 275 millones por mes con un 40% de margen. Y por qué en la primera venta gano un 5%, pero desde la segunda gano un 45%.
 > Eso es el modelo de suscripción: el mismo cliente te compra todos los meses. En Argentina casi nadie vende así todavía.
-> La oferta que di al final de la clase sigue abierta hasta este viernes 18. Después se cierra.
+> La oferta que di al final de la clase sigue abierta hasta este viernes 18 a las 23:59. Después se cierra.
 > Mirala ahora, antes del viernes. Tocá acá abajo.
 
 ### AD 3 · Último día (selfie o placa, 20–30 s)
 
 **Look:** camisa clara · escritorio a la espalda
 
-> Hoy viernes 18 cierra Génesis.
+> Hoy viernes 18, a las 23:59, cierra Génesis.
 > Si estuviste en la clase o viste la repetición, ya sabés lo que hay adentro.
-> Hoy es el último día para aplicar. Y los primeros 10 que entran se llevan USD 1.000 de descuento.
+> Hoy es el último día para aplicar. Y los primeros 10 que entran se llevan un bonus de USD 1.000.
 > Tocá acá abajo y completá la aplicación. Mi equipo te contacta hoy.
 
 **Placa (si va como imagen):**
@@ -63,7 +63,7 @@ Corren del martes 15/12 a la noche (después de la clase) hasta el cierre del vi
 | Elemento | Texto |
 |---|---|
 | Titular | **HOY CIERRA GÉNESIS** |
-| Bajada | La aplicación cierra este viernes 18 |
+| Bajada | La aplicación cierra este viernes 18 a las 23:59 |
 | Debajo | Revisión 1 a 1 de tu tienda para todos los que entran |
 | Botón | **APLICÁ ACÁ** |
 
@@ -175,8 +175,7 @@ Un solo trabajo: que entre al grupo de WhatsApp. No hay mail que confirmar: todo
 > ¿Por qué importa? Porque el link de Zoom de la clase no te llega por mail. Te llega por el grupo, el martes, 15 minutos antes de arrancar.
 > Si no estás en el grupo, te quedás afuera.
 > Y en estos días te voy pasando ahí lo que uso en mis marcas, para que llegues a la clase con la cabeza lista.
-> Y te dejo un regalo solo para los del grupo: [REGALO DEL GRUPO].
-`[Si no hay regalo del grupo, cortá esta última frase]`
+> Y te dejo un regalo solo para los del grupo: el roadmap para meterle a Claude y migrar tu marca al modelo de suscripción.
 
 ### 0:50 – 1:20 · Los regalos de la clase + lo que está en juego
 
@@ -203,10 +202,7 @@ Un solo trabajo: que entre al grupo de WhatsApp. No hay mail que confirmar: todo
 - Debajo del video, los 3 regalos con el texto «Solo para los que estén en vivo».
 - Medir desde el primer día: % que entra al grupo (miembros ÷ anotados) y play rate del video.
 
-## Para completar antes de grabar
+## Antes de publicar
 
-1. **Hora del cierre del viernes 18** (AD 1, AD 2 y AD 3 dicen «viernes 18» sin hora).
-2. **Regalo del grupo de WhatsApp** (VSL de la thank you). En el 17/11 fue la Cuenta del CPA. Si no hay, se corta la frase.
-3. **Links:** `[LINK APLICACIÓN]` y `[LINK REPETICIÓN]` para los anuncios post-clase.
-4. **El descuento de USD 1.000:** la narrativa marca el riesgo de mostrar un precio de referencia que nunca se cobra. Los anuncios dicen «USD 1.000 de descuento para los primeros 10», sin mostrar precio. Si Manu prefiere la alternativa («los primeros 10 se llevan un bonus de USD 1.000»), se cambia en AD 1 y AD 3.
-5. **Hasta cuándo queda la repetición:** los anuncios asumen que hasta el viernes 18. Si se baja antes, el AD 2 se apaga con ella.
+1. **Links:** que `/aplication` y `/replay` estén publicados en el dominio de la landing. Ojo con la URL: `/aplication` está escrito con una sola «p»; si la página está en `/application`, hay que corregir el link del anuncio.
+2. **El roadmap del grupo:** que esté listo para mandarlo apenas entra la gente, porque el VSL de la thank you lo promete.

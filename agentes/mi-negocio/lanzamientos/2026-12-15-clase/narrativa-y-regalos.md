@@ -165,13 +165,12 @@ Se comunican como «para todos los que asisten a la clase».
 | # | Nombre | Para quién | Qué recibe de verdad |
 |---|---|---|---|
 | 4 | **Revisamos tu producto o tu tienda juntos, 1 a 1** | Todos los que compran | Un diagnóstico donde aparece solo que su producto puede venderse todos los meses |
-| 5 | **USD 1.000 de descuento** | Los primeros 10 que compran | — |
+| 5 | **Bonus de USD 1.000** | Los primeros 10 que compran | — |
 
-Sobre el descuento: Genesis Lite se presenta a USD 3.000 y queda en USD 2.000 con el descuento, que es su precio real.
+**Decisión de Manu (01/12):** se comunica como «bonus de USD 1.000» para los primeros 10, no como descuento. Así no se muestra un precio de referencia que nunca se cobra (era el riesgo que marcaba esta sección).
 
-> **Riesgo a tener en cuenta.** Mostrar un precio de USD 3.000 que nunca se cobra es un precio de referencia ficticio. Puede chocar con las normas de defensa del consumidor sobre información de precios engañosa, y es justo lo que el avatar más castiga: lo que más valoraron los que compraron fue que Manu fuera «lo más honesto». Si un lead ve el mismo descuento en la clase siguiente, se cae la confianza. Alternativa con el mismo efecto: «los primeros 10 se llevan un bonus de USD 1.000» (por ejemplo, un mes extra de acompañamiento o la sesión 1 a 1 del regalo 4 ampliada). La decisión es de Manu; el documento sigue con el descuento como pidió.
 
-**[DECIDIR]** ¿El descuento de los primeros 10 aplica también a Genesis OS? La oferta de OS ya tiene «−USD 3.000 solo para los 10 cupos» en `ventas/oferta-genesis.html`.
+**[DECIDIR]** ¿El bonus de los primeros 10 aplica también a Genesis OS? La oferta de OS ya tiene «−USD 3.000 solo para los 10 cupos» en `ventas/oferta-genesis.html`.
 
 ## La narrativa, etapa por etapa
 
@@ -256,12 +255,12 @@ Estructura del agente de webinars (`agentes-propios/creador-webinars.md`): tres 
    - «Para el que ya vende: escalar sin depender de sacar creativos todos los días».
    - «Alguien al lado: chat 1 a 1 y encuentros cada semana».
    - «Las herramientas: proveedores, contador, abogados y agentes de IA».
-   - Bonus de compra: regalo 4 para todos los que compran y el descuento para los primeros 10.
+   - Bonus de compra: regalo 4 para todos los que compran y el bonus de USD 1.000 para los primeros 10.
    - Sin garantía.
 5. **Objeciones y Q&A.** Cada objeción se responde con la palabra que usa el lead: «¿Esto es real?», «Ya pagué otra mentoría», «No sé nada de Meta», «En Argentina nadie se suscribe», «No tengo la plata ahora» (financiación).
 6. **Entrega de los regalos 1 a 3** a todos los asistentes.
 
-**[DECIDIR]** Precio en pantalla. El descuento de los primeros 10 obliga a mostrar al menos el precio de Lite; el 19/10 se había decidido no mostrar precios.
+**[DECIDIR]** Precio en pantalla. Con el bonus en lugar del descuento ya no hace falta mostrar un precio tachado; el 19/10 se había decidido no mostrar precios.
 
 ### 5. Después de la clase (triage, llamada y venta)
 
@@ -283,7 +282,7 @@ Acá se entrega lo que necesita: el consumible pensado para recompra, la suscrip
 | Promesa y landings | Dos landings: A para Lite (núcleo «tu primer millón por día estable con un ecommerce de químicos») y B para OS (núcleo «escalar tu ecommerce de químicos a $100M por mes»), cada una con test A/B/C de headline |
 | Hora | Martes 15/12, 18 hs (Argentina) |
 | Regalos por asistir | 1 agente filtro de productos · 2 estrategia para el primer $1.000.000 por día estable con 30% de margen · 3 sistema de agentes que renueva tus creativos |
-| Regalos por comprar | 4 revisión 1 a 1 para todos · 5 USD 1.000 de descuento para los primeros 10 |
+| Regalos por comprar | 4 revisión 1 a 1 para todos · 5 bonus de USD 1.000 para los primeros 10 |
 | Mecanismo | Método B.A.S.E. |
 | Cómo se nombra la suscripción | Simple y con su nombre: «clientes que te compran todos los meses: eso se llama modelo de suscripción» |
 | El que vende sin marca y no le dura | Puede entrar en OS o Lite; se decide en la venta, no en el marketing |
@@ -297,7 +296,7 @@ Acá se entrega lo que necesita: el consumible pensado para recompra, la suscrip
 1. Aprobar las versiones B y C de la landing y definir cuántos registros por versión antes de cortar el test.
 2. Confirmar que el agente filtro de productos (regalo 1) y el sistema de agentes de creativos (regalo 3) existen y funcionan antes del 15/12.
 3. Precio en pantalla durante la clase.
-4. Si el descuento de los primeros 10 aplica también a OS.
+4. Si el bonus de los primeros 10 aplica también a OS.
 5. Revisar el riesgo del precio de referencia de USD 3.000 (ver «Los regalos»).
 6. Plazo del regalo 4: solo en la clase o hasta 48 hs después.
 
