@@ -274,7 +274,7 @@ Versión 2 (01/12). Copia el video de la thank you de Limitless (webinarbylimitl
 `[CORTE · plano más abierto]`
 > Ah, y si te estás preguntando: «Manu, ¿por qué me estás dando tanto gratis?»
 `[CORTE · plano cerrado]`
-> Es porque quiero darte tanto valor que el día que quieras escalar tu marca en serio, el único que se te venga a la cabeza sea yo.
+> Es porque quiero darte tanto valor sobre suscripciones que el día que este modelo se normalice en Argentina, cuando pienses en suscripción, el único que se te venga a la cabeza sea yo.
 > Ese es todo el truco.
 
 ### 1:15 – 1:25 · Cierre
