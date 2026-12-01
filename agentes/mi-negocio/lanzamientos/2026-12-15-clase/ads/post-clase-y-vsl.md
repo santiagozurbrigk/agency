@@ -226,50 +226,84 @@ Versión 2 (01/12). Copia la estructura del VSL de la landing de Limitless (webi
 - En el Bloque 6 se mencionan AG1, Grüns e IM8 como ejemplos públicos. En los gráficos usar capturas de sus páginas, sin logos editados.
 - Para la versión A y la B, se graba dos veces solo la primera frase del Bloque 1. El resto es igual para las dos landings.
 
-## VSL de la thank you page · ~1 min 30 s
+## VSL de la thank you page · ~1 min 40 s · 1 cámara
 
-Un solo trabajo: que entre al grupo de WhatsApp. No hay mail que confirmar: todo llega por el grupo. Sirve para las dos landings.
+Versión 2 (01/12). Copia el video de la thank you de Limitless (webinarbylimitless.com/thank-you), frase por frase y con el mismo formato, aplicado a nuestro caso. Reemplaza a la versión 1 (queda en el historial del repo).
 
-**Look:** buzo gris liso · escritorio a la espalda · distinto del VSL de registro, así se nota que es otro video
+**Cómo se graba (igual que el de referencia):**
+- **Una sola cámara, tipo selfie:** Manu muy cerca de la lente, con auriculares puestos, en un cuarto con luz de ambiente de color y algo de fondo (una planta, un cuadro). Nada de estudio: tiene que parecer grabado en el momento.
+- **Mucho movimiento de manos hacia la cámara.** Al decir «el botón verde que está acá abajo», señala hacia abajo.
+- **Edición:** cortes secos cada 5 a 10 segundos. En cada corte se cambia el zoom: plano cerrado, después uno un poco más abierto, y así. Subtítulos chicos abajo todo el video. Sin gráficos a pantalla completa.
+- Dura alrededor de 1 min 40 s (el de referencia, 1 min 23 s). Los tiempos de cada bloque son los del de referencia, como guía de ritmo.
 
-### 0:00 – 0:15 · Felicitaciones + mitad de camino
+### 0:00 – 0:13 · El freno y el grupo
 
-> Bien ahí. Ya te anotaste a la clase del martes 15.
-> Pero ojo: todavía no estás adentro.
-> Te falta un solo paso, y te lleva diez segundos. No cierres esta página sin hacerlo.
+`[Plano cerrado. Manu levanta la mano como frenando]`
+> Ey, pará, pará, pará. Tengo un regalo muy importante para darte.
+`[Señala hacia abajo]`
+> ¿Ves el botón verde que está acá abajo? Te lleva directo al grupo de WhatsApp.
+`[CORTE · plano un poco más abierto]`
+> En el grupo te doy el roadmap para meterle a Claude y migrar tu marca al modelo de suscripción. El mismo camino que seguí en mis marcas.
 
-### 0:15 – 0:50 · El grupo de WhatsApp
+### 0:13 – 0:20 · Los 10 segundos
 
-> Tocá el botón de acá abajo y entrá al grupo de WhatsApp.
-> ¿Por qué importa? Porque el link de Zoom de la clase no te llega por mail. Te llega por el grupo, el martes, 15 minutos antes de arrancar.
-> Si no estás en el grupo, te quedás afuera.
-> Y en estos días te voy pasando ahí lo que uso en mis marcas, para que llegues a la clase con la cabeza lista.
-> Y te dejo un regalo solo para los del grupo: el roadmap para meterle a Claude y migrar tu marca al modelo de suscripción.
+`[CORTE · plano cerrado]`
+> Ahora que estás acá, son literalmente 10 segundos. Y por ahí te llega el link de Zoom de la clase.
 
-### 0:50 – 1:20 · Los regalos de la clase + lo que está en juego
+### 0:20 – 0:50 · Los regalos, con ejemplos
 
-> La clase es el martes 15 de diciembre, a las 18 de Argentina. En vivo.
-> Y si estás en vivo, te llevás los tres regalos. Los tenés acá abajo.
-> Son solo para los que estén en vivo.
-> Anotarte y no entrar al grupo es como tirar otro testeo a ciegas.
-> Hacés lo mismo de siempre, y te comés el mismo resultado.
+`[CORTE · plano más abierto]`
+> Ah, y una cosa más. En mis marcas uso un montón de agentes de IA. No te voy a dar todos, pero a los que estén en vivo les regalo tres, para los cuellos de botella de tu marca.
+`[CORTE · plano cerrado]`
+> Por ejemplo, si no sabés qué producto elegir, tengo un agente que filtra tu producto antes de testear.
+`[CORTE · plano más abierto]`
+> Si te da miedo que se te caigan las ventas, tengo la estrategia para tu primer millón por día, estable.
+`[CORTE · plano cerrado]`
+> O si tu marca depende de que saques creativos todos los días, como me pasaba a mí, tengo el sistema que me los renueva en automático.
 
-### 1:20 – 1:45 · Cierre paso a paso
+### 0:50 – 1:03 · El contacto del equipo
 
-> Entonces, dos cosas.
-> Uno: tocá el botón y entrá al grupo de WhatsApp.
-> Dos: agendalo en tu calendario con el otro botón, así el martes no se te pasa.
-> Y listo. Ya estás adentro.
-> Nos vemos el martes 15 a las 18. Te espero.
+`[CORTE · plano más abierto]`
+> Para llevártelos, tenés que estar en vivo. Y en estos días alguien de mi equipo te va a escribir para preguntarte por tus números y qué te está trabando.
+`[CORTE · plano cerrado]`
+> Aprovechalo, porque tienen una banda de data y te van a dar mucha claridad.
+`[Si nadie del equipo les escribe a los anotados, se cortan estas dos frases y el «esperá que mi equipo se contacte con vos» del cierre]`
+
+### 1:03 – 1:15 · Por qué te doy tanto
+
+`[CORTE · plano más abierto]`
+> Ah, y si te estás preguntando: «Manu, ¿por qué me estás dando tanto gratis?»
+`[CORTE · plano cerrado]`
+> Es porque quiero darte tanto valor que el día que quieras escalar tu marca en serio, el único que se te venga a la cabeza sea yo.
+> Ese es todo el truco.
+
+### 1:15 – 1:25 · Cierre
+
+`[CORTE · plano más abierto. Señala hacia abajo]`
+> Así que, dicho esto: botón verde, entrás al grupo, y esperá que mi equipo se contacte con vos.
+> Nos vemos en la clase este martes 15 a las 18.
+
+**Qué se copió y qué se cambió respecto del de referencia:**
+
+| Momento | En el de referencia | En el nuestro |
+|---|---|---|
+| El freno | «Pará, pará, pará, tengo un regalo» + botón verde al grupo | Igual |
+| Qué hay en el grupo | SOPs y recursos de su agencia en EE.UU. | El roadmap para meterle a Claude y migrar tu marca al modelo de suscripción |
+| Los 10 segundos | «Información por la que negocios nos pagaron hasta USD 20.000» | «Por ahí te llega el link de Zoom de la clase». No hay un número real de cuánto pagaron por el roadmap, así que no se usa uno inventado. |
+| Los regalos | 3 de sus +130 agentes, con 3 ejemplos de cuellos de botella | Los 3 regalos de la clase, cada uno con su ejemplo de cuello de botella |
+| Cómo se llevan | En una llamada con el equipo | Estando en vivo el martes. El equipo escribe para conocer la marca. |
+| «¿Por qué me das tanto?» | Igual | Igual |
+| Cierre | «Botón verde, entrás al grupo y esperá que mi equipo te contacte. Nos vemos el martes» | Igual, con la fecha |
 
 **Headline de la página (opciones):**
-1. «Todavía no estás adentro: te falta un paso»
+1. «¡No te vayas todavía! Te falta un paso»
 2. «Tu lugar está a 10 segundos de quedar confirmado»
 
-**Antes de publicar:**
-- Botón grande al grupo nuevo de WhatsApp y botón de Google Calendar (martes 15/12, 18 hs de Argentina).
-- Debajo del video, los 3 regalos con el texto «Solo para los que estén en vivo».
-- Medir desde el primer día: % que entra al grupo (miembros ÷ anotados) y play rate del video.
+**En la página (como la de referencia):**
+- Paso 1 · Obligatorio: el botón al grupo de WhatsApp, con el roadmap como gancho.
+- Los 3 regalos con «Solo para los que estén en vivo» y el botón de Google Calendar (martes 15/12, 18 hs).
+- Opcional, como hace Limitless en el Paso 3: videos cortos de Manu respondiendo las dudas más comunes («¿En Argentina la gente se suscribe?», «¿Sirve si arranco de cero?», «¿Tengo que dejar de vender como vendo hoy?»).
+- Medir desde el primer día: % que entra al grupo y play rate del video.
 
 ## Antes de publicar
 
