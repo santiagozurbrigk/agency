@@ -416,7 +416,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
     <div class="node" data-ex="s1" tabindex="0">
       <div class="node-top">
         <div class="node-icon">01</div>
-        <div class="node-text"><h3>Apertura</h3><p>Referencia el contenido por el que entró</p></div>
+        <div class="node-text"><h3>Apertura</h3><p>Script varía según Reel / Bio / YouTube</p></div>
       </div>
       <div class="roles"><span class="badge b-manu">Manu</span></div>
     </div>
@@ -429,7 +429,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
     <div class="node" data-ex="s2" tabindex="0">
       <div class="node-top">
         <div class="node-icon">02</div>
-        <div class="node-text"><h3>Discovery</h3><p>E-commerce, producto, calificación directa</p></div>
+        <div class="node-text"><h3>Discovery + Subavatar</h3><p>Plataforma, ciclo · Preguntas por S1 / S2 / S3</p></div>
       </div>
       <div class="roles"><span class="badge b-manu">Manu</span></div>
     </div>
@@ -555,39 +555,70 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   </div>
 </div>
 
-<!-- ══ Nutrición ══ -->
-<div class="frame" id="f-nutri" style="--pc:var(--nutri)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Nutrición · 3 recursos</span></div>
-  <div class="fb" style="width:300px">
-    <div class="node" data-ex="n1" tabindex="0">
+<!-- ══ Sala de Espera ══ -->
+<div class="frame" id="f-espera-dec" style="--pc:var(--nutri)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Sala de Espera</span></div>
+  <div class="fb" style="width:260px">
+    <div class="node dec" data-ex="esperaDec" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">VSL</div>
-        <div class="node-text"><h3>Recurso 1 · VSL del avatar</h3><p>Mata: <em>"¿Esto funciona?"</em></p></div>
+        <div class="node-icon">?</div>
+        <div class="node-text"><h3>¿Días hasta la llamada?</h3><p>Decide la cadencia de contenido a enviar</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="frame" id="f-espera-short" style="--pc:var(--nutri)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Espera Corta · &lt;48h</span></div>
+  <div class="fb" style="width:280px">
+    <div class="node" data-ex="esperaShort1" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">BLQ</div>
+        <div class="node-text"><h3>Bloque de contenido · mismo día</h3><p>3 recursos con 2-3h de separación · asignados por subavatar</p></div>
       </div>
       <div class="roles"><span class="badge b-setter">Setter</span></div>
     </div>
-    <div class="node" data-ex="n2" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">TST</div>
-        <div class="node-text"><h3>Recurso 2 · Testimonio mismo punto</h3><p>Mata: <em>"¿Para alguien como YO?"</em></p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-    <div class="node" data-ex="n3" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">RSC</div>
-        <div class="node-text"><h3>Recurso 3 · Problema puntual</h3><p>Mata: <em>"¿Entienden MI problema?"</em></p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-    <div class="node" data-ex="n4" tabindex="0">
+    <div class="node" data-ex="esperaShort2" tabindex="0">
       <div class="node-top">
         <div class="node-icon">24H</div>
-        <div class="node-text"><h3>Chequeo 24h antes</h3><p>¿Consumió los recursos? Brief para el closer.</p></div>
+        <div class="node-text"><h3>Chequeo + recordatorio</h3><p>¿Consumió los recursos? Brief al closer. 1h: confirmación final.</p></div>
       </div>
       <div class="roles"><span class="badge b-setter">Setter</span></div>
     </div>
-    <div class="node-note" style="margin-top:7px">24-48h hasta llamada → todos el mismo día · 4-7 días → uno por día</div>
+  </div>
+</div>
+
+<div class="frame" id="f-espera-long" style="--pc:var(--nutri)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Espera Larga · 4-7 días</span></div>
+  <div class="fb" style="width:300px">
+    <div class="node" data-ex="esperaLong1" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">D0</div>
+        <div class="node-text"><h3>Día 0 · Confirmación + VSL</h3><p>Caso real del mismo subavatar</p></div>
+      </div>
+      <div class="roles"><span class="badge b-setter">Setter</span></div>
+    </div>
+    <div class="node" data-ex="esperaLong2" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">D1</div>
+        <div class="node-text"><h3>Día 1-2 · Testimonio</h3><p>Cliente mismo subavatar · números reales</p></div>
+      </div>
+      <div class="roles"><span class="badge b-setter">Setter</span></div>
+    </div>
+    <div class="node" data-ex="esperaLong3" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">D3</div>
+        <div class="node-text"><h3>Día 2-5 · Video específico</h3><p>YT por subavatar · objeción si hubo señal</p></div>
+      </div>
+      <div class="roles"><span class="badge b-setter">Setter</span></div>
+    </div>
+    <div class="node" data-ex="esperaLong4" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">-1</div>
+        <div class="node-text"><h3>Día -1 · Chequeo + recordatorio</h3><p>¿Consumió? Brief al closer. 1h: confirmación final.</p></div>
+      </div>
+      <div class="roles"><span class="badge b-setter">Setter</span></div>
+    </div>
   </div>
 </div>
 
@@ -705,7 +736,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   <button class="tbtn" onclick="goFrame('f-setter')">Setter</button>
   <button class="tbtn" onclick="goFrame('f-s1')">Setting</button>
   <button class="tbtn" onclick="goFrame('f-pcdec')">Pre-Call</button>
-  <button class="tbtn" onclick="goFrame('f-nutri')">Nutrición</button>
+  <button class="tbtn" onclick="goFrame('f-espera-dec')">Sala de Espera</button>
   <button class="tbtn" onclick="goFrame('f-llamada')">Llamada</button>
   <button class="tbtn" onclick="goFrame('f-cierre')">Cierre</button>
   <div id="tb-sep"></div>
@@ -826,28 +857,70 @@ Subavatar probable:
 S1 (marca en breakeven) · S2 (tratamiento/cosmético) · S3 (importador/MercadoLibre)
 
 Todo el setting se hace desde la cuenta de Manu.`},
-  s1:{phase:"Setting · Paso 1",title:"Apertura desde la cuenta de Manu",role:"manu",
-    rule:"Desde la cuenta de Manu. Referenciar el contenido específico por el que entró. Nunca abrir con un mensaje genérico. El tono es directo, sin venta.",
-    text:`Hola [NOMBRE], vi que te interesó [el reel / el video] sobre [TEMA].
+  s1:{phase:"Setting · Paso 1",title:"Apertura según punto de entrada",role:"manu",
+    rule:"El texto de apertura varía según el canal. NUNCA abrir con un mensaje genérico. Tono directo, sin venta. Siempre desde la cuenta de Manu.",
+    text:`[Reel — keyword única]
+Hola [NOMBRE], vi que pediste [RECURSO] en el reel sobre [TEMA DEL REEL].
+¿Lo pudiste ver? Y mientras lo tenés fresco — ¿tenes una tienda online con ese producto o lo vendés por otro lado?
 
-Te hago una pregunta rapida: tenes una tienda online con ese producto o lo vendés por otro lado?`},
-  s2:{phase:"Setting · Paso 2",title:"Discovery · e-commerce y producto",role:"manu",
-    rule:"Objetivo: entender si tiene e-commerce propio, cuánto tiempo lleva, qué plataforma y qué consumible vende. Sin e-commerce propio o sin producto activo → no calificado. Registrar: plataforma, antigüedad, producto, ciclo de reposición.",
-    text:`[Si tiene tienda online]
-Buenisimo. Cuanto tiempo llevas con la tienda y en que plataforma estas, Tiendanube, Shopify, otra?
+[Bio — SUSCRIPCIONES]
+Hola [NOMBRE], vi que mandaste SUSCRIPCIONES.
+Qué bueno que escribiste — eso me dice que ya conocés el modelo. ¿Cuánto tiempo llevas con el consumible y por dónde lo vendés más?
 
-[Si no tiene tienda / vende por Instagram o MercadoLibre]
-Entiendo. Y el producto lo tenes pensado solo para vender reactivo o ya pensaste en armar algo con recurrencia?
+[YouTube — UTM del video]
+Hola [NOMBRE], vi que llegaste por el video de [TEMA DEL VIDEO].
+¿Lo pudiste ver completo? ¿Y tenes una tienda online con ese producto o lo vendés por otro lado?`},
+  s2:{phase:"Setting · Paso 2",title:"Discovery · e-commerce y subavatar",role:"manu",
+    rule:"Objetivo: identificar plataforma, antigüedad, producto, ciclo. SIN e-commerce propio o sin producto activo → no calificado. Identificar subavatar S1/S2/S3 antes de pasar al paso 3. Registrar: plataforma, antigüedad, producto, ciclo.",
+    text:`[Tiene tienda — confirmar plataforma]
+Buenísimo. ¿Cuánto tiempo llevas con la tienda y en qué plataforma? ¿Tiendanube, Shopify, otra?
 
-[Ambos casos — confirmar el consumible]
-Y el producto, con que frecuencia lo vuelve a comprar alguien que ya te compro una vez?`},
+[Sin tienda — importador / MercadoLibre / S3]
+Entiendo. ¿Lo vendés solo por MercadoLibre o también tenés tienda propia?
+¿Y pensaste en armar algo con recurrencia o vendés solo reactivo?
+
+---
+PREGUNTAS POR SUBAVATAR (identificar primero, luego profundizar):
+
+S1 — marca en breakeven (ej. Herbora, suplemento, proteína, café):
+→ ¿Cuánto es tu margen por pedido aproximadamente?
+→ ¿Estás escalando o todavía consolidando el breakeven?
+→ ¿Alguna vez calculaste cuántos pedidos necesitás solo para cubrir tus ads?
+
+S2 — tratamiento / cosmético (ej. crema para hongos, colágeno, producto de ciclo):
+→ ¿El cliente necesita varias unidades para completar el tratamiento?
+→ ¿Con qué frecuencia vuelve a comprar alguien que ya usó el producto?
+→ ¿Intentaste alguna vez armar un plan de mantenimiento o tratamiento continuo?
+
+S3 — importador / dependiente de plataformas (ej. Lopo, MercadoLibre):
+→ ¿Qué porcentaje de tus pedidos viene de MercadoLibre versus tienda propia?
+→ ¿Cómo manejás las variaciones de precio cuando sube el dólar o hay restricciones?
+→ ¿Intentaste alguna vez protegerte de la estacionalidad con un modelo de recurrencia?`},
   s3:{phase:"Setting · Paso 3",title:"Situación actual · números del negocio",role:"manu",
-    rule:"Registrar: pedidos/mes, margen por pedido, % clientes que repitieron, canal principal de venta. Son los datos que el closer necesita para hacer la matemática en la llamada. Copiar textual la frase que use el lead para describir su problema.",
-    text:`Mas o menos cuantos pedidos estas recibiendo por mes ahora?
+    rule:"Registrar: pedidos/mes, margen, % clientes que repitieron, canal principal. Son los datos para la matemática en la llamada. Copiar textual la frase que use el lead para describir su problema → pain_phrase.",
+    text:`¿Más o menos cuántos pedidos estás recibiendo por mes ahora?
 
-Y de esos clientes, cuantos te volvieron a comprar en los ultimos 3 meses? Una idea alcanza.
+Y de esos clientes, ¿cuántos te volvieron a comprar en los últimos 3 meses? Una idea alcanza.
 
-Cual es tu mayor canal de venta hoy, publicidad paga, organico, MercadoLibre?`},
+¿Cuál es tu mayor canal hoy — ¿paga, orgánico, MercadoLibre?
+
+---
+PREGUNTAS ADICIONALES POR SUBAVATAR:
+
+S1 — marca en breakeven:
+→ En los meses que Meta te falla, ¿cuánto cae la facturación?
+→ ¿Calculaste alguna vez cuánto es tu CPA real cuando bajás el ROAS?
+→ ¿Cuál es el margen neto por pedido después de ads, packaging y envío?
+
+S2 — tratamiento / cosmético:
+→ ¿El cliente típico compra una o dos veces y no vuelve, o hay un porcentaje que repite?
+→ ¿Cuántos meses dura normalmente un ciclo completo de tratamiento?
+→ ¿Lo estás vendiendo como solución de una vez o como algo que se mantiene?
+
+S3 — importador / MercadoLibre:
+→ ¿Tuviste algún mes en que MercadoLibre te cambió el ranking o Meta te frenó una cuenta?
+→ ¿Cuánto de tu facturación depende de que el dólar se quede estable?
+→ ¿Alguna vez calculaste cuánto podrías facturar si el 20% de tus compradores volvieran solos cada mes?`},
   s4:{phase:"Setting · Paso 4",title:"Dolor + consecuencia del GAP",role:"manu",
     rule:"Anclar el costo de la inestabilidad. No pasar a la solución sin que el lead haya puesto en palabras lo que le está costando no resolver esto. Registrar pain_phrase textual.",
     text:`Y cuando hay un mes malo, que pasa? Meta sube, las campanas no convierten, y la facturacion cae?
@@ -952,44 +1025,120 @@ No es una clase, es una conversación. ¡Nos vemos el [FECHA]! 🙌"`},
 ¿Querés que te agregue? Es solo hasta la llamada 👇
 
 (Ahí vas a ver la matemática real antes de hablar con él)`},
-  n1:{phase:"Nutrición · Recurso 1",title:"VSL Genesis — el caso real de Manu",role:"setter",
-    rule:`Cadencia:
-• 24-48h hasta la llamada → todos el mismo día espaciados 2-3h
-• 4-7 días → uno por día
-• Más de 7 días → empezar al día 3
-Este recurso mata: "¿Esto funciona?" — mostrar los números reales.`,
-    text:`Mientras esperamos la llamada, te mando algo con contexto.
+  esperaDec:{phase:"Sala de Espera",title:"¿Cuántos días hasta la llamada?",role:"setter",
+    rule:`Cadencia según días disponibles:
+&lt; 48h → Ruta corta: enviar todos los recursos el mismo día con 2-3h de separación
+4-7 días → Ruta larga: un recurso por día, comenzar al día siguiente
+Más de 7 días → Empezar al día 3, espaciar más
+En caso de duda: siempre ruta larga. Nunca saturar.`},
+  esperaShort1:{phase:"Sala de Espera · Corta",title:"Bloque de contenido · mismo día",role:"setter",
+    rule:"Enviar los 3 bloques el mismo día con 2-3h de separación. Elegir el contenido por subavatar identificado en el setting.",
+    text:`BLOQUE 1 — Inmediatamente post-agenda
+"Mientras esperamos la llamada, te mando el caso más parecido al tuyo:"
+→ S1 (breakeven): YT-1 Herbora / YT-8 Gonza
+→ S2 (tratamiento): VSL Genesis + YT-3 Método B.A.S.E.
+→ S3 (importador): YT-2 Lopo
 
-Es el video donde Manu muestra cómo pasó de tener un e-commerce inestable a facturar más de $275M pesos al mes con 3.943 suscriptores activos y 7,2% de churn.
+BLOQUE 2 — 2-3h después
+"Esto responde exactamente lo que me comentaste sobre [PAIN_PHRASE]:"
+→ S1: YT-10 (piso de facturación) · YT-4 (churn) · YT-5 (matemática)
+→ S2: YT-4 (churn) · YT-5 (matemática de suscripciones)
+→ S3: YT-5 (matemática) · YT-9 (suscripciones e-commerce)
 
-[LINK AL VSL]
+BLOQUE 3 — 5-6h después
+"Por último, lo más específico para tu caso:"
+→ S1: YT-9 (suscripciones) · IG Reel CPA de suscriptores
+→ S2: Caso crema para hongos (IG o PDF) · YT-3 (B.A.S.E.)
+→ S3: YT-7 (mentoría vs sistema) · YT-6 (Argentina sí)`},
+  esperaShort2:{phase:"Sala de Espera · Corta",title:"Chequeo + recordatorio 24h/1h",role:"setter",
+    rule:"Sin consumo → reenviar el recurso más corto. Con consumo → preguntar qué rezonó. Brief al closer antes de la llamada.",
+    text:`[24h antes o misma mañana de la llamada]
+"[NOMBRE], mañana/hoy a las [HORA] es tu llamada con Manu.
+¿Pudiste ver los recursos que te mandé? ¿Alguno te rezonó especialmente?"
 
-Avisáme cuando lo veas, te voy a dar un dato puntual sobre tu categoría 🙌`},
-  n2:{phase:"Nutrición · Recurso 2",title:"Testimonio del mismo subavatar",role:"setter",
-    text:`También quería mostrarte esto — [NOMBRE DEL CLIENTE] tenía exactamente tu situación: [PAIN_PHRASE similar del mismo subavatar].
+[Sin consumo] → "Te los reenvío por las dudas:"
+[Con consumo] → "¿Qué fue lo que más te llamó la atención?"
 
-Hoy tiene [RESULTADO CONCRETO — ej. "280 suscriptores y un piso de $4M/mes"].
+[1h antes]
+"En 1 hora arrancamos. ¿Listo?"
 
-Este es su testimonio: [LINK/VIDEO]
+[Brief al closer — INTERNO]
+Lead: [NOMBRE] | @[HANDLE] | Canal: [ENTRADA]
+Subavatar: [S1/S2/S3] · Producto: [CONSUMIBLE]
+Pain: "[PAIN_PHRASE]" (dolor exacto textual)
+Precall: [PUSH / SOFT] · Recursos consumidos: [CUÁLES]`},
+  esperaLong1:{phase:"Sala de Espera · Larga",title:"Día 0 · Confirmación + VSL",role:"setter",
+    rule:"Enviar el mismo día que se agenda la llamada. El VSL del caso más similar al subavatar del lead.",
+    text:`"[NOMBRE], confirmado el [FECHA] a las [HORA] con Manu.
+Mientras tanto te mando esto:"
 
-¿Se parece a tu caso? 👇`},
-  n3:{phase:"Nutrición · Recurso 3",title:"Recurso del problema específico",role:"setter",
-    text:`Por último, esto es lo más relevante para tu caso puntual:
+→ S1 (breakeven/Herbora):
+YT-1: "Cómo Herbora pasó de breakeven a 300 suscriptores activos"
+(o YT-8 si el caso Gonza se parece más)
 
-[ELEGIR SEGÚN SUBAVATAR]:
-S1 (breakeven) → "La matemática de por qué un consumible en breakeven necesita suscripciones antes de escalar ads"
-S2 (tratamiento) → "Cómo convertir un tratamiento de resultado en suscripción de mantenimiento"
-S3 (importador) → "Cómo construir recurrencia sin depender del algoritmo ni de Mercado Libre"
+→ S2 (tratamiento/cosmético):
+VSL Genesis — Manu muestra los números reales del modelo
++ YT-3: Método B.A.S.E. explicado
 
-[LINK]`},
-  n4:{phase:"Nutrición · Chequeo 24h antes",title:"Chequeo y brief",role:"setter",
-    rule:"Sin consumo → reenviar el recurso más corto. Con consumo → preguntar qué rezonó. Brief al closer independientemente.",
-    text:`Hola [NOMBRE] 👋 Mañana a las [HORA] es tu llamada con Manu.
+→ S3 (importador/MercadoLibre):
+YT-2: "Cómo Lopo construyó recurrencia sin depender del algoritmo"
 
-¿Pudiste ver los recursos que te mandé?
+"Avisáme cuando lo veas, te voy a dar un dato puntual sobre tu categoría."`},
+  esperaLong2:{phase:"Sala de Espera · Larga",title:"Día 1-2 · Testimonio mismo subavatar",role:"setter",
+    text:`"También quería mostrarte esto —
+[NOMBRE DEL CLIENTE] tenía exactamente tu situación: [PAIN_PHRASE similar]."
 
-[Sin consumo]: "Te los reenvío por las dudas para que tengas contexto antes de hablar con él 👇"
-[Con consumo]: "¿Qué fue lo que más te rezonó de lo que viste?"`},
+→ S1 → Herbora: 3.943 suscriptores · 7,2% churn · $275M/mes
+"Pasó de depender de Meta a tener un piso que no se mueve aunque bajen los ads."
+
+→ S2 → Crema para hongos: modelo de mantenimiento 4-6 meses
+"Convirtió el tratamiento de resultado en suscripción de continuidad.
+El cliente no para cuando mejora — sigue porque no quiere volver a tener el problema."
+
+→ S3 → Lopo: recurrencia sin plataformas
+"Construyó la recurrencia antes de tener tienda propia.
+Hoy sus clientes le compran solos, sin MercadoLibre, sin ads."
+
+"¿Se parece a tu caso?"`},
+  esperaLong3:{phase:"Sala de Espera · Larga",title:"Día 2-5 · Video específico + objeción",role:"setter",
+    rule:"Elegir por subavatar. Si hubo señal de objeción durante setting → priorizar el video que la resuelve.",
+    text:`SEGÚN SUBAVATAR:
+→ S1: YT-10 (piso de facturación) · YT-4 (churn sin suscripciones) · YT-5 (matemática)
+→ S2: YT-4 (churn) · YT-5 (matemática) · IG Reel sobre tratamientos continuos
+→ S3: YT-9 (suscripciones e-commerce) · YT-5 (matemática) · YT-7 (mentoría vs sistema)
+
+SEGÚN OBJECIÓN (si hubo señal durante setting):
+→ "En Argentina no funciona" → YT-6
+→ "Mi producto no es para suscripción" → caso del mismo subavatar
+→ "Ya pagué mentoría y no me sirvió" → YT-7 (sistema vs mentoría)
+
+MENSAJE:
+"Por último, esto es lo más relevante para tu caso puntual:
+[RECURSO ELEGIDO]
+¿Qué pensás? ¿Aplica a lo que tenés?"`},
+  esperaLong4:{phase:"Sala de Espera · Larga",title:"Día -1 · Chequeo + reminders",role:"setter",
+    rule:"Chequeo 24h antes. Sin consumo → reenviar el recurso más corto. Con consumo → preguntar qué rezonó. Brief al closer siempre.",
+    text:`[24h antes]
+"Mañana a las [HORA] es tu llamada con Manu.
+¿Pudiste ver los recursos que te mandé?"
+
+[Sin consumo] → "Te los reenvío por las dudas:"
+[Con consumo] → "¿Qué fue lo que más te rezonó?"
+
+[1h antes]
+"En 1 hora arrancamos. ¿Listo?"
+
+[Brief al closer — INTERNO]
+Lead: [NOMBRE] | @[HANDLE] | Canal: [ENTRADA]
+E-commerce: [SI/NO] · Plataforma: [X] · Antigüedad: [X]
+Consumible: [PRODUCTO] · Ciclo: [DÍAS]
+Pedidos/mes: [N] · Margen: $[X] · Canal principal: [X]
+Subavatar: [S1/S2/S3]
+Pain exacto: "[PAIN_PHRASE]"
+Objetivo: [X]
+Precall: [PUSH/SOFT]
+Recursos consumidos: [CUÁLES]
+Objeción principal: [X]`},
   ll1:{phase:"Llamada · Apertura",title:"Apertura con brief completo",role:"closer",
     rule:"Leer el brief completo antes de la llamada. No improvisar el contexto. Validar que el dolor sigue vigente en los primeros 2 minutos.",
     text:`"Hola [NOMBRE], ¿cómo estás? Soy [CLOSER], trabajo con Manu.
@@ -1075,7 +1224,8 @@ const FC={
   'f-s1':'--setting','f-s2':'--setting','f-s3':'--setting',
   'f-s4':'--setting','f-s5':'--setting','f-s6':'--setting',
   'f-pcdec':'--precall','f-push':'--precall','f-soft':'--nutri',
-  'f-nutri':'--nutri','f-llamada':'--llamada','f-cierre':'--cierre','f-trk':'--trk'
+  'f-espera-dec':'--nutri','f-espera-short':'--nutri','f-espera-long':'--nutri',
+  'f-llamada':'--llamada','f-cierre':'--cierre','f-trk':'--trk'
 };
 
 const WIRE_DEFS=[
@@ -1094,9 +1244,12 @@ const WIRE_DEFS=[
   {from:'f-s6',      fromSide:'right',to:'f-pcdec',  toSide:'left',  ca:'--setting',cb:'--precall'},
   {from:'f-pcdec',   fromSide:'right',to:'f-push',   toSide:'left',  ca:'--precall',cb:'--precall'},
   {from:'f-pcdec',   fromSide:'right',to:'f-soft',   toSide:'left',  ca:'--precall',cb:'--nutri'},
-  {from:'f-push',    fromSide:'right',to:'f-nutri',  toSide:'left',  ca:'--precall',cb:'--nutri'},
-  {from:'f-soft',    fromSide:'right',to:'f-nutri',  toSide:'left',  ca:'--nutri',  cb:'--nutri'},
-  {from:'f-nutri',   fromSide:'right',to:'f-llamada',toSide:'left',  ca:'--nutri',  cb:'--llamada'},
+  {from:'f-push',       fromSide:'right',to:'f-espera-dec',  toSide:'left', ca:'--precall',cb:'--nutri'},
+  {from:'f-soft',       fromSide:'right',to:'f-espera-dec',  toSide:'left', ca:'--nutri',  cb:'--nutri'},
+  {from:'f-espera-dec', fromSide:'right',to:'f-espera-short',toSide:'left', ca:'--nutri',  cb:'--nutri'},
+  {from:'f-espera-dec', fromSide:'right',to:'f-espera-long', toSide:'left', ca:'--nutri',  cb:'--nutri'},
+  {from:'f-espera-short',fromSide:'right',to:'f-llamada',    toSide:'left', ca:'--nutri',  cb:'--llamada'},
+  {from:'f-espera-long', fromSide:'right',to:'f-llamada',    toSide:'left', ca:'--nutri',  cb:'--llamada'},
   {from:'f-llamada', fromSide:'right',to:'f-cierre', toSide:'left',  ca:'--llamada',cb:'--cierre'},
   {from:'f-cierre',  fromSide:'right',to:'f-trk',    toSide:'left',  ca:'--cierre', cb:'--trk'},
 ];
@@ -1175,10 +1328,14 @@ function layout(){
   pl('f-push',branchX,cy-gh('f-push')-GV);
   pl('f-soft',branchX,cy+GV);
 
-  const nutriX=branchX+Math.max(gw('f-push'),gw('f-soft'))+GH;
-  pl('f-nutri',nutriX,cy-gh('f-nutri')/2);
+  const esperaDecX=branchX+Math.max(gw('f-push'),gw('f-soft'))+GH;
+  pl('f-espera-dec',esperaDecX,cy-gh('f-espera-dec')/2);
 
-  let cx=nutriX+gw('f-nutri')+GH;
+  const espBranchX=esperaDecX+gw('f-espera-dec')+GH;
+  pl('f-espera-short',espBranchX,cy-gh('f-espera-short')-GV);
+  pl('f-espera-long',espBranchX,cy+GV);
+
+  let cx=espBranchX+Math.max(gw('f-espera-short'),gw('f-espera-long'))+GH;
   ['f-llamada','f-cierre','f-trk'].forEach(id=>{
     pl(id,cx,cy-gh(id)/2);
     cx+=gw(id)+GH;
@@ -1327,7 +1484,8 @@ function buildSteps(){
                'f-setter',
                'f-s1','f-s2','f-s3','f-s4','f-s5','f-s6',
                'f-pcdec','f-push','f-soft',
-               'f-nutri','f-llamada','f-cierre','f-trk'];
+               'f-espera-dec','f-espera-short','f-espera-long',
+               'f-llamada','f-cierre','f-trk'];
   order.forEach(id=>{
     const f=fr(id);if(!f) return;
     f.querySelectorAll('.node').forEach(n=>STEPS.push({el:n,frame:f,ex:n.dataset.ex}));
