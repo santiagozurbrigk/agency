@@ -16,8 +16,8 @@ body{background:var(--canvas);color:var(--ink);font-family:var(--sans);overflow:
 .bar button:focus-visible{outline:2px solid var(--blue)}
 #vp{position:fixed;inset:0;top:calc(52px + env(safe-area-inset-top,0px));overflow:hidden;cursor:grab;background-color:var(--canvas);background-image:radial-gradient(var(--dot) 1.2px,transparent 1.3px);background-size:22px 22px;touch-action:none}
 #vp.drag{cursor:grabbing}
-#cv{position:absolute;left:0;top:0;width:3560px;height:2180px;transform-origin:0 0}
-svg#wires{position:absolute;inset:0;width:3560px;height:2180px;pointer-events:none;overflow:visible}
+#cv{position:absolute;left:0;top:0;width:3560px;height:3040px;transform-origin:0 0}
+svg#wires{position:absolute;inset:0;width:3560px;height:3040px;pointer-events:none;overflow:visible}
 .a{position:absolute}
 .fr{position:absolute;border:2px dashed #c3c9d6;border-radius:18px;background:#ffffff55}
 .fr>span{position:absolute;top:-14px;left:16px;background:var(--canvas);padding:0 10px;font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
@@ -47,7 +47,7 @@ svg#wires{position:absolute;inset:0;width:3560px;height:2180px;pointer-events:no
 .screen .cap b{display:block;font-size:13px;margin-bottom:3px}
 .screen .cta{display:inline-block;margin-top:6px;background:#fff;color:#111;font-weight:800;font-size:12px;padding:5px 10px;border-radius:999px}
 .screen .fmt{position:absolute;left:12px;top:14px;font-family:var(--mono);font-size:10px;font-weight:700;background:#0008;padding:3px 7px;border-radius:6px;letter-spacing:.05em}
-.trials{margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.fmtbox{margin-top:12px;background:#fff7e6;border:1px solid #f5d49a;border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.4;color:#344054}.fmtbox .k{font-family:var(--mono);font-size:11px;font-weight:700;color:#b45309;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}.trials{margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
 .trials .k{font-family:var(--mono);font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
 .trials ol{margin:0;padding-left:20px;font-size:13px;line-height:1.4;color:#344054}.trials li{margin:3px 0}
 .pal{margin-top:8px;display:flex;gap:6px;align-items:center;font-size:12px;color:var(--muted)}
@@ -88,11 +88,11 @@ function frame(x,y,w,h,label){cv.appendChild(H(`<div class="fr" style="left:${x}
 const man=(c1,c2)=>`<svg class="man" viewBox="0 0 200 300"><defs><linearGradient id="g${c1.slice(1)}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs><circle cx="100" cy="78" r="46" fill="url(#g${c1.slice(1)})"/><path d="M20 300 C20 190 60 140 100 140 C140 140 180 190 180 300Z" fill="url(#g${c1.slice(1)})"/></svg>`;
 
 /* ===== FRAMES ===== */
-frame(30,40,620,2090,"La oportunidad y la solución");
-frame(690,40,500,2090,"A quién le habla");
-frame(1230,40,2300,900,"Reels · 1 por día + 4 trials cada uno");
-frame(1230,990,2300,820,"YouTube · idea → packaging → guion");
-frame(1230,1860,2300,270,"El funnel");
+frame(30,40,620,2350,"La oportunidad y la solución");
+frame(690,40,500,2350,"A quién le habla");
+frame(1230,40,2300,1160,"Reels · 1 por día + formato + 4 trials");
+frame(1230,1250,2300,820,"YouTube · idea → packaging → guion");
+frame(1230,2120,2300,270,"El funnel");
 
 /* ===== OPORTUNIDAD ===== */
 put("op",60,80,560,`<span class="tag t-op">La oportunidad</span><h3>Todo el nicho muestra su oficina virtual de agentes en Claude Code</h3>
@@ -135,13 +135,21 @@ put("obj",720,1500,440,`<span class="tag t-f">Objeciones que rompe la semana</sp
 
 /* ===== REELS ===== */
 const R=[
- ["Lun 7","Los dos","ROADMAP","Armaste la <mark>oficina de agentes</mark> y tu margen sigue en 10%",["#1b1f2a","#4262ff"],"Selfie",["Todos muestran su oficina virtual; nadie muestra su margen","Tenés 20 agentes y el mes sigue arrancando en cero","Si el trabajo es venderle una vez a cada cliente, los agentes te hacen perder más rápido","Lo que no te muestran del video de la oficina virtual"],"n2"],
- ["Mar 8","OS","CPA","Tu oficina saca <mark>100 creativos</mark> por día. La de tu competencia también",["#3b1d5e","#8b5cf6"],"Pizarra",["Cuando todos tienen creativos de IA, gana el que paga más por cliente","Meta castiga los creativos parecidos","El 73% confía menos en un anuncio que parece hecho con IA","Tengo $50.000 de CPA y escalo cuando los demás apagan"],"n1"],
- ["Mié 9","Lite","FILTRO","Antes de armar <mark>30 agentes</mark>, armá un filtro",["#0f3d2e","#12b76a"],"Selfie + compu",["No necesitás 30 agentes: necesitás uno que te diga si testear o no","La oficina virtual no te elige el producto","Automatizaste los testeos a ciegas: ahora perdés plata en automático","El primer agente que armaría si arrancara de cero"],"n2"],
- ["Jue 10","Los dos","ROADMAP","Lo que pasó en <mark>Estados Unidos</mark> con las oficinas de agentes",["#4a1515","#f04438"],"Notebook + pruebas",["Allá ya le pusieron nombre: brain fry","Los que vendían oficinas de agentes ahora venden otra cosa","La moda de los agentes se pasa; el modelo no","Lo que viene después de la oficina virtual"],"op"],
- ["Vie 11","OS","CREATIVOS","Si tu oficina se apaga <mark>una semana</mark>, ¿cuánto vendés?",["#1e2a44","#0ea5e9"],"Selfie",["Cambiaste depender de vos por depender de tus agentes","Tus agentes se rompen sin avisar; tus suscriptores siguen pagando","El único «agente» que me factura solo: el cliente que me compra todos los meses","Cuánto te cuesta sostener la oficina por mes"],"n2"],
- ["Sáb 12","Lite","MILLÓN","Mirar oficinas virtuales <mark>no te va a hacer vivir</mark> del ecom",["#4a2a08","#f59e0b"],"Llamado al avatar",["Armar agentes no es tener un negocio","Si no vendés, automatizar no te salva","Primero el modelo, después los agentes","Lo que te deja vivir del ecom es saber cuánto entra el mes que viene"],"n2"],
- ["Dom 13","Los dos","ROADMAP","Todo parece hecho con IA: <mark>este es mi panel</mark>, sin editar",["#111827","#475467"],"Panel en pantalla",["Esto no lo genera ningún agente","3.943 clientes que me compran todos los meses","Mi panel en vivo, no una captura armada"],"n3"]];
+ ["Lun 7","Los dos","ROADMAP","Armaste la <mark>oficina de agentes</mark> y tu margen sigue en 10%",["#1b1f2a","#4262ff"],"Selfie → POV laptop",["Todos muestran su oficina virtual; nadie muestra su margen","Tenés 20 agentes y el mes sigue arrancando en cero","Si el trabajo es venderle una vez a cada cliente, los agentes te hacen perder más rápido","Lo que no te muestran del video de la oficina virtual"],"n2"],
+ ["Mar 8","OS","CPA","Tu oficina saca <mark>100 creativos</mark> por día. La de tu competencia también",["#3b1d5e","#8b5cf6"],"Gancho gráfico animado",["Cuando todos tienen creativos de IA, gana el que paga más por cliente","Meta castiga los creativos parecidos","El 73% confía menos en un anuncio que parece hecho con IA","Tengo $50.000 de CPA y escalo cuando los demás apagan"],"n1"],
+ ["Mié 9","Lite","FILTRO","Antes de armar <mark>30 agentes</mark>, armá un filtro",["#0f3d2e","#12b76a"],"Rótulo + capturas",["No necesitás 30 agentes: necesitás uno que te diga si testear o no","La oficina virtual no te elige el producto","Automatizaste los testeos a ciegas: ahora perdés plata en automático","El primer agente que armaría si arrancara de cero"],"n2"],
+ ["Jue 10","Los dos","ROADMAP","Lo que pasó en <mark>Estados Unidos</mark> con las oficinas de agentes",["#4a1515","#f04438"],"Sobre documentos",["Allá ya le pusieron nombre: brain fry","Los que vendían oficinas de agentes ahora venden otra cosa","La moda de los agentes se pasa; el modelo no","Lo que viene después de la oficina virtual"],"op"],
+ ["Vie 11","OS","CREATIVOS","Si tu oficina se apaga <mark>una semana</mark>, ¿cuánto vendés?",["#1e2a44","#0ea5e9"],"Set nocturno + ícono",["Cambiaste depender de vos por depender de tus agentes","Tus agentes se rompen sin avisar; tus suscriptores siguen pagando","El único «agente» que me factura solo: el cliente que me compra todos los meses","Cuánto te cuesta sostener la oficina por mes"],"n2"],
+ ["Sáb 12","Lite","MILLÓN","Mirar oficinas virtuales <mark>no te va a hacer vivir</mark> del ecom",["#4a2a08","#f59e0b"],"Selfie casero",["Armar agentes no es tener un negocio","Si no vendés, automatizar no te salva","Primero el modelo, después los agentes","Lo que te deja vivir del ecom es saber cuánto entra el mes que viene"],"n2"],
+ ["Dom 13","Los dos","ROADMAP","Todo parece hecho con IA: <mark>este es mi panel</mark>, sin editar",["#111827","#475467"],"Dos cámaras",["Esto no lo genera ningún agente","3.943 clientes que me compran todos los meses","Mi panel en vivo, no una captura armada"],"n3"]];
+const FMT=[
+ "<b>Selfie → POV de laptop</b> (5,1× · el mejor reel del análisis). Selfie con gesto de cansancio y título fijo arriba: «Tu oficina de agentes no te arregla el margen». A los 5 s, la laptop grabada desde arriba: la oficina de agentes corriendo y, en grande, «MARGEN: 10%» en rojo. Al final, «Comentá ROADMAP» escrito en pantalla.",
+ "<b>Gancho gráfico animado</b>. Primer segundo: contador gigante que sube de 0 a 100, «CREATIVOS POR DÍA». Después, talking head con zooms en los cortes y, al hablar del CPA, la tarjeta «$50.000 de CPA · 40% de margen».",
+ "<b>Rótulo + capturas</b> (el formato más repetido: 9 ganadores). Cámara fija frontal, fondo liso. Rótulo blanco sobre el pecho en el segundo 1: «ANTES DE ARMAR 30 AGENTES». Después, capturas grandes del agente filtro tapando el torso.",
+ "<b>Persona sobre documentos</b> (7,7×). Manu recortado abajo, sobre capturas de las notas de Axios, HBR y Marketing Brew. Título en caja negra arriba: «Lo que dejaron los agentes de IA en EE.UU.». Subtítulos por frase.",
+ "<b>Set nocturno + ícono</b> (2,7×). Living oscuro con lámparas detrás. En los primeros 3 s, el ícono de Claude sobre el pecho que se «apaga». Después, capturas grandes del panel de suscriptores. Palabras clave en amarillo.",
+ "<b>Selfie casero</b> (8,1× en @mrbrandowner). Selfie con el celular, en casa y sin producción. Título corto y polémico en caja negra: «Mirar oficinas de IA no te paga el alquiler». Jump cuts.",
+ "<b>Dos cámaras</b>. Pantalla partida: arriba Manu hablando y abajo una toma cenital real de la compu, scrolleando el panel en vivo. Así se ve que no es una captura armada. Subtítulos por frase en la franja del medio."];
 const CAP=["Todos muestran la oficina. Nadie muestra el margen.","El creativo ya no es ventaja. ¿Entonces qué?","El primer agente que armaría si arrancara hoy.","Allá ya pasó. Esto es lo que dejó.","¿Tu marca depende de vos o de tus agentes?","Armar agentes no es tener un negocio.","Esto no lo genera ningún agente."];
 R.forEach((r,i)=>{const x=1260+i*322,y=80;const [day,av,pal,hook,col,fmt,tr]=r;
  const el=H(`<div class="reel" id="r${i}" style="left:${x}px;top:${y}px"><div class="day"><span>${day}</span><span>${av}</span></div>
@@ -149,12 +157,12 @@ R.forEach((r,i)=>{const x=1260+i*322,y=80;const [day,av,pal,hook,col,fmt,tr]=r;
  <span class="fmt">${fmt.toUpperCase()}</span><div class="hook">${hook}</div>
  <div class="ui"><i></i>♥<i></i>💬<i></i>↗</div>
  <div class="cap"><b>manu</b>${CAP[i]}<br><span class="cta">💬 Comentá ${pal}</span></div></div></div>
- <div class="trials"><div class="k">Trials · un ángulo cada uno</div><ol>${tr.map(t=>`<li>${t}</li>`).join("")}</ol></div>
+ <div class="fmtbox"><div class="k">Formato</div>${FMT[i]}</div><div class="trials"><div class="k">Trials · un ángulo cada uno</div><ol>${tr.map(t=>`<li>${t}</li>`).join("")}</ol></div>
  <div class="pal"><span class="chip" style="background:#fef3c7;color:#b45309">${pal}</span>→ DM con el lead magnet</div></div>`);cv.appendChild(el)});
 
 /* ===== YOUTUBE ===== */
 function thumb(bg,parts){return `<div class="th" style="background:${bg}">${parts}</div>`}
-put("ytA",1260,1030,1110,`<span class="tag t-yt">Video A · martes 8 · para OS</span><h3>La oficina de agentes no te va a hacer escalar</h3>
+put("ytA",1260,1290,1110,`<span class="tag t-yt">Video A · martes 8 · para OS</span><h3>La oficina de agentes no te va a hacer escalar</h3>
 <div class="steps"><div class="step"><div class="n">1 · Idea</div><p><b>Dolor:</b> la fatiga creativa le sube el CPA.</p><p><b>Objeción:</b> «la solución es más creativos», y ahora con agentes saca 100 por día.</p><p><b>Solución:</b> los creativos se vuelven commodity y gana el que puede pagar más por cliente. Eso sale del modelo.</p></div>
 <div class="step"><div class="n">2 · Packaging</div><div class="thumbs">
 ${thumb("linear-gradient(120deg,#0f1420,#1d2640)",`<div style="position:absolute;right:10px;top:12px;width:52%;height:62%;border-radius:8px;background:#ffffff12;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:6px">${Array(20).fill('<i style="background:#4262ff88;border-radius:3px"></i>').join("")}</div><div class="tx" style="right:10px;bottom:12px;font-size:22px;color:#fff;text-align:right">20 AGENTES →<br><span style="color:#ff5a4f">10% DE MARGEN</span></div><div style="position:absolute;left:8px;bottom:0">${man("#e9c9a8","#b98d6a").replace('class="man"','class="man" style="position:static;width:110px;height:150px"')}</div>`)}
@@ -163,7 +171,7 @@ ${thumb("linear-gradient(120deg,#f6f7fb,#dfe5f2)",`<div class="tx" style="left:1
 <div class="vid"><span class="av">M</span><div><b>Todos tienen una oficina de agentes de IA. Esto es lo que va a separar a las marcas en 2027</b><span>Manu · títulos alternativos abajo</span></div></div>
 <ol class="titles"><li>La oficina virtual de agentes no te va a hacer escalar (y qué sí)</li><li>Armé mis agentes de IA. Esto es lo que nadie te muestra</li></ol>
 <div class="n" style="margin-top:10px">3 · Guion (después de aprobar el packaging)</div><p>Mostrar de verdad la oficina de Manu (el sistema de creativos) · por qué los creativos se vuelven commodity · la cuenta 5% → 45% y $50.000 de CPA con 40% de margen · VSL oculto en la descripción.</p></div></div>`,"yt");
-put("ytB",2400,1030,1110,`<span class="tag t-yt">Video B · viernes 11 · para Lite (sirve para OS)</span><h3>Lo que dejó en Estados Unidos la moda de los agentes</h3>
+put("ytB",2400,1290,1110,`<span class="tag t-yt">Video B · viernes 11 · para Lite (sirve para OS)</span><h3>Lo que dejó en Estados Unidos la moda de los agentes</h3>
 <div class="steps"><div class="step"><div class="n">1 · Idea</div><p><b>Dolor:</b> miedo a perder sus ahorros («tengo miedo de testear»).</p><p><b>Objeción:</b> «armo mi oficina de agentes y la IA me hace el trabajo».</p><p><b>Solución:</b> allá la moda ya pasó; quedaron en pie los que tenían criterio y modelo, no más agentes.</p></div>
 <div class="step"><div class="n">2 · Packaging</div><div class="thumbs">
 ${thumb("linear-gradient(90deg,#3a1010 0 50%,#0f2a44 50% 100%)",`<div class="tx" style="left:10px;top:12px;font-size:20px;color:#fff">EE.UU.<br><span style="color:#ff5a4f">2025</span></div><div class="tx" style="right:10px;top:12px;font-size:20px;color:#fff;text-align:right">ARGENTINA<br><span style="color:#ffe14d">2027 ?</span></div><div style="position:absolute;left:50%;bottom:0;transform:translateX(-50%)">${man("#e9c9a8","#b98d6a").replace('class="man"','class="man" style="position:static;width:110px;height:150px"')}</div>`)}
@@ -172,13 +180,19 @@ ${thumb("linear-gradient(120deg,#ffe14d,#ffb020)",`<div class="tx" style="left:1
 <div class="vid"><span class="av">M</span><div><b>La moda de los agentes de IA ya pasó en Estados Unidos. Esto es lo que dejó</b><span>Manu · títulos alternativos abajo</span></div></div>
 <ol class="titles"><li>Lo que viene después de las oficinas virtuales de IA</li><li>Antes de armar tu oficina de agentes, mirá esto</li></ol>
 <div class="n" style="margin-top:10px">3 · Guion (después de aprobar el packaging)</div><p>Qué pasó allá, solo con datos bien respaldados · qué separó a los que quedaron en pie · el agente filtro como ejemplo de «pocos agentes, bien elegidos» · VSL oculto en la descripción.</p></div></div>`,"yt");
-cv.appendChild(H(`<div class="sk g" style="left:2140px;top:1640px;width:250px;height:120px;transform:rotate(-2deg)">primero la idea, después la miniatura y el título, recién ahí el guion</div>`));
+cv.appendChild(H(`<div class="sk g" style="left:2140px;top:1900px;width:250px;height:120px;transform:rotate(-2deg)">primero la idea, después la miniatura y el título, recién ahí el guion</div>`));
 
 /* ===== FUNNEL ===== */
-const F=[["f1",1270,1915,"Reel del día","1 + 4 trials",""],["f2",1530,1915,"Comentario","la palabra",""],["f3",1790,1915,"DM (ManyChat)","manda el lead magnet",""],["f4",2050,1915,"Setter","conversa y califica","g"],
- ["f5",2400,1915,"Video de YouTube","martes y viernes","r"],["f6",2660,1915,"Descripción","primer link",""],["f7",2920,1915,"VSL oculto","el modelo completo",""],["f8",3180,1915,"Reserva directa","calendario con filtro","g"]];
+const F=[["f1",1270,2175,"Reel del día","1 + 4 trials",""],["f2",1530,2175,"Comentario","la palabra",""],["f3",1790,2175,"DM (ManyChat)","manda el lead magnet",""],["f4",2050,2175,"Setter","conversa y califica","g"],
+ ["f5",2400,2175,"Video de YouTube","martes y viernes","r"],["f6",2660,2175,"Descripción","primer link",""],["f7",2920,2175,"VSL oculto","el modelo completo",""],["f8",3180,2175,"Reserva directa","calendario con filtro","g"]];
 F.forEach(([id,x,y,b,s,c])=>put(id,x,y,0,`<small>${s}</small><b>${b}</b>`,"fn"+(c?" "+c:"")));
 
+
+/* ===== FORMATOS GANADORES ===== */
+frame(30,2440,3500,560,"Formatos que funcionaron en los referentes (noviembre 2026)");
+const FG=[["1","Rótulo o logo + capturas","9 ganadores · 1,8×","Mié 9"],["2","Set nocturno + ícono + capturas","4 ganadores · 2,7×","Vie 11"],["3","Título fijo + talking head","4 ganadores · 1,7×","—"],["4","Gancho gráfico animado","3 ganadores · 1,2×","Mar 8"],["5","Selfie casero + título chico","3 ganadores · 8,1×","Sáb 12"],["6","Persona sobre documentos","2 ganadores · 7,7×","Jue 10"],["7","Selfie → POV de laptop","1 ganador · 5,1×","Lun 7"],["8","Dos cámaras: cara + toma cenital","1 ganador · 1,3×","Dom 13"]];
+FG.forEach((g,i)=>put("fg"+i,60+i*430,2490,400,`<span class="tag t-lm">Formato ${g[0]}</span><h3>${g[1]}</h3><p>${g[2]}</p><p><b>Lo usamos:</b> ${g[3]}</p>`));
+put("fgrules",60,2700,3440,`<span class="tag t-sol">Lo que tienen en común los que funcionaron</span><ul style="columns:2;column-gap:40px"><li><b>Piden comentar una palabra a cambio de algo:</b> 26 de 29 ganadores. Sin palabra, el mismo formato no funcionó.</li><li><b>Vertical nativo, mirando a cámara.</b> Nada de clip horizontal con barras negras (los peores de @franciscodoglio).</li><li><b>Algo visual entra en el primer segundo:</b> rótulo, logo, número animado, gesto o título fijo.</li><li><b>La prueba en pantalla:</b> capturas grandes de la app, del panel o de documentos (24 de 29).</li><li><b>Subtítulos chicos palabra por palabra,</b> con la palabra clave resaltada en amarillo.</li><li><b>Entre 25 y 70 segundos.</b></li></ul><p style="margin-top:8px">Análisis completo: <code>mi-negocio/referencias/formatos-reels-referentes-2026-11.md</code></p>`);
 /* ===== CONEXIONES ===== */
 const E=[["op","usa"],["usa","sol"],["op","os"],["op","lite"],["os","n1"],["os","n2"],["lite","n2"],["n2","n3"],["sol","lms"],
  ...R.map((r,i)=>[r[7],"r"+i]),["n1","ytA"],["os","ytA"],["lite","ytB"],["usa","ytB"],["sol","ytA"],
@@ -197,7 +211,7 @@ draw();
 const vp=document.getElementById("vp");let sc=1,tx=0,ty=0;
 function apply(){cv.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`}
 function zoomAt(f,cx,cy){const n=Math.min(2.5,Math.max(0.15,sc*f));tx=cx-(cx-tx)*(n/sc);ty=cy-(cy-ty)*(n/sc);sc=n;apply()}
-function fit(){const r=vp.getBoundingClientRect();sc=Math.min(r.width/3600,r.height/2220);tx=(r.width-3560*sc)/2;ty=(r.height-2180*sc)/2;apply()}
+function fit(){const r=vp.getBoundingClientRect();sc=Math.min(r.width/3600,r.height/3080);tx=(r.width-3560*sc)/2;ty=(r.height-3040*sc)/2;apply()}
 vp.addEventListener("wheel",e=>{e.preventDefault();const r=vp.getBoundingClientRect();zoomAt(Math.exp(-e.deltaY*0.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
 const pts=new Map();let last=null,pd=null;
 vp.addEventListener("pointerdown",e=>{vp.setPointerCapture(e.pointerId);pts.set(e.pointerId,{x:e.clientX,y:e.clientY});vp.classList.add("drag")});
