@@ -194,7 +194,7 @@ Versión 2 (01/12). Copia la estructura del VSL de la landing de Limitless (webi
 `[CAM A · TEXTO con ícono de calendario: «Martes 15 · 18 hs»]`
 > Así que el martes 15 te voy a revelar todo.
 `[GRÁFICO: «Paso 1 de 3» · el Método B.A.S.E.]`
-> Primero, el Método B.A.S.E.: qué producto elegir, qué medir en cada testeo y cómo hacer que el cliente te compre todos los meses.
+> Primero, el Método B.A.S.E.: qué producto elegir, qué medir en cada testeo y cómo aplicar el modelo de suscripción a tu marca de químicos sin dejar de vender y sin tocar lo que hoy te está haciendo vender.
 `[GRÁFICO: «Paso 2 de 3» · los 3 regalos (la página del iPad)]`
 > Segundo, los regalos para los que estén en vivo: el agente que filtra tus productos, la estrategia para tu primer millón por día y el sistema que me renueva los creativos en automático.
 `[GRÁFICO: «Paso 3 de 3»]`
