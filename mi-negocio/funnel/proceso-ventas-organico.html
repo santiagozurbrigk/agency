@@ -23,6 +23,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   background-color:var(--bg);
   background-image:radial-gradient(circle,var(--b1) 1px,transparent 1px);
   background-size:24px 24px;
+  user-select:none;-webkit-user-select:none;
 }
 #vp.dragging{cursor:grabbing}
 #world{position:absolute;transform-origin:0 0;will-change:transform}
@@ -409,14 +410,40 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   </div>
 </div>
 
-<!-- ══ Setting · 6 pasos ══ -->
-<div class="frame" id="f-s1" style="--pc:var(--setting)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setting · 1</span></div>
-  <div class="fb" style="width:220px">
-    <div class="node" data-ex="s1" tabindex="0">
+<!-- ══ Setting · apertura por entrada ══ -->
+<div class="frame" id="f-s1-reel" style="--pc:var(--ig)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Apertura · Reel</span></div>
+  <div class="fb" style="width:210px">
+    <div class="node" data-ex="s1Reel" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">01</div>
-        <div class="node-text"><h3>Apertura</h3><p>Script varía según Reel / Bio / YouTube</p></div>
+        <div class="node-icon">KW</div>
+        <div class="node-text"><h3>Apertura por Reel</h3><p>Referencia el recurso pedido y el tema del reel</p></div>
+      </div>
+      <div class="roles"><span class="badge b-manu">Manu</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="frame" id="f-s1-bio" style="--pc:var(--bio)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Apertura · Bio</span></div>
+  <div class="fb" style="width:210px">
+    <div class="node" data-ex="s1Bio" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">BIO</div>
+        <div class="node-text"><h3>Apertura por Bio</h3><p>Lead caliente — ya conoce el modelo</p></div>
+      </div>
+      <div class="roles"><span class="badge b-manu">Manu</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="frame" id="f-s1-yt" style="--pc:var(--yt)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Apertura · YouTube</span></div>
+  <div class="fb" style="width:210px">
+    <div class="node" data-ex="s1Yt" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">YT</div>
+        <div class="node-text"><h3>Apertura por YouTube</h3><p>Referencia el tema del video por el que llegó</p></div>
       </div>
       <div class="roles"><span class="badge b-manu">Manu</span></div>
     </div>
@@ -857,18 +884,17 @@ Subavatar probable:
 S1 (marca en breakeven) · S2 (tratamiento/cosmético) · S3 (importador/MercadoLibre)
 
 Todo el setting se hace desde la cuenta de Manu.`},
-  s1:{phase:"Setting · Paso 1",title:"Apertura según punto de entrada",role:"manu",
-    rule:"El texto de apertura varía según el canal. NUNCA abrir con un mensaje genérico. Tono directo, sin venta. Siempre desde la cuenta de Manu.",
-    text:`[Reel — keyword única]
-Hola [NOMBRE], vi que pediste [RECURSO] en el reel sobre [TEMA DEL REEL].
-¿Lo pudiste ver? Y mientras lo tenés fresco — ¿tenes una tienda online con ese producto o lo vendés por otro lado?
-
-[Bio — SUSCRIPCIONES]
-Hola [NOMBRE], vi que mandaste SUSCRIPCIONES.
-Qué bueno que escribiste — eso me dice que ya conocés el modelo. ¿Cuánto tiempo llevas con el consumible y por dónde lo vendés más?
-
-[YouTube — UTM del video]
-Hola [NOMBRE], vi que llegaste por el video de [TEMA DEL VIDEO].
+  s1Reel:{phase:"Setting · Apertura · Reel",title:"Apertura por Reel (keyword única)",role:"manu",
+    rule:"Lead llegó por Reel con keyword. Ya recibió el recurso prometido. Referenciar el TEMA del reel y el recurso pedido. Nunca abrir genérico. Desde la cuenta de Manu.",
+    text:`Hola [NOMBRE], vi que pediste [RECURSO] en el reel sobre [TEMA DEL REEL].
+¿Lo pudiste ver? Y mientras lo tenés fresco — ¿tenes una tienda online con ese producto o lo vendés por otro lado?`},
+  s1Bio:{phase:"Setting · Apertura · Bio",title:"Apertura por Bio (SUSCRIPCIONES)",role:"manu",
+    rule:"Lead caliente: escribió SUSCRIPCIONES desde la bio. Ya conoce el modelo o está buscando activamente. Ir más directo al negocio — no hace falta calentar. Desde la cuenta de Manu.",
+    text:`Hola [NOMBRE], vi que mandaste SUSCRIPCIONES.
+Qué bueno que escribiste — eso me dice que ya conocés el modelo. ¿Cuánto tiempo llevas con el consumible y por dónde lo vendés más?`},
+  s1Yt:{phase:"Setting · Apertura · YouTube",title:"Apertura por YouTube (UTM del video)",role:"manu",
+    rule:"Lead llegó desde el link en la descripción del video. Registrar entry_content_id = id del video. Referenciar el TEMA del video, nunca el número. Desde la cuenta de Manu.",
+    text:`Hola [NOMBRE], vi que llegaste por el video de [TEMA DEL VIDEO].
 ¿Lo pudiste ver completo? ¿Y tenes una tienda online con ese producto o lo vendés por otro lado?`},
   s2:{phase:"Setting · Paso 2",title:"Discovery · e-commerce y subavatar",role:"manu",
     rule:"Objetivo: identificar plataforma, antigüedad, producto, ciclo. SIN e-commerce propio o sin producto activo → no calificado. Identificar subavatar S1/S2/S3 antes de pasar al paso 3. Registrar: plataforma, antigüedad, producto, ciclo.",
@@ -1221,7 +1247,8 @@ const FC={
   'l2-entry':'--bio','l2-mc':'--bio',
   'l3-entry':'--yt','l3-wa':'--yt',
   'f-setter':'--setter',
-  'f-s1':'--setting','f-s2':'--setting','f-s3':'--setting',
+  'f-s1-reel':'--ig','f-s1-bio':'--bio','f-s1-yt':'--yt',
+  'f-s2':'--setting','f-s3':'--setting',
   'f-s4':'--setting','f-s5':'--setting','f-s6':'--setting',
   'f-pcdec':'--precall','f-push':'--precall','f-soft':'--nutri',
   'f-espera-dec':'--nutri','f-espera-short':'--nutri','f-espera-long':'--nutri',
@@ -1235,8 +1262,12 @@ const WIRE_DEFS=[
   {from:'l1-mc',     fromSide:'right',to:'f-setter', toSide:'left',  ca:'--mc',     cb:'--setter'},
   {from:'l2-mc',     fromSide:'right',to:'f-setter', toSide:'left',  ca:'--bio',    cb:'--setter'},
   {from:'l3-wa',     fromSide:'right',to:'f-setter', toSide:'left',  ca:'--yt',     cb:'--setter'},
-  {from:'f-setter',  fromSide:'right',to:'f-s1',     toSide:'left',  ca:'--setter', cb:'--setting'},
-  {from:'f-s1',      fromSide:'right',to:'f-s2',     toSide:'left',  ca:'--setting',cb:'--setting'},
+  {from:'f-setter',  fromSide:'right',to:'f-s1-reel',toSide:'left',  ca:'--setter', cb:'--ig'},
+  {from:'f-setter',  fromSide:'right',to:'f-s1-bio', toSide:'left',  ca:'--setter', cb:'--bio'},
+  {from:'f-setter',  fromSide:'right',to:'f-s1-yt',  toSide:'left',  ca:'--setter', cb:'--yt'},
+  {from:'f-s1-reel', fromSide:'right',to:'f-s2',     toSide:'left',  ca:'--ig',     cb:'--setting'},
+  {from:'f-s1-bio',  fromSide:'right',to:'f-s2',     toSide:'left',  ca:'--bio',    cb:'--setting'},
+  {from:'f-s1-yt',   fromSide:'right',to:'f-s2',     toSide:'left',  ca:'--yt',     cb:'--setting'},
   {from:'f-s2',      fromSide:'right',to:'f-s3',     toSide:'left',  ca:'--setting',cb:'--setting'},
   {from:'f-s3',      fromSide:'right',to:'f-s4',     toSide:'left',  ca:'--setting',cb:'--setting'},
   {from:'f-s4',      fromSide:'right',to:'f-s5',     toSide:'left',  ca:'--setting',cb:'--setting'},
@@ -1317,7 +1348,12 @@ function layout(){
   pl('f-setter',sx,cy-gh('f-setter')/2);
 
   let stepX=sx+gw('f-setter')+GH;
-  ['f-s1','f-s2','f-s3','f-s4','f-s5','f-s6'].forEach(id=>{
+  const aptIds=['f-s1-reel','f-s1-bio','f-s1-yt'];
+  const aptH=aptIds.reduce((s,id)=>s+gh(id),0)+GV*(aptIds.length-1);
+  let ay=cy-aptH/2;
+  aptIds.forEach(id=>{pl(id,stepX,ay);ay+=gh(id)+GV;});
+  stepX+=Math.max(...aptIds.map(gw))+GH;
+  ['f-s2','f-s3','f-s4','f-s5','f-s6'].forEach(id=>{
     pl(id,stepX,cy-gh(id)/2);
     stepX+=gw(id)+GH;
   });
@@ -1482,7 +1518,8 @@ function buildSteps(){
   STEPS=[];
   const order=['l1-entry','l1-mc','l2-entry','l2-mc','l3-entry','l3-wa',
                'f-setter',
-               'f-s1','f-s2','f-s3','f-s4','f-s5','f-s6',
+               'f-s1-reel','f-s1-bio','f-s1-yt',
+               'f-s2','f-s3','f-s4','f-s5','f-s6',
                'f-pcdec','f-push','f-soft',
                'f-espera-dec','f-espera-short','f-espera-long',
                'f-llamada','f-cierre','f-trk'];
