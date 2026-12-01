@@ -248,7 +248,7 @@ Versión 2 (01/12). Copia el video de la thank you de Limitless (webinarbylimitl
 ### 0:13 – 0:20 · Los 10 segundos
 
 `[CORTE · plano cerrado]`
-> Ahora que estás acá, son literalmente 10 segundos. Y por ahí te llega el link de Zoom de la clase.
+> Así que ahora que estás acá, son literalmente 10 segundos, y vas a acceder a información que marcas me pagaron hasta 10.000 dólares por obtener.
 
 ### 0:20 – 0:50 · Los regalos, con ejemplos
 
@@ -289,7 +289,7 @@ Versión 2 (01/12). Copia el video de la thank you de Limitless (webinarbylimitl
 |---|---|---|
 | El freno | «Pará, pará, pará, tengo un regalo» + botón verde al grupo | Igual |
 | Qué hay en el grupo | SOPs y recursos de su agencia en EE.UU. | El roadmap para meterle a Claude y migrar tu marca al modelo de suscripción |
-| Los 10 segundos | «Información por la que negocios nos pagaron hasta USD 20.000» | «Por ahí te llega el link de Zoom de la clase». No hay un número real de cuánto pagaron por el roadmap, así que no se usa uno inventado. |
+| Los 10 segundos | «Información que negocios nos pagaron hasta USD 20.000 por obtener» | Igual, con USD 10.000 (cifra definida por Santi, 01/12) |
 | Los regalos | 3 de sus +130 agentes, con 3 ejemplos de cuellos de botella | Los 3 regalos de la clase, cada uno con su ejemplo de cuello de botella |
 | Cómo se llevan | En una llamada con el equipo | Estando en vivo el martes. El equipo escribe para conocer la marca. |
 | «¿Por qué me das tanto?» | Igual | Igual |
