@@ -365,7 +365,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
         <div class="node-icon">▶️</div>
         <div class="node-text">
           <h3>UTM único por video</h3>
-          <p>Descripción del video → link UTM → WhatsApp directo</p>
+          <p>Descripción del video → link UTM → DM de Instagram</p>
         </div>
       </div>
       <div class="roles"><span class="badge b-yt">YT</span></div>
@@ -374,14 +374,14 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
 </div>
 
 <div class="frame" id="l3-wa" style="--pc:var(--yt)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">WhatsApp · Directo</span></div>
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Instagram DM · Directo</span></div>
   <div class="fb" style="width:260px">
     <div class="node" data-ex="ytWa" tabindex="0">
       <div class="node-top">
         <div class="node-icon">🔗</div>
         <div class="node-text">
-          <h3>Lead llega con contexto del video</h3>
-          <p>El UTM identifica el video antes del primer mensaje del setter</p>
+          <h3>Lead llega por DM con contexto del video</h3>
+          <p>El UTM identifica el video antes del primer mensaje desde la cuenta de Manu</p>
         </div>
       </div>
       <div class="roles"><span class="badge b-yt">YT</span><span class="badge b-setter">Setter</span></div>
@@ -497,7 +497,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
         <div class="node" data-ex="soft1" tabindex="0">
           <div class="node-top">
             <div class="node-icon">🚫</div>
-            <div class="node-text"><h3>Sin llamada fría</h3><p>Solo texto/audio en WhatsApp</p></div>
+            <div class="node-text"><h3>Sin llamada fría</h3><p>Solo texto/audio por Instagram DM</p></div>
           </div>
           <div class="roles"><span class="badge b-setter">Setter</span></div>
         </div>
@@ -511,7 +511,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
         <div class="node" data-ex="soft3" tabindex="0">
           <div class="node-top">
             <div class="node-icon">👥</div>
-            <div class="node-text"><h3>Grupo de acceso anticipado</h3><p>Telegram/WA privado — pre-valor 48h antes</p></div>
+            <div class="node-text"><h3>Grupo de acceso anticipado</h3><p>Grupo privado — pre-valor 48h antes</p></div>
           </div>
           <div class="roles"><span class="badge b-setter">Setter</span></div>
         </div>
@@ -708,15 +708,15 @@ const EX={
 • Pregunta de cualificación: ¿Qué consumible vendés?
 • Notificar setter con flag de lead caliente`},
   ytEntrada:{phase:"Entrada · YouTube",title:"YouTube · UTM por video",role:"yt",
-    what:"Cada video tiene en la descripción un link único con UTM que lleva a WhatsApp. Los 10 videos de la biblioteca cubren TOF/MOF/BOF. El setter sabe exactamente qué video vio el lead antes del primer mensaje.",
+    what:"Cada video tiene en la descripción un link único con UTM que lleva al DM de Instagram de Manu. Los 10 videos de la biblioteca cubren TOF/MOF/BOF. El setter sabe exactamente qué video vio el lead antes del primer mensaje.",
     rule:"Un UTM por video. Nunca reutilizar el mismo link. Biblioteca: YT-1 (caso Herbora), YT-2 (caso Lopo), YT-3 (método B.A.S.E.), YT-4 (churn), YT-5 (matemática), YT-6 (Argentina sí), YT-7 (mentoría vs sistema), YT-8 (Gonza), YT-9 (suscripciones), YT-10 (piso).",
     setup:`Link en la descripción del video:
-wa.me/5491XXXXXXX?text=Hola+vi+tu+video+sobre+[TEMA]
+ig.me/m/[USUARIO_IG] con mensaje pre-cargado (usar herramienta de link con texto)
 
-UTMs sugeridos:
-?utm_source=youtube&utm_medium=organic&utm_content=yt-[NÚMERO]-[SLUG]
+UTMs sugeridos (trackear con pixel o parámetro en el link):
+utm_source=youtube&utm_medium=organic&utm_content=yt-[NÚMERO]-[SLUG]
 
-El setter ve entry_content_id antes de responder. El lead llega con contexto.`},
+El lead llega al DM de Instagram. ManyChat puede detectar la keyword de bienvenida si se configura. El setter ve entry_content_id antes de responder.`},
   mcDetect:{phase:"ManyChat · IG Reel",title:"Detección de keyword",role:"auto",
     what:"ManyChat detecta la keyword y registra: entry_keyword, entry_content_id, entry_channel. Luego envía el recurso prometido y hace la primera pregunta de calificación.",
     rule:"Todo lead de IG Reel debe tener los 3 campos completos antes de pasar al setter. Sin keyword registrada → no asignar.",
@@ -766,16 +766,14 @@ Una pregunta: ¿hace cuánto vendés ese consumible y cuánto es tu margen por p
 ❌ Producto sin recurrencia (ropa, tecnología, etc.) → no calificado → nurture
 ❌ No tiene producto todavía → no calificado → nurture
 → Si califica en ambos: notificar setter inmediatamente`},
-  ytWa:{phase:"YouTube · WhatsApp",title:"Lead llega por UTM del video",role:"setter",
-    what:"El lead llega a WhatsApp con el UTM del video. El setter tiene el contexto completo: qué video vio, qué tema lo interesó. El primer mensaje siempre referencia el video específico.",
-    rule:"Setter responde en máximo 2 horas. El primer mensaje SIEMPRE referencia el video por tema, no por número.",
-    text:`[Primer mensaje del setter]
+  ytWa:{phase:"YouTube · Instagram DM",title:"Lead llega por DM desde el video",role:"manu",
+    what:"El lead llega al DM de Instagram de Manu desde el link en la descripción del video. El primer mensaje desde la cuenta de Manu siempre referencia el video específico por tema.",
+    rule:"Responder desde la cuenta de Manu en máximo 2 horas. El primer mensaje SIEMPRE referencia el video por tema, no por número. Registrar entry_content_id = id del video y entry_channel = youtube.",
+    text:`[Primer mensaje desde la cuenta de Manu]
 
-Hola [NOMBRE] 👋
+Hola [NOMBRE], vi que llegaste por el video de [TEMA DEL VIDEO].
 
-Vi que llegaste por el video de [TEMA DEL VIDEO — ej. 'cómo Herbora pasó de breakeven a suscripciones'].
-
-Soy [NOMBRE], trabajo con Manu. ¿Querés que te cuente cómo lo estamos aplicando con otros dueños de consumibles?`},
+Tenes una tienda online con ese producto o lo vendés por otro lado?`},
   setterAsign:{phase:"Setter · Asignación",title:"Setter recibe el lead",role:"setter",
     rule:"Responder en máximo 2 horas. Si es lead de IG Bio → prioritario. Los mensajes de setting se envían siempre desde la cuenta de Manu. Nunca desde una cuenta de setter o agencia.",
     text:`[Notificación interna — no enviar al lead]
