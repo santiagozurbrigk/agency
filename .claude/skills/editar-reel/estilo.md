@@ -133,7 +133,15 @@ Qué es cada cosa:
 
 ## Lo que no quiero nunca
 
+- **Cuadros inventados.** Cada video se entrega en los fps con los que se grabó: los VSL a 60, los
+  verticales de teléfono a 30, la cámara 4K a 25. Nada de subir a 60 duplicando cuadros: el archivo
+  diría 60 fps pero no se vería más fluido, y en la cámara de 25 el patrón queda desparejo
+  (2, 2, 3, 2, 3...). El editor conforma al timeline que use.
+
 ## Correcciones
+
+- 2026-12-02 · pidió todo a 60 fps y después prefirió lo contrario al ver que en la cámara de 25
+  son cuadros repetidos · quedó la regla "cuadros inventados" en *Lo que no quiero nunca*.
 
 (Una línea por corrección, la más nueva arriba: fecha · qué no te gustó · qué regla quedó escrita
 y en qué sección.)
