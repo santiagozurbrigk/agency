@@ -198,11 +198,13 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   padding:10px 13px;font-size:12px;color:var(--fg2);margin-bottom:8px;line-height:1.65;
 }
 #panel-body .tag-chip{
-  display:inline-flex;align-items:center;gap:6px;
-  background:color-mix(in srgb,var(--mc) 12%,transparent);
+  display:inline-flex;align-items:center;gap:3px;
+  background:color-mix(in srgb,var(--mc) 14%,transparent);
   border:1px solid color-mix(in srgb,var(--mc) 35%,transparent);
-  border-radius:6px;padding:6px 12px;margin-bottom:12px;
-  font-size:12px;font-family:monospace;color:var(--mc);
+  border-radius:5px;padding:1px 8px;
+  vertical-align:middle;line-height:1.8;
+  margin:1px 2px;
+  font-size:11.5px;font-family:monospace;color:var(--mc);
 }
 #panel-body .tag-chip::before{content:'#';opacity:.6;}
 .node-tag{
@@ -2097,6 +2099,12 @@ function prevStep(){goStep(cur-1);}
 const panel=document.getElementById('panel');
 const panelBody=document.getElementById('panel-body');
 
+function renderText(str){
+  if(!str) return '';
+  return str
+    .replace(/\n/g,'<br>')
+    .replace(/#([\w-]+)/g,'<span class="tag-chip">$1</span>');
+}
 function openPanel(key){
   if(!key) return;
   const ex=EX[key];if(!ex) return;
@@ -2108,11 +2116,11 @@ function openPanel(key){
   const rEl=document.getElementById('panel-role');
   rEl.innerHTML=ex.role?`<span class="badge ${RC[ex.role]||'b-setter'}" style="font-size:11px;padding:3px 9px">${RL[ex.role]||ex.role}</span>`:'';
   let html='';
-  if(ex.trigger) html+=`<h4>Tag en ManyChat</h4><div class="tag-chip">${ex.trigger}</div>`;
-  if(ex.what) html+=`<h4>¿Qué es?</h4><p>${ex.what}</p>`;
-  if(ex.rule) html+=`<h4>Regla</h4><div class="rule">${ex.rule.replace(/\n/g,'<br>')}</div>`;
-  if(ex.setup) html+=`<h4>Configuración</h4><div class="script">${ex.setup}</div>`;
-  if(ex.text) html+=`<h4>Script / Mensaje</h4><div class="script">${ex.text}</div>`;
+  if(ex.trigger) html+=`<h4>Tag en ManyChat</h4><div style="margin-bottom:8px"><span class="tag-chip">${ex.trigger}</span></div>`;
+  if(ex.what) html+=`<h4>¿Qué es?</h4><p>${renderText(ex.what)}</p>`;
+  if(ex.rule) html+=`<h4>Regla</h4><div class="rule">${renderText(ex.rule)}</div>`;
+  if(ex.setup) html+=`<h4>Configuración</h4><div class="script">${renderText(ex.setup)}</div>`;
+  if(ex.text) html+=`<h4>Script / Mensaje</h4><div class="script">${renderText(ex.text)}</div>`;
   panelBody.innerHTML=html;
   panel.classList.add('open');
 }
