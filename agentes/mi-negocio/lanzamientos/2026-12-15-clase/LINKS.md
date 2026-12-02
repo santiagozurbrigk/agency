@@ -5,6 +5,7 @@
 | Qué | Link | Archivo en el repo |
 |---|---|---|
 | Brief de la clase | https://claude.ai/artifact/49N7tu5Nff1ca19PE1ZvgW | `brief-clase-15-12.html` |
+| Deck de la clase en vivo (mismo estilo que el del 17/11) | https://claude.ai/artifact/3jKWDGEWsy6twTKwrQB4xV | `deck-clase-15-12.html` (las imágenes están solo en el artifact) |
 | Narrativa y regalos | https://claude.ai/artifact/FhaaSpGgT64br6YDFDdXPj | `narrativa-y-regalos.md` |
 | Board de ángulos | https://claude.ai/artifact/FswR4GvjhWrjTxLZHffbKV | `ads/board-angulos.html` |
 | Guiones de adquisición (28) | https://claude.ai/artifact/H3NdDb84oWrv8FtpD3AZpL | `ads/guiones-ads.html` |
