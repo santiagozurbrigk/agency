@@ -1,0 +1,6 @@
+{
+ "E": {"desc":"cam1 pizarra PAN11024","mic":"mic_E.wav","desfase0":  7.8225, "deriva":  10.4e-6},
+ "F": {"desc":"cam2 pizarra PAN21025","mic":"mic_E.wav","desfase0": 17.6457, "deriva":  11.8e-6},
+ "D": {"desc":"cam1 podcast PAN11025","mic":"mic_D.wav","desfase0":-11.8765, "deriva":  11.0e-6},
+ "G": {"desc":"cam2 podcast PAN21026","mic":"mic_D.wav","desfase0":-15.3650, "deriva":  -6.4e-6}
+}

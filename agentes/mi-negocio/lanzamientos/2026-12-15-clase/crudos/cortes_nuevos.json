@@ -1,0 +1,323 @@
+{
+ "12": {
+  "s": 62.77,
+  "e": 204.62,
+  "L": "D",
+  "id": "ADQ-A1-pod",
+  "titulo": "Buen CTR, buen CPC y cero ventas",
+  "out": "12_ADQ-A1-pod_Buen-CTR-buen-CPC-y-cero-ventas.mp4",
+  "s_viejo": 60,
+  "e_viejo": 206
+ },
+ "13": {
+  "s": 242.39,
+  "e": 348.93,
+  "L": "D",
+  "id": "ADQ-B2-pod",
+  "titulo": "Tus ahorros no van a un winner",
+  "out": "13_ADQ-B2-pod_Tus-ahorros-no-van-a-un-winner.mp4",
+  "s_viejo": 236,
+  "e_viejo": 351
+ },
+ "14": {
+  "s": 361.91,
+  "e": 476.58,
+  "L": "D",
+  "id": "ADQ-B3-pod",
+  "titulo": "Vivir del ecom con un winner",
+  "out": "14_ADQ-B3-pod_Vivir-del-ecom-con-un-winner.mp4",
+  "s_viejo": 360,
+  "e_viejo": 475
+ },
+ "15": {
+  "s": 509.56,
+  "e": 612.86,
+  "L": "D",
+  "id": "ADQ-O1-pod",
+  "titulo": "10% de profit",
+  "out": "15_ADQ-O1-pod_10-de-profit.mp4",
+  "s_viejo": 504,
+  "e_viejo": 612
+ },
+ "16": {
+  "s": 626.82,
+  "e": 714.24,
+  "L": "D",
+  "id": "ADQ-O2-pod",
+  "titulo": "50 palos y sin sueldo",
+  "out": "16_ADQ-O2-pod_50-palos-y-sin-sueldo.mp4",
+  "s_viejo": 616,
+  "e_viejo": 713
+ },
+ "17": {
+  "s": 13.66,
+  "e": 88.12,
+  "L": "E",
+  "id": "ADQ-A6-piz",
+  "titulo": "Los que muestran autos (toma 1)",
+  "out": "17_ADQ-A6-piz_Los-que-muestran-autos-toma-1.mp4",
+  "s_viejo": 0,
+  "e_viejo": 90
+ },
+ "18": {
+  "s": 329.91,
+  "e": 412.33,
+  "L": "E",
+  "id": "ADQ-A1-piz",
+  "titulo": "Si apagaste más de 20 testeos",
+  "out": "18_ADQ-A1-piz_Si-apagaste-mas-de-20-testeos.mp4",
+  "s_viejo": 185,
+  "e_viejo": 411
+ },
+ "19": {
+  "s": 577.11,
+  "e": 670.77,
+  "L": "E",
+  "id": "ADQ-A2-piz",
+  "titulo": "Sumá lo que gastaste en testeos",
+  "out": "19_ADQ-A2-piz_Suma-lo-que-gastaste-en-testeos.mp4",
+  "s_viejo": 574,
+  "e_viejo": 669
+ },
+ "20": {
+  "s": 837.01,
+  "e": 947.45,
+  "L": "E",
+  "id": "ADQ-A4-piz",
+  "titulo": "Ya pagó una mentoría",
+  "out": "20_ADQ-A4-piz_Ya-pago-una-mentoria.mp4",
+  "s_viejo": 668,
+  "e_viejo": 945
+ },
+ "21": {
+  "s": 1171.21,
+  "e": 1268.59,
+  "L": "E",
+  "id": "ADQ-A5-piz",
+  "titulo": "Qué hacés el mes siguiente",
+  "out": "21_ADQ-A5-piz_Que-haces-el-mes-siguiente.mp4",
+  "s_viejo": 944,
+  "e_viejo": 1264
+ },
+ "22": {
+  "s": 1418.42,
+  "e": 1497.12,
+  "L": "E",
+  "id": "ADQ-A6-piz-t2",
+  "titulo": "Los que muestran autos (toma 2)",
+  "out": "22_ADQ-A6-piz-t2_Los-que-muestran-autos-toma-2.mp4",
+  "s_viejo": 1263,
+  "e_viejo": 1496
+ },
+ "23": {
+  "s": 1652.49,
+  "e": 1792.81,
+  "L": "E",
+  "id": "ADQ-B4-piz",
+  "titulo": "Pegaste un winner y creés que ya está",
+  "out": "23_ADQ-B4-piz_Pegaste-un-winner-y-crees-que-ya-esta.mp4",
+  "s_viejo": 1492,
+  "e_viejo": 1790
+ },
+ "24": {
+  "s": 1958.81,
+  "e": 2055.02,
+  "L": "E",
+  "id": "ADQ-B5-piz",
+  "titulo": "Lo que tiene tu sueldo",
+  "out": "24_ADQ-B5-piz_Lo-que-tiene-tu-sueldo.mp4",
+  "s_viejo": 1958,
+  "e_viejo": 2053
+ },
+ "25": {
+  "s": 2301.98,
+  "e": 2370.72,
+  "L": "E",
+  "id": "ADQ-O4-piz",
+  "titulo": "Tu marca depende de vos",
+  "out": "25_ADQ-O4-piz_Tu-marca-depende-de-vos.mp4",
+  "s_viejo": 2052,
+  "e_viejo": 2369
+ },
+ "26": {
+  "s": 2582.78,
+  "e": 2695.53,
+  "L": "E",
+  "id": "ADQ-O1-piz",
+  "titulo": "10% de profit",
+  "out": "26_ADQ-O1-piz_10-de-profit.mp4",
+  "s_viejo": 2450,
+  "e_viejo": 2694
+ },
+ "27": {
+  "s": 2871.92,
+  "e": 2978.82,
+  "L": "E",
+  "id": "ADQ-O6-piz",
+  "titulo": "$50.000 de CPA y 40% de margen",
+  "out": "27_ADQ-O6-piz_50-000-de-CPA-y-40-de-margen.mp4",
+  "s_viejo": 2760,
+  "e_viejo": 2976
+ },
+ "28": {
+  "s": 3111.45,
+  "e": 3190.2,
+  "L": "E",
+  "id": "ADQ-M1-piz",
+  "titulo": "Cada winner se cae al segundo mes",
+  "out": "28_ADQ-M1-piz_Cada-winner-se-cae-al-segundo-mes.mp4",
+  "s_viejo": 2975,
+  "e_viejo": 3189
+ },
+ "29": {
+  "s": 3458.42,
+  "e": 3556.6,
+  "L": "E",
+  "id": "ADQ-M3-piz",
+  "titulo": "El triple de CPA y rentables",
+  "out": "29_ADQ-M3-piz_El-triple-de-CPA-y-rentables.mp4",
+  "s_viejo": 3275,
+  "e_viejo": 3553
+ },
+ "30": {
+  "s": 3735.25,
+  "e": 3816.09,
+  "L": "E",
+  "id": "ADQ-M6-piz",
+  "titulo": "Con un producto winner, el último pierde",
+  "out": "30_ADQ-M6-piz_Con-un-producto-winner-el-ultimo-pierde.mp4",
+  "s_viejo": 3552,
+  "e_viejo": 3812
+ },
+ "31": {
+  "s": 4076.59,
+  "e": 4154.62,
+  "L": "E",
+  "id": "ADQ-Q2-piz",
+  "titulo": "Mentor: testeá químicos",
+  "out": "31_ADQ-Q2-piz_Mentor-testea-quimicos.mp4",
+  "s_viejo": 3811,
+  "e_viejo": 4152
+ },
+ "1": {
+  "s": 1.28,
+  "e": 957.86,
+  "L": "A",
+  "id": "VSL-REGISTRO",
+  "titulo": "VSL de registro",
+  "out": "01_VSL-REGISTRO_VSL-de-registro.mp4",
+  "s_viejo": 0,
+  "e_viejo": 966,
+  "propio": true
+ },
+ "2": {
+  "s": 969.42,
+  "e": 1312.12,
+  "L": "A",
+  "id": "VSL-THANKYOU",
+  "titulo": "VSL de la thank you",
+  "out": "02_VSL-THANKYOU_VSL-de-la-thank-you.mp4",
+  "s_viejo": 967,
+  "e_viejo": 1313,
+  "propio": true
+ },
+ "3": {
+  "s": 3.92,
+  "e": 352.27,
+  "L": "B",
+  "id": "NUT-N10",
+  "titulo": "Qué es el modelo de suscripción",
+  "out": "03_NUT-N10_Que-es-el-modelo-de-suscripcion.mp4",
+  "s_viejo": 0,
+  "e_viejo": 349,
+  "propio": true
+ },
+ "4": {
+  "s": 422.54,
+  "e": 649.62,
+  "L": "B",
+  "id": "NUT-N11",
+  "titulo": "La cuenta de un cliente",
+  "out": "04_NUT-N11_La-cuenta-de-un-cliente.mp4",
+  "s_viejo": 348,
+  "e_viejo": 648,
+  "propio": true
+ },
+ "5": {
+  "s": 739.01,
+  "e": 982.77,
+  "L": "B",
+  "id": "NUT-N12",
+  "titulo": "Por qué puedo pagar $50.000 por cliente",
+  "out": "05_NUT-N12_Por-que-puedo-pagar-50-000-por-cliente.mp4",
+  "s_viejo": 700,
+  "e_viejo": 982,
+  "propio": true
+ },
+ "6": {
+  "s": 1063.29,
+  "e": 1380.78,
+  "L": "B",
+  "id": "NUT-N13",
+  "titulo": "El 1 del mes ya está cobrado",
+  "out": "06_NUT-N13_El-1-del-mes-ya-esta-cobrado.mp4",
+  "s_viejo": 980,
+  "e_viejo": 1378,
+  "propio": true
+ },
+ "7": {
+  "s": 1473.85,
+  "e": 1687.92,
+  "L": "B",
+  "id": "NUT-N14",
+  "titulo": "Qué producto sirve",
+  "out": "07_NUT-N14_Que-producto-sirve.mp4",
+  "s_viejo": 1425,
+  "e_viejo": 1689,
+  "propio": true
+ },
+ "8": {
+  "s": 1728.61,
+  "e": 1925.74,
+  "L": "B",
+  "id": "REM-R1",
+  "titulo": "Reminder · El regalo",
+  "out": "08_REM-R1_Reminder-El-regalo.mp4",
+  "s_viejo": 1727,
+  "e_viejo": 1924,
+  "propio": true
+ },
+ "9": {
+  "s": 2022.26,
+  "e": 2192.03,
+  "L": "B",
+  "id": "REM-R2",
+  "titulo": "Reminder · La prueba",
+  "out": "09_REM-R2_Reminder-La-prueba.mp4",
+  "s_viejo": 1970,
+  "e_viejo": 2192,
+  "propio": true
+ },
+ "10": {
+  "s": 4.21,
+  "e": 398.89,
+  "L": "C",
+  "id": "ADQ-M2-note",
+  "titulo": "Que tu ecom de químicos dure (AG1, Grüns, IM8)",
+  "out": "10_ADQ-M2-note_Que-tu-ecom-de-quimicos-dure-AG1-Gruns-IM8.mp4",
+  "s_viejo": 0,
+  "e_viejo": 396,
+  "propio": true
+ },
+ "11": {
+  "s": 429.28,
+  "e": 600.46,
+  "L": "C",
+  "id": "ADQ-O5-bn",
+  "titulo": "«Manu, en Argentina nadie se suscribe»",
+  "out": "11_ADQ-O5-bn_Manu-en-Argentina-nadie-se-suscribe.mp4",
+  "s_viejo": 394,
+  "e_viejo": 603,
+  "propio": true
+ }
+}
