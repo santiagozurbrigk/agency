@@ -1,0 +1,449 @@
+# Emails de nutrición · clase del 15/12 · 16 mails
+
+Confirmación, un mail por día del miércoles 9/12 al lunes 14/12 (días 1 a 6) y la escalera de 9 mails del martes 15/12. Versión 1 del 02/12/2026.
+
+**Forma:** la de los mails finales de Santi del 17/11. Header y sub header que se leen como una sola frase, «Holaa», párrafos de una o dos líneas, listas cortas, el bloque 📅 con la agenda y la firma «Manu».
+**Contenido:** la narrativa del 15/12 (`../narrativa-y-regalos.md`). Cada mail cuenta la creencia del día y manda al grupo, **a las 19 hs**, donde está el regalo. Calendario, regalos y números en `calendario-y-regalos.md`.
+
+**Lo que se corrige contra los mails del 17/11:**
+
+- Un regalo distinto por mail. Ningún regalo aparece dos veces.
+- Hay repetición: no va «sin grabación». La urgencia es que **los 3 regalos son solo para los que estén en vivo**.
+- Los mails dicen la misma hora que el grupo (19 hs). En noviembre decían 13:00 y el grupo publicaba a la noche.
+- Los mismos números en todos los mails: $275M, 40%, 3.943, 7,2%, $50.000, 5% → 45%.
+- Las respuestas al mail son para setting: el escalón (mail 0 y día 1), qué vende y cada cuánto se termina (día 4), su número del simulador (día 4).
+
+**Links:** el grupo es el del 17/11 hasta que se confirme si se recicla (ver `calendario-y-regalos.md`). [AGENDA] es un evento de Google Calendar del martes 15/12 de 18 a 19:30 hs (Argentina). El link completo está al final del archivo.
+
+---
+
+## Resumen
+
+| # | Cuándo | Header | Sub header |
+|---|---|---|---|
+| 0 | Al registrarse | Todavía NO estás adentro ⚠️ | te falta un paso para la clase del martes 15 👇 |
+| 1 | Mié 9 · 08:30 | El winner no es lo que buscás 👀 | (y te regalo el mapa de los 5 escalones) |
+| 2 | Jue 10 · 08:30 | 🤡 «Primero testeo y después armo la marca» | por qué el producto que elegís ya decide si dura |
+| 3 | Vie 11 · 08:30 | No era falta de esfuerzo | (+ la calculadora de cuánto ganás de verdad en cada venta) |
+| 4 | Sáb 12 · 08:30 | POV: facturaste 60M y te quedó −5% 💀 | pero abriste este mail (y te regalo la cuenta del mes que viene) 📈 |
+| 5 | Dom 13 · 09:00 | «En Argentina nadie se suscribe» | te muestro mi panel por dentro 👀 |
+| 6 | Lun 14 · 08:30 | Mañana te muestro TODO 👀 | y tengo 3 🎁 ⚠️SOLO⚠️ para los que estén en vivo |
+| 7 | Mar 15 · 12:00 | 🚨 HOY es el día 🚨 | a las 18 te muestro cómo facturo $275M por mes |
+| 8 | Mar 15 · 15:00 | Faltan 3 horas ⏳ | y los 🎁 son SOLO para los que estén en vivo |
+| 9 | Mar 15 · 16:30 | En 90 minutos te muestro mi panel | el que ningún mentor en Argentina te puede mostrar |
+| 10 | Mar 15 · 17:00 | Falta 1 HORA ⏰ | agarrá la compu y algo para anotar |
+| 11 | Mar 15 · 17:45 | En 15 min abro la sala 🚨 | entrá temprano así no te quedás afuera |
+| 12 | Mar 15 · 17:55 | 🔴 EMPEZAMOS | entrá ahora 👇 |
+| 13 | Mar 15 · 18:05 | 🔴 Estamos EN VIVO (todavía llegás) | recién empieza lo bueno |
+| 14 | Mar 15 · 18:15 | ⚠️ Te lo estás perdiendo ⚠️ | ya arrancó la escalera de los 5 escalones |
+| 15 | Mar 15 · 18:30 | Última llamada 🚪 | lo que viene ahora es lo que te importa |
+
+---
+
+## Mail 0 · Confirmación · al registrarse
+
+**Header:** Todavía NO estás adentro ⚠️
+**Sub header:** te falta un paso para la clase del martes 15 👇
+
+Te falta un paso: **entrar al grupo de WhatsApp.**
+
+👉 [GRUPO DE WHATSAPP][grupo]
+
+Ahí pasa todo: lo que voy soltando hasta el martes, un regalo por día y el link para entrar a la clase.
+
+El **martes 15 de diciembre a las 18 hs (Argentina)** te muestro cómo facturo $275M por mes con 40% de margen, con clientes que me compran todos los meses.
+
+* Si estás arrancando: cómo llegar a tu primer millón por día estable con un ecommerce de químicos, sin perder plata en testeos.
+* Si ya vendés con marca: cómo escalarla a $100M por mes sin depender de renovar creativos.
+
+Y una cosa: respondé este mail con un número del 1 al 4.
+
+1. Todavía no arranqué.
+2. Ya testeé y no me funcionó.
+3. Vendo, pero no me dura.
+4. Ya vendo con marca.
+
+Así sé qué mostrarte. Te leo yo.
+
+Nos vemos adentro.
+
+Manu
+
+---
+
+## Mail 1 · Día 1 · Miércoles 9/12 · 08:30
+
+**Header:** El winner no es lo que buscás 👀
+**Sub header:** (y te regalo el mapa de los 5 escalones)
+
+Holaa, vi que te anotaste a la clase del martes, así que arranco por lo más importante.
+Hasta el martes te voy a mandar un mail por día, y cada uno te deja un regalo en el grupo.
+
+Casi todos los que me escriben me dicen lo mismo, con distintas palabras:
+
+**«No sé por dónde empezar.»**
+**«Ya probé varios productos y ninguno me duró.»**
+
+Y lo que tienen en común es que buscan lo mismo: **un winner.** Un producto que explote en Meta y les cambie el mes.
+
+El problema es que **un winner te deja un buen mes, no un negocio.**
+
+Alguien te compra una vez y se va. El mes que viene tenés que volver a pagar el anuncio para buscar a otro. Por ende, cada mes arrancás de cero.
+
+Yo estuve ahí: $60M por mes, renovando creativos todos los días y arrancando cada mes en cero.
+
+Lo que hace que algo dure es otra cosa: **que el mismo cliente te vuelva a comprar todos los meses.** Eso se llama modelo de suscripción. Hoy tengo 3.943 personas que me compran así, y casi ninguna marca en Argentina vende de esta forma.
+
+Pero para llegar ahí hay un orden, y casi todos lo hacen al revés.
+
+Hoy a las **19 hs** te dejo en el grupo un video de 10 minutos donde te lo explico, y **el mapa de los 5 escalones**, para que veas en cuál estás y cuál es tu próximo paso.
+
+Si no estás, sumate acá 👉 [GRUPO DE WHATSAPP][grupo]
+
+📅 **Faltan 6 días: el martes 15 de diciembre a las 18 hs (Argentina) es la CLASE. En vivo.** 👉 [AGENDA][agenda]
+
+Mañana te cuento el error que comete casi todo el que arranca.
+
+Manu
+
+---
+
+## Mail 2 · Día 2 · Jueves 10/12 · 08:30
+
+**Header:** 🤡 «Primero testeo y después armo la marca»
+**Sub header:** por qué el producto que elegís ya decide si dura
+
+Holaa. Ayer te prometí contarte el error que comete casi todo el que arranca.
+
+Es este: **primero testea, a ver qué pega, y recién cuando algo pega piensa en la marca.**
+
+Suena lógico. Pero lo que elegiste el día 1 ya decidió todo:
+
+* Si elegiste un producto que se compra **una sola vez**, tu marca va a vivir de clientes nuevos. Para siempre. Cada venta pagando su anuncio.
+* Si elegiste uno que **se termina y se repone**, ese mismo cliente te puede comprar todos los meses.
+
+Mismo esfuerzo. **Negocio totalmente distinto.**
+
+Por eso yo trabajo con químicos. Se terminan, se usan todos los días y al cliente no le gusta quedarse sin ellos. Lo va a volver a comprar igual. La pregunta es si te lo compra a vos o a otro.
+
+Y por eso no arranco por el testeo. Arranco por 7 preguntas.
+
+El regalo de hoy son **las 7 preguntas que me hago antes de testear cualquier producto.** Si una da que no, ese producto no lo testeo.
+
+Te las dejo hoy a las **19 hs** en el grupo 👉 [GRUPO DE WHATSAPP][grupo]
+
+Y el martes, en la clase, te regalo **el agente que te hace estas preguntas solo**: le pasás tu producto y te dice si lo podés testear o no, antes de gastar un peso en pauta.
+
+📅 **Faltan 5 días: el martes 15 de diciembre a las 18 hs (Argentina) es la CLASE. En vivo.** 👉 [AGENDA][agenda]
+
+Mañana, para el que ya gastó plata en testeos o en una mentoría y no le funcionó.
+
+Manu
+
+---
+
+## Mail 3 · Día 3 · Viernes 11/12 · 08:30
+
+**Header:** No era falta de esfuerzo
+**Sub header:** (+ la calculadora de cuánto ganás de verdad en cada venta)
+
+**«Tengo miedo de perder mis ahorros.»**
+
+Es lo que más me escriben los que están arrancando. Y tienen razón: **así como se enseña, se pierden.**
+
+Testeás a ciegas. Apagás sin saber por qué. Y cuando algo vende, no sabés si te está dejando plata o te la está sacando.
+
+Y si ya pagaste una mentoría, seguro alguien te dijo «venís bien» mientras los números no cerraban.
+
+No fue falta de esfuerzo. **Te enseñaron a mirar la venta. Nadie te enseñó a mirar cuánto te queda.**
+
+Mirá lo que pasa cuando un alumno aprende a mirar el margen desde el día 1:
+
+* Uno arrancó de cero e hizo **1,7 millones en un día con 43% de margen.**
+* Otro, **10,4 millones con 32%.**
+* Y José, en un día de cyber: **810 pedidos y 45 millones.**
+
+[IMAGEN: dashboard del alumno · $1,7M · 43,6% (07), sin nombre ni marca]
+
+Ninguno dependió de pegar un winner. Hicieron la cuenta bien antes de escalar.
+
+El regalo de hoy es **la calculadora que uso para saber cuánto gano de verdad en cada venta, con impuestos** (responsable inscripto, SAS y SRL). Cargás tus números y te dice tu margen real.
+
+Te la dejo hoy a las **19 hs** en el grupo 👉 [GRUPO DE WHATSAPP][grupo]
+
+📅 **Faltan 4 días: el martes 15 de diciembre a las 18 hs (Argentina) es la CLASE. En vivo.** 👉 [AGENDA][agenda]
+
+Mañana te muestro de dónde sale la plata para vivir de esto. Spoiler: no es vendiendo más.
+
+Manu
+
+---
+
+## Mail 4 · Día 4 · Sábado 12/12 · 08:30
+
+**Header:** POV: facturaste 60M y te quedó −5% 💀
+**Sub header:** pero abriste este mail (y te regalo la cuenta del mes que viene) 📈
+
+**«Para vivir de esto tengo que vender más.»**
+
+Un cliente mío facturó **60 millones en un mes. Con −5% de margen.** Vendía un montón y se estaba fundiendo.
+
+Lo que hace todo el mundo en ese punto: subir el ticket, armar un 3x1, sacar cuotas. Sirve un poco. Pero **cada venta sigue pagando su propio anuncio.**
+
+Te hago la cuenta de un solo cliente, que es donde se entiende todo:
+
+* **Compra única:** pagás el anuncio, te compra, y en esa venta me queda un **5%**. El mes que viene ese cliente no está.
+* **Suscripción:** la primera venta es igual, 5%. Pero el mes 2 ese cliente te vuelve a pagar solo, sin anuncio. Esa venta te deja un **45%**. Y el mes 3, y el 4.
+
+Por eso no me importa ganar poco en la primera venta. **La plata está en la segunda.** Así llego a $275M por mes con 40% de margen.
+
+Y lo más importante: **el 1 de cada mes ya sé cuánto me va a entrar.** Eso es lo que te deja vivir de esto.
+
+El regalo de hoy es **la cuenta de cuánto te entra el mes que viene**: el simulador que uso yo. Cargás tus números (o los de tu producto, si estás arrancando) y ves cuánto te queda hoy contra cuánto te quedaría con clientes que te compran todos los meses.
+
+Te lo dejo hoy a las **19 hs** en el grupo 👉 [GRUPO DE WHATSAPP][grupo]
+
+¿Querés saber si tu producto sirve para esto? Respondé este mail con **qué vendés y cada cuánto se termina.** Te contesto yo.
+
+📅 **Faltan 3 días: el martes 15 de diciembre a las 18 hs (Argentina) es la CLASE. En vivo.** 👉 [AGENDA][agenda]
+
+Mañana, la que más me dicen: «en Argentina nadie se suscribe».
+
+Manu
+
+---
+
+## Mail 5 · Día 5 · Domingo 13/12 · 09:00
+
+**Header:** «En Argentina nadie se suscribe»
+**Sub header:** te muestro mi panel por dentro 👀
+
+Holaa. Falta muy poco para la clase.
+
+Hay dos cosas que me dicen siempre que hablo de esto:
+
+**«Si fuera tan bueno, lo haría todo el mundo.»**
+**«En Argentina nadie se suscribe.»**
+
+En vez de explicarte por qué no es así, te lo muestro:
+
+* **3.943** clientes que me compran todos los meses.
+* Se me da de baja un **7,2%**: de cada 100, más de 92 se quedan.
+* Pago **$50.000 por cliente**, más que casi cualquier marca que vende lo mismo. Y aun así tengo **40% de margen.**
+
+[IMAGEN: panel de suscriptores · 3.943 · 7,2%, sin nombre de marca]
+
+Afuera ya pasó: **AG1, Grüns e IM8** escalaron así. El mismo cliente les compra todos los meses.
+
+Acá casi todas las marcas que veo le siguen vendiendo una sola vez a cada cliente. No porque no funcione. **Porque ningún mentor de ecommerce en Argentina te lo enseña.** Y no conozco otro que te pueda mostrar su propio panel con suscriptores.
+
+Esa es la oportunidad: con un winner, el que llega último pierde. **Con clientes que te compran todos los meses, el que llega primero se queda con ellos.** Y esa base no te la copia nadie.
+
+Hoy a las **19 hs** te dejo en el grupo el video donde recorro el panel por dentro, y el regalo de hoy: **los mensajes de mail y WhatsApp que hacen que tu cliente te vuelva a comprar solo.** Son los que uso en mis marcas.
+
+Si te sumaste recién, entrá al grupo y vas a encontrar arriba todos los regalos de la semana 👉 [GRUPO DE WHATSAPP][grupo]
+
+📅 **Faltan 2 días: el martes 15 de diciembre a las 18 hs (Argentina) es la CLASE. En vivo.** 👉 [AGENDA][agenda]
+
+Mañana te paso lo que tenés que tener listo para la clase.
+
+Manu
+
+---
+
+## Mail 6 · Día 6 · Lunes 14/12 · 08:30
+
+**Header:** Mañana te muestro TODO 👀
+**Sub header:** y tengo 3 🎁 ⚠️SOLO⚠️ para los que estén en vivo
+
+Holaa. Mañana es la clase.
+
+Te voy a mostrar, en vivo, cómo facturo $275M por mes con 40% de margen, con clientes que me compran todos los meses.
+
+Y te digo lo que NO vas a ver, porque sé que ya te pasó:
+
+* Otro curso de testear productos.
+* Cómo pegar un winner.
+* Alguien que te mira de lejos y te dice «venís bien».
+
+Vamos a recorrer **los 5 escalones**: desde elegir tu primer producto hasta tener clientes que te compran todos los meses. Estés en el escalón que estés, te vas con tu próximo paso.
+
+Y a los que estén **EN VIVO** les regalo:
+
+* 🎁 **El agente que filtra tu producto antes de testear.**
+* 🎁 **La estrategia para llegar a tu primer millón por día, estable y con 30% de margen.**
+* 🎁 **El sistema de agentes que me renueva los creativos en automático todos los días.**
+
+Hoy en el grupo:
+
+* **12:30** · el video de adentro de Génesis: cómo se organiza por dentro una marca de $100M por mes.
+* **17 hs** · abro el grupo para que me hagas tu pregunta antes de la clase. Te respondo con un video.
+
+👉 [GRUPO DE WHATSAPP][grupo]
+
+Para mañana tené listo: una hora y media sin interrupciones, la compu (no el celu) y algo para anotar. El link llega por el grupo 15 minutos antes.
+
+📅 **Falta 1 día: mañana, martes 15 de diciembre, a las 18 hs (Argentina) es la CLASE. En vivo.** 👉 [AGENDA][agenda]
+
+Manu
+
+---
+
+## Día 7 · Martes 15/12 · La escalera de 9 mails
+
+### Mail 7 · 12:00
+
+**Header:** 🚨 HOY es el día 🚨
+**Sub header:** a las 18 te muestro cómo facturo $275M por mes
+
+Hoy es la clase.
+
+Te muestro cómo facturo $275M por mes con 40% de margen, con clientes que me compran todos los meses. Y cómo lo armás vos, estés arrancando o ya vendiendo.
+
+Es a las 18 hs (Argentina). En vivo.
+
+Dejate esa hora libre. El link llega por el grupo 👉 [GRUPO DE WHATSAPP][grupo]
+
+Nos vemos.
+
+Manu
+
+### Mail 8 · 15:00
+
+**Header:** Faltan 3 horas ⏳
+**Sub header:** y los 🎁 son SOLO para los que estén en vivo
+
+Faltan 3 horas.
+
+Acordate: el agente filtro de productos, la estrategia para tu primer millón por día y el sistema que renueva tus creativos son **solo para los que estén en vivo.**
+
+Nos vemos a las 18.
+
+Manu
+
+### Mail 9 · 16:30
+
+**Header:** En 90 minutos te muestro mi panel
+**Sub header:** el que ningún mentor en Argentina te puede mostrar
+
+En 90 minutos arrancamos.
+
+No te pido que me creas. Te muestro mi panel: 3.943 clientes que me compran todos los meses.
+
+Y el paso a paso para armarlo en tu marca, con el Método B.A.S.E.
+
+Dejá todo listo.
+
+Manu
+
+### Mail 10 · 17:00
+
+**Header:** Falta 1 HORA ⏰
+**Sub header:** agarrá la compu y algo para anotar
+
+En 1 hora empezamos.
+
+Buscá un lugar tranquilo, la compu (no el celu) y algo para anotar: va a haber MUCHA DATA.
+
+El link lo mando por el grupo 👉 [GRUPO DE WHATSAPP][grupo]
+
+Te espero.
+
+Manu
+
+### Mail 11 · 17:45
+
+**Header:** En 15 min abro la sala 🚨
+**Sub header:** entrá temprano así no te quedás afuera
+
+Ya casi.
+
+En 15 minutos abro.
+
+Entrá temprano 👉 [LINK CLASE]
+
+Manu
+
+### Mail 12 · 17:55
+
+**Header:** 🔴 EMPEZAMOS
+**Sub header:** entrá ahora 👇
+
+Estamos por arrancar.
+
+Entrá ahora 👉 [LINK CLASE]
+
+Nos vemos adentro.
+
+Manu
+
+### Mail 13 · 18:05
+
+**Header:** 🔴 Estamos EN VIVO (todavía llegás)
+**Sub header:** recién empieza lo bueno
+
+Ya arrancamos.
+
+Pero tranquilo, todavía llegás. Lo más importante no pasó.
+
+Entrá ahora 👉 [LINK CLASE]
+
+Manu
+
+### Mail 14 · 18:15
+
+**Header:** ⚠️ Te lo estás perdiendo ⚠️
+**Sub header:** ya arrancó la escalera de los 5 escalones
+
+Estamos en vivo y ya arranqué con los 5 escalones: por qué el winner no es lo que buscás y qué producto elegir.
+
+Y los 3 regalos son solo para los que estén adentro.
+
+Entrá 👉 [LINK CLASE]
+
+Manu
+
+*[CONFIRMAR con el guion de la clase qué se ve a las 18:15 y ajustar la primera línea y el sub header.]*
+
+### Mail 15 · 18:30
+
+**Header:** Última llamada 🚪
+**Sub header:** lo que viene ahora es lo que te importa
+
+Es tu última chance de verlo en vivo.
+
+Ahora viene mi panel y el paso a paso para tu marca. Y al final, los 3 regalos.
+
+Si entrás ahora, llegás 👉 [LINK CLASE]
+
+Nos vemos.
+
+Manu
+
+---
+
+## Tabla de carga
+
+| # | Fecha | Hora (ARG) | Header | Links |
+|---|---|---|---|---|
+| 0 | Al registrarse | Automático | Todavía NO estás adentro ⚠️ | Grupo |
+| 1 | Mié 9/12 | 08:30 | El winner no es lo que buscás 👀 | Grupo · Agenda |
+| 2 | Jue 10/12 | 08:30 | 🤡 «Primero testeo y después armo la marca» | Grupo · Agenda |
+| 3 | Vie 11/12 | 08:30 | No era falta de esfuerzo | Grupo · Agenda |
+| 4 | Sáb 12/12 | 08:30 | POV: facturaste 60M y te quedó −5% 💀 | Grupo · Agenda |
+| 5 | Dom 13/12 | 09:00 | «En Argentina nadie se suscribe» | Grupo · Agenda |
+| 6 | Lun 14/12 | 08:30 | Mañana te muestro TODO 👀 | Grupo · Agenda |
+| 7 | Mar 15/12 | 12:00 | 🚨 HOY es el día 🚨 | Grupo |
+| 8 | Mar 15/12 | 15:00 | Faltan 3 horas ⏳ | — |
+| 9 | Mar 15/12 | 16:30 | En 90 minutos te muestro mi panel | — |
+| 10 | Mar 15/12 | 17:00 | Falta 1 HORA ⏰ | Grupo |
+| 11 | Mar 15/12 | 17:45 | En 15 min abro la sala 🚨 | Clase |
+| 12 | Mar 15/12 | 17:55 | 🔴 EMPEZAMOS | Clase |
+| 13 | Mar 15/12 | 18:05 | 🔴 Estamos EN VIVO (todavía llegás) | Clase |
+| 14 | Mar 15/12 | 18:15 | ⚠️ Te lo estás perdiendo ⚠️ | Clase |
+| 15 | Mar 15/12 | 18:30 | Última llamada 🚪 | Clase |
+
+**Para el equipo de setting:** las respuestas son leads calientes. Anotar en el campus: el número de escalón (mail 0), qué vende y cada cuánto se termina (mail 4) y el número del simulador si lo mandan.
+
+[grupo]: https://chat.whatsapp.com/HBbSIYz620WJgSQp0ZuVDJ
+[agenda]: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Clase%20privada%20en%20vivo%20con%20Manu&dates=20261215T210000Z%2F20261215T223000Z&details=Clase%20privada%20en%20vivo.%20El%20link%20para%20entrar%20llega%20por%20el%20grupo%20de%20WhatsApp%3A%20https%3A%2F%2Fchat.whatsapp.com%2FHBbSIYz620WJgSQp0ZuVDJ&location=Online%20%28link%20en%20el%20grupo%20de%20WhatsApp%29
