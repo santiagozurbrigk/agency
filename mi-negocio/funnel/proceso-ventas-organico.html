@@ -809,6 +809,55 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   </div>
 </div>
 
+<!-- ══ Calificación · Preguntas de Setteo ══ -->
+<div class="frame" id="f-cal" style="--pc:var(--setting)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Calificación · Script de Preguntas</span></div>
+  <div class="fb" style="width:360px">
+    <div class="node-note" style="margin-bottom:10px">Script para Instagram DM · Enviadas desde @manudomzz · Una pregunta por mensaje · Esperar respuesta antes de la siguiente</div>
+    <div class="node" data-ex="calIntro" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">APE</div>
+        <div class="node-text"><h3>Apertura</h3><p>Contextualiza según cómo llegó el lead (reel / bio / YouTube)</p></div>
+      </div>
+      <div class="roles"><span class="badge b-manu">Manu</span></div>
+    </div>
+    <div class="node" data-ex="calB1" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">B1</div>
+        <div class="node-text"><h3>Bloque 1 · Marca y producto</h3><p>Tiene marca · consumible · ciclo · antigüedad · blanco/negro</p></div>
+      </div>
+      <div class="roles"><span class="badge b-manu">Manu</span></div>
+    </div>
+    <div class="node" data-ex="calB2" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">B2</div>
+        <div class="node-text"><h3>Bloque 2 · Los números</h3><p>Facturación · margen · porcentaje de recompra</p></div>
+      </div>
+      <div class="roles"><span class="badge b-manu">Manu</span></div>
+    </div>
+    <div class="node" data-ex="calB3" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">B3</div>
+        <div class="node-text"><h3>Bloque 3 · El canal</h3><p>Por dónde está vendiendo hoy</p></div>
+      </div>
+      <div class="roles"><span class="badge b-manu">Manu</span></div>
+    </div>
+    <div class="node" data-ex="calB4" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">B4</div>
+        <div class="node-text"><h3>Bloque 4 · La situación</h3><p>Qué complica · intentos previos · consecuencia en 6 meses</p></div>
+      </div>
+      <div class="roles"><span class="badge b-manu">Manu</span></div>
+    </div>
+    <div class="node dec" data-ex="calDec" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">?</div>
+        <div class="node-text"><h3>¿Califica?</h3><p>Consumible ≤30d + vende hoy + capital · 3 cierres posibles</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!-- ══ Etiquetas ManyChat · Referencia completa ══ -->
 <div class="frame" id="f-tags" style="--pc:var(--mc)">
   <div class="fh"><span class="fh-dot"></span><span class="fh-title">Etiquetas ManyChat · Referencia</span></div>
@@ -863,6 +912,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   <button class="tbtn" onclick="goFrame('l3-entry')">YouTube</button>
   <button class="tbtn" onclick="goFrame('f-mc')">ManyChat</button>
   <button class="tbtn" onclick="goFrame('f-tags')">Etiquetas</button>
+  <button class="tbtn" onclick="goFrame('f-cal')">Calificación</button>
   <div id="tb-sep"></div>
   <button class="tbtn" onclick="goFrame('f-setter')">Setter</button>
   <button class="tbtn" onclick="goFrame('f-s2')">Setting</button>
@@ -1502,6 +1552,101 @@ cierre-genesis-os — compró Genesis OS · USD 5.000
 cierre-genesis-lite — compró Genesis Lite · USD 2.000 (solo si capital fue el freno real)
 cierre-proximo — no es el momento · próximo ciclo → nurture de largo plazo
 cierre-perdido — no cerró y no hay próximo ciclo · registrar objeción principal`},
+  calIntro:{phase:"Calificación · Apertura",title:"Apertura contextual según entrada",role:"manu",
+    what:"El primer mensaje siempre referencia cómo llegó el lead. Nunca abrir genérico. Desde la cuenta de Manu. Esperar respuesta antes de continuar.",
+    rule:"Reel → referenciar recurso pedido y tema\nBio → reconocer que ya conoce el modelo\nYouTube → referenciar el tema del video\n\nSiempre pedir respuesta de confirmación antes de arrancar las preguntas.",
+    text:`[Lead por Reel]
+Hola [NOMBRE], vi que pediste [RECURSO] en el reel sobre [TEMA].
+Mientras lo revisás te hago un par de preguntas para entender tu negocio.
+
+[Lead por Bio]
+Hola [NOMBRE], vi que mandaste SUSCRIPCIONES.
+Qué bueno que escribiste. Te hago un par de preguntas antes de seguir.
+
+[Lead por YouTube]
+Hola [NOMBRE], vi que llegaste por el video de [TEMA].
+Lo pudiste ver? Te hago un par de preguntas mientras tanto.`},
+  calB1:{phase:"Calificación · Bloque 1",title:"Marca y producto",role:"manu",
+    what:"Bloque más importante. No preguntar qué producto es — preguntar si es consumible y si tiene ciclo. La pregunta de blanco/negro al final, suavizada como operativa.",
+    rule:"Una pregunta por mensaje. Esperar respuesta.\nSi no tiene marca todavía → no califica → nurture.\nSi el producto no es consumible → no califica → nurture.\nSi está en negro → no descalifica solo, el setter decide.",
+    text:`Tenés una marca propia o todavía la estás armando?
+
+[Tiene marca — continuar]
+El producto que vendés, es algo que el cliente consume y necesita reponer, o es de uso único?
+
+[Es consumible — continuar]
+Cuando alguien te compra, cada cuánto más o menos necesita volver a comprarte?
+
+Cuánto tiempo llevas vendiéndolo?
+
+Y una pregunta de operativa: ya estás facturando las ventas o todavía estás evaluando cómo formalizarlo?`},
+  calB2:{phase:"Calificación · Bloque 2",title:"Los números del negocio",role:"manu",
+    what:"Pedir los números clave sin presionar. Aclarar que no hace falta exactitud. Son los datos para hacer la matemática en la llamada.",
+    rule:"No presionar si el número es vago — una idea alcanza.\nRegistrar: facturación/mes · margen/pedido · % recompra.\nSi el margen es muy bajo o no sabe → no descalifica, el setter necesita más contexto.",
+    text:`Cuánto estás facturando por mes hoy, más o menos?
+
+Y de eso que entra, cuánto te queda después de descontar el producto, el envío y la publicidad?
+
+De todos los que te compraron, cuántos volvieron a comprarte?
+No hace falta el número exacto, una idea alcanza.`},
+  calB3:{phase:"Calificación · Bloque 3",title:"El canal de venta",role:"manu",
+    what:"Una sola pregunta. Identificar si tiene tienda propia o depende de plataformas (MercadoLibre). Dato clave para el subavatar S3.",
+    rule:"Tienda propia (Tiendanube / Shopify) → S1 o S2\nSolo MercadoLibre sin tienda propia → S3 → pregunta adicional\nS3 → preguntar si está pensando en armar tienda propia",
+    text:`Por dónde estás vendiendo hoy — tienda propia, Mercado Libre, o alguna combinación?
+
+[Solo MercadoLibre — S3]
+Y pensaste en armar algo por fuera de MercadoLibre para no depender del algoritmo?`},
+  calB4:{phase:"Calificación · Bloque 4",title:"La situación — dolor y consecuencia",role:"manu",
+    what:"Las preguntas de dolor, reformuladas para que emerjan naturalmente de la conversación. No agresivas. Escuchar y registrar pain_phrase textual.",
+    rule:"No hacer las 4 juntas. Ir de a una según lo que el lead va contando.\nLa última (consecuencia en 6 meses) es opcional — usar solo si el dolor no quedó claro.\nRegistrar pain_phrase textual — la frase exacta que usa el lead.",
+    text:`Qué es lo que más te complica hoy con el negocio?
+
+[Esperar — dejar que describa]
+
+Cómo lo intentaste resolver hasta ahora?
+
+[Si probó algo]
+Y qué resultado tuvo?
+
+Probaste alguna vez algo para que los clientes vuelvan solos?
+Cómo te fue?
+
+[Si el dolor no quedó claro — opcional]
+Si en 6 meses las cosas siguen como están, cómo lo ves?`},
+  calDec:{phase:"Calificación · Decisión",title:"¿Califica? — 3 cierres posibles",role:"manu",
+    what:"Con las respuestas de los 4 bloques, el setter evalúa y aplica el tag correspondiente en ManyChat para activar la siguiente secuencia.",
+    rule:`✅ CALIFICA — notificar setter inmediatamente:
+Vende consumible con ciclo de reposición ≤30 días
+Capital disponible (o cerca de tenerlo)
+Tiene producto activo y vende hoy
+
+⚠️ PENDIENTE — setter decide:
+Blanco/negro: está evaluando formalizar → no descalifica solo
+Señales mixtas, respuestas vagas o capital no confirmado
+Tag: pendiente-setter
+
+❌ NO CALIFICA — nurture automático:
+Producto sin recurrencia (ropa, tecnología, arte, servicios)
+No tiene producto activo todavía
+Capital insuficiente y sin perspectiva de tenerlo
+
+---
+MENSAJES DE CIERRE:
+
+[Califica → pitch a llamada]
+Gracias por contarme todo eso.
+Con lo que me dijiste tiene sentido que hablemos.
+Manu trabaja con marcas de consumible que quieren armar suscripciones y vos encajás.
+Te queda mejor esta semana o la próxima?
+
+[No califica por producto]
+Gracias por la info. Para ser directo: lo que hace Manu aplica a marcas con producto consumible que se repone — si el cliente necesita volver a comprar.
+Por ahora no encaja, pero si eso cambia avisáme.
+
+[No califica por capital]
+Entiendo la situación. Lo que hace Manu requiere una inversión que hoy no la tenés disponible.
+No tiene sentido forzar algo que no está en el momento correcto.
+Cuando estés en mejor posición me mandás un mensaje.`},
   mcSetupQual:{phase:"ManyChat · Regla de calificación",title:"Regla de calificación",role:"auto",
     rule:"La regla aplica igual para reel y bio. YouTube va directo al setter sin pasar por ManyChat. En caso de duda → marcar pendiente y dejar que el setter decida.",
     setup:`CALIFICADO — notificar setter inmediatamente:
@@ -1541,7 +1686,8 @@ const FC={
   'f-espera-dec':'--nutri','f-espera-short':'--nutri','f-espera-long':'--nutri',
   'f-llamada':'--llamada','f-cierre':'--cierre','f-trk':'--trk',
   'f-mc':'--mc',
-  'f-tags':'--mc'
+  'f-tags':'--mc',
+  'f-cal':'--setting'
 };
 
 const WIRE_DEFS=[
@@ -1668,8 +1814,10 @@ function layout(){
   });
 
   // ManyChat setup frame + tags reference below the entry lanes
-  pl('f-mc',X0, y3+Math.max(gh('l3-entry'),gh('l3-wa'))+90);
-  pl('f-tags',X0+gw('f-mc')+60, y3+Math.max(gh('l3-entry'),gh('l3-wa'))+90);
+  const mcRow=y3+Math.max(gh('l3-entry'),gh('l3-wa'))+90;
+  pl('f-mc',X0, mcRow);
+  pl('f-tags',X0+gw('f-mc')+60, mcRow);
+  pl('f-cal', X0+gw('f-mc')+60+gw('f-tags')+60, mcRow);
   drawWires();drawMinimap();
 }
 
@@ -1818,7 +1966,7 @@ function buildSteps(){
                'f-pcdec','f-push','f-soft',
                'f-espera-dec','f-espera-short','f-espera-long',
                'f-llamada','f-cierre','f-trk',
-               'f-mc','f-tags'];
+               'f-mc','f-tags','f-cal'];
   order.forEach(id=>{
     const f=fr(id);if(!f) return;
     f.querySelectorAll('.node').forEach(n=>STEPS.push({el:n,frame:f,ex:n.dataset.ex}));
