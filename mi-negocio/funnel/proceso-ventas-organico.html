@@ -377,13 +377,13 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
 <!-- ══ L3 · YouTube ══ -->
 <div class="frame" id="l3-entry" style="--pc:var(--yt)">
   <div class="fh"><span class="fh-dot"></span><span class="fh-title">Punto de entrada</span></div>
-  <div class="fb" style="width:230px">
+  <div class="fb" style="width:240px">
     <div class="node" data-ex="ytEntrada" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">UTM</div>
+        <div class="node-icon">LINK</div>
         <div class="node-text">
-          <h3>UTM único por video</h3>
-          <p>Descripción del video → link UTM → DM de Instagram</p>
+          <h3>ig.me link con texto pre-cargado</h3>
+          <p>Descripción del video → link único → Instagram abre con keyword escrita</p>
         </div>
       </div>
       <div class="roles"><span class="badge b-yt">YT</span></div>
@@ -392,19 +392,37 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
 </div>
 
 <div class="frame" id="l3-wa" style="--pc:var(--yt)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Instagram DM · Directo</span></div>
-  <div class="fb" style="width:260px">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">ManyChat · YouTube</span></div>
+  <div class="fb" style="width:280px">
     <div class="node" data-ex="ytWa" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">DM</div>
+        <div class="node-icon">KW</div>
         <div class="node-text">
-          <h3>Lead llega por DM con contexto del video</h3>
-          <p>El UTM identifica el video antes del primer mensaje desde la cuenta de Manu</p>
+          <h3>Detecta YT-[VIDEO] → registra entrada</h3>
+          <p>entry_content_id + entry_channel = youtube</p>
         </div>
       </div>
-      <div class="roles"><span class="badge b-yt">YT</span><span class="badge b-setter">Setter</span></div>
+      <div class="roles"><span class="badge b-auto">Auto</span></div>
     </div>
-    <div class="node-note">entry_content_id = ID del video · entry_channel = youtube</div>
+    <div class="node" data-ex="ytResponse" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">RSC</div>
+        <div class="node-text">
+          <h3>Responde referenciando el video + califica</h3>
+          <p>Mensaje automático que nombra el tema del video que vio el lead</p>
+        </div>
+      </div>
+      <div class="roles"><span class="badge b-auto">Auto</span></div>
+    </div>
+    <div class="node dec" data-ex="ytCal" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">?</div>
+        <div class="node-text">
+          <h3>Lead responde → setter aplica tag</h3>
+          <p>Mismo flujo que reel y bio desde acá</p>
+        </div>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -964,16 +982,23 @@ const EX={
 • Enviar Cuenta del CPA de Suscripciones (PDF/calculadora)
 • Pregunta de cualificación: ¿Qué consumible vendés?
 • Notificar setter con flag de lead caliente`},
-  ytEntrada:{phase:"Entrada · YouTube",title:"YouTube · UTM por video",role:"yt",
-    what:"Cada video tiene en la descripción un link único con UTM que lleva al DM de Instagram de Manu. Los 10 videos de la biblioteca cubren TOF/MOF/BOF. El setter sabe exactamente qué video vio el lead antes del primer mensaje.",
-    rule:"Un UTM por video. Nunca reutilizar el mismo link. Biblioteca: YT-1 (caso Herbora), YT-2 (caso Lopo), YT-3 (método B.A.S.E.), YT-4 (churn), YT-5 (matemática), YT-6 (Argentina sí), YT-7 (mentoría vs sistema), YT-8 (Gonza), YT-9 (suscripciones), YT-10 (piso).",
-    setup:`Link en la descripción del video:
-ig.me/m/[USUARIO_IG] con mensaje pre-cargado (usar herramienta de link con texto)
+  ytEntrada:{phase:"Entrada · YouTube",title:"ig.me link con texto pre-cargado por video",role:"yt",
+    what:"Cada video tiene en la descripción un link único con ig.me?text= que abre el DM de Instagram de Manu con una keyword ya escrita. El lead solo toca Enviar. ManyChat detecta la keyword y sabe exactamente qué video vio el lead.",
+    rule:"Un keyword por video. ManyChat detecta el texto → registra entry_content_id. Nunca reutilizar la misma keyword en dos videos.",
+    setup:`Links para la descripción de cada video:
 
-UTMs sugeridos (trackear con pixel o parámetro en el link):
-utm_source=youtube&utm_medium=organic&utm_content=yt-[NÚMERO]-[SLUG]
+YT-HERBORA   → https://ig.me/m/manudomzz?text=YT-HERBORA
+YT-LOPO      → https://ig.me/m/manudomzz?text=YT-LOPO
+YT-BASE      → https://ig.me/m/manudomzz?text=YT-BASE
+YT-CHURN     → https://ig.me/m/manudomzz?text=YT-CHURN
+YT-MATE      → https://ig.me/m/manudomzz?text=YT-MATE
+YT-ARG       → https://ig.me/m/manudomzz?text=YT-ARG
+YT-MENTORIA  → https://ig.me/m/manudomzz?text=YT-MENTORIA
+YT-GONZA     → https://ig.me/m/manudomzz?text=YT-GONZA
+YT-SUSCRIP   → https://ig.me/m/manudomzz?text=YT-SUSCRIP
+YT-PISO      → https://ig.me/m/manudomzz?text=YT-PISO
 
-El lead llega al DM de Instagram. ManyChat puede detectar la keyword de bienvenida si se configura. El setter ve entry_content_id antes de responder.`},
+El lead toca el link → Instagram abre con el mensaje ya escrito → le da Enviar → ManyChat lo detecta automáticamente.`},
   mcDetect:{phase:"ManyChat · IG Reel",title:"Detección de keyword",role:"auto",
     what:"ManyChat detecta la keyword y registra: entry_keyword, entry_content_id, entry_channel. Luego envía el recurso prometido y hace la primera pregunta de calificación.",
     rule:"Todo lead de IG Reel debe tener los 3 campos completos antes de pasar al setter. Sin keyword registrada → no asignar.",
@@ -1035,14 +1060,49 @@ Respuesta vaga o señales mixtas
 
 → Tiempo máximo para revisar: 2 horas desde que el lead respondió
 → IG Bio: prioritario — revisar primero`},
-  ytWa:{phase:"YouTube · Instagram DM",title:"Lead llega por DM desde el video",role:"manu",
-    what:"El lead llega al DM de Instagram de Manu desde el link en la descripción del video. El primer mensaje desde la cuenta de Manu siempre referencia el video específico por tema.",
-    rule:"Responder desde la cuenta de Manu en máximo 2 horas. El primer mensaje SIEMPRE referencia el video por tema, no por número. Registrar entry_content_id = id del video y entry_channel = youtube.",
-    text:`[Primer mensaje desde la cuenta de Manu]
+  ytWa:{phase:"ManyChat · YouTube",title:"Detecta keyword → registra entrada",role:"auto",
+    what:"ManyChat detecta la keyword YT-[VIDEO] que el lead envió. Registra automáticamente entry_content_id = el video específico y entry_channel = youtube. Aplica el tag #entrada-yt.",
+    rule:"Configurar un Keyword Trigger en ManyChat por cada video. Cada trigger detecta su keyword y registra el content_id correspondiente. Luego activa el flujo de respuesta automática.",
+    setup:`Configuración en ManyChat (repetir por cada video):
 
-Hola [NOMBRE], vi que llegaste por el video de [TEMA DEL VIDEO].
+Keyword Trigger: YT-HERBORA
+→ Set Custom Field: entry_content_id = "yt-herbora"
+→ Set Custom Field: entry_channel = "youtube"
+→ Add Tag: #entrada-yt
+→ Continuar al flujo de respuesta
 
-Tenes una tienda online con ese producto o lo vendés por otro lado?`},
+(Repetir con YT-LOPO, YT-BASE, YT-CHURN, YT-MATE, YT-ARG, YT-MENTORIA, YT-GONZA, YT-SUSCRIP, YT-PISO)`},
+  ytResponse:{phase:"ManyChat · YouTube",title:"Respuesta automática que referencia el video",role:"auto",
+    what:"ManyChat manda una respuesta inmediata que nombra el tema específico del video que vio el lead. Después manda la primera pregunta de calificación. Todo automático, sin setter.",
+    rule:"La respuesta SIEMPRE menciona el tema del video. No decir 'vi que llegaste de YouTube' — decir el tema concreto. Usar el custom field entry_content_id para elegir el mensaje correcto.",
+    text:`[Respuesta automática · ejemplo para YT-HERBORA]
+
+Hola! 👋 Vi que llegaste por el video de Herbora.
+
+Ese caso me encanta porque muestra exactamente cómo funciona el modelo cuando el consumible ya tiene demanda.
+
+Teno un par de preguntas para entender tu negocio:
+
+¿Qué consumible vendés vos?
+
+— — —
+
+[Respuesta automática · ejemplo para YT-SUSCRIP]
+
+Hola! 👋 Vi que llegaste por el video de suscripciones.
+
+Justo ese video lo hice pensando en marcas que ya venden pero no tienen el sistema armado todavía.
+
+¿Qué consumible vendés vos actualmente?`},
+  ytCal:{phase:"ManyChat · YouTube · Calificación",title:"Lead responde → setter aplica tag",role:"setter",
+    what:"ManyChat mandó la pregunta de calificación. El lead respondió. El setter abre el inbox, filtra por #entrada-yt + #respondio-calificacion, lee la respuesta y aplica el tag correspondiente.",
+    rule:`Mismo proceso que reel y bio. El setter lee la respuesta y aplica:
+
+✅ Consumible ≤30d + volumen + margen viable → aplica #calificado
+❌ No cumple → aplica #no-calificado
+⏳ Respuesta incompleta → aplica #pendiente-setter y vuelve a preguntar
+
+Tiempo máximo para revisar: 2 horas desde que el lead respondió.`},
   setterInbox:{phase:"Setter · Inbox ManyChat",title:"El inbox es el sistema de asignación",role:"setter",
     what:"No hay software externo. ManyChat organiza automáticamente las conversaciones por las etiquetas que ya aplicó. El setter entra al inbox de ManyChat y ve los leads ordenados por tag de entrada y estado de calificación.",
     rule:`Las etiquetas que ManyChat aplica solas al entrar:
