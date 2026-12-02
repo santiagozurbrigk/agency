@@ -743,6 +743,49 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   </div>
 </div>
 
+<!-- ══ ManyChat · Setup Completo ══ -->
+<div class="frame" id="f-mc" style="--pc:var(--mc)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">ManyChat · Setup Completo</span></div>
+  <div class="fb" style="width:300px">
+    <div class="node-note" style="margin-bottom:10px">Todo lo que hay que configurar antes de activar el funnel</div>
+    <div class="node" data-ex="mcSetupReel" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">IG</div>
+        <div class="node-text"><h3>Flujo por Reel (una keyword por reel)</h3><p>Trigger · recurso · calificación · notificación setter</p></div>
+      </div>
+      <div class="roles"><span class="badge b-auto">Auto</span></div>
+    </div>
+    <div class="node" data-ex="mcSetupBio" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">BIO</div>
+        <div class="node-text"><h3>Flujo SUSCRIPCIONES · Bio</h3><p>Lead caliente — notificación prioritaria al setter</p></div>
+      </div>
+      <div class="roles"><span class="badge b-auto">Auto</span></div>
+    </div>
+    <div class="node" data-ex="mcSetupFields" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">VAR</div>
+        <div class="node-text"><h3>Custom Fields a crear</h3><p>Todos los campos que los flujos necesitan antes de arrancar</p></div>
+      </div>
+      <div class="roles"><span class="badge b-auto">ManyChat</span></div>
+    </div>
+    <div class="node" data-ex="mcSetupNotif" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">NOT</div>
+        <div class="node-text"><h3>Notificación al setter</h3><p>Formato y datos del aviso cuando califica un lead</p></div>
+      </div>
+      <div class="roles"><span class="badge b-setter">Setter</span></div>
+    </div>
+    <div class="node" data-ex="mcSetupQual" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">CAL</div>
+        <div class="node-text"><h3>Regla de calificación</h3><p>Calificado · No calificado · Pendiente · Nurture automático</p></div>
+      </div>
+      <div class="roles"><span class="badge b-auto">Auto</span></div>
+    </div>
+  </div>
+</div>
+
 </div></div><!-- /world /vp -->
 
 <div id="panel">
@@ -759,9 +802,10 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   <button class="tbtn" onclick="goFrame('l1-entry')">IG Reel</button>
   <button class="tbtn" onclick="goFrame('l2-entry')">IG Bio</button>
   <button class="tbtn" onclick="goFrame('l3-entry')">YouTube</button>
+  <button class="tbtn" onclick="goFrame('f-mc')">ManyChat</button>
   <div id="tb-sep"></div>
   <button class="tbtn" onclick="goFrame('f-setter')">Setter</button>
-  <button class="tbtn" onclick="goFrame('f-s1')">Setting</button>
+  <button class="tbtn" onclick="goFrame('f-s2')">Setting</button>
   <button class="tbtn" onclick="goFrame('f-pcdec')">Pre-Call</button>
   <button class="tbtn" onclick="goFrame('f-espera-dec')">Sala de Espera</button>
   <button class="tbtn" onclick="goFrame('f-llamada')">Llamada</button>
@@ -1236,7 +1280,132 @@ Con Genesis Lite trabajamos el Paso 1 del B.A.S.E. — tu primer flujo de suscri
 
 [Registrar fecha estimada → pasar a nurture de largo plazo]
 
-Mientras tanto te voy a ir mandando contenido de Manu para que cuando sea el momento, llegues con todo el contexto."`}
+Mientras tanto te voy a ir mandando contenido de Manu para que cuando sea el momento, llegues con todo el contexto."`},
+  mcSetupReel:{phase:"ManyChat · Flujo Reel",title:"Configuración · Flujo por Reel",role:"auto",
+    rule:"Crear UN flujo separado por cada reel/pieza de contenido con CTA. Cada keyword es única y no puede repetirse en ningún otro flujo. Se activa con 'mensaje contiene' para que el lead pueda escribir más que solo la keyword.",
+    setup:`PASO 1 — Trigger
+• Tipo: "El mensaje de entrada contiene"
+• Keyword: [PALABRA CLAVE ÚNICA DEL REEL]
+• Activar también para: historias del mismo reel
+
+PASO 2 — Registrar entrada (Custom Fields)
+• entry_keyword = [KEYWORD]
+• entry_content_id = [slug del reel, ej: "cpa-suscriptores"]
+• entry_channel = "ig_reel"
+• recurso_enviado = [nombre del recurso]
+
+PASO 3 — Respuesta automática inmediata
+• Enviar el recurso prometido (PDF, link, calculadora)
+• Esperar apertura o continuar a los 5 minutos
+
+PASO 4 — Calificación
+• Pregunta 1: "¿Qué consumible vendés?"
+• Esperar respuesta (timeout: 24hs)
+• Pregunta 2: "¿Cuántos pedidos recibís por mes? Una idea alcanza."
+
+PASO 5 — Condición de calificación
+• SI consumible con ciclo ≤30 días → calificado = "sí"
+• SI producto sin recurrencia → calificado = "no" → flujo nurture
+• SI no tiene producto → calificado = "no" → flujo nurture
+
+PASO 6 — Notificación al setter
+• Disparar cuando calificado = "sí"
+• Formato: @handle + keyword + recurso enviado + consumible
+• Vía: Slack (webhook) / email / DM interno`},
+  mcSetupBio:{phase:"ManyChat · Flujo Bio",title:"Configuración · Flujo SUSCRIPCIONES",role:"auto",
+    rule:"Este flujo se activa SOLO con la keyword SUSCRIPCIONES. Nunca usar esta keyword en reels ni historias. Es la única puerta de entrada por bio. Lead caliente = menor fricción = notificar al setter más rápido que con reel.",
+    setup:`PASO 1 — Trigger
+• Tipo: "El mensaje de entrada contiene"
+• Keyword: SUSCRIPCIONES (en mayúsculas — sin variaciones)
+• Activar para: DM directo solo (no comentarios)
+
+PASO 2 — Registrar entrada
+• entry_keyword = "SUSCRIPCIONES"
+• entry_content_id = "ig_bio_cta"
+• entry_channel = "ig_bio"
+• lead_temperatura = "caliente"
+
+PASO 3 — Respuesta automática
+• Mensaje: "¡Hola! Qué bueno que escribiste..."
+• Adjuntar: Cuenta del CPA de Suscripciones (PDF/link)
+
+PASO 4 — Calificación (más directa)
+• Pregunta única: "¿Qué consumible vendés y cuánto es tu margen por pedido aproximadamente?"
+• No enviar recursos adicionales — lead caliente va directo al setter
+
+PASO 5 — Notificación al setter (prioritaria)
+• Disparar al primer mensaje del lead (no esperar calificación completa)
+• Flag visible: "LEAD CALIENTE — BIO"
+• Incluir: @handle + respuesta del lead + hora de entrada`},
+  mcSetupFields:{phase:"ManyChat · Custom Fields",title:"Custom Fields a crear",role:"auto",
+    rule:"Crear todos estos campos ANTES de armar los flujos. Son los datos que el setter y el closer necesitan para hacer su trabajo. Sin estos campos el flujo no puede registrar nada.",
+    setup:`CAMPOS DE ENTRADA (tipo: texto):
+• entry_keyword — keyword que disparó el flujo
+• entry_content_id — ID del reel/video/bio
+• entry_channel — ig_reel / ig_bio / youtube
+• recurso_enviado — nombre o link del recurso dado
+
+CAMPOS DE CALIFICACIÓN:
+• consumible — producto que vende el lead (texto libre)
+• pedidos_mes — número aproximado (texto o número)
+• calificado — sí / no / pendiente
+• lead_temperatura — caliente (solo bio) / normal
+
+CAMPOS DE SEGUIMIENTO:
+• setter_notificado — sí / no
+• fecha_entrada — timestamp (si ManyChat lo soporta)
+• fecha_notificacion — cuándo se notificó al setter
+
+CAMPOS POST-SETTING (completar manualmente):
+• agenda — fecha/hora de la llamada agendada
+• subavatar — S1 / S2 / S3
+• precall_tipo — push / soft`},
+  mcSetupNotif:{phase:"ManyChat · Notificación setter",title:"Notificación al setter",role:"auto",
+    rule:"La notificación debe llegar inmediatamente cuando el lead califica. Incluir TODO el contexto para que el setter no tenga que buscar nada. El setter responde desde la cuenta de Manu en máximo 2 horas.",
+    setup:`OPCIÓN A — Slack (recomendado)
+• Integración: ManyChat → Slack webhook
+• Canal: #leads-nuevos
+• Mensaje: "Nuevo lead calificado: @[handle] | Canal: [entry_channel] | Keyword: [entry_keyword] | Consumible: [consumible] | Pedidos/mes: [pedidos_mes]"
+
+OPCIÓN B — Email
+• Trigger: lead calificado
+• Para: setter@[dominio]
+• Asunto: "Lead calificado — @[handle] por [entry_channel]"
+• Cuerpo: todos los custom fields completados
+
+OPCIÓN C — DM interno en Instagram
+• Cuenta de notificaciones separada
+• Enviar DM automático con contexto completo
+
+DATOS A INCLUIR SIEMPRE:
+• @handle del lead
+• entry_channel (de dónde vino)
+• entry_keyword o entry_content_id
+• recurso_enviado (sí/no + cuál)
+• consumible mencionado
+• Si es ig_bio: flag LEAD CALIENTE`},
+  mcSetupQual:{phase:"ManyChat · Regla de calificación",title:"Regla de calificación",role:"auto",
+    rule:"La regla aplica igual para reel y bio. YouTube va directo al setter sin pasar por ManyChat. En caso de duda → marcar pendiente y dejar que el setter decida.",
+    setup:`CALIFICADO — notificar setter inmediatamente:
+✅ Vende consumible con ciclo de reposición ≤30 días
+✅ Tiene tienda online propia (Tiendanube, Shopify, otra)
+✅ Tiene algún capital para invertir (si no lo menciona, no descalificar)
+
+NO CALIFICADO — flujo de nurture automático:
+❌ Vende producto sin recurrencia (ropa, tecnología, arte, servicios)
+❌ No tiene producto todavía — solo idea
+❌ Vende solo en MercadoLibre sin tienda propia y no quiere salir
+❌ No responde en 48 horas
+
+NURTURE AUTOMÁTICO (si no califica):
+• Tag: "no-calificado-[fecha]"
+• Agregar a secuencia pasiva (1 pieza/semana de contenido de Manu)
+• No enviar más preguntas de calificación durante 30 días
+
+PENDIENTE — setter decide manualmente:
+• Responde pero señales mixtas
+• Tiene consumible pero sin tienda propia y está evaluando
+• Tag: "pendiente-setter" → setter revisa y califica o descarta`}
 };
 
 const RL={auto:'ManyChat / Auto',setter:'Setter',closer:'Closer',manu:'Manu',yt:'YouTube'};
@@ -1252,37 +1421,38 @@ const FC={
   'f-s4':'--setting','f-s5':'--setting','f-s6':'--setting',
   'f-pcdec':'--precall','f-push':'--precall','f-soft':'--nutri',
   'f-espera-dec':'--nutri','f-espera-short':'--nutri','f-espera-long':'--nutri',
-  'f-llamada':'--llamada','f-cierre':'--cierre','f-trk':'--trk'
+  'f-llamada':'--llamada','f-cierre':'--cierre','f-trk':'--trk',
+  'f-mc':'--mc'
 };
 
 const WIRE_DEFS=[
-  {from:'l1-entry',  fromSide:'right',to:'l1-mc',    toSide:'left',  ca:'--ig',     cb:'--mc'},
-  {from:'l2-entry',  fromSide:'right',to:'l2-mc',    toSide:'left',  ca:'--bio',    cb:'--bio'},
-  {from:'l3-entry',  fromSide:'right',to:'l3-wa',    toSide:'left',  ca:'--yt',     cb:'--yt'},
-  {from:'l1-mc',     fromSide:'right',to:'f-setter', toSide:'left',  ca:'--mc',     cb:'--setter'},
-  {from:'l2-mc',     fromSide:'right',to:'f-setter', toSide:'left',  ca:'--bio',    cb:'--setter'},
-  {from:'l3-wa',     fromSide:'right',to:'f-setter', toSide:'left',  ca:'--yt',     cb:'--setter'},
-  {from:'f-setter',  fromSide:'right',to:'f-s1-reel',toSide:'left',  ca:'--setter', cb:'--ig'},
-  {from:'f-setter',  fromSide:'right',to:'f-s1-bio', toSide:'left',  ca:'--setter', cb:'--bio'},
-  {from:'f-setter',  fromSide:'right',to:'f-s1-yt',  toSide:'left',  ca:'--setter', cb:'--yt'},
-  {from:'f-s1-reel', fromSide:'right',to:'f-s2',     toSide:'left',  ca:'--ig',     cb:'--setting'},
-  {from:'f-s1-bio',  fromSide:'right',to:'f-s2',     toSide:'left',  ca:'--bio',    cb:'--setting'},
-  {from:'f-s1-yt',   fromSide:'right',to:'f-s2',     toSide:'left',  ca:'--yt',     cb:'--setting'},
-  {from:'f-s2',      fromSide:'right',to:'f-s3',     toSide:'left',  ca:'--setting',cb:'--setting'},
-  {from:'f-s3',      fromSide:'right',to:'f-s4',     toSide:'left',  ca:'--setting',cb:'--setting'},
-  {from:'f-s4',      fromSide:'right',to:'f-s5',     toSide:'left',  ca:'--setting',cb:'--setting'},
-  {from:'f-s5',      fromSide:'right',to:'f-s6',     toSide:'left',  ca:'--setting',cb:'--setting'},
-  {from:'f-s6',      fromSide:'right',to:'f-pcdec',  toSide:'left',  ca:'--setting',cb:'--precall'},
-  {from:'f-pcdec',   fromSide:'right',to:'f-push',   toSide:'left',  ca:'--precall',cb:'--precall'},
-  {from:'f-pcdec',   fromSide:'right',to:'f-soft',   toSide:'left',  ca:'--precall',cb:'--nutri'},
-  {from:'f-push',       fromSide:'right',to:'f-espera-dec',  toSide:'left', ca:'--precall',cb:'--nutri'},
-  {from:'f-soft',       fromSide:'right',to:'f-espera-dec',  toSide:'left', ca:'--nutri',  cb:'--nutri'},
-  {from:'f-espera-dec', fromSide:'right',to:'f-espera-short',toSide:'left', ca:'--nutri',  cb:'--nutri'},
-  {from:'f-espera-dec', fromSide:'right',to:'f-espera-long', toSide:'left', ca:'--nutri',  cb:'--nutri'},
-  {from:'f-espera-short',fromSide:'right',to:'f-llamada',    toSide:'left', ca:'--nutri',  cb:'--llamada'},
-  {from:'f-espera-long', fromSide:'right',to:'f-llamada',    toSide:'left', ca:'--nutri',  cb:'--llamada'},
-  {from:'f-llamada', fromSide:'right',to:'f-cierre', toSide:'left',  ca:'--llamada',cb:'--cierre'},
-  {from:'f-cierre',  fromSide:'right',to:'f-trk',    toSide:'left',  ca:'--cierre', cb:'--trk'},
+  {from:'l1-entry',  fromSide:'right',to:'l1-mc',       toSide:'left',  ca:'--ig',     cb:'--mc'},
+  {from:'l2-entry',  fromSide:'right',to:'l2-mc',       toSide:'left',  ca:'--bio',    cb:'--bio'},
+  {from:'l3-entry',  fromSide:'right',to:'l3-wa',       toSide:'left',  ca:'--yt',     cb:'--yt'},
+  {from:'l1-mc',     fromSide:'right',to:'f-setter',    toSide:'left',  ca:'--mc',     cb:'--setter',toPort:0.25},
+  {from:'l2-mc',     fromSide:'right',to:'f-setter',    toSide:'left',  ca:'--bio',    cb:'--setter',toPort:0.5},
+  {from:'l3-wa',     fromSide:'right',to:'f-setter',    toSide:'left',  ca:'--yt',     cb:'--setter',toPort:0.75},
+  {from:'f-setter',  fromSide:'right',to:'f-s1-reel',   toSide:'left',  ca:'--setter', cb:'--ig',   fromPort:0.3},
+  {from:'f-setter',  fromSide:'right',to:'f-s1-bio',    toSide:'left',  ca:'--setter', cb:'--bio',  fromPort:0.5},
+  {from:'f-setter',  fromSide:'right',to:'f-s1-yt',     toSide:'left',  ca:'--setter', cb:'--yt',   fromPort:0.7},
+  {from:'f-s1-reel', fromSide:'right',to:'f-s2',        toSide:'left',  ca:'--ig',     cb:'--setting',toPort:0.3},
+  {from:'f-s1-bio',  fromSide:'right',to:'f-s2',        toSide:'left',  ca:'--bio',    cb:'--setting',toPort:0.5},
+  {from:'f-s1-yt',   fromSide:'right',to:'f-s2',        toSide:'left',  ca:'--yt',     cb:'--setting',toPort:0.7},
+  {from:'f-s2',      fromSide:'right',to:'f-s3',        toSide:'left',  ca:'--setting',cb:'--setting'},
+  {from:'f-s3',      fromSide:'right',to:'f-s4',        toSide:'left',  ca:'--setting',cb:'--setting'},
+  {from:'f-s4',      fromSide:'right',to:'f-s5',        toSide:'left',  ca:'--setting',cb:'--setting'},
+  {from:'f-s5',      fromSide:'right',to:'f-s6',        toSide:'left',  ca:'--setting',cb:'--setting'},
+  {from:'f-s6',      fromSide:'right',to:'f-pcdec',     toSide:'left',  ca:'--setting',cb:'--precall'},
+  {from:'f-pcdec',   fromSide:'right',to:'f-push',      toSide:'left',  ca:'--precall',cb:'--precall',fromPort:0.3},
+  {from:'f-pcdec',   fromSide:'right',to:'f-soft',      toSide:'left',  ca:'--precall',cb:'--nutri',  fromPort:0.7},
+  {from:'f-push',    fromSide:'right',to:'f-espera-dec',toSide:'left',  ca:'--precall',cb:'--nutri',  toPort:0.3},
+  {from:'f-soft',    fromSide:'right',to:'f-espera-dec',toSide:'left',  ca:'--nutri',  cb:'--nutri',  toPort:0.7},
+  {from:'f-espera-dec',fromSide:'right',to:'f-espera-short',toSide:'left',ca:'--nutri',cb:'--nutri',  fromPort:0.3},
+  {from:'f-espera-dec',fromSide:'right',to:'f-espera-long', toSide:'left',ca:'--nutri',cb:'--nutri',  fromPort:0.7},
+  {from:'f-espera-short',fromSide:'right',to:'f-llamada',   toSide:'left',ca:'--nutri',cb:'--llamada',toPort:0.3},
+  {from:'f-espera-long', fromSide:'right',to:'f-llamada',   toSide:'left',ca:'--nutri',cb:'--llamada',toPort:0.7},
+  {from:'f-llamada', fromSide:'right',to:'f-cierre',    toSide:'left',  ca:'--llamada',cb:'--cierre'},
+  {from:'f-cierre',  fromSide:'right',to:'f-trk',       toSide:'left',  ca:'--cierre', cb:'--trk'},
 ];
 
 // ═══════════════════════════
@@ -1308,12 +1478,13 @@ function rect(id){
   const el=fr(id);if(!el) return null;
   return{x:parseFloat(el.style.left)||0,y:parseFloat(el.style.top)||0,w:el.offsetWidth,h:el.offsetHeight};
 }
-function anchor(id,side){
+function anchor(id,side,pf){
   const r=rect(id);if(!r) return null;
-  if(side==='right') return{x:r.x+r.w,y:r.y+r.h/2};
-  if(side==='left')  return{x:r.x,    y:r.y+r.h/2};
-  if(side==='top')   return{x:r.x+r.w/2,y:r.y};
-  if(side==='bottom')return{x:r.x+r.w/2,y:r.y+r.h};
+  const f=pf!==undefined?pf:0.5;
+  if(side==='right') return{x:r.x+r.w,y:r.y+r.h*f};
+  if(side==='left')  return{x:r.x,    y:r.y+r.h*f};
+  if(side==='top')   return{x:r.x+r.w*f,y:r.y};
+  if(side==='bottom')return{x:r.x+r.w*f,y:r.y+r.h};
   return null;
 }
 
@@ -1376,6 +1547,9 @@ function layout(){
     pl(id,cx,cy-gh(id)/2);
     cx+=gw(id)+GH;
   });
+
+  // ManyChat setup frame below the entry lanes
+  pl('f-mc',X0, y3+Math.max(gh('l3-entry'),gh('l3-wa'))+90);
   drawWires();drawMinimap();
 }
 
@@ -1407,7 +1581,7 @@ function drawWires(){
   svg.appendChild(defs);
 
   WIRE_DEFS.forEach((w,i)=>{
-    const a=anchor(w.from,w.fromSide),b=anchor(w.to,w.toSide);
+    const a=anchor(w.from,w.fromSide,w.fromPort),b=anchor(w.to,w.toSide,w.toPort);
     if(!a||!b) return;
     const c1=st.getPropertyValue(w.ca).trim()||'#555';
     const c2=st.getPropertyValue(w.cb).trim()||'#555';
@@ -1435,8 +1609,9 @@ function drawWires(){
 
     // Path
     const dx=Math.abs(b.x-a.x),dy=Math.abs(b.y-a.y);
-    const cx1=a.x+dx*.55,cy1=a.y;
-    const cx2=b.x-dx*.55,cy2=b.y;
+    const ctrl=Math.max(dx*.52,dy*.38,45);
+    const cx1=a.x+ctrl,cy1=a.y;
+    const cx2=b.x-ctrl,cy2=b.y;
     const d=`M${a.x},${a.y} C${cx1},${cy1} ${cx2},${cy2} ${b.x},${b.y}`;
     const path=document.createElementNS('http://www.w3.org/2000/svg','path');
     path.setAttribute('d',d);
@@ -1522,7 +1697,8 @@ function buildSteps(){
                'f-s2','f-s3','f-s4','f-s5','f-s6',
                'f-pcdec','f-push','f-soft',
                'f-espera-dec','f-espera-short','f-espera-long',
-               'f-llamada','f-cierre','f-trk'];
+               'f-llamada','f-cierre','f-trk',
+               'f-mc'];
   order.forEach(id=>{
     const f=fr(id);if(!f) return;
     f.querySelectorAll('.node').forEach(n=>STEPS.push({el:n,frame:f,ex:n.dataset.ex}));
