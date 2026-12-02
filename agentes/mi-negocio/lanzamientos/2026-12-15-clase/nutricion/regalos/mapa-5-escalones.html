@@ -1,0 +1,141 @@
+<title>Genesis OS | Mapa de los 5 escalones</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+/* Layout: una escalera de 5 peldaños que sube de izquierda a derecha; tocás tu escalón y abajo se abre su ficha. Marca Genesis: negro, hueso y naranja. */
+:root{
+  --bg:#0B0B0C; --bg2:#141415; --bg3:#1D1D1F; --line:rgba(255,255,255,.10);
+  --fg:#F2EDE4; --mute:#9A9AA0; --acc:#F26A1B; --acc2:#D9560C;
+  --tit:"Inter Tight","Helvetica Neue",Arial,sans-serif; --txt:Inter,-apple-system,"Segoe UI",Arial,sans-serif; --mano:Caveat,"Comic Sans MS",cursive;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--txt);overflow-x:clip}
+.wrap{max-width:960px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 64px}
+.brand{font:700 13px var(--tit);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:0}
+.brand b{color:var(--acc)}
+h1{font:800 clamp(32px,6vw,56px)/1.02 var(--tit);margin:12px 0 14px;letter-spacing:-.02em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--acc)}
+.lead{color:var(--mute);max-width:60ch;margin:0}
+.note{font:600 24px/1.1 var(--mano);color:var(--acc);margin:22px 0 6px}
+.stairs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;align-items:end;margin:8px 0 0}
+.step{appearance:none;border:1px solid var(--line);background:var(--bg2);color:var(--fg);border-radius:12px 12px 4px 4px;padding:12px 10px;text-align:left;cursor:pointer;font:inherit;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;min-width:0;transition:background .15s,border-color .15s}
+.step:nth-child(1){min-height:110px}.step:nth-child(2){min-height:150px}.step:nth-child(3){min-height:190px}.step:nth-child(4){min-height:230px}.step:nth-child(5){min-height:270px}
+.step .n{font:800 34px/1 var(--tit);color:var(--acc)}
+.step .t{font:600 14px/1.25 var(--tit);overflow-wrap:anywhere}
+.step:hover{border-color:var(--acc)}
+.step[aria-pressed="true"]{background:var(--acc);border-color:var(--acc)}
+.step[aria-pressed="true"] .n{color:var(--bg)}.step[aria-pressed="true"] .t{color:var(--bg)}
+.step:focus-visible,.copy:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.step:nth-child(5){background:linear-gradient(180deg,rgba(242,106,27,.18),var(--bg2))}
+.card{margin-top:20px;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,32px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.card h2{grid-column:1/-1;font:800 clamp(24px,3.4vw,34px)/1.1 var(--tit);margin:0;text-wrap:balance}
+.card h2 span{color:var(--acc)}
+.card h3{font:700 12px var(--tit);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 8px}
+.card ul{margin:0;padding-left:18px}.card li{margin:0 0 6px}
+.card p{margin:0}
+.next{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.big{font:600 18px/1.45 var(--txt)}
+.gift{background:var(--bg3);border-radius:12px;padding:14px 16px}
+.gift b{color:var(--acc)}
+.cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;border:1px dashed rgba(242,106,27,.5);border-radius:16px;padding:18px 20px}
+.cta p{margin:0;max-width:52ch}
+.copy{font:700 15px var(--tit);background:var(--acc);color:var(--bg);border:0;border-radius:999px;padding:0 20px;min-height:46px;cursor:pointer}
+.copy:hover{background:var(--acc2)}
+.say{font:600 22px/1.2 var(--mano);color:var(--fg)}
+.foot{margin-top:28px;color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.foot b{color:var(--fg)}
+@media (max-width:640px){
+  .stairs{grid-template-columns:minmax(0,1fr);gap:6px}
+  .step{min-height:0!important;flex-direction:row;align-items:center;gap:14px;border-radius:12px;padding:12px 14px}
+  .step:nth-child(1){margin-right:32%}.step:nth-child(2){margin-right:24%}.step:nth-child(3){margin-right:16%}.step:nth-child(4){margin-right:8%}
+  .stairs{display:flex;flex-direction:column-reverse;align-items:stretch}
+  .card,.next{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){.step{transition:none}}
+</style>
+
+<div class="wrap">
+<p class="brand"><b>Genesis OS</b> · Regalo del día 1</p>
+<h1>El mapa de los <em>5 escalones</em></h1>
+<p class="lead">Hay un orden para armar un ecommerce que dure, y casi todos lo hacen al revés. Tocá el escalón donde estás hoy: vas a ver cómo darte cuenta de que estás ahí, el error que comete casi todo el mundo en ese escalón y tu próximo paso.</p>
+
+<p class="note">¿En cuál estás? 👇</p>
+<div class="stairs" role="group" aria-label="Los 5 escalones">
+  <button class="step" type="button" data-i="0" aria-pressed="false"><span class="n">1</span><span class="t">Elegir el producto</span></button>
+  <button class="step" type="button" data-i="1" aria-pressed="false"><span class="n">2</span><span class="t">Validarlo y lanzarlo</span></button>
+  <button class="step" type="button" data-i="2" aria-pressed="false"><span class="n">3</span><span class="t">Escalar estable</span></button>
+  <button class="step" type="button" data-i="3" aria-pressed="false"><span class="n">4</span><span class="t">Escalar sin depender de los creativos</span></button>
+  <button class="step" type="button" data-i="4" aria-pressed="false"><span class="n">5</span><span class="t">Clientes que te compran todos los meses</span></button>
+</div>
+
+<article class="card" id="card" aria-live="polite"></article>
+
+<div class="cta">
+  <div>
+    <p>Mandame tu número al privado de WhatsApp. Te leo yo.</p>
+    <p class="say" id="say">«Estoy en el escalón 1»</p>
+  </div>
+  <button class="copy" type="button" id="copy">Copiar el mensaje</button>
+</div>
+
+<div class="foot">
+  <span><b>Clase privada en vivo:</b> martes 15/12, 18 hs (Argentina)</span>
+  <span>Recorremos los 5 escalones y te vas con tu próximo paso.</span>
+</div>
+</div>
+
+<script>
+(function(){
+  var S=[
+    {t:'Elegir el producto',
+     here:['Todavía no lanzaste nada.','No sabés qué producto vender.','Tenés unos ahorros y miedo de perderlos.'],
+     err:'Buscar el producto que está explotando en redes. Ese te dura un mes, y para cuando llegás ya lo venden diez.',
+     next:'Elegir un producto que se termina y hay que reponer, que se use todos los días y que te deje margen desde la segunda venta. Así el mismo cliente te puede volver a comprar.',
+     gift:'En la clase te regalo <b>el agente que filtra tu producto antes de testear</b>: le pasás el producto y te dice si lo podés testear o no.'},
+    {t:'Validarlo y lanzarlo',
+     here:['Ya testeaste uno o varios productos.','Apagaste campañas sin saber bien por qué.','Gastaste en pauta y no te quedó nada.'],
+     err:'Testear 3 días y decidir por la primera compra. Un testeo así mide una sola venta, y la que importa es la segunda.',
+     next:'Dejar de testear a ciegas: saber qué mirar antes de poner un peso, y medir tu margen real en cada venta, con impuestos.',
+     gift:'En la clase te regalo <b>la estrategia para llegar a tu primer millón por día, estable y con 30% de margen</b>.'},
+    {t:'Escalar estable',
+     here:['Ya vendés, pero se te cae al mes.','Tus ingresos van y vienen.','Vivís buscando el próximo winner.'],
+     err:'Salir a buscar otro winner cada vez que el anterior se cae. Cada mes arrancás de cero.',
+     next:'Que el mes no arranque en cero: armar la marca y la oferta para que el que ya te compró te vuelva a comprar.',
+     gift:'En la clase te muestro cómo pasar de vender una vez a cada cliente a que te compre todos los meses.'},
+    {t:'Escalar sin depender de los creativos',
+     here:['Ya vendés con marca.','Renovás creativos todas las semanas.','El CPA te sube y el margen se achica.'],
+     err:'Subir el ticket, armar un 3x1, sacar cuotas. Sirve un poco, pero cada venta sigue pagando su propio anuncio.',
+     next:'Poder pagar más por cada cliente que tu competencia, porque ese cliente te compra más de una vez. Yo pago $50.000 por cliente y tengo 40% de margen.',
+     gift:'En la clase te regalo <b>el sistema de agentes que me renueva los creativos en automático todos los días</b>.'},
+    {t:'Clientes que te compran todos los meses',
+     here:['El 1 del mes ya sabés cuánto te va a entrar.','Un mes malo de anuncios ya no es un mes malo de facturación.','Tu competencia no te puede copiar la base de clientes.'],
+     err:'Pensar que en Argentina nadie se suscribe. Yo tengo 3.943 clientes que me compran todos los meses, y se me da de baja un 7,2%.',
+     next:'Eso se llama modelo de suscripción. Es el escalón al que apuntan todos los demás: con él facturo $275M por mes con 40% de margen.',
+     gift:'En la clase te muestro cómo llegar acá desde el escalón en el que estás hoy, con el Método B.A.S.E.'}
+  ];
+  var card=document.getElementById('card'),say=document.getElementById('say'),cur=0;
+  function li(a){return a.map(function(x){return '<li>'+x+'</li>'}).join('')}
+  function show(i){
+    cur=i;var s=S[i];
+    document.querySelectorAll('.step').forEach(function(b){b.setAttribute('aria-pressed',String(+b.dataset.i===i))});
+    card.innerHTML='<h2><span>Escalón '+(i+1)+'.</span> '+s.t+'</h2>'+
+      '<div><h3>Estás acá si</h3><ul>'+li(s.here)+'</ul></div>'+
+      '<div><h3>El error de casi todos</h3><p>'+s.err+'</p></div>'+
+      '<div class="next"><div><h3>Tu próximo paso</h3><p class="big">'+s.next+'</p></div><div class="gift">'+s.gift+'</div></div>';
+    say.textContent='«Estoy en el escalón '+(i+1)+'»';
+    try{localStorage.setItem('escalon',String(i))}catch(e){}
+  }
+  document.querySelectorAll('.step').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i)})});
+  var saved=0;try{var v=localStorage.getItem('escalon');if(v!==null&&S[+v])saved=+v}catch(e){}
+  show(saved);
+  var btn=document.getElementById('copy');
+  btn.addEventListener('click',function(){
+    var t='Hola Manu! Estoy en el escalón '+(cur+1)+': '+S[cur].t.toLowerCase();
+    function ok(){btn.textContent='Copiado';setTimeout(function(){btn.textContent='Copiar el mensaje'},1500)}
+    function fb(){var r=document.createRange();r.selectNodeContents(say);var s=getSelection();s.removeAllRanges();s.addRange(r)}
+    try{navigator.clipboard.writeText(t).then(ok,fb)}catch(e){fb()}
+  });
+})();
+</script>

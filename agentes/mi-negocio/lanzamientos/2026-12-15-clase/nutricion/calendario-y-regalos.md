@@ -106,7 +106,7 @@ Para este lanzamiento o el próximo. Ninguna repite los 3 regalos en vivo.
 | Grupo de WhatsApp | `https://chat.whatsapp.com/HBbSIYz620WJgSQp0ZuVDJ` (el del 17/11, que todavía está en `landing/thank-you.html`) | **Confirmar** si se recicla el grupo (renombrarlo «Clase Privada – Martes 15 Diciembre 18:00hs») o si se arma uno nuevo. Si es nuevo, cambiar el link en la thank you y en estos textos. |
 | Agenda | Google Calendar, martes 15/12, 18 a 19:30 hs (Argentina) | Listo (link en los mails) |
 | [LINK CLASE] | Zoom | Pendiente |
-| [LINK MAPA] · [LINK 7 PREGUNTAS] · [LINK VIDEO PANEL] | Regalos nuevos | A crear |
+| https://claude.ai/artifact/9daLpibsLR3kJQjUFKThbM · https://claude.ai/artifact/AZNT2d6xdVPerM7A2sCUSk · [LINK VIDEO PANEL] | Regalos nuevos: mapa, 7 preguntas, video del panel | Mapa y 7 preguntas publicados (02/12). El video del panel, a grabar |
 | [LINK APLICACIÓN] | Aplicación post-clase | Pendiente (el 24/10 fue `applygenesis.com/aplication`) |
 | [LINK REPETICIÓN] | La repetición | Pendiente (el 17/11 fue `applygenesis.com/replay`) |
 | [FECHA DE CIERRE] · [LUGARES] | Cierre de la venta | Pendiente |

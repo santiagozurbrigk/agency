@@ -13,6 +13,8 @@
 | Nutrición y reminder | https://claude.ai/artifact/T8wt1qwCjH9VUNSJuxjHVu | `ads/nutricion-reminder.html` |
 | Post-clase y VSL | https://claude.ai/artifact/MTMWJmUufnv3nx13EfFrzH | `ads/post-clase-y-vsl.html` |
 | Nutrición de WhatsApp y mails (9 al 15/12) | https://claude.ai/artifact/11KsYqZHsGFykiARkG79c9 | `nutricion/` (calendario y regalos, WhatsApp, mails) |
+| Regalo día 1 · Mapa de los 5 escalones | https://claude.ai/artifact/9daLpibsLR3kJQjUFKThbM | `nutricion/regalos/mapa-5-escalones.html` |
+| Regalo día 2 · 7 preguntas antes de testear | https://claude.ai/artifact/AZNT2d6xdVPerM7A2sCUSk | `nutricion/regalos/7-preguntas-antes-de-testear.html` |
 | Tablero semana 1 del orgánico (7 al 13/12) | https://claude.ai/artifact/81pCMqNfx2bXVCeEDYwFQC | `../../evergreen/tablero-semana-1.html` |
 | Plan del orgánico evergreen | https://claude.ai/artifact/XDnR8iBJgWKqo17w5ij6yj | `../../evergreen/plan-contenido-organico.md` |
 

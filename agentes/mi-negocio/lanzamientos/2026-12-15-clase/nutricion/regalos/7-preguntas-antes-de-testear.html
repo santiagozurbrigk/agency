@@ -1,0 +1,119 @@
+<title>Genesis OS | 7 preguntas antes de testear</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+/* Layout: ficha de control de un producto. Arriba el nombre del producto, después las 7 preguntas con Sí / No / No sé, y un veredicto fijo que se actualiza solo. Marca Genesis: negro, hueso y naranja. */
+:root{
+  --bg:#0B0B0C; --bg2:#141415; --bg3:#1D1D1F; --line:rgba(255,255,255,.10);
+  --fg:#F2EDE4; --mute:#9A9AA0; --acc:#F26A1B; --ok:#3FBF77; --no:#E5322D; --maybe:#E0B341;
+  --tit:"Inter Tight","Helvetica Neue",Arial,sans-serif; --txt:Inter,-apple-system,"Segoe UI",Arial,sans-serif; --mano:Caveat,"Comic Sans MS",cursive;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--txt);overflow-x:clip}
+.wrap{max-width:820px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 64px}
+.brand{font:700 13px var(--tit);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:0}
+.brand b{color:var(--acc)}
+h1{font:800 clamp(30px,5.6vw,52px)/1.03 var(--tit);margin:12px 0 14px;letter-spacing:-.02em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--acc)}
+.lead{color:var(--mute);max-width:60ch;margin:0}
+.rule{font:600 24px/1.15 var(--mano);color:var(--acc);margin:18px 0 0}
+label.pname{display:block;margin:26px 0 6px;font:700 12px var(--tit);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+input#producto{width:100%;font:600 18px var(--txt);color:var(--fg);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
+input#producto:focus-visible{outline:3px solid var(--acc);outline-offset:1px}
+ol{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px;counter-reset:q}
+li.q{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;counter-increment:q}
+li.q::before{content:counter(q);font:800 30px/1 var(--tit);color:var(--acc);grid-row:1/4}
+li.q h2{font:700 18px/1.3 var(--tit);margin:0}
+li.q p{margin:0;color:var(--mute);font-size:15px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.opts button{font:600 14px var(--tit);min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg3);color:var(--fg);cursor:pointer}
+.opts button:focus-visible,.reset:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.opts button[aria-pressed="true"][data-v="si"]{background:var(--ok);border-color:var(--ok);color:#0B0B0C}
+.opts button[aria-pressed="true"][data-v="no"]{background:var(--no);border-color:var(--no);color:#fff}
+.opts button[aria-pressed="true"][data-v="ns"]{background:var(--maybe);border-color:var(--maybe);color:#0B0B0C}
+li.q.is-no{border-color:rgba(229,50,45,.55)}
+.verdict{position:sticky;bottom:calc(12px + env(safe-area-inset-bottom,0px));margin-top:20px;background:var(--bg3);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 16px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.score{font:800 34px/1 var(--tit);font-variant-numeric:tabular-nums}
+.score small{font-size:16px;color:var(--mute)}
+.verdict h3{font:700 17px/1.25 var(--tit);margin:0}
+.verdict p{margin:0;color:var(--mute);font-size:14px}
+.verdict.ok{border-color:var(--ok)}.verdict.ok .score{color:var(--ok)}
+.verdict.no{border-color:var(--no)}.verdict.no .score{color:var(--no)}
+.verdict.maybe{border-color:var(--maybe)}.verdict.maybe .score{color:var(--maybe)}
+.reset{font:600 13px var(--tit);background:none;border:1px solid var(--line);color:var(--mute);border-radius:999px;padding:0 14px;min-height:36px;cursor:pointer}
+.agent{margin-top:28px;border:1px dashed rgba(242,106,27,.5);border-radius:16px;padding:18px 20px}
+.agent p{margin:0;max-width:60ch}
+.agent .mano{font:600 24px/1.15 var(--mano);color:var(--acc);margin-bottom:6px}
+.foot{margin-top:20px;color:var(--mute);font-size:14px}
+.foot b{color:var(--fg)}
+@media (max-width:560px){.verdict{gap:4px 12px;padding:12px 14px}.score{font-size:28px}.reset{padding:0 10px;font-size:12px}}
+</style>
+
+<div class="wrap">
+<p class="brand"><b>Genesis OS</b> · Regalo del día 2</p>
+<h1>Las <em>7 preguntas</em> que me hago antes de testear un producto</h1>
+<p class="lead">Te enseñaron a buscar un producto que explote. Yo busco uno que dure: que el mismo cliente me lo vuelva a comprar. Antes de poner un peso en pauta, le hago estas 7 preguntas.</p>
+<p class="rule">Si una da que no, ese producto no lo testeo.</p>
+
+<label class="pname" for="producto">¿Qué producto estás pensando testear?</label>
+<input id="producto" type="text" placeholder="Escribí el producto (opcional)" autocomplete="off">
+
+<ol id="lista"></ol>
+
+<div class="verdict" id="verdict" aria-live="polite">
+  <div class="score" id="score">0<small>/7</small></div>
+  <div><h3 id="vt">Respondé las 7 preguntas</h3><p id="vp">Tocá Sí, No o No sé en cada una.</p></div>
+  <button class="reset" type="button" id="reset">Empezar de nuevo</button>
+</div>
+
+<div class="agent">
+  <p class="mano">Y si no querés hacerlo a mano…</p>
+  <p>En la clase del <b>martes 15/12 a las 18 hs</b> te regalo <b>el agente que te hace estas preguntas solo</b>. Le pasás tu producto y te dice si lo podés testear o no, antes de gastar en pauta. Es para los que estén en vivo.</p>
+</div>
+<p class="foot">Para que cada cliente te deje plata desde la segunda venta: en una de mis marcas, la primera venta me deja 5% y desde la segunda, 45%. Así facturo <b>$275M por mes con 40% de margen</b>.</p>
+</div>
+
+<script>
+(function(){
+  var Q=[
+    ['¿Se termina y hay que volver a comprarlo?','Si el cliente lo compra una sola vez, tu marca va a vivir de clientes nuevos para siempre. Si se termina, ese mismo cliente te lo puede volver a comprar.'],
+    ['¿Se usa todos los días o todas las semanas?','Cuanto más seguido se usa, antes se termina y antes vuelve el cliente. Un producto que se usa dos veces por año no arma un negocio que dure.'],
+    ['¿Te deja buen margen desde la segunda venta?','La segunda venta no paga anuncio. Si aun sin anuncio te queda poco, el producto no te va a dejar plata nunca.'],
+    ['¿Al cliente le molesta quedarse sin él?','Si se queda sin y no pasa nada, no lo repone. Si le molesta, lo va a volver a comprar igual. La pregunta es si te lo compra a vos.'],
+    ['¿Lo podés vender distinto a los que ya lo venden?','Si lo único que cambia es el precio, gana el que vende más barato. Con marca propia le agregás valor; revendiendo la marca de otro, nunca.'],
+    ['¿Podés armar una marca alrededor?','Un nombre, una promesa y una razón para que el cliente te elija a vos y no al que te copia la landing en dos días.'],
+    ['¿La primera venta te paga el anuncio, aunque te quede poco?','No hace falta ganar mucho en la primera venta. Pero si el anuncio te come más de lo que deja, cada cliente nuevo te hace perder plata.']
+  ];
+  var lista=document.getElementById('lista'),ans=new Array(7).fill(null),prod=document.getElementById('producto');
+  Q.forEach(function(q,i){
+    var li=document.createElement('li');li.className='q';
+    li.innerHTML='<h2 id="q'+i+'">'+q[0]+'</h2><p>'+q[1]+'</p><div class="opts" role="group" aria-labelledby="q'+i+'">'+
+      '<button type="button" data-v="si" aria-pressed="false">Sí</button><button type="button" data-v="no" aria-pressed="false">No</button><button type="button" data-v="ns" aria-pressed="false">No sé</button></div>';
+    li.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){ans[i]=ans[i]===b.dataset.v?null:b.dataset.v;render();save()})});
+    lista.appendChild(li);
+  });
+  function render(){
+    var lis=lista.children,si=0,no=[],ns=[],done=0;
+    ans.forEach(function(a,i){
+      lis[i].querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.v===a))});
+      lis[i].classList.toggle('is-no',a==='no');
+      if(a)done++; if(a==='si')si++; if(a==='no')no.push(i+1); if(a==='ns')ns.push(i+1);
+    });
+    var v=document.getElementById('verdict'),name=prod.value.trim(),este=name?'«'+name+'»':'Este producto';
+    document.getElementById('score').innerHTML=si+'<small>/7</small>';
+    v.className='verdict';var t,p;
+    if(no.length){v.classList.add('no');t=este+' no lo testearía';p='Dio que no en la pregunta '+no.join(', ')+'. Buscá otro antes de gastar en pauta.';}
+    else if(done<7){t='Te faltan '+(7-done)+' pregunta'+(7-done===1?'':'s');p=ns.length?'Las que no sabés ('+ns.join(', ')+'), averigualas antes de poner un peso.':'Tocá Sí, No o No sé en cada una.';}
+    else if(ns.length){v.classList.add('maybe');t='Todavía no lo testearía';p='No sabés la '+ns.join(', ')+'. Averigualo antes de poner un peso en pauta.';}
+    else{v.classList.add('ok');t=este+' pasa los 7 filtros';p='Este lo podés testear. Y el cliente que te compre te puede volver a comprar todos los meses.';}
+    document.getElementById('vt').textContent=t;document.getElementById('vp').textContent=p;
+  }
+  function save(){try{localStorage.setItem('7p',JSON.stringify({a:ans,p:prod.value}))}catch(e){}}
+  try{var s=JSON.parse(localStorage.getItem('7p')||'null');if(s&&Array.isArray(s.a)&&s.a.length===7){ans=s.a;prod.value=s.p||''}}catch(e){}
+  prod.addEventListener('input',function(){render();save()});
+  document.getElementById('reset').addEventListener('click',function(){ans=new Array(7).fill(null);prod.value='';render();save();window.scrollTo({top:0,behavior:'smooth'})});
+  render();
+})();
+</script>

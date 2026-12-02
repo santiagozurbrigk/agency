@@ -107,7 +107,7 @@ Beats, en este orden:
 ### 19:05 · 🎁 El regalo
 
 > 🎁 EL REGALO DE HOYY: el mapa de los 5 escalones
-> 👉 [LINK MAPA]
+> 👉 https://claude.ai/artifact/9daLpibsLR3kJQjUFKThbM
 >
 > Fijate en cuál estás y mandame el número al privado. Te leo yo 🫡
 
@@ -174,7 +174,7 @@ Beats:
 > Por eso no arranco por el testeo. Arranco por estas preguntas 👇
 
 > 🎁 EL REGALO DE HOYY: las 7 preguntas que me hago antes de testear un producto
-> 👉 [LINK 7 PREGUNTAS]
+> 👉 https://claude.ai/artifact/AZNT2d6xdVPerM7A2sCUSk
 >
 > Si una da que no, ese producto no lo testeo
 
