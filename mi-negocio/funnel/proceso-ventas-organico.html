@@ -197,6 +197,22 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   border-radius:0 8px 8px 0;
   padding:10px 13px;font-size:12px;color:var(--fg2);margin-bottom:8px;line-height:1.65;
 }
+#panel-body .tag-chip{
+  display:inline-flex;align-items:center;gap:6px;
+  background:color-mix(in srgb,var(--mc) 12%,transparent);
+  border:1px solid color-mix(in srgb,var(--mc) 35%,transparent);
+  border-radius:6px;padding:6px 12px;margin-bottom:12px;
+  font-size:12px;font-family:monospace;color:var(--mc);
+}
+#panel-body .tag-chip::before{content:'#';opacity:.6;}
+.node-tag{
+  display:inline-block;margin-top:5px;
+  background:color-mix(in srgb,var(--mc) 12%,transparent);
+  border:1px solid color-mix(in srgb,var(--mc) 28%,transparent);
+  border-radius:4px;padding:2px 7px;
+  font-size:9px;font-family:monospace;letter-spacing:.03em;
+  color:color-mix(in srgb,var(--mc) 85%,white);
+}
 
 /* ── toolbar ── */
 #toolbar{
@@ -420,6 +436,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
         <div class="node-text"><h3>Apertura por Reel</h3><p>Referencia el recurso pedido y el tema del reel</p></div>
       </div>
       <div class="roles"><span class="badge b-manu">Manu</span></div>
+      <div class="node-tag">#apertura-reel</div>
     </div>
   </div>
 </div>
@@ -433,6 +450,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
         <div class="node-text"><h3>Apertura por Bio</h3><p>Lead caliente — ya conoce el modelo</p></div>
       </div>
       <div class="roles"><span class="badge b-manu">Manu</span></div>
+      <div class="node-tag">#apertura-bio</div>
     </div>
   </div>
 </div>
@@ -446,6 +464,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
         <div class="node-text"><h3>Apertura por YouTube</h3><p>Referencia el tema del video por el que llegó</p></div>
       </div>
       <div class="roles"><span class="badge b-manu">Manu</span></div>
+      <div class="node-tag">#apertura-yt</div>
     </div>
   </div>
 </div>
@@ -459,6 +478,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
         <div class="node-text"><h3>Discovery + Subavatar</h3><p>Plataforma, ciclo · Preguntas por S1 / S2 / S3</p></div>
       </div>
       <div class="roles"><span class="badge b-manu">Manu</span></div>
+      <div class="node-tag">#subavatar-s1 | s2 | s3</div>
     </div>
   </div>
 </div>
@@ -511,6 +531,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
         <div class="node-text"><h3>Pitch + Agenda</h3><p>24h + 1h antes. Brief completo al closer.</p></div>
       </div>
       <div class="roles"><span class="badge b-manu">Manu</span></div>
+      <div class="node-tag">#setting-agenda</div>
     </div>
   </div>
 </div>
@@ -524,6 +545,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
         <div class="node-icon">?</div>
         <div class="node-text"><h3>¿Fricción del lead?</h3><p>Evalúa la resistencia durante el setting</p></div>
       </div>
+      <div class="node-tag">#precall-push | precall-soft</div>
     </div>
   </div>
 </div>
@@ -686,6 +708,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
         <div class="node-icon">?</div>
         <div class="node-text"><h3>¿Decisión del lead?</h3><p>1 follow-up a 24h máximo</p></div>
       </div>
+      <div class="node-tag">#cierre-genesis-os | cierre-lite | cierre-proximo</div>
     </div>
     <div class="cols3" style="min-width:520px">
       <div class="node" data-ex="cOs" tabindex="0">
@@ -786,6 +809,42 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   </div>
 </div>
 
+<!-- ══ Etiquetas ManyChat · Referencia completa ══ -->
+<div class="frame" id="f-tags" style="--pc:var(--mc)">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Etiquetas ManyChat · Referencia</span></div>
+  <div class="fb" style="width:320px">
+    <div class="node-note" style="margin-bottom:10px">El setter aplica estas etiquetas en ManyChat · Cada tag activa la siguiente secuencia automática de mensajes</div>
+    <div class="node" data-ex="tagAuto" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">AUTO</div>
+        <div class="node-text"><h3>Tags automáticos (ManyChat)</h3><p>entrada-reel · entrada-bio · recurso-enviado · calificado · no-calificado</p></div>
+      </div>
+      <div class="roles"><span class="badge b-auto">Auto</span></div>
+    </div>
+    <div class="node" data-ex="tagSetting" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">SET</div>
+        <div class="node-text"><h3>Tags de setting (setter aplica)</h3><p>apertura-reel/bio/yt · subavatar-s1/s2/s3 · setting-s2→s5 · setting-agenda</p></div>
+      </div>
+      <div class="roles"><span class="badge b-setter">Setter</span></div>
+    </div>
+    <div class="node" data-ex="tagPrecall" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">PRE</div>
+        <div class="node-text"><h3>Tags pre-call y espera (setter aplica)</h3><p>precall-push/soft · espera-short/d0/d1/d3/dm1 · reminder-24h · reminder-1h</p></div>
+      </div>
+      <div class="roles"><span class="badge b-setter">Setter</span></div>
+    </div>
+    <div class="node" data-ex="tagCierre" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">CIE</div>
+        <div class="node-text"><h3>Tags de cierre (closer aplica)</h3><p>show-si/no · cierre-genesis-os · cierre-genesis-lite · cierre-proximo · cierre-perdido</p></div>
+      </div>
+      <div class="roles"><span class="badge b-closer">Closer</span></div>
+    </div>
+  </div>
+</div>
+
 </div></div><!-- /world /vp -->
 
 <div id="panel">
@@ -803,6 +862,7 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
   <button class="tbtn" onclick="goFrame('l2-entry')">IG Bio</button>
   <button class="tbtn" onclick="goFrame('l3-entry')">YouTube</button>
   <button class="tbtn" onclick="goFrame('f-mc')">ManyChat</button>
+  <button class="tbtn" onclick="goFrame('f-tags')">Etiquetas</button>
   <div id="tb-sep"></div>
   <button class="tbtn" onclick="goFrame('f-setter')">Setter</button>
   <button class="tbtn" onclick="goFrame('f-s2')">Setting</button>
@@ -928,19 +988,19 @@ Subavatar probable:
 S1 (marca en breakeven) · S2 (tratamiento/cosmético) · S3 (importador/MercadoLibre)
 
 Todo el setting se hace desde la cuenta de Manu.`},
-  s1Reel:{phase:"Setting · Apertura · Reel",title:"Apertura por Reel (keyword única)",role:"manu",
+  s1Reel:{phase:"Setting · Apertura · Reel",title:"Apertura por Reel (keyword única)",role:"manu",trigger:"apertura-reel",
     rule:"Lead llegó por Reel con keyword. Ya recibió el recurso prometido. Referenciar el TEMA del reel y el recurso pedido. Nunca abrir genérico. Desde la cuenta de Manu.",
     text:`Hola [NOMBRE], vi que pediste [RECURSO] en el reel sobre [TEMA DEL REEL].
 ¿Lo pudiste ver? Y mientras lo tenés fresco — ¿tenes una tienda online con ese producto o lo vendés por otro lado?`},
-  s1Bio:{phase:"Setting · Apertura · Bio",title:"Apertura por Bio (SUSCRIPCIONES)",role:"manu",
+  s1Bio:{phase:"Setting · Apertura · Bio",title:"Apertura por Bio (SUSCRIPCIONES)",role:"manu",trigger:"apertura-bio",
     rule:"Lead caliente: escribió SUSCRIPCIONES desde la bio. Ya conoce el modelo o está buscando activamente. Ir más directo al negocio — no hace falta calentar. Desde la cuenta de Manu.",
     text:`Hola [NOMBRE], vi que mandaste SUSCRIPCIONES.
 Qué bueno que escribiste — eso me dice que ya conocés el modelo. ¿Cuánto tiempo llevas con el consumible y por dónde lo vendés más?`},
-  s1Yt:{phase:"Setting · Apertura · YouTube",title:"Apertura por YouTube (UTM del video)",role:"manu",
+  s1Yt:{phase:"Setting · Apertura · YouTube",title:"Apertura por YouTube (UTM del video)",role:"manu",trigger:"apertura-yt",
     rule:"Lead llegó desde el link en la descripción del video. Registrar entry_content_id = id del video. Referenciar el TEMA del video, nunca el número. Desde la cuenta de Manu.",
     text:`Hola [NOMBRE], vi que llegaste por el video de [TEMA DEL VIDEO].
 ¿Lo pudiste ver completo? ¿Y tenes una tienda online con ese producto o lo vendés por otro lado?`},
-  s2:{phase:"Setting · Paso 2",title:"Discovery · e-commerce y subavatar",role:"manu",
+  s2:{phase:"Setting · Paso 2",title:"Discovery · e-commerce y subavatar",role:"manu",trigger:"setting-s2 + subavatar-s1 | subavatar-s2 | subavatar-s3",
     rule:"Objetivo: identificar plataforma, antigüedad, producto, ciclo. SIN e-commerce propio o sin producto activo → no calificado. Identificar subavatar S1/S2/S3 antes de pasar al paso 3. Registrar: plataforma, antigüedad, producto, ciclo.",
     text:`[Tiene tienda — confirmar plataforma]
 Buenísimo. ¿Cuánto tiempo llevas con la tienda y en qué plataforma? ¿Tiendanube, Shopify, otra?
@@ -966,7 +1026,7 @@ S3 — importador / dependiente de plataformas (ej. Lopo, MercadoLibre):
 → ¿Qué porcentaje de tus pedidos viene de MercadoLibre versus tienda propia?
 → ¿Cómo manejás las variaciones de precio cuando sube el dólar o hay restricciones?
 → ¿Intentaste alguna vez protegerte de la estacionalidad con un modelo de recurrencia?`},
-  s3:{phase:"Setting · Paso 3",title:"Situación actual · números del negocio",role:"manu",
+  s3:{phase:"Setting · Paso 3",title:"Situación actual · números del negocio",role:"manu",trigger:"setting-s3",
     rule:"Registrar: pedidos/mes, margen, % clientes que repitieron, canal principal. Son los datos para la matemática en la llamada. Copiar textual la frase que use el lead para describir su problema → pain_phrase.",
     text:`¿Más o menos cuántos pedidos estás recibiendo por mes ahora?
 
@@ -991,7 +1051,7 @@ S3 — importador / MercadoLibre:
 → ¿Tuviste algún mes en que MercadoLibre te cambió el ranking o Meta te frenó una cuenta?
 → ¿Cuánto de tu facturación depende de que el dólar se quede estable?
 → ¿Alguna vez calculaste cuánto podrías facturar si el 20% de tus compradores volvieran solos cada mes?`},
-  s4:{phase:"Setting · Paso 4",title:"Dolor + consecuencia del GAP",role:"manu",
+  s4:{phase:"Setting · Paso 4",title:"Dolor + consecuencia del GAP",role:"manu",trigger:"setting-s4",
     rule:"Anclar el costo de la inestabilidad. No pasar a la solución sin que el lead haya puesto en palabras lo que le está costando no resolver esto. Registrar pain_phrase textual.",
     text:`Y cuando hay un mes malo, que pasa? Meta sube, las campanas no convierten, y la facturacion cae?
 
@@ -1000,7 +1060,7 @@ Cuanto te costo eso el ultimo trimestre, de forma aproximada?
 [Esperar — dejar que el lead calcule o describa]
 
 Y si en 6 meses sigue igual, que pasa con el negocio?`},
-  s5:{phase:"Setting · Paso 5",title:"Solución + caso similar",role:"manu",
+  s5:{phase:"Setting · Paso 5",title:"Solución + caso similar",role:"manu",trigger:"setting-s5",
     rule:"Presentar el B.A.S.E. con un caso real del mismo subavatar. No describir el programa en detalle — solo lo suficiente para que el lead quiera saber más.",
     text:`[S1 / breakeven — ej. Herbora]
 Tengo un cliente con suplementos que estaba en la misma situacion. Hoy tiene mas de 300 suscriptores activos y el negocio no depende de que les vaya bien los ads ese mes.
@@ -1012,7 +1072,7 @@ Tengo un cliente con un producto de tratamiento, pensaba que no se podia suscrib
 Tengo un cliente que venia de MercadoLibre. No tenia tienda propia. Arrancamos desde ahi y hoy tiene recurrencia sin depender del algoritmo.
 
 Lo que hago es un sistema en 3 pasos para que eso funcione en tu caso especifico. Te puede interesar que hablemos 30 minutos para ver si aplica?`},
-  s6:{phase:"Setting · Paso 6",title:"Pitch + Agenda",role:"manu",
+  s6:{phase:"Setting · Paso 6",title:"Pitch + Agenda",role:"manu",trigger:"setting-agenda",
     rule:"Nunca preguntar cuando tiene tiempo. Dar dos opciones concretas. Peor/mejor caso antes de las opciones. 1 follow-up máximo a 48h si no confirma. Recordatorio 24h + 1h antes.",
     text:`Peor caso: salis de la llamada con claridad de que tenes que hacer.
 Mejor caso: encontramos la forma de trabajar juntos.
@@ -1043,7 +1103,7 @@ Dolor exacto: "[PAIN_PHRASE]"
 Objetivo: [OBJETIVO]
 Recursos consumidos: [CUALES]
 Precall: [PUSH/SOFT]`},
-  precallDec:{phase:"Pre-Call · Decisión",title:"¿Qué tanta fricción tiene el lead?",role:"setter",
+  precallDec:{phase:"Pre-Call · Decisión",title:"¿Qué tanta fricción tiene el lead?",role:"setter",trigger:"precall-push | precall-soft",
     rule:`Baja fricción = responde rápido, pregunta activo, habló de números → Push
 Alta fricción = respuestas lentas, objección temprana (Argentina, mentoría, producto) → Soft
 En caso de duda: Soft siempre`},
@@ -1070,7 +1130,7 @@ En caso de duda: Soft siempre`},
    • "Mi producto no es para suscripción" → si tiene reposición ≤30 días, aplica
    • "Ya pagué mentoría y no me sirvió" → sistema vs mentoría: vos no necesitás aprender, necesitás ejecutar
 8. Cierre (1 min) — mando el link ahora mismo`},
-  push3:{phase:"Pre-Call · Push",title:"Audio post-llamada",role:"setter",
+  push3:{phase:"Pre-Call · Push",title:"Audio post-llamada",role:"setter",trigger:"precall-push",
     text:`[Audio WA post-Push]
 
 "Hola [NOMBRE], te mando un audio para resumir lo que hablamos.
@@ -1088,14 +1148,14 @@ La llamada con Manu es el [FECHA] a las [HORA]. Acá el link por si necesitás c
 Lo que va a pasar en la llamada con Manu es simple: él va a ver tu negocio — el consumible que vendés, cuántos pedidos tenés, cuánto es el margen — y va a ver si el Método B.A.S.E. aplica.
 
 No es una clase, es una conversación. ¡Nos vemos el [FECHA]! 🙌"`},
-  soft3:{phase:"Pre-Call · Soft",title:"Grupo de acceso anticipado",role:"setter",
+  soft3:{phase:"Pre-Call · Soft",title:"Grupo de acceso anticipado",role:"setter",trigger:"precall-soft",
     rule:"Acceso solo por 48h antes de la llamada. Mostrar resultados reales de clientes actuales.",
     text:`Manu tiene un grupo privado donde muestra en vivo lo que están haciendo sus clientes actuales con sus consumibles.
 
 ¿Querés que te agregue? Es solo hasta la llamada 👇
 
 (Ahí vas a ver la matemática real antes de hablar con él)`},
-  esperaDec:{phase:"Sala de Espera",title:"¿Cuántos días hasta la llamada?",role:"setter",
+  esperaDec:{phase:"Sala de Espera",title:"¿Cuántos días hasta la llamada?",role:"setter",trigger:"espera-short | espera-d0",
     rule:`Cadencia según días disponibles:
 &lt; 48h → Ruta corta: enviar todos los recursos el mismo día con 2-3h de separación
 4-7 días → Ruta larga: un recurso por día, comenzar al día siguiente
@@ -1120,7 +1180,7 @@ BLOQUE 3 — 5-6h después
 → S1: YT-9 (suscripciones) · IG Reel CPA de suscriptores
 → S2: Caso crema para hongos (IG o PDF) · YT-3 (B.A.S.E.)
 → S3: YT-7 (mentoría vs sistema) · YT-6 (Argentina sí)`},
-  esperaShort2:{phase:"Sala de Espera · Corta",title:"Chequeo + recordatorio 24h/1h",role:"setter",
+  esperaShort2:{phase:"Sala de Espera · Corta",title:"Chequeo + recordatorio 24h/1h",role:"setter",trigger:"reminder-24h → reminder-1h",
     rule:"Sin consumo → reenviar el recurso más corto. Con consumo → preguntar qué rezonó. Brief al closer antes de la llamada.",
     text:`[24h antes o misma mañana de la llamada]
 "[NOMBRE], mañana/hoy a las [HORA] es tu llamada con Manu.
@@ -1186,7 +1246,7 @@ MENSAJE:
 "Por último, esto es lo más relevante para tu caso puntual:
 [RECURSO ELEGIDO]
 ¿Qué pensás? ¿Aplica a lo que tenés?"`},
-  esperaLong4:{phase:"Sala de Espera · Larga",title:"Día -1 · Chequeo + reminders",role:"setter",
+  esperaLong4:{phase:"Sala de Espera · Larga",title:"Día -1 · Chequeo + reminders",role:"setter",trigger:"reminder-24h → reminder-1h",
     rule:"Chequeo 24h antes. Sin consumo → reenviar el recurso más corto. Con consumo → preguntar qué rezonó. Brief al closer siempre.",
     text:`[24h antes]
 "Mañana a las [HORA] es tu llamada con Manu.
@@ -1209,7 +1269,7 @@ Objetivo: [X]
 Precall: [PUSH/SOFT]
 Recursos consumidos: [CUÁLES]
 Objeción principal: [X]`},
-  ll1:{phase:"Llamada · Apertura",title:"Apertura con brief completo",role:"closer",
+  ll1:{phase:"Llamada · Apertura",title:"Apertura con brief completo",role:"closer",trigger:"show-si | show-no",
     rule:"Leer el brief completo antes de la llamada. No improvisar el contexto. Validar que el dolor sigue vigente en los primeros 2 minutos.",
     text:`"Hola [NOMBRE], ¿cómo estás? Soy [CLOSER], trabajo con Manu.
 
@@ -1243,9 +1303,9 @@ Los 3 pasos:
 La inversión es USD 5.000.
 
 Teniendo en cuenta que ese piso vale [MONTO que el lead calculó], ¿tiene sentido que trabajemos juntos?"`},
-  cierreDec:{phase:"Cierre · Decisión",title:"¿Decisión del lead?",role:"closer",
+  cierreDec:{phase:"Cierre · Decisión",title:"¿Decisión del lead?",role:"closer",trigger:"cierre-genesis-os | cierre-genesis-lite | cierre-proximo | cierre-perdido",
     rule:"1 follow-up a 24h máximo por el closer. Sin respuesta → próximo ciclo y nutrir. No insistir más de 1 vez."},
-  cOs:{phase:"Cierre · Genesis OS",title:"Genesis OS — USD 5.000",role:"closer",
+  cOs:{phase:"Cierre · Genesis OS",title:"Genesis OS — USD 5.000",role:"closer",trigger:"cierre-genesis-os",
     rule:"Califica: tiene consumible con ciclo de reposición ≤30 días + capital disponible. 4 meses Done-With-You. Opciones de pago: PIF / 2×2.850 / 3×2.000 (con recargo).",
     text:`"Perfecto. Los próximos pasos:
 
@@ -1261,7 +1321,7 @@ Opciones de pago:
 ¿Con cuál te queda mejor?
 
 [Link de pago]: [LINK DE PAGO]"`},
-  cLite:{phase:"Cierre · Genesis Lite",title:"Genesis Lite — USD 2.000",role:"closer",
+  cLite:{phase:"Cierre · Genesis Lite",title:"Genesis Lite — USD 2.000",role:"closer",trigger:"cierre-genesis-lite",
     rule:"Ofrecer SOLO si: quiere trabajar con Manu, el consumible califica, pero el capital es el freno real y genuino. NUNCA comunicado públicamente. NUNCA ofrecerlo primero.",
     text:`"Manu tiene una opción de entrada — Genesis Lite.
 
@@ -1272,7 +1332,7 @@ Con Genesis Lite trabajamos el Paso 1 del B.A.S.E. — tu primer flujo de suscri
 ¿Eso te da más posibilidad de arrancar?
 
 [Link de pago Lite]: [LINK DE PAGO LITE]"`},
-  cProx:{phase:"Cierre · Próximo ciclo",title:"No es el momento — nurture",role:"setter",
+  cProx:{phase:"Cierre · Próximo ciclo",title:"No es el momento — nurture",role:"setter",trigger:"cierre-proximo",
     rule:"No insistir. 1 follow-up a 24h máximo. Registrar objección + fecha estimada + pasar a secuencia de nurture de largo plazo.",
     text:`"Entiendo perfectamente. No es el momento correcto y lo respeto.
 
@@ -1384,6 +1444,64 @@ DATOS A INCLUIR SIEMPRE:
 • recurso_enviado (sí/no + cuál)
 • consumible mencionado
 • Si es ig_bio: flag LEAD CALIENTE`},
+  tagAuto:{phase:"Etiquetas · Automáticas",title:"Tags que ManyChat aplica solo",role:"auto",
+    what:"Estos tags los aplica ManyChat automáticamente durante los flujos de entrada y calificación. No requieren acción del setter.",
+    rule:`entrada-reel — lead entró por reel (ManyChat detecta keyword)
+entrada-bio — lead entró por bio (keyword SUSCRIPCIONES)
+entrada-yt — lead entró manualmente desde YouTube (setter aplica)
+recurso-enviado — ManyChat confirmó el envío del recurso prometido
+respondio-calificacion — lead respondió las preguntas de calificación
+notificado-setter — setter recibió la notificación de asignación
+calificado — lead cumple los 2 criterios: consumible con ciclo ≤30d + capital
+no-calificado — no cumple · entra a secuencia de nurture automático`},
+  tagSetting:{phase:"Etiquetas · Setting",title:"Tags que el setter aplica al hacer el setting",role:"manu",
+    what:"El setter los aplica manualmente en ManyChat a medida que avanza la conversación. Cada tag dispara la siguiente secuencia automática de mensajes desde la cuenta de Manu.",
+    rule:`APERTURA (aplicar al abrir la conversación):
+apertura-reel — lead entró por reel
+apertura-bio — lead entró por bio
+apertura-yt — lead entró por YouTube
+
+DISCOVERY S2 (aplicar al identificar subavatar):
+subavatar-s1 — marca en breakeven (Herbora, suplemento, café, proteína)
+subavatar-s2 — tratamiento / cosmético (crema, colágeno, producto de ciclo)
+subavatar-s3 — importador / MercadoLibre (Lopo, dependiente de plataformas)
+setting-s2 — confirma que se completó el discovery
+
+PROGRESIÓN S3–S5:
+setting-s3 — situación actual registrada (pedidos, margen, canal)
+setting-s4 — dolor y consecuencia del GAP anclados
+setting-s5 — solución presentada con caso del mismo subavatar
+
+AGENDA S6:
+setting-agenda — lead aceptó agendar una llamada
+agenda-confirmada — setter confirmó fecha y hora con el lead`},
+  tagPrecall:{phase:"Etiquetas · Pre-Call y Sala de Espera",title:"Tags para sala de espera y reminders",role:"setter",
+    what:"El setter los aplica para activar el flujo correcto de nutrición y los recordatorios automáticos de ManyChat antes de la llamada.",
+    rule:`PRE-CALL (aplicar al finalizar el setting):
+precall-push — ruta push: lead de baja fricción → setter hace llamada fría
+precall-soft — ruta soft: lead de alta fricción → solo texto/audio por DM
+
+SALA DE ESPERA (aplicar al definir la cadencia):
+espera-short — ruta corta: llamada en menos de 48h
+espera-d0 — día 0: confirmar agenda + enviar VSL del subavatar
+espera-d1 — día 1-2: testimonio del mismo subavatar
+espera-d3 — día 2-5: video específico por subavatar u objeción
+espera-dm1 — día -1: chequeo de consumo + brief al closer
+
+RECORDATORIOS (ManyChat puede automatizar si el setter aplica el tag de espera):
+reminder-24h — recordatorio automático 24h antes
+reminder-1h — confirmación final 1h antes`},
+  tagCierre:{phase:"Etiquetas · Llamada y Cierre",title:"Tags que el closer aplica post-llamada",role:"closer",
+    what:"El closer los aplica en ManyChat al terminar la llamada. Son los que alimentan el tracking y definen el próximo paso para el lead.",
+    rule:`SHOW / NO-SHOW (aplicar al arrancar la llamada o si no aparece):
+show-si — lead asistió a la llamada
+show-no — no-show · setter hace 1 intento de reagendar
+
+CIERRE (aplicar al finalizar la llamada):
+cierre-genesis-os — compró Genesis OS · USD 5.000
+cierre-genesis-lite — compró Genesis Lite · USD 2.000 (solo si capital fue el freno real)
+cierre-proximo — no es el momento · próximo ciclo → nurture de largo plazo
+cierre-perdido — no cerró y no hay próximo ciclo · registrar objeción principal`},
   mcSetupQual:{phase:"ManyChat · Regla de calificación",title:"Regla de calificación",role:"auto",
     rule:"La regla aplica igual para reel y bio. YouTube va directo al setter sin pasar por ManyChat. En caso de duda → marcar pendiente y dejar que el setter decida.",
     setup:`CALIFICADO — notificar setter inmediatamente:
@@ -1422,7 +1540,8 @@ const FC={
   'f-pcdec':'--precall','f-push':'--precall','f-soft':'--nutri',
   'f-espera-dec':'--nutri','f-espera-short':'--nutri','f-espera-long':'--nutri',
   'f-llamada':'--llamada','f-cierre':'--cierre','f-trk':'--trk',
-  'f-mc':'--mc'
+  'f-mc':'--mc',
+  'f-tags':'--mc'
 };
 
 const WIRE_DEFS=[
@@ -1548,8 +1667,9 @@ function layout(){
     cx+=gw(id)+GH;
   });
 
-  // ManyChat setup frame below the entry lanes
+  // ManyChat setup frame + tags reference below the entry lanes
   pl('f-mc',X0, y3+Math.max(gh('l3-entry'),gh('l3-wa'))+90);
+  pl('f-tags',X0+gw('f-mc')+60, y3+Math.max(gh('l3-entry'),gh('l3-wa'))+90);
   drawWires();drawMinimap();
 }
 
@@ -1698,7 +1818,7 @@ function buildSteps(){
                'f-pcdec','f-push','f-soft',
                'f-espera-dec','f-espera-short','f-espera-long',
                'f-llamada','f-cierre','f-trk',
-               'f-mc'];
+               'f-mc','f-tags'];
   order.forEach(id=>{
     const f=fr(id);if(!f) return;
     f.querySelectorAll('.node').forEach(n=>STEPS.push({el:n,frame:f,ex:n.dataset.ex}));
@@ -1733,6 +1853,7 @@ function openPanel(key){
   const rEl=document.getElementById('panel-role');
   rEl.innerHTML=ex.role?`<span class="badge ${RC[ex.role]||'b-setter'}" style="font-size:11px;padding:3px 9px">${RL[ex.role]||ex.role}</span>`:'';
   let html='';
+  if(ex.trigger) html+=`<h4>Tag en ManyChat</h4><div class="tag-chip">${ex.trigger}</div>`;
   if(ex.what) html+=`<h4>¿Qué es?</h4><p>${ex.what}</p>`;
   if(ex.rule) html+=`<h4>Regla</h4><div class="rule">${ex.rule.replace(/\n/g,'<br>')}</div>`;
   if(ex.setup) html+=`<h4>Configuración</h4><div class="script">${ex.setup}</div>`;
