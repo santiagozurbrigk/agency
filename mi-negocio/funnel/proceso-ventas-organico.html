@@ -314,8 +314,8 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
       <div class="node-top">
         <div class="node-icon">?</div>
         <div class="node-text">
-          <h3>¿Responde? ¿Califica?</h3>
-          <p>Consumible + interés → setter</p>
+          <h3>Lead responde → setter aplica tag</h3>
+          <p>El setter lee en el inbox y aplica #calificado o #no-calificado</p>
         </div>
       </div>
     </div>
@@ -366,8 +366,8 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
       <div class="node-top">
         <div class="node-icon">?</div>
         <div class="node-text">
-          <h3>¿Responde? ¿Califica?</h3>
-          <p>Consumible + interés → setter</p>
+          <h3>Lead responde → setter aplica tag</h3>
+          <p>El setter lee en el inbox y aplica #calificado o #no-calificado</p>
         </div>
       </div>
     </div>
@@ -410,19 +410,29 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--f
 
 <!-- ══ Setter (convergencia) ══ -->
 <div class="frame" id="f-setter" style="--pc:var(--setter)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setter · Recibe el lead</span></div>
-  <div class="fb" style="width:280px">
-    <div class="node" data-ex="setterAsign" tabindex="0">
+  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setter · Toma el lead en ManyChat</span></div>
+  <div class="fb" style="width:300px">
+    <div class="node" data-ex="setterInbox" tabindex="0">
       <div class="node-top">
-        <div class="node-icon">SET</div>
+        <div class="node-icon">INB</div>
         <div class="node-text">
-          <h3>Notificación con contexto completo</h3>
-          <p>Canal, keyword/video, recurso enviado y consumido</p>
+          <h3>Inbox de ManyChat ordenado por tags</h3>
+          <p>El setter ve la conversación con las etiquetas de entrada ya aplicadas</p>
         </div>
       </div>
       <div class="roles"><span class="badge b-setter">Setter</span></div>
     </div>
-    <div class="node-note">1 follow-up máximo a 48h si no responde</div>
+    <div class="node" data-ex="setterCal" tabindex="0">
+      <div class="node-top">
+        <div class="node-icon">CAL</div>
+        <div class="node-text">
+          <h3>Setter revisa respuesta y aplica tag</h3>
+          <p>Consumible ≤30d → aplica #calificado · Si no → #no-calificado</p>
+        </div>
+      </div>
+      <div class="roles"><span class="badge b-setter">Setter</span></div>
+    </div>
+    <div class="node-note">Todo sucede dentro de ManyChat · Sin software externo · El setter responde desde la cuenta de Manu</div>
   </div>
 </div>
 
@@ -1007,12 +1017,24 @@ Una pregunta rápida mientras lo revisás:
 Calculá cuánto te costaría conseguir un suscriptor versus lo que vale su LTV.
 
 Una pregunta: ¿hace cuánto vendés ese consumible y cuánto es tu margen por pedido?`},
-  mcCal:{phase:"ManyChat · Calificación",title:"¿Responde? ¿Califica?",role:"auto",
-    rule:`✅ Vende consumible con ciclo de reposición ≤30 días → calificado
-✅ Tiene capital para invertir (o está cerca) → calificado
-❌ Producto sin recurrencia (ropa, tecnología, etc.) → no calificado → nurture
-❌ No tiene producto todavía → no calificado → nurture
-→ Si califica en ambos: notificar setter inmediatamente`},
+  mcCal:{phase:"ManyChat · Espera respuesta",title:"Lead responde → setter aplica tag",role:"setter",
+    what:"ManyChat mandó el recurso y la pregunta de calificación. El lead respondió. Ahora el setter abre el inbox, lee la respuesta, y aplica manualmente el tag que activa la siguiente secuencia. No hay calificación automática — el setter decide.",
+    rule:`El setter abre el inbox de ManyChat y busca conversaciones con:
+#respondio-calificacion (lead que contestó la pregunta de calificación)
+
+Lee la respuesta y aplica el tag correspondiente:
+
+✅ #calificado → activa secuencia de setting desde la cuenta de Manu
+El lead menciona consumible con ciclo ≤30 días (suplemento, cosmético, café, proteína)
+
+❌ #no-calificado → activa nurture pasivo automático
+Producto sin recurrencia o no tiene producto activo
+
+⚠️ #pendiente-setter → setter hace una pregunta más antes de decidir
+Respuesta vaga o señales mixtas
+
+→ Tiempo máximo para revisar: 2 horas desde que el lead respondió
+→ IG Bio: prioritario — revisar primero`},
   ytWa:{phase:"YouTube · Instagram DM",title:"Lead llega por DM desde el video",role:"manu",
     what:"El lead llega al DM de Instagram de Manu desde el link en la descripción del video. El primer mensaje desde la cuenta de Manu siempre referencia el video específico por tema.",
     rule:"Responder desde la cuenta de Manu en máximo 2 horas. El primer mensaje SIEMPRE referencia el video por tema, no por número. Registrar entry_content_id = id del video y entry_channel = youtube.",
@@ -1021,23 +1043,48 @@ Una pregunta: ¿hace cuánto vendés ese consumible y cuánto es tu margen por p
 Hola [NOMBRE], vi que llegaste por el video de [TEMA DEL VIDEO].
 
 Tenes una tienda online con ese producto o lo vendés por otro lado?`},
-  setterAsign:{phase:"Setter · Asignación",title:"Setter recibe el lead",role:"setter",
-    rule:"Responder en máximo 2 horas. Si es lead de IG Bio → prioritario. Los mensajes de setting se envían siempre desde la cuenta de Manu. Nunca desde una cuenta de setter o agencia.",
-    text:`[Notificación interna — no enviar al lead]
+  setterInbox:{phase:"Setter · Inbox ManyChat",title:"El inbox es el sistema de asignación",role:"setter",
+    what:"No hay software externo. ManyChat organiza automáticamente las conversaciones por las etiquetas que ya aplicó. El setter entra al inbox de ManyChat y ve los leads ordenados por tag de entrada y estado de calificación.",
+    rule:`Las etiquetas que ManyChat aplica solas al entrar:
+#entrada-reel — lead llegó por reel
+#entrada-bio — lead llegó por bio (prioritario)
+#entrada-yt — lead llegó desde YouTube
 
-Nuevo lead asignado
+Las que el setter puede ver en la conversación:
+#recurso-enviado — ManyChat ya envió el recurso prometido
+#respondio-calificacion — el lead respondió la pregunta de calificación
 
-Keyword / UTM: [KEYWORD o VIDEO_ID]
-Contenido: [NOMBRE DEL REEL / VIDEO]
-Canal: [IG_REEL / IG_BIO / YOUTUBE]
-Producto mencionado: [CONSUMIBLE]
-Recurso enviado: [SI/NO — cuál]
-Usuario: @[HANDLE]
+Orden de prioridad del inbox:
+1. #entrada-bio (lead más caliente)
+2. #respondio-calificacion (lead que contestó y espera)
+3. #entrada-reel (lead nuevo, ManyChat mandó el recurso)
 
-Subavatar probable:
-S1 (marca en breakeven) · S2 (tratamiento/cosmético) · S3 (importador/MercadoLibre)
+Todo sucede dentro de ManyChat. Sin CRM externo. Sin notificaciones adicionales.`},
+  setterCal:{phase:"Setter · Calificación manual",title:"Setter revisa respuesta y aplica el tag",role:"setter",
+    what:"Después de que ManyChat manda la pregunta de calificación y el lead responde, el setter lee la respuesta en el inbox y aplica manualmente el tag que corresponde. Ese tag activa la siguiente secuencia automática.",
+    rule:`El setter abre la conversación en ManyChat y lee la respuesta del lead.
 
-Todo el setting se hace desde la cuenta de Manu.`},
+✅ CALIFICA — aplica #calificado:
+El producto que menciona es consumible (se gasta y se vuelve a comprar)
+El ciclo de reposición es ≤30 días (suplemento, cosmético, café, proteína)
+Tiene o está cerca de tener capital para invertir
+
+→ Aplicar tag #calificado en ManyChat
+→ ManyChat activa la secuencia de setting desde la cuenta de Manu
+→ El setter toma la conversación y arranca con la apertura (s1)
+
+❌ NO CALIFICA — aplica #no-calificado:
+Producto sin recurrencia (ropa, tecnología, arte, servicios)
+No tiene producto activo todavía
+No quiere salir de MercadoLibre y el capital no alcanza
+
+→ Aplicar tag #no-calificado en ManyChat
+→ ManyChat activa secuencia de nurture pasivo (1 pieza/semana)
+→ No iniciar setting
+
+⚠️ PENDIENTE — aplica #pendiente-setter:
+La respuesta es vaga o hay señales mixtas
+→ El setter hace una pregunta más antes de decidir`},
   s1Reel:{phase:"Setting · Apertura · Reel",title:"Apertura por Reel (keyword única)",role:"manu",trigger:"apertura-reel",
     rule:"Lead llegó por Reel con keyword. Ya recibió el recurso prometido. Referenciar el TEMA del reel y el recurso pedido. Nunca abrir genérico. Desde la cuenta de Manu.",
     text:`Hola [NOMBRE], vi que pediste [RECURSO] en el reel sobre [TEMA DEL REEL].
