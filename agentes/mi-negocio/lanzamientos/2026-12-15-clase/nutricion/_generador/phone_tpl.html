@@ -1,0 +1,184 @@
+<title>Grupo de WhatsApp clase 15/12</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: fila de días arriba; a la izquierda la ficha del día, a la derecha un iPhone con el chat del grupo como se ve en WhatsApp para iOS. El celular tiene su propio modo claro/oscuro. */
+:root{
+  --page:#f3f1ee; --ink:#17201d; --mute:#66706c; --line:#dedad3; --chip:#ffffff; --acc:#1fa855;
+  --sys:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Inter,Arial,sans-serif;
+  /* WhatsApp iOS, claro */
+  --wa-bg:#efeae2; --wa-dot:rgba(0,0,0,.035); --wa-in:#ffffff; --wa-text:#111b21; --wa-time:#667781; --wa-bar:#f6f6f6; --wa-barline:#d1d7db;
+  --wa-date:#ffffff; --wa-datet:#54656f; --wa-sys:#fff3c4; --wa-syst:#54656f; --wa-link:#027eb5; --wa-name:#d9560c; --wa-team:#06917c; --wa-input:#ffffff; --wa-icon:#007aff; --wa-media:#d9dee2;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--page:#121615;--ink:#e7ece9;--mute:#98a39f;--line:#2a3230;--chip:#1b2120;color-scheme:dark}}
+:root[data-theme="dark"]{--page:#121615;--ink:#e7ece9;--mute:#98a39f;--line:#2a3230;--chip:#1b2120;color-scheme:dark}
+.phone.dark{--wa-bg:#0b141a; --wa-dot:rgba(255,255,255,.025); --wa-in:#202c33; --wa-text:#e9edef; --wa-time:#8696a0; --wa-bar:#1f2c34; --wa-barline:#2a3942; --wa-date:#182229; --wa-datet:#8696a0; --wa-sys:#182229; --wa-syst:#ffd279; --wa-link:#53bdeb; --wa-name:#f5873f; --wa-team:#25d3a5; --wa-input:#2a3942; --wa-icon:#00a884; --wa-media:#2a3942}
+*{box-sizing:border-box}
+body{background:var(--page);color:var(--ink);font:15px/1.5 Inter,var(--sys);overflow-x:clip}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header .wrap{padding-block:28px 6px}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--acc);margin:0}
+h1{font:700 clamp(26px,4vw,36px)/1.1 Inter,var(--sys);margin:6px 0 6px;text-wrap:balance}
+.lead{color:var(--mute);margin:0;max-width:62ch}
+.days{display:flex;gap:8px;overflow-x:auto;padding:16px 0 6px;scrollbar-width:thin}
+.days button{flex:none;font:600 14px Inter,var(--sys);color:var(--ink);background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:0 16px;min-height:40px;cursor:pointer}
+.days button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.days button:focus-visible,.seg button:focus-visible,.copyall:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:start;padding-block:14px 60px}
+.info h2{font:700 24px/1.2 Inter,var(--sys);margin:0 0 4px;text-wrap:balance}
+.info .date{color:var(--mute);margin:0 0 16px}
+.info dl{margin:0;display:grid;gap:12px}
+.info dt{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.info dd{margin:2px 0 0}
+.stats{display:flex;gap:20px;margin:18px 0;flex-wrap:wrap}
+.stats div{font-size:13px;color:var(--mute)}.stats b{display:block;font-size:24px;color:var(--ink);font-variant-numeric:tabular-nums}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--chip)}
+.seg button{font:600 13px Inter,var(--sys);border:0;background:none;color:var(--ink);padding:0 14px;min-height:36px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--page)}
+.copyall{margin-left:8px;font:600 13px Inter,var(--sys);border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:10px;padding:0 14px;min-height:36px;cursor:pointer}
+.hint{font-size:13px;color:var(--mute);margin-top:12px}
+/* El iPhone */
+.phone{width:390px;max-width:100%;height:min(844px,calc(100vh - 40px));min-height:620px;border-radius:54px;background:#0e0e10;padding:11px;box-shadow:0 0 0 2px #3a3a3e,0 30px 60px rgba(0,0,0,.25);position:relative}
+.screen{height:100%;border-radius:44px;overflow:hidden;display:flex;flex-direction:column;background:var(--wa-bg);position:relative;font-family:var(--sys)}
+.island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:120px;height:34px;background:#000;border-radius:20px;z-index:3}
+.status{height:50px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 30px 4px 38px;font:600 16px var(--sys);color:var(--wa-text);background:var(--wa-bar);flex:none}
+.status .ic{display:flex;gap:6px;align-items:center;font-size:12px}
+.batt{width:25px;height:12px;border:1.5px solid currentColor;border-radius:4px;position:relative;opacity:.9}.batt::after{content:"";position:absolute;inset:1.5px;width:70%;background:currentColor;border-radius:1.5px}
+.chathead{display:flex;align-items:center;gap:10px;padding:6px 12px 8px;background:var(--wa-bar);border-bottom:.5px solid var(--wa-barline);flex:none;color:var(--wa-text)}
+.back{color:var(--wa-icon);font-size:30px;line-height:1;margin-top:-4px}
+.avatar{width:36px;height:36px;border-radius:50%;background:#0b0b0c;color:#f26a1b;display:grid;place-items:center;font:800 12px var(--sys);flex:none}
+.gname{min-width:0;flex:1}
+.gname b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gname span{display:block;font-size:12px;color:var(--wa-time);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hicons{display:flex;gap:18px;color:var(--wa-icon)}
+.chat{flex:1;overflow-y:auto;padding:8px 10px 14px;background-color:var(--wa-bg);background-image:radial-gradient(var(--wa-dot) 1.4px,transparent 1.6px),radial-gradient(var(--wa-dot) 1.4px,transparent 1.6px);background-size:26px 26px;background-position:0 0,13px 13px;scrollbar-width:none}
+.chat::-webkit-scrollbar{display:none}
+.datechip,.syschip{display:table;margin:10px auto;font-size:12.5px;padding:5px 12px;border-radius:8px;text-align:center;max-width:88%;box-shadow:0 1px .5px rgba(0,0,0,.13)}
+.datechip{background:var(--wa-date);color:var(--wa-datet);font-weight:500}
+.syschip{background:var(--wa-sys);color:var(--wa-syst);line-height:1.35}
+.trigger{display:table;margin:12px auto 4px;font-size:11.5px;font-weight:600;letter-spacing:.02em;color:var(--wa-syst);background:var(--wa-sys);padding:3px 10px;border-radius:999px;max-width:90%;text-align:center}
+.msg{position:relative;max-width:82%;width:fit-content;background:var(--wa-in);color:var(--wa-text);border-radius:8px;padding:6px 8px 7px 9px;margin:2px 0;box-shadow:0 1px .5px rgba(0,0,0,.13);font-size:15px;line-height:1.36;cursor:pointer;overflow-wrap:anywhere}
+.msg.first{margin-top:8px;border-top-left-radius:0}
+.msg.first::before{content:"";position:absolute;left:-7px;top:0;border-top:0 solid transparent;border-right:8px solid var(--wa-in);border-bottom:10px solid transparent}
+.msg .who{display:block;font-size:13px;font-weight:600;color:var(--wa-name);margin-bottom:1px}
+.msg .who.team{color:var(--wa-team)}
+.msg .txt{white-space:pre-wrap}
+.msg .tm{float:right;font-size:11px;color:var(--wa-time);margin:8px 0 -4px 10px;line-height:1}
+.msg a{color:var(--wa-link);text-decoration:none}
+.msg .men{color:var(--wa-link)}
+.msg .ph{color:var(--wa-name);font-weight:600}
+.msg:focus-visible{outline:2px solid var(--wa-icon)}
+.media{border-radius:6px;overflow:hidden;margin:0 -4px 4px;width:250px;max-width:100%;aspect-ratio:4/3;background:var(--wa-media);display:grid;place-items:center;position:relative;padding:14px;text-align:center}
+.media .lbl{font-size:12.5px;color:var(--wa-time);line-height:1.35}
+.media .ico{font-size:26px;display:block;margin-bottom:6px;opacity:.75}
+.media.video{background:linear-gradient(160deg,#1d1d1f,#0b0b0c);aspect-ratio:9/12;width:230px}
+.media.video .lbl{color:#d9d6cf}.media .scr{display:block;font-size:11.5px;color:#b9b5ad;font-style:italic;margin-top:8px;line-height:1.35}
+.play{width:52px;height:52px;border-radius:50%;background:rgba(0,0,0,.55);display:grid;place-items:center;margin:0 auto 8px;color:#fff;font-size:20px;border:1.5px solid rgba(255,255,255,.6)}
+.dur{position:absolute;left:8px;bottom:6px;font-size:11.5px;color:#fff;font-weight:600;display:flex;gap:4px;align-items:center}
+.note{width:210px;height:210px;border-radius:50%;background:linear-gradient(160deg,#2b2b2e,#0b0b0c);display:grid;place-items:center;text-align:center;color:#d9d6cf;font-size:12px;padding:30px;margin:8px 0 2px;position:relative;box-shadow:0 1px .5px rgba(0,0,0,.2);cursor:pointer}
+.note .play{margin-bottom:6px}
+.note .nt{position:absolute;bottom:14px;left:0;right:0;font-size:11px;color:#fff;opacity:.85}
+.noteTime{font-size:11px;color:var(--wa-time);margin:0 0 4px 160px}
+.inputbar{flex:none;display:flex;align-items:center;gap:10px;padding:8px 12px 26px;background:var(--wa-bar);border-top:.5px solid var(--wa-barline);color:var(--wa-icon);font-size:22px}
+.inputbar .field{flex:1;height:34px;border-radius:18px;background:var(--wa-input);border:.5px solid var(--wa-barline);font-size:13px;color:var(--wa-time);display:flex;align-items:center;padding:0 12px}
+.toast{position:absolute;left:50%;bottom:90px;transform:translateX(-50%);background:rgba(0,0,0,.78);color:#fff;font-size:13px;padding:7px 14px;border-radius:999px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:5}
+.toast.on{opacity:1}
+@media (max-width:860px){main .wrap{grid-template-columns:minmax(0,1fr)}.phone{margin:0 auto}}
+@media (max-width:430px){.phone{border-radius:40px;padding:8px;height:min(780px,calc(100vh - 24px))}.screen{border-radius:33px}.island{top:8px}}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+
+<header><div class="wrap">
+<p class="eyebrow">Clase privada · martes 15/12 · 18 hs</p>
+<h1>El grupo de WhatsApp, día por día</h1>
+<p class="lead">Así se ve cada mensaje en el celular, en el orden y a la hora en que sale. Tocá un mensaje para copiarlo. Las imágenes y los videos aparecen como recuadros con la descripción de lo que va.</p>
+<div class="days" id="days" role="group" aria-label="Días"></div>
+</div></header>
+<main><div class="wrap">
+<section class="info" id="info" aria-live="polite"></section>
+<div class="phone" id="phone">
+  <div class="screen">
+    <div class="island" aria-hidden="true"></div>
+    <div class="status"><span>19:41</span><span class="ic"><span aria-hidden="true">📶</span><span class="batt" aria-hidden="true"></span></span></div>
+    <div class="chathead">
+      <span class="back" aria-hidden="true">‹</span>
+      <span class="avatar" aria-hidden="true">G</span>
+      <div class="gname"><b id="gname">Clase Privada – Martes 15 Diciembre 18:00hs</b><span>Manu domz Wsp bsns, Vos y 600 más</span></div>
+      <span class="hicons" aria-hidden="true">📹 📞</span>
+    </div>
+    <div class="chat" id="chat"></div>
+    <div class="inputbar" aria-hidden="true">＋<span class="field">Solo los admins pueden enviar mensajes</span>📷</div>
+    <div class="toast" id="toast">Copiado</div>
+  </div>
+</div>
+</div></main>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>
+(function(){
+  var D=JSON.parse(document.getElementById('data').textContent);
+  var daysEl=document.getElementById('days'),chat=document.getElementById('chat'),info=document.getElementById('info'),phone=document.getElementById('phone'),toast=document.getElementById('toast');
+  var cur=0, theme=null;
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function fmt(s){
+    s=esc(s);
+    s=s.replace(/(https?:\/\/[^\s<]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>');
+    s=s.replace(/(@all)/g,'<span class="men">$1</span>');
+    s=s.replace(/(\[[A-ZÁÉÍÓÚÑ0-9 ,:]+\])/g,'<span class="ph">$1</span>');
+    return s;
+  }
+  function plain(m){return m.k==='text'?m.text:(m.caption||'')}
+  function render(){
+    var d=D[cur]; chat.innerHTML='';
+    var h='<div class="datechip">'+esc(d.label==='Bienvenida'?'Hoy':d.date)+'</div>';
+    if(d.key==='bienvenida')h+='<div class="syschip">🔒 Manu domz Wsp bsns creó el grupo «'+esc(d.group||'Clase Privada – Martes 15 Diciembre 18:00hs')+'»</div>';
+    var last=null;
+    d.msgs.forEach(function(m,i){
+      var t=m.t||'en vivo', from=m.from==='equipo'?'equipo':'manu';
+      if(m.k==='date'){h+='<div class="datechip">'+esc(m.text)+'</div>';last=null;return}
+      if(m.k==='sep'){h+='<div class="syschip">'+esc(m.text)+'</div>';last=null;return}
+      if(m.k==='trigger'){h+='<div class="trigger">'+esc(m.text)+'</div>';last=null;return}
+      if(m.k==='note'){
+        h+='<div class="note" tabindex="0" data-i="'+i+'"><div><div class="play">▶</div>'+esc(m.title||'Nota de video')+'</div><span class="nt">'+esc(m.dur||'')+'</span></div><div class="noteTime">'+esc(t)+'</div>';
+        last=null;
+        if(m.caption){h+=bubble(m.caption,t,from,true,i);last=from}
+        return;
+      }
+      var first=last!==from; last=from;
+      if(m.k==='text'){h+=bubble(m.text,t,from,first,i);return}
+      var inner='';
+      if(m.k==='img')inner='<div class="media"><div><span class="ico">🖼️</span><span class="lbl">'+esc(m.text)+'</span></div></div>';
+      if(m.k==='video')inner='<div class="media video"><div><div class="play">▶</div><span class="lbl">'+esc(m.title||'Video')+'</span></div><span class="dur">🎥 '+esc(m.dur||'')+'</span></div>';
+      h+='<div class="msg'+(first?' first':'')+'" tabindex="0" data-i="'+i+'">'+(first?who(from):'')+inner+(m.caption?'<span class="txt">'+fmt(m.caption)+'</span>':'')+'<span class="tm">'+esc(t)+'</span></div>';
+    });
+    chat.innerHTML=h; chat.scrollTop=0;
+    var n=d.msgs.filter(function(m){return /text|img|video|note/.test(m.k)}).length;
+    var media=d.msgs.filter(function(m){return /img|video|note/.test(m.k)}).length;
+    var times=d.msgs.map(function(m){return m.t}).filter(function(x){return x&&/\d/.test(x)});
+    var infoH='<h2>'+esc(d.sub||d.label)+'</h2><p class="date">'+esc(d.date)+'</p>';
+    infoH+='<div class="stats"><div><b>'+n+'</b>mensajes</div><div><b>'+media+'</b>imágenes y videos</div>'+(times.length?'<div><b>'+esc(times[0])+'</b>primer mensaje</div>':'')+'</div>';
+    if(d.info.length){infoH+='<dl>'+d.info.map(function(x){var p=x.split(':');return '<div><dt>'+esc(p[0])+'</dt><dd>'+esc(p.slice(1).join(':').trim())+'</dd></div>'}).join('')+'</dl>'}
+    if(d.desc)infoH+='<dl><div><dt>Descripción del grupo</dt><dd>'+esc(d.desc)+'</dd></div></dl>';
+    infoH+='<p style="margin:20px 0 0"><span class="seg" role="group" aria-label="Modo del celular"><button type="button" data-th="light">Claro</button><button type="button" data-th="dark">Oscuro</button></span><button class="copyall" type="button" id="copyall">Copiar los textos del día</button></p>';
+    infoH+='<p class="hint">Tocá un mensaje en el celular para copiarlo.</p>';
+    info.innerHTML=infoH;
+    info.querySelectorAll('.seg button').forEach(function(b){b.setAttribute('aria-pressed',String(isDark()===(b.dataset.th==='dark')));b.onclick=function(){theme=b.dataset.th;applyTheme();try{localStorage.setItem('waTheme',theme)}catch(e){}render()}});
+    document.getElementById('copyall').onclick=function(){copy(d.msgs.filter(function(m){return plain(m)}).map(function(m){return (m.t?m.t+' · ':'')+plain(m)}).join('\n\n———\n\n'))};
+    chat.querySelectorAll('.msg').forEach(function(el){el.onclick=function(){var m=d.msgs[+el.dataset.i];var t=plain(m)||m.text;if(t)copy(t)}});
+    daysEl.querySelectorAll('button').forEach(function(b,j){b.setAttribute('aria-pressed',String(j===cur))});
+  }
+  function who(f){return f==='equipo'?'<span class="who team">~ Equipo Génesis</span>':'<span class="who">~ Manu domz Wsp bsns</span>'}
+  function bubble(text,t,from,first,i){return '<div class="msg'+(first?' first':'')+'" tabindex="0" data-i="'+i+'">'+(first?who(from):'')+'<span class="txt">'+fmt(text)+'</span><span class="tm">'+esc(t)+'</span></div>'}
+  function copy(t){
+    function ok(){toast.classList.add('on');setTimeout(function(){toast.classList.remove('on')},1100)}
+    try{navigator.clipboard.writeText(t).then(ok,function(){})}catch(e){}
+  }
+  function isDark(){if(theme)return theme==='dark';var r=document.documentElement.getAttribute('data-theme');if(r)return r==='dark';return matchMedia('(prefers-color-scheme: dark)').matches}
+  function applyTheme(){phone.classList.toggle('dark',isDark())}
+  try{theme=localStorage.getItem('waTheme')}catch(e){}
+  D.forEach(function(d,j){var b=document.createElement('button');b.type='button';b.textContent=d.label;b.onclick=function(){cur=j;try{location.hash=d.key}catch(e){}render()};daysEl.appendChild(b)});
+  function fromHash(){var k=(location.hash||'').slice(1);var j=D.findIndex(function(d){return d.key===k});if(j>=0)cur=j}
+  window.addEventListener('hashchange',function(){fromHash();render()});
+  fromHash();applyTheme();render();
+})();
+</script>

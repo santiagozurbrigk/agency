@@ -1,0 +1,120 @@
+import re,json
+md=open('/home/user/agency/agentes/mi-negocio/lanzamientos/2026-12-15-clase/nutricion/whatsapp-nutricion.md').read()
+lines=md.split('\n')
+days=[];cur=None;time='';pending_video=None;mode=None
+def newday(key,label,date,sub=''):
+    global cur; cur={'key':key,'label':label,'date':date,'sub':sub,'info':[],'msgs':[]}; days.append(cur)
+def add(m):
+    m.setdefault('t',time); cur['msgs'].append(m)
+DAYMAP={
+ 'Bienvenida':('bienvenida','Bienvenida','Al entrar al grupo'),
+ 'DÍA 1':('d1','Mié 9','Miércoles 9 de diciembre'),'DÍA 2':('d2','Jue 10','Jueves 10 de diciembre'),
+ 'DÍA 3':('d3','Vie 11','Viernes 11 de diciembre'),'DÍA 4':('d4','Sáb 12','Sábado 12 de diciembre'),
+ 'DÍA 5':('d5','Dom 13','Domingo 13 de diciembre'),'DÍA 6':('d6','Lun 14','Lunes 14 de diciembre'),
+ 'DÍA 7':('d7','Mar 15 · Clase','Martes 15 de diciembre'),
+}
+i=0
+def clean(s):
+    s=re.sub(r'\*\*(.+?)\*\*',r'\1',s); return s
+while i<len(lines):
+    l=lines[i]
+    if l.startswith('## '):
+        h=l[3:]
+        if h.startswith('Checklist'): break
+        for k,(key,lab,date) in DAYMAP.items():
+            if h.startswith(k):
+                sub=h.split('·',2)[-1].strip() if '·' in h else ''
+                newday(key,lab,date,sub.strip('«»')); time=''; mode=None
+        i+=1; continue
+    if cur is None: i+=1; continue
+    if l.startswith('### Post-clase'):
+        newday('post','Post-clase','Después de la clase'); time=''; i+=1; continue
+    if l.startswith('### Durante'):
+        mode='durante'; cur['msgs'].append({'k':'sep','text':'Durante la clase · lo manda el equipo cuando aparece cada diapositiva'}); i+=1; continue
+    if l.startswith('### Después'):
+        mode=None; cur['msgs'].append({'k':'sep','text':'Después de la clase'}); i+=1; continue
+    if l.startswith('### Antes'): i+=1; continue
+    m=re.match(r'^(?:### |\*\*)(.+?)(?:\*\*)?$',l)
+    hm=re.match(r'^(?:### |\*\*)((?:\d{1,2}:\d{2}(?: a \d{1,2}:\d{2})?|Al cerrar|30 minutos después|Esa noche|Miércoles 16/12 · \d+:\d+|Jueves 17/12 · \d+:\d+|\[FECHA DE CIERRE\] · \d+:\d+))\s*·?\s*(.*?)(?:\*\*)?$',l)
+    if l.startswith(('### ','**')) and hm:
+        if pending_video and not pending_video.get('long'): add(dict(pending_video)); pending_video=None
+        t=hm.group(1); rest=hm.group(2)
+        mm=re.search(r'(\d{1,2}:\d{2})',t); 
+        time=mm.group(1) if mm else t
+        if 'Miércoles 16' in t: cur['msgs'].append({'k':'date','text':'Miércoles 16 de diciembre'})
+        if 'Jueves 17' in t: cur['msgs'].append({'k':'date','text':'Jueves 17 de diciembre'})
+        if 'FECHA DE CIERRE' in t and not any(x.get('text')=='[Fecha de cierre]' for x in cur['msgs']): cur['msgs'].append({'k':'date','text':'[Fecha de cierre]'})
+        if t in ('Al cerrar','30 minutos después','Esa noche'): time={'Al cerrar':'19:35','30 minutos después':'20:05','Esa noche':'22:00'}[t]
+        if '🎥' in rest:
+            d=re.search(r'\(([^)]*)\)',rest); dur=d.group(1) if d else ''
+            kind='note' if re.search(r'[Nn]ota',rest) else 'video'
+            title=re.sub(r'^🎥\s*','',rest); title=re.sub(r'\s*\([^)]*\)','',title).split(':',1)[-1].strip(' «»') if ':' in title else ''
+            pending_video={'k':kind,'dur':dur,'title':title.replace('+ texto','').strip(),'t':time}
+            if 'largo' in rest: pending_video['long']=True; mode='longvideo'
+            # day 7 selfies with Guion: get guion
+        elif '🔗' in rest or '📝' in rest or '🖼️' in rest or '🎁' in rest: pending_video=None
+        i+=1; continue
+    if l.startswith('Grupo abierto') or l.startswith('### 17:00 a 18:00'): pass
+    # bienvenida meta
+    if l.startswith('**Nombre del grupo:**'): cur['group']=l.split(':**')[1].strip(); i+=1; continue
+    if l.startswith('**Descripción del grupo:**'): cur['desc']=l.split(':**')[1].strip(); i+=1; continue
+    if re.match(r'^\*\*(Creencias? que se rompen?|Objetivo|Regalos?):\*\*',l):
+        cur['info'].append(clean(l)); i+=1; continue
+    mb=re.match(r'^\*\*Antes de mandarla:\*\*\s*«(.+)»',l)
+    if mb: add({'k':'text','text':mb.group(1)}); i+=1; continue
+    if l.startswith('🖼️'):
+        tx=l[2:].strip().lstrip('️').strip(); tx=re.sub(r'^\*\*(Imagen|Álbum)[^*]*:\*\*\s*','',tx)
+        add({'k':'img','text':tx}); i+=1; continue
+    if l.startswith('Guion:') and pending_video:
+        g=re.search(r'«(.+)»',l); pending_video['script']=g.group(1) if g else ''
+        if pending_video.get('k')=='video' and 'selfie' in (pending_video.get('title','')+'selfie'):
+            pass
+        i+=1; continue
+    if l.startswith('**Texto que va debajo'):
+        mode='caption'; i+=1; continue
+    if l.startswith('>') and mode=='longvideo':
+        while i<len(lines) and lines[i].startswith('>'): i+=1
+        continue
+    if l.startswith('>'):
+        if mode=='caption': mode=None
+        blk=[]
+        while i<len(lines) and lines[i].startswith('>'):
+            blk.append(lines[i][1:].lstrip()); i+=1
+        text='\n'.join(blk).strip()
+        text=re.sub(r'\n{2,}','\n\n',text)
+        text=clean(text)
+        if pending_video:
+            v=dict(pending_video); v.pop('long',None); v['caption']=text; add(v); pending_video=None
+        else: add({'k':'text','text':text})
+        continue
+    if l.startswith('|') and mode=='durante':
+        cells=[c.strip() for c in l.strip().strip('|').split('|')]
+        if cells[0] not in ('Cuando aparece','---') and not set(cells[0])<=set('-'):
+            cur['msgs'].append({'k':'trigger','text':'Cuando aparece: '+cells[0]})
+            if cells[1] and cells[1]!='—': cur['msgs'].append({'k':'img','text':'Captura: '+cells[1],'t':''})
+            txt=cells[2]
+            q=re.findall(r'«(.+?)»',txt)
+            body='\n'.join(q) if q else txt
+            if '+ link' in txt or '+ [LINK' in txt:
+                body+='\n[LINK CLASE]' if 'APLICACIÓN' not in txt else '\n[LINK APLICACIÓN]'
+            cur['msgs'].append({'k':'text','text':body,'t':'','from':'equipo'})
+        i+=1; continue
+    if l.startswith('- ') and cur['key']=='d6' and time=='17:00':
+        i+=1; continue
+    i+=1
+for d in days:
+    if d['key']=='bienvenida':
+        a,b=d['msgs'][0],d['msgs'][1]
+        d['msgs']=[{'k':'trigger','text':'Solo si se recicla el grupo del 17/11 (va una vez, antes de la bienvenida)'},b,{'k':'trigger','text':'Mensaje fijado'},a]
+    if d['key']=='d6':
+        idx=next(j for j,m in enumerate(d['msgs']) if m.get('t')=='19:00')
+        ins=[{'k':'img','text':'Captura del aviso de las 13:00','t':'16:45'},
+             {'k':'text','text':'Genteee en 15 abrimos el grupo, preparen las preguntas','t':'16:45'},
+             {'k':'sep','text':'17:00 a 18:00 · Grupo abierto: todos pueden escribir. Manu responde cada pregunta citándola, con una nota de video'},
+             {'k':'text','text':'Quedo atento genteee','t':'17:00'},
+             {'k':'note','dur':'1 min','caption':'','title':'Respuesta a una pregunta (citada)','t':'17:05'},
+             {'k':'text','text':'De diez gente, buenas preguntas. Mañana a las 18hs, el link lo mando por acá nada más','t':'18:00'}]
+        d['msgs'][idx:idx]=ins
+json.dump(days,open(__import__('os').path.join(__import__('os').path.dirname(__file__),'wsp.json'),'w'),ensure_ascii=False,indent=1)
+for d in days:
+    print(d['key'],d['label'],len(d['msgs']),[ (m['k'],m.get('t'),(m.get('text') or m.get('caption') or m.get('title') or '')[:40]) for m in d['msgs']][:60])
