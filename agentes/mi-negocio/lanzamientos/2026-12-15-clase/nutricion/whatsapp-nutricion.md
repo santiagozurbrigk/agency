@@ -78,7 +78,7 @@ Todos los mensajes del grupo, del miércoles 9/12 al post-clase. Versión 2 del 
 
 > hasta el martes, todos los días te dejo acá algo para que llegues con la cabeza lista
 >
-> y un regalo 🎁 por día
+> y varios regalos 🎁 en el camino
 
 > 📅 martes 15/12
 >
@@ -100,7 +100,7 @@ Si el grupo se recicla (el del 17/11), **antes** de la bienvenida van estos dos,
 
 **Creencias que se rompen:** «No sé por dónde empezar» · «Tengo que encontrar un winner».
 **Objetivo:** que cada uno vea en qué escalón está y que el winner no es el objetivo.
-**Regalo:** 🆕 El mapa de los 5 escalones.
+**Regalo:** ninguno. El día 1 es solo contenido: el video y los 5 escalones.
 
 ### 12:00 · 📝 Gancho del día
 
@@ -118,7 +118,7 @@ Si el grupo se recicla (el del 17/11), **antes** de la bienvenida van estos dos,
 
 ### 19:00 · 🎥 Video largo (10 min): «Por qué el winner no es lo que buscás»
 
-**Formato:** selfie en el escritorio, con el iPad a mano para mostrar el mapa.
+**Formato:** selfie en el escritorio, con el iPad a mano para mostrar los 5 escalones.
 
 **1. Apertura · SCRIPTED · 90 s**
 
@@ -129,9 +129,8 @@ Si el grupo se recicla (el del 17/11), **antes** de la bienvenida van estos dos,
 
 **2. Promesa del día · SCRIPTED · 60 s**
 
-> Así que si mirás este video hasta el final, te llevás dos cosas.
-> Primero, vas a saber en qué escalón estás. Porque hay un orden para armar un ecommerce que dure, y casi todo el mundo lo hace al revés.
-> Y segundo, te regalo el mapa con los 5 escalones, para que sepas específicamente cuál es tu próximo paso. Es el mismo mapa que vamos a recorrer el martes en la clase.
+> Así que si mirás este video hasta el final, vas a saber en qué escalón estás y cuál es tu próximo paso. Porque hay un orden para armar un ecommerce que dure, y casi todo el mundo lo hace al revés.
+> Son 5 escalones, y son los mismos que vamos a recorrer el martes en la clase.
 
 **3. Historia y casos · IMPROVISADO · 3 a 4 min**
 
@@ -151,7 +150,7 @@ Beats, en este orden:
 
 **5. Cierre · SCRIPTED · 60 s**
 
-> Así que nada, abajo del video te dejo el mapa con los 5 escalones. Fijate en cuál estás y mandámelo por privado, con el número nada más. Te leo yo.
+> Así que nada, fijate en cuál de los 5 escalones estás y mandámelo por privado, con el número nada más. Te leo yo.
 > El martes 15 a las 18 horas, en la clase, recorremos los 5 escalones en vivo, de la A a la Z, y vas a ver cuál es tu próximo paso.
 > Y mañana te cuento el error que comete casi todo el que arranca: elegir el producto pensando en el testeo y no en la marca. Así que nada, te veo mañana.
 
@@ -167,14 +166,16 @@ Beats, en este orden:
 >
 > y a eso le aplicamos el modelo de suscripción, para asegurarnos de que ese cliente nos vuelva a comprar
 
-### 19:05 · 🎁 El regalo
+### 19:05 · 📝 Los 5 escalones (sin regalo: el día 1 es solo contenido)
 
-🖼️ Captura mapa-5-escalones.jpg · El mapa de los 5 escalones (captura del regalo)
+> los 5 escalones 👇
+>
+> 1 · elegir el producto
+> 2 · validarlo y lanzarlo
+> 3 · escalar estable
+> 4 · escalar sin depender de los creativos
+> 5 · clientes que te compran todos los meses
 
-> 🎁 el regalo de hoyy: el mapa de los 5 escalones
->
-> 👉 https://claude.ai/artifact/9daLpibsLR3kJQjUFKThbM
->
 > fijate en cuál estás y mandame el número por privado ⬇️⬇️⬇️
 >
 > te leo yo 🫡
@@ -199,7 +200,7 @@ Beats, en este orden:
 >
 > no salieron a buscar un winner. siguieron el orden: primero el producto, después validar, después escalar estable
 >
-> eso es el mapa de hoy ☝🏻
+> esos son los escalones de hoy ☝🏻
 
 ### 21:30 · 📝 Cierre y adelanto de mañana
 
@@ -1156,7 +1157,6 @@ Las capturas salen de las slides del webinar (https://claude.ai/artifact/6Jgcmmu
 
 | Archivo | Qué muestra | Dónde va |
 |---|---|---|
-| mapa-5-escalones.jpg | Captura del regalo del día 1: el mapa de los 5 escalones | Mié 9 · 19:05 |
 | p053 | «Todos te enseñan este método»: el ciclo del winner | Mié 9 · 12:00 |
 | p026 | El ciclo de la compra única | Jue 10 · 19:00 |
 | p071 | Plata quemada: $36.000 USD en información, +$300.000 USD en prueba y error | Vie 11 · 12:00 |
@@ -1182,10 +1182,10 @@ Las capturas salen de las slides del webinar (https://claude.ai/artifact/6Jgcmmu
 **Todos los videos de Manu, día por día:** `videos-a-grabar.md` (pestaña «Videos a grabar Manu»).
 
 **Grabar antes del miércoles 9/12:**
-- Video largo del día 1 (10 min, selfie con el mapa en el iPad).
+- Video largo del día 1 (10 min, selfie con los 5 escalones en el iPad).
 - Video largo del día 5 (10 min, grabación del panel). Es también el «video: mi panel por dentro».
 - Notas de video de los días 2, 3 y 4 (1 a 2 min cada una, beats arriba).
-- Imágenes: el mapa de los 5 escalones, las 7 preguntas y una captura del simulador con un resultado cargado.
+- Imágenes: las 7 preguntas y una captura del simulador con un resultado cargado.
 
 **Wins del Discord (antes del 9/12):** pedirle permiso a cada uno (Tiago y Santi, Andrés, Nico, Julián, Lionel, Alan, Santi, Santi y Santi) y tapar tienda y producto en cada captura. El detalle y los videos están en `wins-discord.md`.
 

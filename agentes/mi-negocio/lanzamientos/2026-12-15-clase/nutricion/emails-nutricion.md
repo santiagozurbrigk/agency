@@ -25,7 +25,7 @@ Confirmación, un mail por día del miércoles 9/12 al lunes 14/12 (días 1 a 6)
 | # | Cuándo | Header | Sub header |
 |---|---|---|---|
 | 0 | Al registrarse | Todavía NO estás adentro ⚠️ | te falta un paso para la clase del martes 15 👇 |
-| 1 | Mié 9 · 08:30 | El winner no es lo que buscás 👀 | (y te regalo el mapa de los 5 escalones) |
+| 1 | Mié 9 · 08:30 | El winner no es lo que buscás 👀 | (y en cuál de los 5 escalones estás vos) |
 | 2 | Jue 10 · 08:30 | 🤡 «Primero testeo y después armo la marca» | por qué el producto que elegís ya decide si dura |
 | 3 | Vie 11 · 08:30 | No era falta de esfuerzo | (+ la calculadora de cuánto ganás de verdad en cada venta) |
 | 4 | Sáb 12 · 08:30 | POV: facturaste 60M y te quedó −5% 💀 | pero abriste este mail (y te regalo la cuenta del mes que viene) 📈 |
@@ -56,7 +56,7 @@ Te falta un paso: **entrar al grupo de WhatsApp.**
 
 👉 [GRUPO DE WHATSAPP][grupo]
 
-Ahí pasa todo: lo que voy soltando hasta el martes, un regalo por día y el link para entrar a la clase.
+Ahí pasa todo: lo que voy soltando hasta el martes, los regalos y el link para entrar a la clase.
 
 El **martes 15 de diciembre a las 18 hs (Argentina)** te muestro cómo facturo $275M por mes con 40% de margen, con clientes que me compran todos los meses.
 
@@ -81,12 +81,12 @@ Manu
 ## Mail 1 · Día 1 · Miércoles 9/12 · 08:30
 
 **Header:** El winner no es lo que buscás 👀
-**Sub header:** (y te regalo el mapa de los 5 escalones)
+**Sub header:** (y en cuál de los 5 escalones estás vos)
 
 *Te enseñaron a pegar un producto. Nunca te dijeron qué hacés el mes siguiente.*
 
 Holaa, vi que te anotaste a la clase del martes, así que arranco por lo más importante.
-Hasta el martes te voy a mandar un mail por día, y cada uno te deja un regalo en el grupo.
+Hasta el martes te voy a mandar un mail por día, y en el grupo te voy dejando todo lo que necesitás para llegar a la clase.
 
 Casi todos los que me escriben me dicen lo mismo, con distintas palabras:
 
@@ -105,7 +105,7 @@ Lo que hace que algo dure es otra cosa: **que el mismo cliente te vuelva a compr
 
 Pero para llegar ahí hay un orden, y casi todos lo hacen al revés.
 
-Hoy a las **19 hs** te dejo en el grupo un video de 10 minutos donde te lo explico, y **el mapa de los 5 escalones**, para que veas en cuál estás y cuál es tu próximo paso.
+Hoy a las **19 hs** te dejo en el grupo un video de 10 minutos donde te lo explico: **los 5 escalones**, para que veas en cuál estás y cuál es tu próximo paso.
 
 Si no estás, sumate acá 👉 [GRUPO DE WHATSAPP][grupo]
 

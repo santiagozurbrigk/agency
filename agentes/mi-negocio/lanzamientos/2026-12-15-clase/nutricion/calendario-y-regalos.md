@@ -48,7 +48,7 @@ Base de `whatsapp-nutricion.md` y `emails-nutricion.md`. Versión 1 del 02/12/20
 | Día | Creencia que se rompe (narrativa) | Regalo del día | Mail (08:30) | Grupo (12:00 · **19:00** · 21:30) |
 |---|---|---|---|---|
 | 0 · al registrarse | — | (Ninguno. Se pide responder con el escalón) | Confirmación | Bienvenida fijada |
-| 1 · Mié 9/12 | 1 «No sé por dónde empezar» · 2 «Tengo que encontrar un winner» | 🆕 **El mapa de los 5 escalones** | Hay un orden y casi todos lo hacen al revés | Tanda + mapa + «mandame tu escalón» |
+| 1 · Mié 9/12 | 1 «No sé por dónde empezar» · 2 «Tengo que encontrar un winner» | Sin regalo (el día 1 es solo contenido: video + los 5 escalones) | Hay un orden y casi todos lo hacen al revés | Tanda + mapa + «mandame tu escalón» |
 | 2 · Jue 10/12 | 3 «Primero testeo y después armo la marca» | 🆕 **Las 7 preguntas antes de testear un producto** | El producto que elegís ya es la marca | Tanda + checklist |
 | 3 · Vie 11/12 | 4 «Tengo miedo de perder mis ahorros» · 5 «Ya pagué una mentoría y no me sirvió» | ♻️ **La calculadora de cuánto ganás de verdad en cada venta** (la calculadora RI, SAS y SRL) | No era falta de esfuerzo | Tanda + alumnos + calculadora |
 | 4 · Sáb 12/12 | 6 «Para vivir de esto tengo que vender más» | ♻️ **La cuenta de cuánto te entra el mes que viene** (el simulador) | Cuánto entra el mes que viene | Tanda + cuenta 5% → 45% + simulador **por privado con «SIMULADOR»** (respuesta automática) |
@@ -79,7 +79,6 @@ El roadmap no tiene día: se lo manda el setter por privado a los que respondan 
 
 | Día | Regalo | Qué tiene | Por qué ahora | Esfuerzo |
 |---|---|---|---|---|
-| 1 | **El mapa de los 5 escalones** | Una imagen: elegir el producto → validarlo y lanzarlo → escalar estable → escalar sin depender de los creativos → clientes que te compran todos los meses. En cada escalón, «cómo sabés que estás acá» y «tu próximo paso». | Es la estructura de la clase («hoy vas a ver en qué escalón estás»). Contesta «no sé por dónde empezar», y la respuesta «estoy en el 3» es un dato para setting y para el closer (Lite u OS). | Bajo: 1 imagen o 1 artifact |
 | 2 | **Las 7 preguntas antes de testear un producto** | Checklist: ¿se termina y se repone? ¿Se usa todos los días? ¿Deja margen desde la segunda venta? ¿Al cliente le molesta quedarse sin él? ¿Cuántos lo venden igual? ¿Se puede armar marca? ¿Cuánto podés pagar por cliente? | Es la versión manual del regalo 1. El cierre es: «en la clase te regalo el agente que te hace estas preguntas solo». Funciona de adelanto y no le quita nada al regalo en vivo. | Bajo: 1 imagen o 1 PDF |
 | 5 | **Video: mi panel por dentro** (3 a 5 min) | Manu recorre su panel en pantalla: los 3.943, el 7,2%, los cobros del día 1 del mes y el CPA de $50.000 en el Ads Manager. Sin nombre de marca. | Es la prueba de «en Argentina nadie se suscribe» y lo que «ningún mentor te puede mostrar». | Medio: una grabación de pantalla |
 
@@ -108,7 +107,7 @@ Para este lanzamiento o el próximo. Ninguna repite los 3 regalos en vivo.
 | [LINK CLASE] | Link corto propio `applygenesis.com/zoom` que redirige al Zoom (se manda desde 1 hora antes) | Pendiente: crear la redirección |
 | [LINK CALENDARIO] | Link corto `applygenesis.com/calendario` para agendar la clase (o el link de Google Calendar de los mails) | Pendiente |
 | Respuestas automáticas | WhatsApp Business: «SIMULADOR» (día 4) y «REGALOS» (cierre de la clase) | Pendiente: configurar antes del 12/12 |
-| https://claude.ai/artifact/9daLpibsLR3kJQjUFKThbM · https://claude.ai/artifact/AZNT2d6xdVPerM7A2sCUSk · [LINK VIDEO PANEL] | Regalos nuevos: mapa, 7 preguntas, video del panel | Mapa y 7 preguntas publicados (02/12). El video del panel, a grabar |
+| https://claude.ai/artifact/AZNT2d6xdVPerM7A2sCUSk · [LINK VIDEO PANEL] | Regalos nuevos: 7 preguntas, video del panel | 7 preguntas publicado (02/12). El mapa del día 1 se sacó: el día 1 va sin regalo. El video del panel, a grabar |
 | [LINK APLICACIÓN] | Aplicación post-clase (un solo paso: formulario y el equipo contacta) | Confirmado: dominio de la landing + `/aplication` |
 | [LINK REPETICIÓN] | La repetición, disponible hasta el cierre | Confirmado: dominio de la landing + `/replay`. Se baja el viernes 18/12 a las 23:59 |
 | Cierre de la venta | Viernes 18/12 a las 23:59. Bonus: revisión 1 a 1 para todos los que entran y USD 1.000 para los primeros 10 | Confirmado (`ads/post-clase-y-vsl.md`) |

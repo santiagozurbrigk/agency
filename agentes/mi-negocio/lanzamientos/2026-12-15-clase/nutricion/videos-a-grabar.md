@@ -46,8 +46,8 @@ Todos los videos y audios de Manu para el grupo de WhatsApp, día por día: de q
 
 ### 19:00 · Video largo: «Por qué el winner no es lo que buscás» · 10 min · obligatorio
 
-- **De qué es:** por qué buscar un winner es el problema; hay un orden de 5 escalones y casi todos lo hacen al revés. Presenta el regalo del día (el mapa).
-- **Cómo se graba:** selfie en el escritorio, con el iPad a mano para mostrar el mapa de los 5 escalones.
+- **De qué es:** por qué buscar un winner es el problema; hay un orden de 5 escalones y casi todos lo hacen al revés. Cierra pidiendo el número de escalón por privado (el día 1 no tiene regalo).
+- **Cómo se graba:** selfie en el escritorio, con el iPad a mano para mostrar los 5 escalones.
 - **Partes:** apertura (90 s, textual) · promesa (60 s, textual) · su historia y casos (3–4 min, improvisado: su marca en $60M con compra única, el cliente de $60M con −5%) · la idea central (90 s, textual: «un winner te deja un buen mes, no un negocio») · cierre (60 s, textual: «mandame el número de tu escalón por privado»).
 - **Guion:** `whatsapp-nutricion.md` → Día 1 → 19:00.
 
