@@ -87,7 +87,7 @@
     "k": "img",
     "text": "«Todos te enseñan este método»: testeás, pegás el winner, lo escalás, salen competidores, te sube el CPA y otra vez",
     "src": "capturas-webinar/p053.jpg",
-    "slide": "p053",
+    "lab": "Slide p053 del webinar",
     "t": "12:00"
    },
    {
@@ -104,7 +104,9 @@
    },
    {
     "k": "img",
-    "text": "el mapa (los 5 escalones, con «cómo sabés que estás acá» y «tu próximo paso»).",
+    "text": "El mapa de los 5 escalones (captura del regalo)",
+    "src": "capturas-webinar/mapa-5-escalones.jpg",
+    "lab": "Captura del regalo",
     "t": "19:05"
    },
    {
@@ -196,7 +198,7 @@
     "k": "img",
     "text": "El ciclo de la compra única: cada venta te cuesta lo mismo y salís a buscar de nuevo",
     "src": "capturas-webinar/p026.jpg",
-    "slide": "p026",
+    "lab": "Slide p026 del webinar",
     "t": "19:00"
    },
    {
@@ -276,7 +278,7 @@
     "k": "img",
     "text": "Plata quemada: $36.000 USD en información y +$300.000 USD perdidos en prueba y error",
     "src": "capturas-webinar/p071.jpg",
-    "slide": "p071",
+    "lab": "Slide p071 del webinar",
     "t": "12:00"
    },
    {
@@ -305,7 +307,7 @@
     "k": "img",
     "text": "Errores que no tenés que repetir (donde perdí mucha plata)",
     "src": "capturas-webinar/p076.jpg",
-    "slide": "p076",
+    "lab": "Slide p076 del webinar",
     "t": "19:00"
    },
    {
@@ -437,7 +439,7 @@
     "k": "img",
     "text": "Compra única mes a mes: el margen baja y el CPA sube hasta el breakeven",
     "src": "capturas-webinar/p027.jpg",
-    "slide": "p027",
+    "lab": "Slide p027 del webinar",
     "t": "19:00"
    },
    {
@@ -454,7 +456,7 @@
     "k": "img",
     "text": "Compra única vs. suscripción, fila por fila",
     "src": "capturas-webinar/p029.jpg",
-    "slide": "p029",
+    "lab": "Slide p029 del webinar",
     "t": "19:00"
    },
    {
@@ -466,7 +468,7 @@
     "k": "img",
     "text": "El panel: 3.943 activas · $275,2M · 7,2% de bajas",
     "src": "capturas-webinar/p031.jpg",
-    "slide": "p031",
+    "lab": "Slide p031 del webinar",
     "t": "19:00"
    },
    {
@@ -570,7 +572,7 @@
     "k": "img",
     "text": "«Pero Manu, en Argentina nadie se suscribe»: el panel con 3.943 activas y 7,2% de bajas",
     "src": "capturas-webinar/p031.jpg",
-    "slide": "p031",
+    "lab": "Slide p031 del webinar",
     "t": "12:00"
    },
    {
@@ -584,7 +586,7 @@
     "k": "img",
     "text": "La tienda de AG1: así escalaron afuera, con suscripción",
     "src": "capturas-webinar/p036.jpg",
-    "slide": "p036",
+    "lab": "Slide p036 del webinar",
     "t": "19:05"
    },
    {
@@ -750,7 +752,7 @@
     "k": "img",
     "text": "Mismo CPA, mínimo 3 veces más ventas: si tu competencia gasta 50 por cliente y vos podés gastar 75, ganaste",
     "src": "capturas-webinar/p032.jpg",
-    "slide": "p032",
+    "lab": "Slide p032 del webinar",
     "t": "19:00"
    },
    {
@@ -762,7 +764,7 @@
     "k": "img",
     "text": "Tres razones: no dependés de Meta, facturación previsible y mayor margen",
     "src": "capturas-webinar/p040.jpg",
-    "slide": "p040",
+    "lab": "Slide p040 del webinar",
     "t": "19:00"
    },
    {
@@ -794,7 +796,7 @@
     "k": "img",
     "text": "El panel de suscriptores (3.943 · 7,2%)",
     "src": "capturas-webinar/p031.jpg",
-    "slide": "p031",
+    "lab": "Slide p031 del webinar",
     "t": "21:30"
    },
    {
@@ -806,7 +808,7 @@
     "k": "img",
     "text": "El Método B.A.S.E. en zoom out («un poquito de zoom out 👀»)",
     "src": "capturas-webinar/p052.jpg",
-    "slide": "p052",
+    "lab": "Slide p052 del webinar",
     "t": "21:30"
    },
    {
@@ -882,7 +884,7 @@
     "k": "img",
     "text": "El panel de suscriptores",
     "src": "capturas-webinar/p031.jpg",
-    "slide": "p031",
+    "lab": "Slide p031 del webinar",
     "t": "15:00"
    },
    {
@@ -1310,7 +1312,7 @@
     "k": "img",
     "text": "¿Quién soy?: $275M el mes pasado con una de mis marcas · 3.943 suscriptores",
     "src": "capturas-webinar/p012.jpg",
-    "slide": "p012",
+    "lab": "Slide p012 del webinar",
     "t": "20:00"
    },
    {

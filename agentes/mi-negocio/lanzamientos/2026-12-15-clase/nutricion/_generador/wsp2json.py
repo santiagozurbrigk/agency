@@ -66,8 +66,9 @@ while i<len(lines):
     if mb: add({'k':'text','text':mb.group(1)}); i+=1; continue
     if l.startswith('🖼️'):
         tx=l[2:].strip().lstrip('️').strip(); tx=re.sub(r'^\*\*[^*]*:\*\*\s*','',tx)
-        sm=re.match(r'Slide (p\d{3}) · (.*)',tx)
-        if sm: add({'k':'img','text':sm.group(2),'src':'capturas-webinar/'+sm.group(1)+'.jpg','slide':sm.group(1)})
+        sm=re.match(r'Slide (p\d{3}) · (.*)',tx); cm=re.match(r'Captura ([a-z0-9-]+\.jpg) · (.*)',tx)
+        if sm: add({'k':'img','text':sm.group(2),'src':'capturas-webinar/'+sm.group(1)+'.jpg','lab':'Slide '+sm.group(1)+' del webinar'})
+        elif cm: add({'k':'img','text':cm.group(2),'src':'capturas-webinar/'+cm.group(1),'lab':'Captura del regalo'})
         else: add({'k':'img','text':tx})
         i+=1; continue
     if l.startswith('🎥'):

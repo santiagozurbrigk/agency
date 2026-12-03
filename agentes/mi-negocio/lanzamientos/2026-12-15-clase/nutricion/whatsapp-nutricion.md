@@ -169,7 +169,7 @@ Beats, en este orden:
 
 ### 19:05 · 🎁 El regalo
 
-🖼️ **Imagen:** el mapa (los 5 escalones, con «cómo sabés que estás acá» y «tu próximo paso»).
+🖼️ Captura mapa-5-escalones.jpg · El mapa de los 5 escalones (captura del regalo)
 
 > 🎁 el regalo de hoyy: el mapa de los 5 escalones
 >
@@ -1156,6 +1156,7 @@ Las capturas salen de las slides del webinar (https://claude.ai/artifact/6Jgcmmu
 
 | Archivo | Qué muestra | Dónde va |
 |---|---|---|
+| mapa-5-escalones.jpg | Captura del regalo del día 1: el mapa de los 5 escalones | Mié 9 · 19:05 |
 | p053 | «Todos te enseñan este método»: el ciclo del winner | Mié 9 · 12:00 |
 | p026 | El ciclo de la compra única | Jue 10 · 19:00 |
 | p071 | Plata quemada: $36.000 USD en información, +$300.000 USD en prueba y error | Vie 11 · 12:00 |
