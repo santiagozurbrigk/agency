@@ -27,6 +27,8 @@ Todos los mensajes del grupo, del miércoles 9/12 al post-clase. Versión 2 del 
 
 - **Los ganchos de los anuncios vuelven en el grupo:** a las 12:00 de los días 1 a 5 (y a las 19:00 del día 6) va la frase de un anuncio de adquisición (`ads/guiones-ads.md`), el día que se rompe esa creencia. Así el que entró por ese anuncio reconoce lo que lo trajo.
 - **Los datos confirmados de `ads/post-clase-y-vsl.md`:** cierre el **viernes 18/12 a las 23:59**, repetición hasta el cierre, un solo paso (aplicar), regalo 4 (revisión 1 a 1 de tu producto o tu tienda, para todos los que entran) y regalo 5 (USD 1.000 para los primeros 10). Destinos: dominio de la landing + `/aplication` y + `/replay`.
+- **Nada de anunciar a qué hora llega el contenido.** Ningún día arranca con «a las 19 te dejo…»: el primer mensaje del día ya entrega la idea (el gancho del anuncio y la idea central del día). El video y el regalo llegan cuando llegan, sin aviso previo.
+- **Un mensaje por idea:** nada de bloques largos. Cada `>` es un mensaje aparte.
 - **El post-clase va de la mano de los 3 anuncios post-clase:** repetición (mié 16), aplicación (mié 16 y jue 17) y último día (vie 18, con avisos a las 22:00, 23:00 y 23:45).
 
 **Lo que mantenemos nuestro** (Naza no lo tiene): los dashboards de alumnos, el grupo abierto con notas de video, el «no sé si debería mandar esto» y un regalo por día.
@@ -74,7 +76,7 @@ Todos los mensajes del grupo, del miércoles 9/12 al post-clase. Versión 2 del 
 
 > ✅ si ya vendés con marca: cómo escalarla a $100M por mes sin depender de renovar creativos
 
-> hasta el martes, todos los días a las 19hs te dejo acá algo para que llegues con la cabeza lista
+> hasta el martes, todos los días te dejo acá algo para que llegues con la cabeza lista
 >
 > y un regalo 🎁 por día
 
@@ -100,21 +102,17 @@ Si el grupo se recicla (el del 17/11), **antes** de la bienvenida van estos dos,
 **Objetivo:** que cada uno vea en qué escalón está y que el winner no es el objetivo.
 **Regalo:** 🆕 El mapa de los 5 escalones.
 
-### 12:00 · 📝 Arranque
+### 12:00 · 📝 Gancho del día
 
-**Gancho de los anuncios:** B3 y A5 (`ads/guiones-ads.md`). Es la frase que lo trajo al grupo: la retomamos el día que se rompe esa creencia.
+**Gancho de los anuncios:** A5 y B3 (`ads/guiones-ads.md`). El día arranca entregando: nada de «a las 19 te dejo…». Un mensaje por idea.
 
-> genteee cómo va
->
-> hoy arrancamos
->
-> a las 19hs les dejo el primer video. son 10 minutos y toda la semana arranca por acá, véanlo entero
+> genteee cómo va 🫡
 
 > te enseñaron a pegar un producto. nunca te dijeron qué hacés el mes siguiente
+
+> si querés vivir del ecom, un winner no te alcanza
 >
-> si querés vivir del ecom, un winner no te alcanza: te deja un buen mes
->
-> hoy a las 19 te muestro por qué 👀
+> te deja un buen mes. y el mes que viene arrancás de cero otra vez
 
 ### 19:00 · 🎥 Video largo (10 min): «Por qué el winner no es lo que buscás»
 
@@ -218,17 +216,17 @@ Beats, en este orden:
 **Objetivo:** que elija el producto pensando en que se vuelva a comprar, no en que explote.
 **Regalo:** 🆕 Las 7 preguntas antes de testear un producto.
 
-### 12:00 · 📝 Recordatorio
+### 12:00 · 📝 Gancho del día
 
-**Gancho de los anuncios:** A1 y Q1.
+**Gancho de los anuncios:** A1 y Q1. El día arranca entregando: nada de «a las 19 te dejo…». Un mensaje por idea.
 
 > si tu último testeo tuvo buen CTR, buen CPC y cero ventas, no estuviste testeando: estuviste apostando tu plata
->
-> todos te dicen que el mejor nicho es el de químicos. pero casi nadie le saca el máximo provecho
 
-> martes 15, 18 hs. clase en vivo: cómo facturo $275M por mes con clientes que me compran todos los meses, y cómo llegar a tu primer millón por día estable 🫡
+> el problema no es cuánto testeás. es qué producto testeás
+
+> todos te dicen que el mejor nicho es el de químicos. y es verdad: se terminan y hay que reponerlos
 >
-> hoy a las 19 te dejo las 7 preguntas que me hago antes de testear cualquier producto 👀
+> pero casi nadie le saca el máximo provecho: que ese cliente te lo vuelva a comprar a vos
 
 ### 14:00 · 🎥 Nota de video (1 a 2 min)
 
@@ -238,14 +236,14 @@ Beats:
 - «Ya tiré un montón de plata en testeos y no pegué ni uno.» Es lo que más le escriben.
 - El problema no es que testeás poco. Es qué testeás: te enseñaron a buscar algo que explote, no algo que dure.
 - Él trabaja con químicos porque se terminan y hay que reponerlos. El cliente lo va a volver a comprar igual. La pregunta es si te lo compra a vos.
-- A las 19 deja las 7 preguntas.
+- Cierra con la regla: si el producto no se termina o no te lo pueden volver a comprar a vos, no se testea.
 
 **Guion (modo Manu):**
 
 > Una de las cosas que más me escriben es «Manu, ya tiré un montón de plata en testeos y no pegué ni uno».
 > Y la realidad es que el problema no es que testeás poco. Es qué testeás. Te enseñaron a buscar un producto que explote, no uno que dure.
 > Yo trabajo con químicos por una sola razón: se terminan. Es decir, el cliente lo va a tener que volver a comprar sí o sí. La pregunta es si te lo compra a vos o a otro.
-> Así que hoy a las 19 te dejo las 7 preguntas que me hago antes de testear cualquier producto. Si una da que no, no lo testeo, y listo.
+> Así que antes de testear cualquier producto, preguntate dos cosas: ¿se termina? ¿Y me lo pueden volver a comprar a mí? Si una da que no, no lo testeo, y listo.
 
 **Texto debajo:**
 
@@ -322,19 +320,17 @@ Beats:
 **Objetivo:** sacarle la culpa, mostrar prueba de margen y que mire cuánto gana de verdad.
 **Regalo:** ♻️ La calculadora de cuánto ganás de verdad en cada venta.
 
-### 12:00 · 📝 Recordatorio
+### 12:00 · 📝 Gancho del día
 
-**Gancho de los anuncios:** A2 y B2.
+**Gancho de los anuncios:** A2 y B2. El día arranca entregando: nada de «a las 19 te dejo…». Un mensaje por idea.
 
 > sumá todo lo que gastaste en testeos estos últimos 3 meses
->
-> ahora decime qué aprendiste con esa plata
->
-> si la plata para arrancar es la que ahorraste, no la gastes buscando un winner
 
-> martes 15, 18 hs. clase privada en vivo
+> ahora decime qué aprendiste con esa plata
+
+> si la plata para arrancar es la que ahorraste, no la gastes buscando un winner
 >
-> hoy a las 19 te dejo la calculadora que uso para saber cuánto gano de verdad en cada venta. con impuestos incluidos 👀
+> primero hacé la cuenta de cuánto te queda de cada venta. con impuestos
 
 ### 14:00 · 🎥 Nota de video (1 a 2 min)
 
@@ -344,14 +340,14 @@ Beats:
 - Muchos de los que trabajan con él vienen de otra mentoría. Les enseñaron a testear y escalar un winner, y los números no cerraban.
 - No fue falta de esfuerzo. Les enseñaron a mirar la venta de hoy y nadie les enseñó a mirar el margen.
 - El miedo de perder los ahorros tiene sentido: así como se enseña, se pierden.
-- A las 19 muestra lo que pasa cuando un alumno mira bien los números.
+- Cierra con qué hacer: antes de testear otro producto, la cuenta de cuánto te queda de cada venta, con impuestos.
 
 **Guion (modo Manu):**
 
 > Un montón de los que hoy trabajan conmigo vienen de otra mentoría. Y siempre me cuentan lo mismo: les enseñaron a testear, a pegar un winner y a escalarlo. Y los números no cerraban.
 > Y no, no fue falta de esfuerzo. Les enseñaron a mirar lo que es la venta de hoy. Nadie les enseñó a mirar cuánto les queda de esa venta.
 > Entonces, el miedo de perder los ahorros tiene sentido. Así como se enseña, se pierden.
-> Hoy a las 19 te muestro qué pasa cuando un alumno mira bien los números desde el día uno. Te veo ahí.
+> Así que antes de testear otro producto, hacé la cuenta de cuánto te queda de cada venta. Con impuestos. Y ya está, ahí sabés si estás ganando o perdiendo.
 
 **Texto debajo:**
 
@@ -437,17 +433,17 @@ Beats:
 **Objetivo:** que vea con la cuenta de un cliente por qué la plata está en la segunda venta, y que pida el simulador por privado para llevarlo a la clase.
 **Regalo:** ♻️ La cuenta de cuánto te entra el mes que viene (el simulador), **por privado con la palabra «SIMULADOR»**.
 
-### 12:00 · 📝 Recordatorio
+### 12:00 · 📝 Gancho del día
 
-**Gancho de los anuncios:** B5 y O2.
+**Gancho de los anuncios:** B5 y O2. El día arranca entregando: nada de «a las 19 te dejo…». Un mensaje por idea.
 
 > tu sueldo tiene una sola cosa que tu ecommerce no tiene: sabés cuánto te entra el mes que viene
->
-> y si facturás 50 palos por mes o más y a fin de mes no te podés pagar un sueldo, el problema no es la pauta
 
-> martes 15, 18 hs 🚨
+> si facturás 50 palos por mes o más y a fin de mes no te podés pagar un sueldo, el problema no es la pauta
+
+> el problema es que cada venta paga su anuncio
 >
-> hoy a las 19 te muestro la cuenta que hago yo para saber cuánto me entra el mes que viene, antes de prender un solo anuncio
+> y el mes que viene, otra vez
 
 ### 14:00 · 🎥 Nota de video (1 a 2 min)
 
@@ -457,14 +453,14 @@ Beats:
 - «Para vivir de esto tengo que vender más.» Es lo que piensa casi todo el mundo.
 - El cliente que facturó $60M en un mes con −5% de margen: vendía un montón y se estaba fundiendo.
 - Lo que hace todo el mundo: subir el ticket, el 3x1, las cuotas. Sirve un poco, pero cada venta sigue pagando su anuncio.
-- Lo que te deja vivir de esto es saber cuánto entra el mes que viene. Hoy a las 19 hace la cuenta.
+- Lo que te deja vivir de esto es saber cuánto entra el mes que viene: la plata está en la segunda venta.
 
 **Guion (modo Manu):**
 
 > «Para vivir de esto tengo que vender más.» Es lo que piensa casi todo el mundo.
 > Te cuento algo. Un cliente que entró a trabajar conmigo facturó 60 millones de pesos en un mes. Con menos 5% de margen. Es decir, vendía un montón y se estaba fundiendo.
 > ¿Y qué hace todo el mundo ahí? Sube el ticket, arma el 3x1, las cuotas. Sirve un poco, pero cada venta sigue pagando su anuncio. Por ende, vender más no te salva.
-> Lo que te deja vivir de esto es saber cuánto te entra el mes que viene. Hoy a las 19 te hago la cuenta con un solo cliente, y vas a ver dónde está la plata.
+> Lo que te deja vivir de esto es saber cuánto te entra el mes que viene. Y la realidad es que esa plata no está en la primera venta: está en la segunda. Así que nada, no vendas más. Hacé que te vuelvan a comprar.
 
 **Texto debajo:**
 
@@ -557,21 +553,21 @@ Beats:
 **Objetivo:** la oportunidad (afuera ya pasó, acá casi nadie) y la prueba (el panel).
 **Regalos:** ♻️ Los mensajes que hacen que tu cliente te vuelva a comprar solo · 🆕 Video: mi panel por dentro · Adelanto del video de Operaciones (se manda el lunes).
 
-### 12:00 · 📝 Recordatorio
+### 12:00 · 📝 Gancho del día
 
-**Gancho de los anuncios:** O5 y M5.
+**Gancho de los anuncios:** O5 y M5. El día arranca entregando: nada de «a las 19 te dejo…». Un mensaje por idea.
+
+> domingo pero hay data igual jaja
 
 > «manu, en argentina nadie se suscribe»
 >
 > «manu, el modelo de suscripción solo funciona en estados unidos»
->
-> son las dos cosas que más me escribieron esta semana. hoy te las respondo con mi panel, no con un excel
 
-> domingo pero hay data igual jaja
+> son las dos que más me escribieron esta semana
+
+> la respuesta es un número: 3.943 personas me compran todos los meses. acá, en Argentina
 >
-> hoy a las 19 te muestro algo que no conozco otro mentor en Argentina que te pueda mostrar 👀
->
-> martes 15, 18 hs
+> se me da de baja un 7,2% por mes
 
 ### 19:00 · 🎥 Video largo (10 min): «En Argentina nadie se suscribe»
 
@@ -652,8 +648,6 @@ Beats, con la pantalla:
 ### 21:30 · 📝 Cierre y adelanto de mañana
 
 > bueno, parece que lo voy a tener que mandar jajaj
->
-> mañana al mediodía va el video
 >
 > y a las 17hs abro el grupo para que me hagan todas las preguntas antes de la clase. vayan pensando la suya 👀
 >
