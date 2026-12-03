@@ -234,7 +234,7 @@ Cada secuencia nace de **algo que el lead piensa**, en primera persona y entre c
 | 4 | Oportunidad | Texto, con los logos de AG1, Grüns e IM8: «así escalaron las marcas más grandes de afuera: el mismo cliente les compra todos los meses. eso se llama modelo de suscripción.» | — |
 | 5 | Oportunidad | **Foto + texto**, la misma toma. | **Algo así:** «Acá casi todas las marcas que veo le siguen vendiendo una sola vez a cada cliente. El que entra primero se queda con los clientes.» |
 | 6 | Prueba | Captura del costo por compra del Ads Manager, tapada. Texto: «pago $50.000 por cada cliente. y escalo cuando los demás apagan.» `[CARGAR: captura del costo por compra]` | — |
-| 7 | CTA | Texto: «el martes 15 a las 18 te muestro cómo escalar a 100 millones por mes sin renovar creativos todas las semanas. y te regalo el sistema que me los renueva en automático. mandame **ADENTRO**» + sticker de link. | — |
+| 7 | CTA | Texto: «el martes 15 a las 18 te muestro cómo escalar a 100 millones por mes sin renovar creativos todas las semanas. y te regalo el sistema que me los renueva en automático. mandame **ADENTRO**» + sticker de link. Fondo: el flujo del regalo 3 en el iPad (`../../../landing/regalos/regalo-3.webp`). | — |
 
 **Al terminar tiene que pensar:** «Estoy peleando en el lugar equivocado.»
 
@@ -269,7 +269,7 @@ Cada secuencia nace de **algo que el lead piensa**, en primera persona y entre c
 | 1 | Loop | El resultado real de la encuesta del domingo. Texto: «ayer te pregunté. mirá.» `[CARGAR: resultado real]` | — |
 | 2 | Creencia | Fondo negro: «"ya voy a tener tiempo de probarlo."» | — |
 | 3 | Reencuadre | **Foto + texto.** En el escritorio, armando la clase. | **Qué cuenta:** que con un winner el que llega último pierde porque ya está copiado; que acá es al revés: el primero se queda con los clientes, y eso nadie te lo copia. **Algo así:** «Con un winner, el que llega último pierde: ya está copiado. Acá es al revés. El que llega primero se queda con los clientes, y eso nadie te lo copia.» |
-| 4 | Regalos | La pantalla de los 3 regalos del iPad (`../ads/regalos-ipad.html`, captura). Texto: «mañana, para los que estén en vivo: el agente filtro de productos, la estrategia para tu primer millón por día y el sistema que renueva tus creativos.» `[CARGAR: captura de la pantalla de regalos]` | — |
+| 4 | Regalos | Foto del iPad con el tablero de los 3 regalos abierto (pestaña «Los 3» del artifact «Regalos de la clase»; de respaldo, `../../../landing/regalos/todos.webp`). Texto: «mañana, para los que estén en vivo: el agente filtro de productos, la estrategia para tu primer millón por día y el sistema que renueva tus creativos.» Si se quiere una historia más, la 5 es el flujo del agente en el iPad (`regalo-1.webp`) con «este es el agente.». | — |
 | 5 | Qué tener listo | Texto: «para mañana: una hora y media sin interrupciones. compu, no celular. y tus números a mano.» | — |
 | 6 | Contador | Sticker de cuenta regresiva: «clase privada · mar 15 · 18 hs». | — |
 
@@ -311,7 +311,7 @@ Cada secuencia nace de **algo que el lead piensa**, en primera persona y entre c
 | # | Bloque | Pantalla | Qué cuenta Manu |
 | --- | --- | --- | --- |
 | 1 | Creencia | Texto entre comillas: «"los regalos me los mandan igual después."» | — |
-| 2 | Reencuadre | La captura de la pantalla de los 3 regalos, ahora con un candado encima. Texto: «no. son para el que está en vivo.» | — |
+| 2 | Reencuadre | La foto del iPad con los 3 regalos (`../../../landing/regalos/todos.webp`), ahora con un candado encima. Texto: «no. son para el que está en vivo.» | — |
 | 3 | Por qué | **Foto + texto.** En el auto o caminando. | **Algo así:** «No es para apurarte: lo hago así porque quiero que los uses con lo que vemos en la clase, no que te quede un archivo más en la carpeta de descargas.» |
 | 4 | Loop | Sticker de preguntas: «qué querés que te responda hoy en la clase?» | — |
 
@@ -488,10 +488,9 @@ Nada obligatorio: todo es foto + texto. Si prefiere grabar, las historias con **
   - La facturación del mes, tapada (NUT-5).
   - El costo por compra de $50.000 del Ads Manager (NUT-6).
   - Las bajas del 7,2% (NUT-7).
-  - La pantalla de los 3 regalos (NUT-8, CLASE-2).
   - El campus por dentro (POST-3).
   - Los logos de AG1, Grüns e IM8 (NUT-6).
-- **Ya están:** el panel (`../../../landing/ventas/marca-panel.webp`), el dashboard de alumno 05 (`../../../testimonios/alumnos/`) y las capturas del banco de testimonios (abajo).
+- **Ya están:** el panel (`../../../landing/ventas/marca-panel.webp`), el dashboard de alumno 05 (`../../../testimonios/alumnos/`) las capturas del banco de testimonios (abajo) y los tableros de los 3 regalos (`../../../landing/regalos/`: `todos`, `regalo-1`, `regalo-2`, `regalo-3`; salen del artifact «Regalos de la clase»). Mejor foto del iPad con el tablero abierto que la captura plana: se ve real.
 - **En el momento:** las respuestas de las cajas, los resultados de las encuestas, los DMs con ADENTRO, la sala, el chat de la clase, los que entraron y los bonus que quedan.
 
 ## Banco de testimonios
