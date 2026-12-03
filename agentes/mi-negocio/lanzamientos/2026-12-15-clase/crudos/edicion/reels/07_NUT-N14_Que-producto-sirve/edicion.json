@@ -11,13 +11,13 @@
    "n": 2,
    "in": 25.38,
    "out": 28.5,
-   "texto": "El problema no es que testigas poco, es que estás testiando."
+   "texto": "El problema no es que testeás poco, es que estás testeando."
   },
   {
    "n": 3,
    "in": 32.54,
    "out": 34.58,
-   "texto": "Te enseñaron a mojar un producto Winner,"
+   "texto": "Te enseñaron a buscar un producto winner,"
   },
   {
    "n": 4,
@@ -29,7 +29,7 @@
    "n": 5,
    "in": 45.3,
    "out": 48.9,
-   "texto": "y el producto Winner si lo pegás te dura un mes, como muchísimo."
+   "texto": "y el producto winner si lo pegás te dura un mes, como muchísimo."
   },
   {
    "n": 6,
@@ -65,7 +65,7 @@
    "n": 11,
    "in": 96.7,
    "out": 100.12,
-   "texto": "Porque con ese criterio el testigo deja de ser una apuesta,"
+   "texto": "Porque con ese criterio el testeo deja de ser una apuesta,"
   },
   {
    "n": 12,
@@ -77,7 +77,7 @@
    "n": 13,
    "in": 110.54,
    "out": 112.8,
-   "texto": "Porque mirado que me mandan los alumnos que"
+   "texto": "Porque mirá lo que me mandan los alumnos que"
   },
   {
    "n": 14,
@@ -89,43 +89,43 @@
    "n": 15,
    "in": 122.12,
    "out": 129.7,
-   "texto": "Uno arrancó de cero e hizo 1 .7 millones de pesos de facturación en un solo día lanzando su marca con más de un 40 por ciento de margen."
+   "texto": "Uno arrancó de cero e hizo 1,7 millones de pesos de facturación en un solo día lanzando su marca con más de un 40 por ciento de margen."
   },
   {
    "n": 16,
    "in": 138.9,
    "out": 141.98,
-   "texto": "Otro 9 .5 millones con 33 por ciento de margen."
+   "texto": "Otro 9,5 millones con 33 por ciento de margen."
   },
   {
    "n": 17,
    "in": 144.54,
    "out": 147.8,
-   "texto": "Otro 6 .4 millones con un 30 % de margen."
+   "texto": "Otro 6,4 millones con un 30% de margen."
   },
   {
    "n": 18,
    "in": 150.98,
    "out": 154.64,
-   "texto": "Y otro más de 10 millones con más de un 30 % de margen."
+   "texto": "Y otro más de 10 millones con más de un 30% de margen."
   },
   {
    "n": 19,
    "in": 173.68,
    "out": 178.36,
-   "texto": "Y es que ninguno dependió de un producto Buinar, simplemente eligieron bien el producto."
+   "texto": "Y es que ninguno dependió de un producto winner, simplemente eligieron bien el producto."
   },
   {
    "n": 20,
    "in": 188.5,
    "out": 194.3,
-   "texto": "Y para que no tengas que estar adivinando, en la clase te voy a regalar la gente que filtra tu producto antes de que salgas al mercado."
+   "texto": "Y para que no tengas que estar adivinando, en la clase te voy a regalar el agente que filtra tu producto antes de que salgas al mercado."
   },
   {
    "n": 21,
    "in": 200.92,
    "out": 207.18,
-   "texto": "Simplemente le vas a pasar tu producto y te dice si te sirve, si no te sirve o que otros alternativas tenés para poder salir al mercado."
+   "texto": "Simplemente le vas a pasar tu producto y te dice si te sirve, si no te sirve o que otras alternativas tenés para poder salir al mercado."
   },
   {
    "n": 22,
@@ -136,13 +136,102 @@
  ],
  "planos": [
   {
-   "cue": null,
    "t": 0,
    "plano": "cam",
-   "por": "arranque"
+   "por": "no hay material para mostrar arriba: la cara sostiene todo y el enfasis lo hacen el zoom y los graficos"
   }
  ],
- "zooms": [],
- "hook": null,
- "cta": null
+ "zooms": [
+  {
+   "cue": "problema no es",
+   "por": "giro: le da vuelta el diagnostico, no es que testea poco"
+  },
+  {
+   "cue": "te dura un mes",
+   "por": "veredicto sobre el winner, es el numero que tiene que quedar"
+  },
+  {
+   "cue": "ninguno dependio",
+   "por": "giro final: lo que cierra la prueba antes de la oferta"
+  }
+ ],
+ "hook": {
+  "texto": "Ya tiré plata en testeos y no pego ni uno"
+ },
+ "cta": null,
+ "graficos": [
+  {
+   "tipo": "pasos",
+   "cue": "un producto que se termina",
+   "hasta": "por eso es que yo",
+   "texto": "Qué producto sirve",
+   "items": [
+    {
+     "titulo": "Se termina y hay que reponer",
+     "icono": "caja"
+    },
+    {
+     "titulo": "Se usa todos los días",
+     "icono": "rayo"
+    },
+    {
+     "titulo": "Deja margen para la segunda venta",
+     "icono": "dinero"
+    },
+    {
+     "titulo": "Al cliente no le gusta quedarse sin él",
+     "icono": "persona"
+    }
+   ],
+   "por": "lista: son los cuatro criterios del producto, se pueden VER"
+  },
+  {
+   "tipo": "rotulo",
+   "cue": "deja de ser una apuesta",
+   "dur": 2,
+   "icono": "check",
+   "texto": "Dejás de apostar",
+   "por": "veredicto corto, va sobre la camara sin taparla"
+  },
+  {
+   "tipo": "cifra",
+   "t": 38.6,
+   "dur": 6.4,
+   "valores": [
+    "1,7M"
+   ],
+   "etiqueta": "Facturación en un día",
+   "por": "prueba: la cifra justo cuando la dice"
+  },
+  {
+   "tipo": "cifra",
+   "t": 45.0,
+   "dur": 3.1,
+   "valores": [
+    "9,5M"
+   ],
+   "etiqueta": "Facturación en un día",
+   "por": "prueba: la cifra justo cuando la dice"
+  },
+  {
+   "tipo": "cifra",
+   "t": 48.1,
+   "dur": 3.5,
+   "valores": [
+    "6,4M"
+   ],
+   "etiqueta": "Facturación en un día",
+   "por": "prueba: la cifra justo cuando la dice"
+  },
+  {
+   "tipo": "cifra",
+   "t": 51.6,
+   "dur": 4.0,
+   "valores": [
+    "+10M"
+   ],
+   "etiqueta": "Facturación en un día",
+   "por": "prueba: la cifra justo cuando la dice"
+  }
+ ]
 }
