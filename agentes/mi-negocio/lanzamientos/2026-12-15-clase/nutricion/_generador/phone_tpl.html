@@ -38,6 +38,38 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--page)}
 .copyall{margin-left:8px;font:600 13px Inter,var(--sys);border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:10px;padding:0 14px;min-height:36px;cursor:pointer}
 .hint{font-size:13px;color:var(--mute);margin-top:12px}
+/* Videos a grabar Manu */
+.days button.vbtn{border-color:#f26a1b;color:#c2410c}
+.days button.vbtn[aria-pressed="true"]{background:#f26a1b;border-color:#f26a1b;color:#fff}
+.vids{margin-top:26px;border-top:1px solid var(--line);padding-top:18px}
+.vids h3{font:700 17px/1.25 Inter,var(--sys);margin:0 0 4px}
+.vids .sub{color:var(--mute);font-size:13.5px;margin:0 0 12px}
+.vcard{border:1px solid var(--line);background:var(--chip);border-radius:14px;padding:14px 16px;margin:0 0 12px}
+.vcard.opt{border-style:dashed}
+.vtop{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.vtop .hr{font:700 14px Inter,var(--sys);font-variant-numeric:tabular-nums;color:#c2410c}
+.vtop b{font-size:15.5px;line-height:1.3}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 4px}
+.tags span{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+.tags .ob{background:#1fa855;border-color:#1fa855;color:#fff}
+.tags .op{border-style:dashed}
+.vcard dl{margin:8px 0 0;display:grid;gap:6px}
+.vcard dt{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.vcard dd{margin:1px 0 0;font-size:14px}
+.vcard details{margin-top:10px}
+.vcard summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--acc);min-height:32px;display:flex;align-items:center}
+.vcard summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.gtext{white-space:pre-wrap;font-size:14.5px;line-height:1.55;background:var(--page);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:6px 0 8px;max-height:460px;overflow:auto}
+.cpg{font:600 13px Inter,var(--sys);border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:10px;padding:0 14px;min-height:36px;cursor:pointer}
+@media (min-width:861px){.days{flex-wrap:wrap}}
+main.vmode .wrap{grid-template-columns:minmax(0,1fr)}main.vmode .phone{display:none}
+.vt{overflow-x:auto;margin:8px 0 18px}
+.vt table{border-collapse:collapse;width:100%;min-width:620px;font-size:13.5px}
+.vt th,.vt td{text-align:left;vertical-align:top;padding:7px 8px;border-bottom:1px solid var(--line)}
+.vt th{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.vt td:first-child{white-space:nowrap;font-weight:600}
+.vdays{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:0 20px}
+.vdays h4{font:700 15px Inter,var(--sys);margin:16px 0 8px;grid-column:1/-1}
 /* El iPhone */
 .phone{width:390px;max-width:100%;height:min(844px,calc(100vh - 40px));min-height:620px;border-radius:54px;background:#0e0e10;padding:11px;box-shadow:0 0 0 2px #3a3a3e,0 30px 60px rgba(0,0,0,.25);position:relative}
 .screen{height:100%;border-radius:44px;overflow:hidden;display:flex;flex-direction:column;background:var(--wa-bg);position:relative;font-family:var(--sys)}
@@ -114,11 +146,12 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-
 </div>
 </div></main>
 <script id="data" type="application/json">{{DATA}}</script>
+<script id="vdata" type="application/json">{{VIDEOS}}</script>
 <script>
 (function(){
   var D=JSON.parse(document.getElementById('data').textContent);
   var daysEl=document.getElementById('days'),chat=document.getElementById('chat'),info=document.getElementById('info'),phone=document.getElementById('phone'),toast=document.getElementById('toast');
-  var cur=0, theme=null;
+  var cur=0, theme=null, VD=JSON.parse(document.getElementById('vdata').textContent), mainEl=document.querySelector('main');
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function fmt(s){
     s=esc(s);
@@ -128,7 +161,30 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-
     return s;
   }
   function plain(m){return m.k==='text'?m.text:(m.caption||'')}
+  function vcard(v){
+    var ob=/oblig/i.test(v.req);
+    var h='<article class="vcard'+(ob?'':' opt')+'"><div class="vtop"><span class="hr">'+esc(v.hora)+'</span><b>'+esc(v.titulo)+'</b></div>';
+    h+='<div class="tags">'+(v.dura?'<span>'+esc(v.dura)+'</span>':'')+'<span class="'+(ob?'ob':'op')+'">'+(ob?'Obligatorio':'Opcional')+'</span></div>';
+    if(v.fields.length)h+='<dl>'+v.fields.map(function(f){return '<div><dt>'+esc(f[0])+'</dt><dd>'+esc(f[1])+'</dd></div>'}).join('')+'</dl>';
+    if(v.guion)h+='<details><summary>Ver el guion</summary><div class="gtext">'+esc(v.guion)+'</div><button type="button" class="cpg" data-g="'+esc(v.guion)+'">Copiar el guion</button></details>';
+    return h+'</article>';
+  }
+  function bindV(root){root.querySelectorAll('.cpg').forEach(function(b){b.onclick=function(){copy(b.dataset.g)}})}
+  var DAYNAME={d1:'Mié 9',d2:'Jue 10',d3:'Vie 11',d4:'Sáb 12',d5:'Dom 13',d6:'Lun 14',d7:'Mar 15 · Clase',post:'Día de cierre'};
+  function renderVideos(){
+    mainEl.classList.add('vmode');
+    var h='<h2>Videos a grabar Manu</h2><p class="date">Todos los videos y audios de Manu para el grupo, día por día. Los obligatorios tienen borde lleno; los opcionales (wins) van punteados y, si no se graban, la win sale igual en texto.</p>';
+    h+='<div class="vt"><table><thead><tr><th>Día</th><th>Hora</th><th>Qué graba</th><th>Tipo</th><th>Dura</th><th>¿Obligatorio?</th></tr></thead><tbody>'+VD.resumen.map(function(r){return '<tr>'+r.map(function(c){return '<td>'+esc(c)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table></div>';
+    h+='<h3 style="font:700 17px Inter,var(--sys);margin:0 0 4px">Cuándo grabar (4 tandas)</h3><div class="vt"><table><thead><tr><th>Tanda</th><th>Cuándo</th><th>Qué se graba</th><th>Tiempo</th></tr></thead><tbody>'+VD.tandas.map(function(r){return '<tr>'+r.map(function(c){return '<td>'+esc(c)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table></div>';
+    if(VD.reglas)h+='<p class="hint" style="margin:0 0 8px"><b>Para todas las tomas:</b> '+esc(VD.reglas)+'</p>';
+    h+='<div class="vdays">';
+    Object.keys(VD.days).forEach(function(k){h+='<h4>'+esc(DAYNAME[k]||k)+'</h4>'+VD.days[k].map(vcard).join('')});
+    info.innerHTML=h+'</div>'; bindV(info);
+    daysEl.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',String(b.classList.contains('vbtn')))});
+  }
   function render(){
+    if(cur<0){renderVideos();return}
+    mainEl.classList.remove('vmode');
     var d=D[cur]; chat.innerHTML='';
     var h='<div class="datechip">'+esc(d.label==='Bienvenida'?'Hoy':d.date)+'</div>';
     if(d.key==='bienvenida')h+='<div class="syschip">🔒 Manu domz Wsp bsns creó el grupo «'+esc(d.group||'Clase Privada – Martes 15/12 – 18:00')+'»</div>';
@@ -161,7 +217,9 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-
     if(d.desc)infoH+='<dl><div><dt>Descripción del grupo</dt><dd>'+esc(d.desc)+'</dd></div></dl>';
     infoH+='<p style="margin:20px 0 0"><span class="seg" role="group" aria-label="Modo del celular"><button type="button" data-th="light">Claro</button><button type="button" data-th="dark">Oscuro</button></span><button class="copyall" type="button" id="copyall">Copiar los textos del día</button></p>';
     infoH+='<p class="hint">Tocá un mensaje en el celular para copiarlo.</p>';
-    info.innerHTML=infoH;
+    var vv=VD.days[d.key]||[];
+    if(vv.length)infoH+='<section class="vids"><h3>🎥 Videos a grabar Manu · este día</h3><p class="sub">'+vv.length+' video'+(vv.length>1?'s':'')+'. Tocá «Ver el guion» para leerlo o copiarlo.</p>'+vv.map(vcard).join('')+'</section>';
+    info.innerHTML=infoH; bindV(info);
     info.querySelectorAll('.seg button').forEach(function(b){b.setAttribute('aria-pressed',String(isDark()===(b.dataset.th==='dark')));b.onclick=function(){theme=b.dataset.th;applyTheme();try{localStorage.setItem('waTheme',theme)}catch(e){}render()}});
     document.getElementById('copyall').onclick=function(){copy(d.msgs.filter(function(m){return plain(m)}).map(function(m){return (m.t?m.t+' · ':'')+plain(m)}).join('\n\n———\n\n'))};
     chat.querySelectorAll('.msg').forEach(function(el){el.onclick=function(){var m=d.msgs[+el.dataset.i];var t=plain(m)||m.text;if(t)copy(t)}});
@@ -177,7 +235,8 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-
   function applyTheme(){phone.classList.toggle('dark',isDark())}
   try{theme=localStorage.getItem('waTheme')}catch(e){}
   D.forEach(function(d,j){var b=document.createElement('button');b.type='button';b.textContent=d.label;b.onclick=function(){cur=j;try{location.hash=d.key}catch(e){}render()};daysEl.appendChild(b)});
-  function fromHash(){var k=(location.hash||'').slice(1);var j=D.findIndex(function(d){return d.key===k});if(j>=0)cur=j}
+  (function(){var b=document.createElement('button');b.type='button';b.className='vbtn';b.textContent='🎥 Videos a grabar Manu';b.onclick=function(){cur=-1;try{location.hash='videos'}catch(e){}render()};daysEl.appendChild(b)})();
+  function fromHash(){var k=(location.hash||'').slice(1);if(k==='videos'){cur=-1;return}var j=D.findIndex(function(d){return d.key===k});if(j>=0)cur=j}
   window.addEventListener('hashchange',function(){fromHash();render()});
   fromHash();applyTheme();render();
 })();
