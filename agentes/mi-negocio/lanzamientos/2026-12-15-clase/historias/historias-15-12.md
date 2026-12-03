@@ -142,21 +142,22 @@ Cada secuencia nace de **algo que el lead piensa**, en primera persona y entre c
 
 **Creencia:** «Ya tiré un montón de plata en testeos y no pegué ni uno.»
 **Reencuadre:** no testeás poco. Testeás productos que se compran una vez.
-**Tipo:** caso de éxito.
+**Tipo:** caso de éxito. Es el caso del regalo 2: el primer millón por día, estable.
 
 | # | Bloque | Pantalla | Qué cuenta Manu |
 | --- | --- | --- | --- |
-| 1 | Hook | La captura del alumno de $1,7M a pantalla completa, sin texto (`../../../testimonios/alumnos/07-dashboard-34-ordenes-1.7M-facturacion.png`). | — |
-| 2 | Creencia | La misma captura, oscurecida, con el texto encima: «"ya tiré un montón de plata en testeos y no pegué ni uno." eso me dijo cuando arrancó.» | — |
+| 1 | Hook | La captura de $1,8M en el día, a pantalla completa, sin texto (`../../../landing/wins/n-uromend-3.webp`). | — |
+| 2 | Creencia | La misma captura, oscurecida, con el texto encima: «"ya tiré un montón de plata en testeos y no pegué ni uno."» | — |
 | 3 | Por qué tiene sentido | **Foto + texto.** En el balcón. | **Qué cuenta:** que es lo que le pasa a casi todos los que testean a ciegas; que no es falta de ganas: testeás 3 días, no vende, apagás y no sabés por qué. **Algo así:** «Le pasa a casi todos. Testeás tres días, no vende, apagás… y nadie te dice por qué. Y vas al próximo.» |
-| 4 | Reencuadre | Texto: «el problema no era cuánto testeaba. era qué testeaba.» | — |
-| 5 | Prueba | La misma captura. Texto: «arrancó de cero. 1,7 millones en un día, con 43% de margen.» | — |
-| 6 | Prueba | La captura del alumno de $9,5M (`../../../testimonios/alumnos/06-dashboard-177-ordenes-9.5M-facturacion.png`). Texto: «otro: 9,5 millones, 33%. ninguno dependió de un winner.» | — |
-| 7 | CTA | Texto: «el martes 15 a las 18 te muestro qué mirar antes de poner un peso. y si venís, te regalo el agente que filtra tu producto antes de testear. mandame **ADENTRO**» + sticker de link. | — |
+| 4 | Reencuadre | Texto: «el problema no es cuánto testeás. es qué testeás.» | — |
+| 5 | Prueba | La captura de $209.996 (`../../../landing/wins/n-uromend-1.webp`). Texto: «estos dos arrancaron sin producto. 18 de noviembre: 209 mil en el día.» | — |
+| 6 | Prueba | La captura de $1M (`../../../landing/wins/n-uromend-2.webp`). Texto: «dos semanas después: 1 millón.» | — |
+| 7 | Prueba | La captura de $1,8M otra vez. Texto: «2 de diciembre: 1,8 millones. y me escribieron esto: "sin acelerar los procesos, para lograr algo estable".» | — |
+| 8 | CTA | Texto: «el martes 15 a las 18 te muestro qué mirar antes de poner un peso. y si venís, te regalo el agente que filtra tu producto antes de testear. mandame **ADENTRO**» + sticker de link. | — |
 
 **Al terminar tiene que pensar:** «Capaz no es mala suerte: estoy eligiendo mal.»
 
-> Los dos alumnos van sin nombre y sin ninguna palabra de suscripción al lado.
+> Van sin nombre y sin la marca (las capturas ya están recortadas sin el nombre de la tienda). Ninguna palabra de suscripción al lado. Las fechas y la frase salen del canal privado de ellos.
 
 ## NUT-3 · Miércoles 09/12 · 13 hs · Lite
 
@@ -188,13 +189,14 @@ Cada secuencia nace de **algo que el lead piensa**, en primera persona y entre c
 | 2 | Por qué tiene sentido | **Foto + texto.** En el auto estacionado. | **Qué cuenta:** que si lo pensás, tenés derecho a desconfiar; que muchos de los que trabajan con él llegaron así, y lo primero que creían es que el problema eran ellos. **Algo así:** «Tenés todo el derecho a desconfiar. Muchos de los que trabajan conmigo llegaron así. Y lo primero que me decían es que el problema eran ellos, que no le habían puesto suficiente.» |
 | 3 | Reencuadre | Texto: «no era falta de esfuerzo. nadie se había metido en tus números.» | — |
 | 4 | Prueba | La captura del alumno de $10,4M (`../../../testimonios/alumnos/05-dashboard-192-ordenes-10.4M-facturacion.png`). Texto: «10,4 millones en un día. 32% de margen.» | — |
-| 5 | Prueba | La captura del alumno de $6,4M (`../../../testimonios/alumnos/04-dashboard-111-ordenes-6.4M-facturacion.png`). Texto: «6,4 millones. 30%. no les dije "venís bien": nos metimos en la tienda.» | — |
-| 6 | Oportunidad | **Foto + texto**, la misma toma. | **Algo así:** «Y lo que yo hago en mis marcas va un paso más: que eso se repita todos los meses. Ningún mentor en Argentina te habla de esto.» |
-| 7 | CTA | Texto: «no te pido que me creas. venís el martes 15 a las 18, mirás y decidís. mandame **ADENTRO**» + sticker de link. | — |
+| 5 | Prueba | El mensaje de «dupliqué las ventas y salí de break even» (`../../../landing/wins/n-nicolas-1.webp`, con el nombre tapado). Texto: «este vendía y no le quedaba nada.» | — |
+| 6 | Prueba | La captura de 34,25% de margen (`../../../landing/wins/n-nicolas-3.webp`). Texto: «una semana después: 34% de margen. no le dije "venís bien": nos metimos en sus números.» | — |
+| 7 | Oportunidad | **Foto + texto**, la misma toma. | **Algo así:** «Y lo que yo hago en mis marcas va un paso más: que eso se repita todos los meses. Ningún mentor en Argentina te habla de esto.» |
+| 8 | CTA | Texto: «no te pido que me creas. venís el martes 15 a las 18, mirás y decidís. mandame **ADENTRO**» + sticker de link. | — |
 
 **Al terminar tiene que pensar:** «Por lo menos lo voy a mirar.»
 
-> No se nombra ningún mentor. La historia 6 va con foto de Manu, no encima de las capturas de los alumnos: así «que se repita todos los meses» no queda al lado de ellos.
+> No se nombra ningún mentor. La captura de Nicolás dice «optimizando con los tips de José»: esa parte se tapa. La historia 7 va con foto de Manu, no encima de las capturas de los alumnos: así «que se repita todos los meses» no queda al lado de ellos.
 
 ## NUT-5 · Viernes 11/12 · 13 hs · los dos
 
@@ -424,8 +426,9 @@ Las creencias son las que llegaron a la caja. Cada una es un par: la captura de 
 | 2 | Por qué tiene sentido | **Foto + texto**, en el escritorio. | **Qué cuenta:** que es lo que más falta: no la información, sino alguien que mire tu caso y te diga qué haría. **Algo así:** «Es lo que más falta. Información sobra. Lo que no tenés es alguien que mire tu caso y te diga "yo haría esto".» |
 | 3 | Por dentro | Captura del campus por dentro, de lejos y sin que se lea. Texto: «esto es génesis por dentro.» `[CARGAR: captura del campus]` | — |
 | 4 | Por dentro | **Foto + texto**, la misma toma. | **Qué cuenta:** que lo aplicás vos en tu marca, con él al lado; el chat 1 a 1 y los encuentros cada semana; que arranca con la revisión 1 a 1 de tu producto o tu tienda. **Algo así:** «Lo aplicás vos en tu marca, conmigo al lado. Me escribís por chat cuando te trabás y nos vemos todas las semanas. Y arrancamos revisando tu producto o tu tienda, uno a uno.» |
-| 5 | Bonus | Texto: «los primeros 10 que entran se llevan además un bonus de USD 1.000.» (Vale para Lite y para OS.) Si se sabe el número real, abajo: «quedan [N].» `[CARGAR: número real]` | — |
-| 6 | CTA | Texto: «cierra mañana, viernes 18, a las 23:59. aplicá acá» + sticker de link a `/aplication`. | — |
+| 5 | Prueba | La captura de $1,5M y 24 órdenes en el día (`../../../landing/wins/n-alan.webp`). Texto: «antes de entrar no pasaba de 8 o 10 ventas. este día: 24.» | — |
+| 6 | Bonus | Texto: «los primeros 10 que entran se llevan además un bonus de USD 1.000.» (Vale para Lite y para OS.) Si se sabe el número real, abajo: «quedan [N].» `[CARGAR: número real]` | — |
+| 7 | CTA | Texto: «cierra mañana, viernes 18, a las 23:59. aplicá acá» + sticker de link a `/aplication`. | — |
 
 **Al terminar tiene que pensar:** «No voy a estar decidiendo solo.»
 
@@ -488,8 +491,24 @@ Nada obligatorio: todo es foto + texto. Si prefiere grabar, las historias con **
   - La pantalla de los 3 regalos (NUT-8, CLASE-2).
   - El campus por dentro (POST-3).
   - Los logos de AG1, Grüns e IM8 (NUT-6).
-- **Ya están:** el panel (`../../../landing/ventas/marca-panel.webp`) y los dashboards de alumnos 04, 05, 06 y 07 (`../../../testimonios/alumnos/`).
+- **Ya están:** el panel (`../../../landing/ventas/marca-panel.webp`), el dashboard de alumno 05 (`../../../testimonios/alumnos/`) y las capturas del banco de testimonios (abajo).
 - **En el momento:** las respuestas de las cajas, los resultados de las encuestas, los DMs con ADENTRO, la sala, el chat de la clase, los que entraron y los bonus que quedan.
+
+## Banco de testimonios
+
+Sale del artifact de testimonios (03/12). Las capturas están recortadas sin marca en `../../../landing/wins/`. En historias van **sin nombre** y **sin palabras de suscripción al lado**.
+
+| Caso | Qué muestra | Capturas | Dónde se usa | Nombre |
+| --- | --- | --- | --- | --- |
+| Tiago y Santi (marca tapada) | Arrancaron sin producto: $209K el 18/11 → $1M → $1,8M el 02/12. «sin acelerar los procesos, para lograr algo estable» | `n-uromend-1/2/3` | NUT-2 · landing | Falta permiso |
+| Nicolás Escudero | Salió de break even y llegó a 30–35% de margen | `n-nicolas-1/2/3/4` | NUT-4 · landing | Autorizado |
+| Alan Gallucci | «no salía de las 8/10 ventas antes de ingresar» → $1,5M y 24 órdenes en un día | `n-alan` | POST-3 · landing | Falta permiso |
+| Santiago A. Nuñez | $4,9M en un día, $1M de ganancia, 20,8% | `n-santi-n` | Reserva · landing | Falta permiso |
+| Andrés Kette | $2,3M (20,7%) y $6,6M (24,5%) en un día | `n-andres-2`, `w15` | Reserva · landing | Autorizado |
+| Lionel, Julián, Carlos, Santiago B. | 161,2M y 50,8M en el mes; 9,5M y 8,6M en un día | `n-lionel`, `n-resumen`, `n-carlos`, `n-santiago` | Landing | Julián: falta permiso |
+| Tiziano, Martin Russo, Luis Arce, Maxi Tamiano | Wins solo en texto | — | Reserva para POST-2 si llega «esto es real?» | Falta permiso |
+
+**José Zelaya no va como alumno:** es mentor. Sus capturas (45M en un día, 1000M en noviembre) no se usan como testimonio.
 
 ## Decisiones (03/12)
 
@@ -507,3 +526,4 @@ Nada obligatorio: todo es foto + texto. Si prefiere grabar, las historias con **
 2. **¿El link de la clase va en historias desde las 17:50?** Igual que el 17/11: con el link directo, el que no se anotó entra sin quedar medido.
 3. **Quién sube las historias durante la clase.**
 4. **La frase de POST-3** («qué decisión tomarías?») viene del onboarding: confirmar que se puede atribuir a alguien que trabaja con Manu.
+5. **Permisos de los testimonios nuevos:** Tiago y Santi, Alan, Santiago Nuñez y Julián. En historias van sin nombre igual; en la landing, sin nombre hasta que digan que sí.
