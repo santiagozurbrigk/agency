@@ -126,7 +126,7 @@ P.D. Hace un mes, Tiago y Santi no tenían producto. El 18/11 cerraron su primer
 **Header:** 🤡 «Si testeo suficientes productos, en algún momento uno pega»
 **Sub header:** por qué terminás de testear en cero
 
-*Si apagaste 20 testeos y hoy no sabés decirme por qué no funcionó ninguno, no estuviste testeando: estuviste apostando a un producto. Y lo peor no es la plata: es que no estás adquiriendo criterio.*
+*Si apagaste 20 testeos y hoy no sabés decirme por qué no funcionó ninguno, no estuviste testeando: estuviste apostando a un producto. Y lo peor no es que perdiste plata: es que no estás adquiriendo criterio.*
 
 Holaa. Ayer te prometí contarte el error que comete casi todo el que arranca.
 

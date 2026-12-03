@@ -205,7 +205,7 @@ Beats, en este orden:
 >
 > estuviste apostando a un producto
 
-> y lo peor no es la plata
+> y lo peor no es que perdiste plata
 >
 > es que no estás adquiriendo criterio. cada testeo termina y vos quedás en cero
 
