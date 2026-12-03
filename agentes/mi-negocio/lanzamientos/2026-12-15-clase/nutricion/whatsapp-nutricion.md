@@ -6,6 +6,7 @@ Todos los mensajes del grupo, del miércoles 9/12 al post-clase. Versión 2 del 
 
 - Días 1 y 5: **video largo (10 min)** con su texto de respaldo, para el que no lo mira.
 - Días 2, 3, 4 y 6: **4 toques**: recordatorio (12:00) · nota de video (14:00) · **tanda fuerte con el regalo (19:00)** · cierre con el adelanto de mañana (21:30).
+- Días 1 a 4 a las 20:30, el lunes a las 12:30 y a las 18:05: **una win del Discord** con su captura, la del día de la creencia que rompe (`wins-discord.md`). Si Manu prefiere, la manda en video (ideas V1 a V7).
 - Día 6 a la noche: **«en fin, mañana es la clase»** con las promesas ✅, cada una con su imagen.
 - Día 7: la escalera del día de la clase (2 h, 1 h, 30, 20, 15, 10, 5, arrancamos), los recordatorios en vivo con captura, los dos pasos para aplicar y el cierre con los regalos por privado.
 - La tanda de las 19:00 es la que anuncian los mails de la mañana. **No se mueve.**
@@ -151,6 +152,28 @@ Beats, en este orden:
 >
 > te leo yo 🫡
 
+### 20:30 · 🖼️ Win de la comunidad: Tiago y Santi
+
+**Si Manu lo manda en video:** idea V1 en `wins-discord.md` (reemplaza a estos mensajes).
+
+> pov: hace un mes tiago y santi no tenían producto
+
+🖼️ Captura 18/11 · $209.996 · 4 pedidos (w4083_0)
+
+> 18/11, su primer día fuerte. 4 pedidos
+
+🖼️ Captura 02/12 · $1,8M · 27 pedidos (w4463_0)
+
+> 02/12: «1,8 M terminamos hoy»
+>
+> dos semanas después
+
+> y lo que más me gustó no es el número. es lo que escribieron: «sin acelerar los procesos para lograr algo estable»
+>
+> no salieron a buscar un winner. siguieron el orden: primero el producto, después validar, después escalar estable
+>
+> eso es el mapa de hoy ☝🏻
+
 ### 21:30 · 📝 Cierre y adelanto de mañana
 
 > ya me llegaron un montón de escalones jaja
@@ -232,6 +255,25 @@ Beats:
 > le pasás tu producto y te dice si lo podés testear o no, antes de gastar un peso en pauta
 >
 > es solo para los que estén en vivo 🫡
+
+### 20:30 · 🖼️ Win de la comunidad: Andrés
+
+**Si Manu lo manda en video:** idea V2 en `wins-discord.md`.
+
+> mirá lo que me mandó andrés al canal 👇
+
+🖼️ Reporte 02/11 · 94 órdenes · $6,6M · ganancia $1,6M · 24,5% (w0516_0)
+
+> «me quedé ahiii de las 100» jaja
+>
+> 94 pedidos en un día. 1,6 millones de ganancia. 24,5% de margen
+
+> y el comentario en el canal el día anterior: «hermoso margen, sin meli y siendo RI»
+>
+> sin meli = vende con su marca, no compitiendo por precio con 40 publicaciones iguales
+> siendo RI = con todos los impuestos adentro
+>
+> el producto que elegís y cómo lo vendés ya decide cuánto te queda
 
 ### 21:30 · 📝 Cierre y adelanto de mañana
 
@@ -317,6 +359,28 @@ Beats:
 > 👉 https://claude.ai/artifact/KAMUYWeZ3epgDLnT3ReQuY
 >
 > cargás tus números y te dice tu margen real. hacela antes del martes
+
+### 20:30 · 🖼️ Win de la comunidad: Nico
+
+**Si Manu lo manda en video:** idea V3 en `wins-discord.md`.
+
+> te acordás del «tengo miedo de perder mis ahorros»?
+>
+> nico entró facturando unos 40 millones por mes. cuando le preguntamos su traba escribió: «margen de ganancia bajo y otros días pérdida»
+
+🖼️ Captura #wins 31/10 · $4,06M · 61 pedidos (w0373_0)
+
+> a las dos semanas: «aumenté las ventas al doble y salí de break even»
+
+🖼️ Captura 07/11 · 52 órdenes · $3,3M · ganancia $998,7K · 30,6% (w2795_0)
+
+> y una semana después: «casi llego al palo profit por primera vez»
+>
+> 30% de margen
+
+> no fue falta de esfuerzo. le faltaba mirar el margen
+>
+> si hiciste la calculadora y te dio bajo, estás donde estaba nico hace un mes
 
 ### 21:30 · 📝 Cierre y adelanto de mañana
 
@@ -408,6 +472,28 @@ Beats:
 > acá lo tenés 🎁 👉 https://claude.ai/artifact/Da322JsJroGQQVhEQMDPHm?sk=M53fse_xVzsmn2nVJZzDCQ
 >
 > cuando lo cargues mandame la captura y contame qué vendés y cada cuánto se termina. te digo si sirve para esto 🫡
+
+### 20:30 · 🖼️ Win de la comunidad: Julián y Lionel
+
+**Si Manu lo manda en video:** idea V4 en `wins-discord.md`.
+
+> hoy hablamos de lo que te queda, no de lo que facturás
+>
+> así que mirá la línea de abajo de estos dos 👇
+
+🖼️ Julián · octubre · $50,8M · profit $11,7M · 23,1% (w0387_0)
+
+> julián, octubre: 50,8 millones. le quedaron 11,7. 23,1% de margen
+>
+> y lo que escribió: «más allá del número, me quedo con todo lo que aprendí»
+
+🖼️ Lionel · octubre · $161,2M · ganancia $34,2M · 21,2% (w0389_0)
+
+> lionel, octubre: 161 millones. ganancia: 34,2 millones
+
+> todo el mundo te muestra la línea de arriba
+>
+> la que te cambia la vida es la de abajo
 
 ### 21:30 · 📝 Cierre y adelanto de mañana
 
@@ -540,6 +626,14 @@ Beats, con la pantalla:
 
 > pov: josé un día de cyber 🐐
 
+🖼️ José · 1–30/11 · 17.092 órdenes · $1.000,3M (w0317_0)
+
+> y así cerró noviembre. mil millones en un mes
+>
+> josé es el que les responde en el canal todos los días. lo que te mostramos no es teoría
+
+**Si Manu lo manda en video:** idea V5 en `wins-discord.md`.
+
 > es la información que no te cuenta nadie que hace ecom. la forma real de escalar a +$100M por mes, la misma estructura que usa josé
 >
 > 🎁 cómo se organiza por dentro una marca de $100M por mes
@@ -564,6 +658,30 @@ Beats, con la pantalla:
 - Las preguntas que salieron el 16/11 y conviene tener pensadas: «vendo un producto que no se termina» · «en mi país no va» · «¿puede convivir con la compra única?» · «¿arranco con compra única o directo con suscripción?» · «mi rubro es de precio».
 - 18:00: se cierra. «de diez gente, buenas preguntas. mañana a las 18hs, el link lo mando por acá nada más».
 - **Setting:** cada uno que preguntó es un lead caliente. Anotarlo en el campus con su pregunta.
+
+### 18:05 · 🖼️ El muro de noviembre (para el «esto me sirve a mí?»)
+
+**Si Manu lo manda en video:** idea V6 en `wins-discord.md`.
+
+> para los que preguntaron «esto me sirve a mí?»
+>
+> esto es lo que me mandaron al canal de wins en noviembre 👇
+
+🖼️ Alan · $1,5M · 24 órdenes · 16,95% (w0382_0)
+
+> alan: «no salía de las 8/10 ventas antes de ingresar». ese día, 24
+
+🖼️ Santi · cyber 2–4/11 · $8,6M · ganancia $2,1M · 24,4% (w0381_0)
+
+> santi: «así cerramos el cyber por acá». 2,1 millones de ganancia en 3 días
+
+🖼️ Santi y Santi · 26/11 · $4,9M · ganancia $1,0M · 20,8% (w1202_0)
+
+> y santi y santi: un millón de ganancia en un día
+
+> ninguno tiene una cuenta mágica. tienen un orden y miran los números todos los días
+>
+> mañana a las 18 te muestro ese orden 🫡
 
 ### 19:00 · 📝 Por qué ahora + resumen de la semana
 
@@ -802,7 +920,7 @@ Lo maneja **[QUIÉN MANEJA EL GRUPO]**, desde el celu de Manu y en primera perso
 | La escalera (escalón 1 y 2) | La escalera | «@all estamos mostrando por qué el winner no es lo que buscás» «si estás arrancando, esto es para vos 👉» + link + @all aparte |
 | El panel de Manu | El panel (3.943 · 7,2%) | «@all ya estamos mostrando el panel por dentro: 3.943 personas que compran todos los meses» «esto no te lo muestra ningún mentor en Argentina 👉» + link + @all aparte |
 | Antes del caso de −5% a 40% | La diapositiva anterior | «@all estamos por mostrar cómo una marca pasó de −5% a 40% de margen sin vender más» «si estás afuera, te lo estás perdiendo 👉» + link + @all aparte |
-| Un caso de alumno | El dashboard del alumno | «@all quienes están adentro saben que esta data es invaluable 🔥» «no te quedes afuera 👉» + link + @all aparte |
+| Un caso de alumno | El caso en pantalla (o, si no hay, la captura de Tiago y Santi $1,8M o la de Nico 30,6%) | «@all quienes están adentro saben que esta data es invaluable 🔥» «no te quedes afuera 👉» + link + @all aparte |
 | La diapositiva de los regalos | Los 3 regalos | «@all acabamos de mostrar los 3 regalos 🎁» «son solo para los que están adentro 👉» + link + @all aparte |
 | Si se entrega un regalo en vivo | La entrega | «@all primer regalo entregado 🎁» «solo para los que están adentro 👉» + link + @all aparte |
 | Antes del Método B.A.S.E. (a la hora, aprox.) | La diapositiva anterior | «@all última llamada 🚪» «estamos por mostrar el Método B.A.S.E.: cómo se arma en tu marca paso a paso 👉» + link + @all aparte |
@@ -889,6 +1007,12 @@ Si hay otra clase, ese día se cambia el nombre del grupo a la próxima fecha (c
 
 **[FECHA DE CIERRE] · 12:30**
 
+**Si Manu lo manda en video:** idea V7 en `wins-discord.md`.
+
+🖼️ La última captura que manden Tiago y Santi al canal [ACTUALIZAR el día anterior], al lado de la del 18/11.
+
+> hace un mes tiago y santi no tenían producto. esto me mandaron ayer
+
 > gente, hoy a la noche cierra Génesis
 >
 > quedan [LUGARES] lugares. si todavía no aplicaste, hoy es el día
@@ -914,6 +1038,8 @@ Si hay otra clase, ese día se cambia el nombre del grupo a la próxima fecha (c
 - Video largo del día 5 (10 min, grabación del panel). Es también el «video: mi panel por dentro».
 - Notas de video de los días 2, 3 y 4 (1 a 2 min cada una, beats arriba).
 - Imágenes: el mapa de los 5 escalones, las 7 preguntas y una captura del simulador con un resultado cargado.
+
+**Wins del Discord (antes del 9/12):** pedirle permiso a cada uno (Tiago y Santi, Andrés, Nico, Julián, Lionel, Alan, Santi, Santi y Santi) y tapar tienda y producto en cada captura. El detalle y los videos están en `wins-discord.md`.
 
 **Configurar antes del sábado 12/12:**
 - WhatsApp Business: respuestas automáticas a «SIMULADOR» y «REGALOS» (textos arriba). Si no se puede automatizar, dejarlas como respuestas rápidas.

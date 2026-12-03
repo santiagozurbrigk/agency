@@ -11,6 +11,7 @@ Confirmación, un mail por día del miércoles 9/12 al lunes 14/12 (días 1 a 6)
 - Hay repetición: no va «sin grabación». La urgencia es que **los 3 regalos son solo para los que estén en vivo**.
 - Los mails dicen la misma hora que el grupo (19 hs). En noviembre decían 13:00 y el grupo publicaba a la noche.
 - Los mismos números en todos los mails: $275M, 40%, 3.943, 7,2%, $50.000, 5% → 45%.
+- Cada mail de los días 1 a 6 (y el de las 15:00 del martes) cierra con una **P.D. con una win del Discord** y su captura, la misma que va ese día en el grupo (`wins-discord.md`). **[PERMISO]** de cada uno antes de mandar.
 - Las respuestas al mail son para setting: el escalón (mail 0 y día 1), qué vende y cada cuánto se termina (día 4), su número del simulador (día 4).
 
 **Links:** el grupo es el del 17/11 hasta que se confirme si se recicla (ver `calendario-y-regalos.md`). [AGENDA] es un evento de Google Calendar del martes 15/12 de 18 a 19:30 hs (Argentina). El link completo está al final del archivo.
@@ -106,6 +107,10 @@ Mañana te cuento el error que comete casi todo el que arranca.
 
 Manu
 
+P.D. Hace un mes, Tiago y Santi no tenían producto. El 18/11 cerraron su primer día fuerte: 4 pedidos. El 2/12 me escribieron «1,8 M terminamos hoy», y abajo: «sin acelerar los procesos para lograr algo estable». No buscaron un winner: siguieron el orden.
+
+[CAPTURA: Tiago y Santi · 02/12 · $1,8M · 27 pedidos (w4463_0)]
+
 ---
 
 ## Mail 2 · Día 2 · Jueves 10/12 · 08:30
@@ -139,6 +144,10 @@ Y el martes, en la clase, te regalo **el agente que te hace estas preguntas solo
 Mañana, para el que ya gastó plata en testeos o en una mentoría y no le funcionó.
 
 Manu
+
+P.D. Andrés, un día de noviembre: 94 pedidos y $1,6M de ganancia. 24,5% de margen. El comentario en su canal: «hermoso margen, sin meli y siendo RI». Con marca propia no competís por precio, y ese margen ya tiene los impuestos adentro.
+
+[CAPTURA: Andrés · 02/11 · 94 órdenes · $6,6M · 24,5% (w0516_0)]
 
 ---
 
@@ -177,6 +186,10 @@ Mañana te muestro de dónde sale la plata para vivir de esto. Spoiler: no es ve
 
 Manu
 
+P.D. Nico entró facturando unos $40M por mes. Su traba, textual: «margen de ganancia bajo y otros días pérdida». Tres semanas después me escribió «casi llego al palo profit por primera vez»: $3,3M en un día con 30% de margen. No fue falta de esfuerzo.
+
+[CAPTURA: Nico · 07/11 · $3,3M · ganancia $998,7K · 30,6% (w2795_0)]
+
 ---
 
 ## Mail 4 · Día 4 · Sábado 12/12 · 08:30
@@ -210,6 +223,10 @@ Te lo dejo hoy a las **19 hs** en el grupo 👉 [GRUPO DE WHATSAPP][grupo]
 Mañana, la que más me dicen: «en Argentina nadie se suscribe».
 
 Manu
+
+P.D. Mirá siempre la línea de abajo. Julián facturó $50,8M en octubre y le quedaron $11,7M (23,1%). Lionel facturó $161,2M y le quedaron $34,2M. La de arriba es la que todos muestran. La de abajo es la que te cambia la vida.
+
+[CAPTURA: Julián · octubre · profit $11,7M (w0387_0)] [CAPTURA: Lionel · octubre · ganancia $34,2M (w0389_0)]
 
 ---
 
@@ -249,6 +266,10 @@ Mañana te paso lo que tenés que tener listo para la clase.
 
 Manu
 
+P.D. José, el que trabaja conmigo en Génesis y el que responde en el canal todos los días, cerró noviembre con 17.092 pedidos: $1.000M en un mes. Lo que te mostramos no es teoría de hace cinco años. Es lo que hacemos hoy.
+
+[CAPTURA: José · 1–30/11 · $1.000,3M (w0317_0)]
+
 ---
 
 ## Mail 6 · Día 6 · Lunes 14/12 · 08:30
@@ -287,6 +308,10 @@ Para mañana tené listo: una hora y media sin interrupciones, la compu (no el c
 
 Manu
 
+P.D. Lo que me mandaron al canal en noviembre: Alan, que «no salía de las 8/10 ventas antes de ingresar», cerró un día con 24 y $1,5M. Santi cerró el cyber con $2,1M de ganancia en 3 días. Santi y Santi, $1M de ganancia en un día. No es un caso aislado: es un orden. Mañana te lo muestro.
+
+[CAPTURAS: Alan (w0382_0) · Santi (w0381_0) · Santi y Santi (w1202_0)]
+
 ---
 
 ## Día 7 · Martes 15/12 · La escalera de 9 mails
@@ -320,6 +345,10 @@ Acordate: el agente filtro de productos, la estrategia para tu primer millón po
 Nos vemos a las 18.
 
 Manu
+
+P.D. Carlos me mandó esto al canal con una sola palabra: «Ayer». $9,5M facturados y $1,4M de ganancia, +140% contra el día anterior. Hoy a las 18 te muestro cómo.
+
+[CAPTURA: Carlos · 05/11 · ganancia $1,4M (w0379_0)]
 
 ### Mail 9 · 16:30
 
