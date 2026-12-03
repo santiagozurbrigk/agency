@@ -1,15 +1,30 @@
 # Nutrición de WhatsApp · clase del 15/12
 
-Todos los mensajes del grupo, del miércoles 9/12 al post-clase. Versión 1 del 02/12/2026. Calendario, regalos y números en `calendario-y-regalos.md`.
+Todos los mensajes del grupo, del miércoles 9/12 al post-clase. Versión 2 del 03/12/2026, corregida con el análisis del grupo de Naza Gamero. Calendario, regalos y números en `calendario-y-regalos.md`.
 
-**Estructura** (agentes `limitless-contenido-dia-nutricion` y `limitless-mensajes-dia-webinar`, con lo que funcionó en el grupo del 17/11):
+**Estructura** (agentes `limitless-contenido-dia-nutricion` y `limitless-mensajes-dia-webinar`, con lo que funcionó en el grupo del 17/11 y lo que hace Naza):
 
 - Días 1 y 5: **video largo (10 min)** con su texto de respaldo, para el que no lo mira.
 - Días 2, 3, 4 y 6: **4 toques**: recordatorio (12:00) · nota de video (14:00) · **tanda fuerte con el regalo (19:00)** · cierre con el adelanto de mañana (21:30).
-- Día 7: la escalera del día de la clase (antes, durante y después).
+- Día 6 a la noche: **«en fin, mañana es la clase»** con las promesas ✅, cada una con su imagen.
+- Día 7: la escalera del día de la clase (2 h, 1 h, 30, 20, 15, 10, 5, arrancamos), los recordatorios en vivo con captura, los dos pasos para aplicar y el cierre con los regalos por privado.
 - La tanda de las 19:00 es la que anuncian los mails de la mañana. **No se mueve.**
 
-**Voz de Manu en el grupo** (calcada del grupo del 17/11 y de la referencia de Naza): mensajes cortos, una idea por mensaje, sin «¿» de apertura, casi sin punto final, letras estiradas al saludar («Genteee», «Buenaaas»), «ja», «literalmente», «por ende», «tal cual». Emojis: 🫡 👀 🚨 🎁 💀 ✅ 👇. Una idea larga se parte en varios mensajes seguidos. Cada bloque `>` de este documento es **un mensaje aparte**.
+**Qué cambió en la versión 2 (lo que copiamos de Naza):**
+
+1. **Estilo:** minúsculas, sin punto final, una idea por línea. MAYÚSCULAS solo en los avisos de tiempo («1 HORA 🚨», «5 MINUTOS»).
+2. **Emojis con una función fija:** ✅ = lo que vas a ver · 🎁 = regalo · 🎁✅ = regalo de la clase · 🚨 = urgencia · 👉 = antes de cada link · ⬇️⬇️⬇️ = «mandame por privado» · 🔴 = en vivo · ⏳ ⏰ = tiempo · 🫡 = saludo · ❌ = lo que no necesitás.
+3. **Cada promesa ✅ va con una imagen que la muestra** (la escalera, el panel, la cuenta, la página de los regalos).
+4. **Segmentación explícita:** «es para vos si…» para el que arranca y para el que ya vende.
+5. **El simulador se pide por privado** con la palabra «SIMULADOR» (genera la conversación 1 a 1) y se lleva a la clase: «tené a mano lo que te dio».
+6. **Links cortos propios:** [LINK CLASE] = applygenesis.com/zoom (redirige al Zoom; el link del grupo no cambia aunque cambie la reunión) y [LINK CALENDARIO] = applygenesis.com/calendario (agenda la clase). **Un link por mensaje y siempre con contexto.** El de la clase aparece desde 1 hora antes.
+7. **En vivo, nunca un «entren» suelto:** captura del Zoom + @all + qué estamos mostrando o qué viene + lo que te perdés + 👉 link, y un @all aparte.
+8. **Dos pasos numerados para aplicar** y un **cierre con palabra clave** («REGALOS») para los regalos por privado.
+9. **Al día siguiente, el caso** con captura + «muchos me lo estuvieron pidiendo» + ❌ + la repetición.
+
+**Lo que mantenemos nuestro** (Naza no lo tiene): los dashboards de alumnos, el grupo abierto con notas de video, el «no sé si debería mandar esto» y un regalo por día.
+
+**Voz de Manu en el grupo:** mensajes cortos, una idea por línea, sin «¿» de apertura, sin punto final, letras estiradas al saludar («genteee», «buenaaas»), «ja», «literalmente», «por ende», «tal cual». Una idea larga se parte en varios mensajes seguidos. Un sticker o meme con «pov:» por tanda para cortar la seriedad. Cada bloque `>` de este documento es **un mensaje aparte**.
 
 **Leyenda:** 📝 texto · 🎥 video o nota de video · 🖼️ imagen o captura · 🎁 regalo · 🔗 link.
 
@@ -17,27 +32,33 @@ Todos los mensajes del grupo, del miércoles 9/12 al post-clase. Versión 1 del 
 
 ## Bienvenida fijada (desde que abre el grupo)
 
-**Nombre del grupo:** Clase Privada – Martes 15 Diciembre 18:00hs
-**Descripción del grupo:** Acá te llega el link de la clase (15 min antes) y todo lo que voy soltando hasta el martes. Los 3 regalos son para los que estén en vivo.
+**Nombre del grupo:** Clase Privada – Martes 15/12 – 18:00
+**Descripción del grupo:** Acá te llega el link de la clase y todo lo que voy soltando hasta el martes. Los 3 regalos de la clase son para los que estén en vivo.
 
 📝 Mensaje fijado:
 
-> Bienvenidoss!! aca Manu 🫡
+> bienvenidoss!! acá manu 🫡
 >
-> El martes 15 a las 18hs doy una clase privada en vivo. Te muestro cómo facturo $275M por mes con 40% de margen, con clientes que me compran todos los meses
+> el martes 15 a las 18hs doy una clase privada en vivo
 >
-> Si estás arrancando, te muestro cómo llegar a tu primer millón por día estable con un ecommerce de químicos, sin perder plata en testeos
-> Si ya vendés con marca, cómo escalarla a $100M por mes sin depender de renovar creativos
+> ✅ cómo facturo $275M por mes con 40% de margen, con clientes que me compran todos los meses
+> ✅ si estás arrancando: cómo llegar a tu primer millón por día estable con un ecommerce de químicos, sin perder plata en testeos
+> ✅ si ya vendés con marca: cómo escalarla a $100M por mes sin depender de renovar creativos
 >
-> Hasta el martes, todos los días a las 19hs te dejo acá algo para que llegues con la cabeza lista. Y un regalo por día
+> hasta el martes, todos los días a las 19hs te dejo acá algo para que llegues con la cabeza lista. y un regalo 🎁 por día
 >
-> Nada de ruido de más
+> 📅 martes 15/12
+> 🇦🇷 18:00 · 🇺🇾 18:00 · 🇨🇱 18:00 · 🇵🇾 18:00 · 🇨🇴 16:00 · 🇲🇽 15:00 · 🇪🇸 22:00
+>
+> agendala acá 👉 [LINK CALENDARIO]
 
-Si el grupo se recicla (el del 17/11), **antes** de la bienvenida va esto, una sola vez:
+Las banderas van solo si hay registrados de otros países (mirar la planilla de registros). Si son todos de Argentina, dejar solo 🇦🇷.
 
-> Genteee, los que ya estaban del martes 17: el 15/12 hay clase nueva
+Si el grupo se recicla (el del 17/11), **antes** de la bienvenida va esto, una sola vez (y se cambia el nombre del grupo):
+
+> genteee, los que ya estaban del martes 17: el 15/12 hay clase nueva
 >
-> Y les tengo información nueva, no es la misma clase. Esta vez arranco desde el primer producto y llego hasta los $100M por mes 👀
+> y les tengo información nueva, no es la misma clase. esta vez arranco desde el primer producto y llego hasta los $100M por mes 👀
 
 ---
 
@@ -49,11 +70,11 @@ Si el grupo se recicla (el del 17/11), **antes** de la bienvenida va esto, una s
 
 ### 12:00 · 📝 Arranque
 
-> Genteee como va
+> genteee cómo va
 >
-> Hoy arrancamos
+> hoy arrancamos
 >
-> A las 19hs les dejo el primer video. Son 10 minutos y toda la semana arranca por acá, véanlo entero
+> a las 19hs les dejo el primer video. son 10 minutos y toda la semana arranca por acá, véanlo entero
 
 ### 19:00 · 🎥 Video largo (10 min): «Por qué el winner no es lo que buscás»
 
@@ -96,32 +117,36 @@ Beats, en este orden:
 
 **Texto que va debajo del video (para el que no lo mira):**
 
-> Si no tenés 10 minutos ahora, esta es la idea del video 👇
+> si no tenés 10 minutos ahora, esta es la idea del video 👇
 >
-> Un winner te deja un buen mes, no un negocio
+> un winner te deja un buen mes, no un negocio
 >
-> Te compra una vez, se va, y el mes que viene volvés a pagar el anuncio para buscar a otro. Por ende, cada mes arrancás de cero
+> te compra una vez, se va, y el mes que viene volvés a pagar el anuncio para buscar a otro. por ende, cada mes arrancás de cero
 >
-> Lo que hace que algo dure es que el mismo cliente te vuelva a comprar todos los meses. Eso se llama modelo de suscripción. Yo tengo 3.943 personas que me compran así
+> lo que hace que algo dure es que el mismo cliente te vuelva a comprar todos los meses. eso se llama modelo de suscripción. yo tengo 3.943 personas que me compran así
 
 ### 19:05 · 🎁 El regalo
 
-> 🎁 EL REGALO DE HOYY: el mapa de los 5 escalones
+🖼️ **Imagen:** el mapa (los 5 escalones, con «cómo sabés que estás acá» y «tu próximo paso»).
+
+> 🎁 el regalo de hoyy: el mapa de los 5 escalones
+>
 > 👉 https://claude.ai/artifact/9daLpibsLR3kJQjUFKThbM
 >
-> Fijate en cuál estás y mandame el número al privado. Te leo yo 🫡
-
-🖼️ **Imagen:** el mapa (los 5 escalones, con «cómo sabés que estás acá» y «tu próximo paso»).
+> fijate en cuál estás y mandame el número por privado ⬇️⬇️⬇️
+>
+> te leo yo 🫡
 
 ### 21:30 · 📝 Cierre y adelanto de mañana
 
-> Ya me llegaron un montón de escalones jaja
+> ya me llegaron un montón de escalones jaja
 >
-> La mayoría está en el [ESCALONES QUE MÁS LLEGARON: completar con lo que respondieron]. Mañana es para ustedes
+> la mayoría está en el [ESCALONES QUE MÁS LLEGARON: completar con lo que respondieron]. mañana es para ustedes
 >
-> Te muestro por qué el producto que elegís el primer día decide si tu marca dura o se cae al mes 👀
+> te muestro por qué el producto que elegís el primer día decide si tu marca dura o se cae al mes 👀
 >
-> 🚨 Clase: martes 15, 18 hs 🚨
+> 🚨 clase: martes 15, 18 hs 🚨
+> agendala 👉 [LINK CALENDARIO]
 
 ---
 
@@ -133,13 +158,13 @@ Beats, en este orden:
 
 ### 12:00 · 📝 Recordatorio
 
-> Martes 15, 18 hs. Clase en vivo: cómo facturo $275M por mes con clientes que me compran todos los meses, y cómo llegar a tu primer millón por día estable 🫡
+> martes 15, 18 hs. clase en vivo: cómo facturo $275M por mes con clientes que me compran todos los meses, y cómo llegar a tu primer millón por día estable 🫡
 >
-> Hoy a las 19 te dejo las 7 preguntas que me hago antes de testear cualquier producto 👀
+> hoy a las 19 te dejo las 7 preguntas que me hago antes de testear cualquier producto 👀
 
 ### 14:00 · 🎥 Nota de video (1 a 2 min)
 
-**Antes de mandarla:** «Para el que ya testeó y no le pegó ninguno 👇»
+**Antes de mandarla:** «para el que ya testeó y no le pegó ninguno 👇»
 
 Beats:
 - «Ya tiré un montón de plata en testeos y no pegué ni uno.» Es lo que más le escriben.
@@ -149,48 +174,51 @@ Beats:
 
 **Texto debajo:**
 
-> Si no podés escucharla ahora:
+> si no podés escucharla ahora:
 >
-> No es que testeás poco. Es qué testeás
+> no es que testeás poco. es qué testeás
 >
-> Te enseñaron a buscar un producto que explote. Yo busco uno que se termine y que el cliente tenga que volver a comprar
+> te enseñaron a buscar un producto que explote. yo busco uno que se termine y que el cliente tenga que volver a comprar
 
 ### 19:00 · 📝 Tanda fuerte + 🎁
 
-> Buenaaas
+> buenaaas
 >
-> Te cuento lo que hace casi todo el que arranca
+> te cuento lo que hace casi todo el que arranca
 >
-> Primero testea, a ver qué pega. Y cuando algo pega, recién ahí piensa en la marca
+> primero testea, a ver qué pega. y cuando algo pega, recién ahí piensa en la marca
 >
-> El problema es que lo que elegiste el día 1 ya decidió todo
->
-> Si elegiste un producto que se compra una sola vez, tu marca va a vivir de clientes nuevos. Para siempre. Cada venta pagando su anuncio
->
-> Si elegiste uno que se termina y se repone, ese mismo cliente te puede comprar todos los meses
->
-> Mismo esfuerzo. Negocio totalmente distinto
+> el problema es que lo que elegiste el día 1 ya decidió todo
 
-> Por eso no arranco por el testeo. Arranco por estas preguntas 👇
-
-> 🎁 EL REGALO DE HOYY: las 7 preguntas que me hago antes de testear un producto
-> 👉 https://claude.ai/artifact/AZNT2d6xdVPerM7A2sCUSk
+> si elegiste un producto que se compra una sola vez, tu marca va a vivir de clientes nuevos. para siempre. cada venta pagando su anuncio
 >
-> Si una da que no, ese producto no lo testeo
+> si elegiste uno que se termina y se repone, ese mismo cliente te puede comprar todos los meses
+>
+> mismo esfuerzo. negocio totalmente distinto
+
+> por eso no arranco por el testeo. arranco por estas preguntas 👇
 
 🖼️ **Imagen:** el checklist de las 7 preguntas.
 
-> Y el martes en la clase te regalo el agente que te hace estas preguntas solo
+> 🎁 el regalo de hoyy: las 7 preguntas que me hago antes de testear un producto
 >
-> Le pasás tu producto y te dice si lo podés testear o no, antes de gastar un peso en pauta 🫡
+> 👉 https://claude.ai/artifact/AZNT2d6xdVPerM7A2sCUSk
+>
+> si una da que no, ese producto no lo testeo
+
+> y el martes en la clase te regalo el agente que te hace estas preguntas solo 🎁✅
+>
+> le pasás tu producto y te dice si lo podés testear o no, antes de gastar un peso en pauta
+>
+> es solo para los que estén en vivo 🫡
 
 ### 21:30 · 📝 Cierre y adelanto de mañana
 
-> Una que siempre me preguntan: «y si ya gasté plata en testeos y en una mentoría y no me funcionó?»
+> una que siempre me preguntan: «y si ya gasté plata en testeos y en una mentoría y no me funcionó?»
 >
-> Mañana te respondo eso. Y te muestro lo que me mandan los alumnos cuando hacen la cuenta bien 👀
+> mañana te respondo eso. y te muestro lo que me mandan los alumnos cuando hacen la cuenta bien 👀
 >
-> 🚨 Clase: martes 15, 18 hs 🚨
+> 🚨 clase: martes 15, 18 hs 🚨
 
 ---
 
@@ -202,13 +230,13 @@ Beats:
 
 ### 12:00 · 📝 Recordatorio
 
-> Martes 15, 18 hs. Clase privada en vivo
+> martes 15, 18 hs. clase privada en vivo
 >
-> Hoy a las 19 te dejo la calculadora que uso para saber cuánto gano de verdad en cada venta. Con impuestos incluidos 👀
+> hoy a las 19 te dejo la calculadora que uso para saber cuánto gano de verdad en cada venta. con impuestos incluidos 👀
 
 ### 14:00 · 🎥 Nota de video (1 a 2 min)
 
-**Antes de mandarla:** «Para el que ya pagó una mentoría y le dijeron "venís bien" 👇»
+**Antes de mandarla:** «para el que ya pagó una mentoría y le dijeron "venís bien" 👇»
 
 Beats:
 - Muchos de los que trabajan con él vienen de otra mentoría. Les enseñaron a testear y escalar un winner, y los números no cerraban.
@@ -218,68 +246,75 @@ Beats:
 
 **Texto debajo:**
 
-> Si ya pagaste una mentoría y no te sirvió: no fue falta de esfuerzo
+> si ya pagaste una mentoría y no te sirvió: no fue falta de esfuerzo
 >
-> Te enseñaron a mirar la venta. Nadie te enseñó a mirar cuánto te queda
+> te enseñaron a mirar la venta. nadie te enseñó a mirar cuánto te queda
 
 ### 19:00 · 📝 Tanda fuerte con prueba + 🎁
 
-> GENTE
+> genteee
 >
-> «Tengo miedo de perder mis ahorros»
+> «tengo miedo de perder mis ahorros»
 >
-> Es lo que más me escriben los que están arrancando
+> es lo que más me escriben los que están arrancando
 >
-> Y tienen razón. Así como se enseña, se pierden
+> y tienen razón. así como se enseña, se pierden
 >
-> Testeás a ciegas, apagás sin saber por qué, y cuando algo vende no sabés si te está dejando plata o te la está sacando
+> testeás a ciegas, apagás sin saber por qué, y cuando algo vende no sabés si te está dejando plata o te la está sacando
 
-> Mirá lo que pasa cuando un alumno aprende a mirar el margen desde el día 1 👇
+> mirá lo que pasa cuando un alumno aprende a mirar el margen desde el día 1 👇
 
 🖼️ Dashboard del alumno · $1,7M · 43,6% (07)
 
-> Arrancó de cero. 1,7 millones en un día con 43% de margen
+> arrancó de cero. 1,7 millones en un día con 43% de margen
 
 🖼️ Dashboard del alumno · $10,4M · 32,5% (05)
 
-> Otro. 10,4 millones con 32%
+> otro. 10,4 millones con 32%
 
 🖼️ José · 1/11 · 810 órdenes · $45,0M (jose-07)
 
-> Y José, un día de cyber. 810 pedidos y 45 millones 🐐
+> y josé, un día de cyber. 810 pedidos y 45 millones 🐐
 
-> Ninguno dependió de pegar un winner. Hicieron la cuenta bien antes de escalar
+> ninguno dependió de pegar un winner
+>
+> ❌ sin testear 20 productos
+> ❌ sin renovar creativos todos los días
+> ❌ sin pagar menos que la competencia por cada cliente
+>
+> hicieron la cuenta bien antes de escalar
 
-> 🎁 EL REGALO DE HOYY: la calculadora que uso para saber cuánto gano de verdad en cada venta, con impuestos (responsable inscripto, SAS y SRL)
+> 🎁 el regalo de hoyy: la calculadora que uso para saber cuánto gano de verdad en cada venta, con impuestos (responsable inscripto, SAS y SRL)
+>
 > 👉 https://claude.ai/artifact/KAMUYWeZ3epgDLnT3ReQuY
 >
-> Cargás tus números y te dice tu margen real. Hacela antes del martes
+> cargás tus números y te dice tu margen real. hacela antes del martes
 
 ### 21:30 · 📝 Cierre y adelanto de mañana
 
-> Si ya la hiciste y te dio un margen más bajo del que pensabas, tranqui. Le pasa a casi todos
+> si ya la hiciste y te dio un margen más bajo del que pensabas, tranqui. le pasa a casi todos
 >
-> Mañana te muestro de dónde sale la plata para vivir de esto. Spoiler: no es vendiendo más
+> mañana te muestro de dónde sale la plata para vivir de esto. spoiler: no es vendiendo más
 >
-> 🚨 Clase: martes 15, 18 hs 🚨
+> 🚨 clase: martes 15, 18 hs 🚨
 
 ---
 
 ## DÍA 4 · Sábado 12/12 · «Saber cuánto entra el mes que viene»
 
 **Creencia que se rompe:** «Para vivir de esto tengo que vender más».
-**Objetivo:** que vea con la cuenta de un cliente por qué la plata está en la segunda venta.
-**Regalo:** ♻️ La cuenta de cuánto te entra el mes que viene (el simulador).
+**Objetivo:** que vea con la cuenta de un cliente por qué la plata está en la segunda venta, y que pida el simulador por privado para llevarlo a la clase.
+**Regalo:** ♻️ La cuenta de cuánto te entra el mes que viene (el simulador), **por privado con la palabra «SIMULADOR»**.
 
 ### 12:00 · 📝 Recordatorio
 
-> Martes 15, 18 hs 🚨
+> martes 15, 18 hs 🚨
 >
-> Hoy a las 19 te dejo la cuenta que hago yo para saber cuánto me entra el mes que viene, antes de prender un solo anuncio
+> hoy a las 19 te muestro la cuenta que hago yo para saber cuánto me entra el mes que viene, antes de prender un solo anuncio
 
 ### 14:00 · 🎥 Nota de video (1 a 2 min)
 
-**Antes de mandarla:** «Para el que factura bien y a fin de mes no le queda nada 👇»
+**Antes de mandarla:** «para el que factura bien y a fin de mes no le queda nada 👇»
 
 Beats:
 - «Para vivir de esto tengo que vender más.» Es lo que piensa casi todo el mundo.
@@ -289,46 +324,64 @@ Beats:
 
 **Texto debajo:**
 
-> Un cliente facturó 60 millones en un mes. Con −5% de margen
+> un cliente facturó 60 millones en un mes. con −5% de margen
 >
-> Vender más no lo salvaba. Cada venta seguía pagando su anuncio
+> vender más no lo salvaba. cada venta seguía pagando su anuncio
 
 ### 19:00 · 📝 Tanda fuerte con la cuenta + 🎁
 
-> Buenaaaaas
+> buenaaaaas
 >
-> Te hago la cuenta de un solo cliente, que es donde se entiende todo
+> te hago la cuenta de un solo cliente, que es donde se entiende todo
 
-> Con compra única: pagás el anuncio, te compra, y en esa venta en una de mis marcas me queda un 5%
+> con compra única: pagás el anuncio, te compra, y en esa venta en una de mis marcas me queda un 5%
 >
-> Y el mes que viene ese cliente no está. Para vender de nuevo, otro anuncio
+> y el mes que viene ese cliente no está. para vender de nuevo, otro anuncio
 
-> Con suscripción la primera venta es igual. 5%
+> con suscripción la primera venta es igual. 5%
 >
-> Pero el mes 2 ese cliente te vuelve a pagar solo. Y ahí no pagás anuncio
+> pero el mes 2 ese cliente te vuelve a pagar solo. y ahí no pagás anuncio
 >
-> Esa venta te deja un 45%. El mes 3, 45%. El mes 4, 45%
+> esa venta te deja un 45%. el mes 3, 45%. el mes 4, 45%
 
-> Por eso no me importa ganar poco en la primera venta. La plata está en la segunda
+> por eso no me importa ganar poco en la primera venta. la plata está en la segunda
 >
-> Así llego a $275M por mes con 40% de margen. Y el 1 de cada mes ya sé cuánto me va a entrar
+> así llego a $275M por mes con 40% de margen. y el 1 de cada mes ya sé cuánto me va a entrar
 
 🖼️ Panel de suscriptores (3.943 · 7,2%).
 
-> 🎁 EL REGALO DE HOYY: la cuenta de cuánto te entra el mes que viene. Es el simulador que uso yo
-> 👉 https://claude.ai/artifact/Da322JsJroGQQVhEQMDPHm?sk=M53fse_xVzsmn2nVJZzDCQ
+> les armé algo para que hagan esta cuenta con su marca
 >
-> Cargás los números de tu marca (o los de tu producto si estás arrancando) y ves cuánto te queda hoy contra cuánto te quedaría con clientes que te compran todos los meses
+> es el simulador que uso yo 🎁
+
+🖼️ **Imagen:** captura del simulador con un resultado cargado.
+
+> PASO 1: cargás cuánto vendés hoy (o los números de tu producto si estás arrancando)
+>
+> PASO 2: cargás cuánto te cuesta cada cliente y cada cuánto se termina el producto
+>
+> ✅ cuánto te queda hoy
+> ✅ cuánto te quedaría con clientes que te compran todos los meses
+> ✅ cuánto te entra el mes que viene sin prender un anuncio
+
+> mandame «SIMULADOR» por privado y te lo paso ⬇️⬇️⬇️
+>
+> y llevá a la clase lo que te dio. el martes te muestro qué número mover primero
+
+**Respuesta automática al «SIMULADOR»** (WhatsApp Business, para no contestar uno por uno):
+
+> acá lo tenés 🎁 👉 https://claude.ai/artifact/Da322JsJroGQQVhEQMDPHm?sk=M53fse_xVzsmn2nVJZzDCQ
+>
+> cuando lo cargues mandame la captura y contame qué vendés y cada cuánto se termina. te digo si sirve para esto 🫡
 
 ### 21:30 · 📝 Cierre y adelanto de mañana
 
-> Si ya cargaste tus números, mandame al privado qué te dio. Una captura alcanza
+> ya me llegaron un montón de «SIMULADOR» jaja, si todavía no lo pediste mandame la palabra por privado
 >
-> Y decime qué vendés y cada cuánto se termina, así te digo si sirve para esto 🫡
+> mañana vamos con la que más me dicen: «en Argentina nadie se suscribe». te muestro mi panel por dentro 👀
 >
-> Mañana vamos con la que más me dicen: «en Argentina nadie se suscribe». Te muestro mi panel por dentro 👀
->
-> 🚨 Faltan 3 días. Martes 15, 18 hs 🚨
+> 🚨 faltan 3 días. martes 15, 18 hs 🚨
+> agendala 👉 [LINK CALENDARIO]
 
 ---
 
@@ -340,11 +393,11 @@ Beats:
 
 ### 12:00 · 📝 Recordatorio
 
-> Domingo pero hay data igual jaja
+> domingo pero hay data igual jaja
 >
-> Hoy a las 19 te muestro algo que no conozco otro mentor en Argentina que te pueda mostrar 👀
+> hoy a las 19 te muestro algo que no conozco otro mentor en Argentina que te pueda mostrar 👀
 >
-> Martes 15, 18 hs
+> martes 15, 18 hs
 
 ### 19:00 · 🎥 Video largo (10 min): «En Argentina nadie se suscribe»
 
@@ -388,148 +441,163 @@ Beats, con la pantalla:
 
 **Texto que va debajo del video:**
 
-> Si no tenés 10 minutos ahora 👇
+> si no tenés 10 minutos ahora 👇
 >
-> «En Argentina nadie se suscribe»
+> «en Argentina nadie se suscribe»
 >
-> Tengo 3.943 personas que me compran todos los meses. Se me da de baja un 7,2%
+> tengo 3.943 personas que me compran todos los meses. se me da de baja un 7,2%
 >
-> Afuera así escalaron AG1, Grüns e IM8. Acá casi nadie lo hace, porque ningún mentor lo enseña
+> afuera así escalaron AG1, Grüns e IM8. acá casi nadie lo hace, porque ningún mentor lo enseña
 >
-> El que llega primero se queda con los clientes
+> el que llega primero se queda con los clientes
 
 ### 19:05 · 🎁 El regalo
 
-> 🎁 EL REGALO DE HOYY: los mensajes de mail y WhatsApp que hacen que tu cliente te vuelva a comprar solo. Los uso en mis marcas
+> 🎁 el regalo de hoyy: los mensajes de mail y WhatsApp que hacen que tu cliente te vuelva a comprar solo. los uso en mis marcas
+>
 > 👉 https://claude.ai/artifact/DKfo3RdvAohQnNeRZJT1rh
 >
-> Un mail antes de que se le termine el producto, un WhatsApp si se le cae la tarjeta, un beneficio que solo tiene el que vuelve. Si eso está armado, el cliente no tiene motivo para irse
+> un mail antes de que se le termine el producto, un WhatsApp si se le cae la tarjeta, un beneficio que solo tiene el que vuelve. si eso está armado, el cliente no tiene motivo para irse
 
 ### 20:30 · 🖼️ «No sé si debería mandar esto» (lo que más reacciones juntó el 17/11)
 
-> GENTE
+> genteee
 
 🖼️ Fotograma del video de Operaciones (la pizarra de creativos $30M / $100M / $500M).
 
-> No sé si debería mandar esto
+> no sé si debería mandar esto
 >
-> Es un video de adentro de Génesis. Lo grabamos para las marcas que trabajan conmigo y nunca lo mostré afuera
+> es un video de adentro de Génesis. lo grabamos para las marcas que trabajan conmigo y nunca lo mostré afuera
 >
-> Cómo se organiza por dentro una marca de $100M por mes: creativos, pedidos, atención al cliente, todo
+> cómo se organiza por dentro una marca de $100M por mes: creativos, pedidos, atención al cliente, todo
 >
-> 🎁 Video de Operaciones (40 min)
+> 🎁 video de Operaciones (40 min)
 >
-> Si reaccionan mucho a este mensaje lo mando mañana ja
+> si reaccionan mucho a este mensaje lo mando mañana ja
 
 ### 21:30 · 📝 Cierre y adelanto de mañana
 
-> Bueno, parece que lo voy a tener que mandar jajaj
+> bueno, parece que lo voy a tener que mandar jajaj
 >
-> Mañana al mediodía va el video
+> mañana al mediodía va el video
 >
-> Y a las 17hs abro el grupo para que me hagan todas las preguntas antes de la clase. Vayan pensando la suya 👀
+> y a las 17hs abro el grupo para que me hagan todas las preguntas antes de la clase. vayan pensando la suya 👀
 >
-> 🚨 Faltan 2 días. Martes 15, 18 hs 🚨
+> 🚨 faltan 2 días. martes 15, 18 hs 🚨
 
 ---
 
-## DÍA 6 · Lunes 14/12 · «Ya voy a tener tiempo de probarlo» + resumen
+## DÍA 6 · Lunes 14/12 · «Ya voy a tener tiempo de probarlo» + «mañana es la clase»
 
 **Creencia que se rompe:** «Ya voy a tener tiempo de probarlo».
-**Objetivo:** por qué ahora, un resumen para los que entraron tarde y qué tener listo para mañana.
+**Objetivo:** por qué ahora, un resumen para los que entraron tarde y, a la noche, las promesas de la clase con su imagen.
 **Regalos:** ♻️ Video de Operaciones · grupo abierto para preguntas.
 
 ### 12:30 · 🔗 El video de Operaciones (cumple lo de ayer)
 
-> Para los que entraron recién al grupo
+> para los que entraron recién al grupo
 
 🖼️ Captura del mensaje «No sé si debería mandar esto» de ayer, con las reacciones.
 
-> Ayer dije esto, así que acá va
+> ayer dije esto, así que acá va
 
 🖼️ José · 1/11 · 810 órdenes · $45,0M (jose-07)
 
-> pov: José un día de cyber 🐐
+> pov: josé un día de cyber 🐐
 
-> Es la información que no te cuenta nadie que hace ecom. La forma real de escalar a +$100M por mes, la misma estructura que usa José
+> es la información que no te cuenta nadie que hace ecom. la forma real de escalar a +$100M por mes, la misma estructura que usa josé
 >
-> 🎁 Cómo se organiza por dentro una marca de $100M por mes
+> 🎁 cómo se organiza por dentro una marca de $100M por mes
+>
 > 👉 https://applygenesis.com/data
 
 ### 13:00 · 📝 Aviso del grupo abierto
 
 > 🚨 AVISO 🚨
 >
-> Hoy a las 17hs abro el grupo para que pregunten todo lo que quieran antes de la clase
+> hoy a las 17hs abro el grupo para que pregunten todo lo que quieran antes de la clase
 >
-> Una pregunta cada uno, con qué vendés (o qué querés vender) y cuánto facturás. Yo voy respondiendo con notas de video
+> una pregunta cada uno, con qué vendés (o qué querés vender) y cuánto facturás. yo voy respondiendo con notas de video
 >
-> Si les gusta la idea reaccionen este mensaje 🫡
+> si les gusta la idea reaccionen este mensaje 🫡
 
 ### 17:00 a 18:00 · Grupo abierto
 
 - 16:45: captura del aviso + «en 15 abrimos el grupo, preparen las preguntas».
-- 17:00: se abre el grupo. «Quedo atento genteee».
-- Manu responde con notas de video cortas, citando cada pregunta. Lo que es de herramientas, con texto («Sii, Tiendanube sirve»).
+- 17:00: se abre el grupo. «quedo atento genteee».
+- Manu responde con notas de video cortas, citando cada pregunta. Lo que es de herramientas, con texto («sii, Tiendanube sirve»).
 - Las preguntas que salieron el 16/11 y conviene tener pensadas: «vendo un producto que no se termina» · «en mi país no va» · «¿puede convivir con la compra única?» · «¿arranco con compra única o directo con suscripción?» · «mi rubro es de precio».
-- 18:00: se cierra. «De diez gente, buenas preguntas. Mañana a las 18hs, el link lo mando por acá nada más».
+- 18:00: se cierra. «de diez gente, buenas preguntas. mañana a las 18hs, el link lo mando por acá nada más».
 - **Setting:** cada uno que preguntó es un lead caliente. Anotarlo en el campus con su pregunta.
 
 ### 19:00 · 📝 Por qué ahora + resumen de la semana
 
-> Una más antes de mañana
+> una más antes de mañana
 >
-> «Ya voy a tener tiempo de probarlo»
+> «ya voy a tener tiempo de probarlo»
 >
-> Con un winner, el que llega último pierde. Llegás cuando ya hay 7 marcas vendiendo lo mismo y el CPA por las nubes
+> con un winner, el que llega último pierde. llegás cuando ya hay 7 marcas vendiendo lo mismo y el CPA por las nubes
 >
-> Con clientes que te compran todos los meses es al revés. El primero se queda con ellos. Y esa base no te la copia nadie
+> con clientes que te compran todos los meses es al revés. el primero se queda con ellos. y esa base no te la copia nadie
 >
-> En Argentina casi nadie vende así todavía. Hoy estás a tiempo
+> en Argentina casi nadie vende así todavía. hoy estás a tiempo
 
-> Para los que se sumaron recién, la semana en una cuenta 👇
+> para los que se sumaron recién, la semana en una cuenta 👇
 >
-> Un winner te deja un buen mes, no un negocio
-> El producto que elegís el día 1 ya decide si dura
-> Con un cliente, la primera venta me deja 5%. Desde la segunda, 45%
-> Por eso puedo pagar $50.000 por cliente y seguir con 40% de margen
-> Y por eso el 1 de cada mes ya sé cuánto me entra
+> un winner te deja un buen mes, no un negocio
+> el producto que elegís el día 1 ya decide si dura
+> con un cliente, la primera venta me deja 5%. desde la segunda, 45%
+> por eso puedo pagar $50.000 por cliente y seguir con 40% de margen
+> y por eso el 1 de cada mes ya sé cuánto me entra
 >
-> Los regalos de la semana siguen arriba, en el grupo ☝🏻
+> los regalos de la semana siguen arriba, en el grupo ☝🏻
 
-### 20:00 · 🖼️ Spoilers de la clase
+### 21:30 · 📝 «En fin, mañana es la clase» (promesas con imagen + segmentación + agenda)
 
-🖼️ Diapositiva de la escalera de los 5 escalones.
+🖼️ **Meme o sticker:** «pov: mañana te enterás de que la plata estaba en la segunda venta».
 
-> Mañana no vas a ver otro curso de testear productos ni de cómo pegar un winner
+> en fin
 >
-> Te muestro mis sistemas, mis números y cómo lo podés armar vos, estés en el escalón que estés
+> mañana es la clase
+>
+> mañana vamos a ver
+
+> ✅ la escalera de los 5 escalones, desde tu primer producto hasta los $100M por mes. y en cuál estás vos
+
+🖼️ La diapositiva de la escalera.
+
+> ✅ cómo pago $50.000 por cliente, más que casi cualquier marca, y sigo con 40% de margen
+
+🖼️ El panel de suscriptores (3.943 · 7,2%).
+
+> ✅ el Método B.A.S.E.: cómo se arma en tu marca, sin frenar lo que hoy vendés
+
+🖼️ Un zoom out del Método B.A.S.E. («un poquito de zoom out 👀»).
+
+> 🎁✅ el agente que filtra tu producto antes de testear, la estrategia para tu primer millón por día estable con 30% de margen y el sistema de agentes que me renueva los creativos todos los días
+>
+> solo para los que estén en vivo
 
 🖼️ La página de los 3 regalos en el iPad.
 
-> Y los que estén en vivo se llevan esto 🎁
+> es para vos si estás arrancando y querés llegar a tu primer millón por día estable, sin perder plata en testeos
 >
-> El agente que filtra tu producto antes de testear
-> La estrategia para tu primer millón por día estable, con 30% de margen
-> El sistema de agentes que me renueva los creativos en automático todos los días
+> y si ya vendés con marca y estás estancado, sumate que también es para vos: te muestro cómo escalarla a $100M por mes sin depender de renovar creativos
 
-### 21:30 · 📝 Qué tener listo
-
-> Para mañana lo único que tenés que tener:
+> para mañana tené:
+> 📝 algo para anotar, porque va a haber MUCHA data
+> 💻 la compu, no el celu
+> 📊 lo que te dio el simulador (si no lo pediste, mandame «SIMULADOR» por privado)
 >
-> Una hora y media sin interrupciones
-> La compu, no el celu
-> Algo para anotar, porque va a haber MUCHA data
+> 📅 martes 15/12 · 🇦🇷 18:00
 >
-> Y si hiciste la calculadora o el simulador, tené el número a mano
->
-> Mañana, martes 15, a las 18. El link lo mando por acá 15 minutos antes 🫡
+> agendala 👉 [LINK CALENDARIO]
 
 ---
 
 ## DÍA 7 · Martes 15/12 · El día de la clase
 
-Mismo orden que el 17/11, con los toques del agente de recordatorios (`limitless-mensajes-dia-webinar`). El link aparece recién a las 17:45. **Nunca dos mensajes seguidos del mismo formato.**
+La escalera de Naza adaptada: un mensaje por escalón (2 h, 1 h, 30, 20, 15, 10, 5, arrancamos). El link de la clase ([LINK CLASE] = applygenesis.com/zoom) aparece desde 1 hora antes, **uno por mensaje y siempre con contexto**. Antes de eso, [LINK CALENDARIO].
 
 ### Antes de la clase
 
@@ -537,15 +605,13 @@ Mismo orden que el 17/11, con los toques del agente de recordatorios (`limitless
 
 Guion: «Genteee, hoy es EL día. Hoy a las 18 les muestro todo: cómo facturo 275 millones por mes con clientes que me compran todos los meses, y cómo lo armás vos, estés arrancando o ya vendiendo. Déjense la hora libre.»
 
-> ES HOY 🚨
+> HOY es la clase 🚨
 >
-> A las 18hs te muestro cómo facturo $275M por mes con 40% de margen, con clientes que me compran todos los meses
+> a las 18hs te muestro cómo facturo $275M por mes con 40% de margen, con clientes que me compran todos los meses
 >
-> Y cómo llegar a tu primer millón por día estable, o escalar tu marca a $100M por mes si ya vendés
->
-> Dejate esa hora libre
+> dejate esa hora libre
 
-**14:00 · 🎥 Nota de voz o de video (45 a 60 s)**
+**14:00 · 🎥 Nota de voz (1 a 2 min)**
 
 Guion (beats):
 - Para el que duda de conectarse porque «ya vio mil clases».
@@ -555,159 +621,252 @@ Guion (beats):
 
 **Texto debajo:**
 
-> Si ya viste mil clases y ninguna te cambió nada, esta es para vos
+> si ya viste mil clases y ninguna te cambió nada, esta es para vos
 >
-> Hoy no te pido que me creas. Te muestro mi panel
+> hoy no te pido que me creas. te muestro mi panel
 
-**16:30 · 🖼️ Spoiler de lo que se ve hoy (álbum de 3 a 5 diapositivas)**
+**15:00 · 🖼️ «Últimos retoques» + promesas con imagen**
 
-🖼️ La escalera · «Mismo CPA, mínimo 3 veces más ventas» · el panel · la página de los 3 regalos.
+🖼️ Foto de la notebook en el escritorio con la escalera en pantalla.
 
-> Spoiler de lo que vamos a ver hoy 👀
-
-> Los regalos de hoyy ☝🏻 Solo para los que estén en vivo
-
-**17:00 · 🎥 Video selfie (15 s): «falta UNA hora»**
-
-Guion: «Falta una hora. Cerrá lo que tengas pendiente, agarrá la compu y algo para anotar.»
-
-> 🚨 FALTA UNA HORA 🚨
+> últimos retoques 👀
 >
-> El link lo paso por acá 15 minutos antes
+> HOY 18:00 es la clase
+>
+> si usaste el simulador, ya sabés cuánto te entra el mes que viene
+>
+> si no lo usaste, mandame «SIMULADOR» por privado ⬇️⬇️⬇️
+>
+> a las 18 te muestro qué número mover primero
+
+> ✅ la escalera de los 5 escalones, desde tu primer producto hasta los $100M por mes
+
+🖼️ La diapositiva de la escalera.
+
+> ✅ cómo pago $50.000 por cliente y sigo con 40% de margen
+
+🖼️ El panel de suscriptores.
+
+> 🎁✅ el agente filtro de productos, la estrategia del primer millón por día y el sistema de agentes de creativos. solo para los que estén en vivo
+
+🖼️ La página de los 3 regalos.
+
+> si estás arrancando y querés tu primer millón por día estable, decile a quien tengas que decirle que a las 18 no estás
+>
+> y si ya vendés con marca, sumate que también es para vos
+>
+> 🇦🇷 18:00
+>
+> agendala 👉 [LINK CALENDARIO]
+
+**16:00 · 🖼️ «pov: faltan 2 horas» + un regalo a la vista**
+
+🖼️ **Sticker o meme:** «pov: tenés clase de 18 a 19:30 para dejar de arrancar cada mes de cero».
+
+> faltan 2 horas ⏳
+>
+> tengo un montón de agentes y sistemas con los que manejamos las marcas. mañana no te los muestro a vos, hoy sí 👀
+
+🖼️ Captura del agente filtro de productos (o del sistema de agentes de creativos).
+
+**17:00 · 📝 «1 HORA» + video de 10 s pasando los regalos**
+
+> 1 HORA 🚨
+
+🎥 Grabación de pantalla de 10 s pasando por los 3 regalos (sin que se lean enteros).
+
+> los 3 regalos son solo para los que estén en vivo
+>
+> entrá desde acá 👉 [LINK CLASE]
 
 **17:20 · 🖼️ Foto del setup**
 
 🖼️ El escritorio con la diapositiva de los regalos en el monitor (como el 17/11).
 
-> Ya tengo todo listo
+> ya tengo todo listo
 >
-> Ahora tenés 2 opciones
+> ahora tenés 2 opciones
 >
-> 1️⃣ Seguir vendiendo una vez a cada cliente, arrancando cada mes de cero
-> 2️⃣✅ O entrar y ver cómo se arma una marca con clientes que te compran todos los meses
+> 1️⃣ seguir vendiendo una vez a cada cliente, arrancando cada mes de cero
+> 2️⃣✅ o entrar y ver cómo se arma una marca con clientes que te compran todos los meses
 >
-> No te duermas
+> no te duermas
 
-**17:30 · 🎥 Video selfie de entusiasmo (sin link)**
+**17:30 · 📝 30 minutos**
 
-Guion: «30 minutos gente. Ya está todo, los espero.»
-
-**17:45 · 🔗 15 minutos**
-
-> 🚨 EN 15 ABRO LA SALA 🚨
+> 30 minutos ⏰
 >
-> [LINK CLASE]
+> antes de entrar tené a mano:
+> 📝 algo para anotar
+> 📊 lo que te dio el simulador
 >
-> Entrá ahora y agarrá tu lugar
+> 👉 [LINK CLASE]
 
-**17:50 · 🔗 10 minutos**
+**17:40 · 📝 20 minutos (dolor)**
 
-> 10 minutos @all
+> 20 MINUTOS 🚨
 >
-> [LINK CLASE]
-
-**17:55 · 🔗 5 minutos**
-
-> 5 MINUTOS
+> si tu marca factura lo mismo todos los meses y cada mes arrancás de cero, seguir haciendo lo mismo no te va a cambiar nada
 >
-> [LINK CLASE]
-
-**18:00 · 🖼️ Hora cero, con la captura de Zoom y los que ya entraron**
-
-> YA ESTAMOS EN VIVO, ya somos [N] 🔴
+> buscate algo para anotar y entrá
 >
-> [LINK CLASE]
+> 👉 [LINK CLASE]
+
+**17:45 · 📝 15 minutos**
+
+> 15 MINUTOS 🚨
+>
+> arranco puntual
+>
+> no espero a nadie
+>
+> 👉 [LINK CLASE]
+
+**17:50 · 📝 10 minutos**
+
+> 🚨 EN 10 ARRANCAMOS GENTE 🚨
 
 > @all
 
+**17:55 · 📝 5 minutos**
+
+> 5 MINUTOS ⚠️⚠️⚠️⚠️⚠️
+>
+> link para ingresar:
+>
 > [LINK CLASE]
 
-> ENTREN ENTREN
+**18:00 · 🔴 Arrancamos (3 mensajes seguidos, uno por notificación)**
 
-(El link va en mensajes separados, uno por notificación. Nunca dos veces en el mismo mensaje.)
+> 🔴 ARRANCAMOS 🔴
+>
+> [LINK CLASE]
+
+> 🔴 ARRANCAMOS 🔴
+>
+> [LINK CLASE]
+
+> 🔴 ARRANCAMOS 🔴
+>
+> [LINK CLASE]
+
+**18:01 · 🔴 @all**
+
+> @all 🔴 ARRANCAMOS 🔴
+>
+> [LINK CLASE]
 
 ### Durante la clase (disparado por la diapositiva, no por la hora)
 
-Lo maneja **[QUIÉN MANEJA EL GRUPO]**. Captura real de Zoom con el chat a la vista cuando se pueda.
+Lo maneja **[QUIÉN MANEJA EL GRUPO]**, desde el celu de Manu y en primera persona del plural («estamos mostrando»). **Fórmula de cada mensaje:** captura real del Zoom + @all + qué estamos mostrando ahora o qué viene (un bloque concreto, nunca «entren» solo) + lo que te perdés + 👉 link. Después, **un @all aparte** para forzar la notificación. Uno cada 5 a 15 minutos. Los números que se nombran son los de la clase; no inventar otros.
 
 | Cuando aparece | Captura | Mensaje |
 |---|---|---|
-| La portada | Portada + chat | «Le robé el celu a Manu un ratito para tenerlos al tanto 🫡 Soy [NOMBRE], del equipo. ARRANCAMOS @all» + link |
-| A los 10 min (chat con movimiento) | El chat lleno | «Si recién llegás, entrá igual. Lo más importante todavía no pasó» + link |
-| Los regalos | La diapositiva de los 3 regalos | «Los 3 regalos son para los que se quedan hasta el final 🎁» + link |
-| La escalera (escalón 1 y 2) | La escalera | «Ahora está explicando por qué el winner no es lo que buscás. Si estás arrancando, esto es para vos» + link |
-| El panel de Manu | El panel | «Esto es lo que ningún mentor en Argentina te muestra 👀 Entrá» + link |
-| Un caso de alumno | El caso | «Mirá lo que logró este alumno. Esta puede ser tu historia» + link |
-| El Método B.A.S.E. | La diapositiva | «ARRANCÓ LA DATA QUE TE IMPORTA. El paso a paso para tu marca @all» + link |
-| La oferta en pantalla (**cuando aparece, no a una hora fija**) | La diapositiva de la oferta | «YA ESTÁ ABIERTO 🚨 Manu se mete en tu tienda y deciden juntos. Los primeros 10 se llevan un bonus de USD 1.000» + [LINK APLICACIÓN] |
-| Cada aplicación | — | «Bienvenido [NOMBRE] 🔥 Ya aplicó. Quedan [X] de los 10 bonus» (solo con permiso de cada uno) |
-| Antes de los regalos | — | «ÚLTIMA LLAMADA. En un rato se entregan los 3 regalos @all» + link |
+| A los 5 a 8 min (la portada o la escalera) | El Zoom con la portada | «@all recién empezamos, estamos por mostrar la escalera de los 5 escalones, desde el primer producto hasta los $100M por mes» «todavía llegás 👉» + link + @all aparte |
+| La escalera (escalón 1 y 2) | La escalera | «@all estamos mostrando por qué el winner no es lo que buscás» «si estás arrancando, esto es para vos 👉» + link + @all aparte |
+| El panel de Manu | El panel (3.943 · 7,2%) | «@all ya estamos mostrando el panel por dentro: 3.943 personas que compran todos los meses» «esto no te lo muestra ningún mentor en Argentina 👉» + link + @all aparte |
+| Antes del caso de −5% a 40% | La diapositiva anterior | «@all estamos por mostrar cómo una marca pasó de −5% a 40% de margen sin vender más» «si estás afuera, te lo estás perdiendo 👉» + link + @all aparte |
+| Un caso de alumno | El dashboard del alumno | «@all quienes están adentro saben que esta data es invaluable 🔥» «no te quedes afuera 👉» + link + @all aparte |
+| La diapositiva de los regalos | Los 3 regalos | «@all acabamos de mostrar los 3 regalos 🎁» «son solo para los que están adentro 👉» + link + @all aparte |
+| Si se entrega un regalo en vivo | La entrega | «@all primer regalo entregado 🎁» «solo para los que están adentro 👉» + link + @all aparte |
+| Antes del Método B.A.S.E. (a la hora, aprox.) | La diapositiva anterior | «@all última llamada 🚪» «estamos por mostrar el Método B.A.S.E.: cómo se arma en tu marca paso a paso 👉» + link + @all aparte |
+| Mitad del B.A.S.E. | El B.A.S.E. | «@all con esta data podés cerrar el año de la mejor manera» «en serio te la vas a perder? 👉» + link + @all aparte |
+| La oferta en pantalla (**cuando aparece, no a una hora fija**) | La diapositiva de la oferta | «1 · @all estás listo para que tu marca tenga clientes que te compran todos los meses?» «Manu se mete en tu tienda y deciden juntos. hacé click y completá la aplicación 👇» + [LINK APLICACIÓN] |
+| 15 a 20 min después | — | «2 · @all querés saber cómo lo aplicaríamos en tu marca en particular?» «agendá tu llamada para revisar tu tienda 👇» + [LINK AGENDA] |
+| Cada aplicación | — | «bienvenido [NOMBRE] 🔥 ya aplicó. quedan [X] de los 10 bonus» (solo con permiso de cada uno) |
 
-**[DECIDIR]** Si el «YA ESTÁ ABIERTO» va en el grupo. El 17/11 no hubo, y en el cruce con Naza era la propuesta más urgente. Si no se dice precio en el grupo, el texto de arriba sirve tal cual (no nombra precio ni programa).
+**[DECIDIR] Los dos pasos (aplicación y agenda).** En Naza son dos formularios numerados, mandados a 1h30–2h de empezar, los dos con @all. Recomendación: hacerlo igual. Si no hay una agenda aparte, el paso 2 se saca y el 1 queda solo. El bonus de los primeros 10 (USD 1.000) va solo si se confirma en la clase. No se dice precio en el grupo.
 
 ### Después de la clase
 
-**Al cerrar · 🎥 Nota de video (40 a 60 s, cansado y feliz) + texto**
+**Al cerrar · 📝 Cierre con los regalos por privado**
 
-Guion (beats): gracias de corazón a los que se bancaron la clase · lo que más le gusta es que se vayan con cosas para aplicar · los regalos van por privado, uno por uno · que le cuenten qué fue lo más útil.
+> terminamos 🫡
 
-> qué claseee
+> gracias a todos los que se quedaron hasta el final
 >
+> los regalos 🎁 te los mando por privado:
+>
+> 1 - escribime «REGALOS» acá, a este número ⬇️⬇️⬇️
+>
+> 2 - contame qué número de la clase te voló la cabeza
+>
+> 3 - te mando el agente filtro, la estrategia del primer millón y el sistema de creativos
+
+**Respuesta automática al «REGALOS»** (WhatsApp Business):
+
+> acá manu 🫡 gracias por quedarte hasta el final
+>
+> contame qué número de la clase te voló la cabeza y te paso los 3 regalos. si son muchos los mensajes, tené paciencia que los voy pasando 1 por 1
+
+**20:00 · 🎥 Nota de video (40 a 60 s, cansado y feliz)**
+
+Guion (beats): gracias de corazón a los que se bancaron la clase · lo que más le gusta es que se vayan con cosas para aplicar · los regalos van por privado con la palabra «REGALOS» · que le cuenten qué número les voló la cabeza.
+
 > los que se la bancaron hasta el final van a hacer demasiada guita jaja
 >
-> si querés los 3 regalos
-> ➡️ escribime por privado acá mismo, a este número
-> ➡️ contame qué fue lo más útil de la clase
-> ➡️ y te mando el agente filtro, la estrategia y el sistema de creativos 🎁
-
-**30 minutos después · 📝**
-
-> Tengan paciencia que son un montón jajaj, les voy pasando 1 por 1 yo
->
-> Si todavía no me escribiste, contame qué fue lo más útil y te los mando
+> si todavía no me escribiste «REGALOS», mandámelo y te los paso 🎁
 
 **Esa noche · 📝 Resumen con números reales**
 
 > [N] personas en vivo, [X] aplicaciones y 1 hora y media de data
 >
-> Gracias de verdad
+> gracias de verdad 🫡
 
 ### Post-clase
 
-**Miércoles 16/12 · 21:30**
+**Miércoles 16/12 · 20:00 · 🖼️ El caso (patrón de Naza) + la repetición**
 
-> Buenass, qué onda gente
+Si hay otra clase, ese día se cambia el nombre del grupo a la próxima fecha (como hace Naza).
+
+> después de pasar mi marca de $60M a $275M por mes, con 40% de margen
+
+🖼️ Captura del panel o de la facturación del mes (sin el nombre de la marca).
+
+> muchos me lo estuvieron pidiendo
+
+> en la clase de ayer mostré cómo se hace
 >
-> Para los que no pudieron entrar ayer 🚨
+> ❌ sin depender del CPA
+> ❌ sin renovar creativos todos los días
+> ❌ sin frenar lo que hoy vendés
+
+> para los que no pudieron entrar 🚨
 >
-> Acá está la repetición de la clase: [LINK REPETICIÓN]
+> acá está la repetición 👉 [LINK REPETICIÓN]
+
+> cópienlo y péguenlo en su marca
+>
+> después me agradecen jaja
 
 **Jueves 17/12 · 18:00 · La duda más repetida**
 
-> Paso rápido a aclarar
+> paso rápido a aclarar
 >
-> Varios con la misma duda: «y si toco el modelo y rompo lo que hoy ya me vende?»
+> varios con la misma duda: «y si toco el modelo y rompo lo que hoy ya me vende?»
 >
-> La suscripción no reemplaza a la compra única. Va al lado, en paralelo. Seguís vendiendo como hoy
+> la suscripción no reemplaza a la compra única. va al lado, en paralelo. seguís vendiendo como hoy
 >
-> Y si estás arrancando, la armás desde tu primer producto
+> y si estás arrancando, la armás desde tu primer producto
 >
-> Los que no pudieron entrar tienen la repetición: [LINK REPETICIÓN]
+> los que no pudieron entrar tienen la repetición 👉 [LINK REPETICIÓN]
 
 **[FECHA DE CIERRE] · 12:30**
 
-> Gente, hoy a la noche cierra Génesis
+> gente, hoy a la noche cierra Génesis
 >
-> Quedan [LUGARES] lugares. Si todavía no aplicaste, hoy es el día
+> quedan [LUGARES] lugares. si todavía no aplicaste, hoy es el día
+>
 > 👉 [LINK APLICACIÓN]
 
 **[FECHA DE CIERRE] · 19:00**
 
-> Por qué cierra de verdad: lo trabajo 1 a 1 con cada marca, así que son pocos lugares a propósito
+> por qué cierra de verdad: lo trabajo 1 a 1 con cada marca, así que son pocos lugares a propósito
 >
-> La landing te la copian en dos días. Tu base de clientes, no
+> la landing te la copian en dos días. tu base de clientes, no
 >
-> Cierra hoy 👇
+> cierra hoy 👇
+>
 > [LINK APLICACIÓN]
 
 ---
@@ -718,15 +877,19 @@ Guion (beats): gracias de corazón a los que se bancaron la clase · lo que más
 - Video largo del día 1 (10 min, selfie con el mapa en el iPad).
 - Video largo del día 5 (10 min, grabación del panel). Es también el «video: mi panel por dentro».
 - Notas de video de los días 2, 3 y 4 (1 a 2 min cada una, beats arriba).
-- Imágenes: el mapa de los 5 escalones y las 7 preguntas.
+- Imágenes: el mapa de los 5 escalones, las 7 preguntas y una captura del simulador con un resultado cargado.
 
-**El día de la clase (lunes a la noche o martes temprano):**
-- Videos selfie de las 12:00, 17:00 y 17:30, y la nota de las 14:00.
-- La foto del setup a las 17:20.
-- El álbum de spoilers (diapositivas finales de la clase).
+**Configurar antes del sábado 12/12:**
+- WhatsApp Business: respuestas automáticas a «SIMULADOR» y «REGALOS» (textos arriba). Si no se puede automatizar, dejarlas como respuestas rápidas.
+- Links cortos: applygenesis.com/zoom (redirige al Zoom) y applygenesis.com/calendario (agenda la clase).
 
-**Capturas a sacar en vivo:** la portada con el chat, el chat lleno, los regalos, la escalera, el panel, un caso, el B.A.S.E. y la oferta. Mandar cada una cuando aparece su diapositiva.
+**Para el lunes 14/12 a la noche:** las imágenes de las promesas (escalera, panel, zoom out del B.A.S.E., página de los regalos) y un meme «pov».
 
-**Programable:** todos los textos de los días 1 a 6 y los recordatorios del día 7 hasta las 17:55.
+**El día de la clase:**
+- Video selfie de las 12:00, nota de voz de las 14:00, foto de las 15:00, sticker de las 16:00, video de 10 s de los regalos (17:00), foto del setup (17:20).
 
-**Antes de empezar:** confirmar el grupo (se recicla o es nuevo), los links que faltan (mapa, 7 preguntas, clase, aplicación, repetición) y quién maneja el grupo durante la clase.
+**Capturas a sacar en vivo:** el Zoom con la portada, la escalera, el panel, la diapositiva antes del caso, un caso de alumno, los regalos, el B.A.S.E. y la oferta. Mandar cada una cuando aparece su diapositiva, con su @all aparte.
+
+**Programable:** todos los textos de los días 1 a 6 y los recordatorios del día 7 hasta las 18:01.
+
+**Antes de empezar:** confirmar el grupo (se recicla o es nuevo), los links que faltan (clase, calendario, aplicación, agenda, repetición), si hay registrados de otros países (banderas) y quién maneja el grupo durante la clase.

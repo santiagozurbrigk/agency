@@ -1,0 +1,1009 @@
+[
+ {
+  "key": "bienvenida",
+  "label": "Bienvenida",
+  "date": "Al entrar al grupo",
+  "sub": "",
+  "info": [],
+  "msgs": [
+   {
+    "k": "trigger",
+    "text": "Solo si se recicla el grupo del 17/11 (va una vez, antes de la bienvenida)"
+   },
+   {
+    "k": "text",
+    "text": "genteee, los que ya estaban del martes 17: el 15/12 hay clase nueva\n\ny les tengo información nueva, no es la misma clase. esta vez arranco desde el primer producto y llego hasta los $100M por mes 👀",
+    "t": ""
+   },
+   {
+    "k": "trigger",
+    "text": "Mensaje fijado"
+   },
+   {
+    "k": "text",
+    "text": "bienvenidoss!! acá manu 🫡\n\nel martes 15 a las 18hs doy una clase privada en vivo\n\n✅ cómo facturo $275M por mes con 40% de margen, con clientes que me compran todos los meses\n✅ si estás arrancando: cómo llegar a tu primer millón por día estable con un ecommerce de químicos, sin perder plata en testeos\n✅ si ya vendés con marca: cómo escalarla a $100M por mes sin depender de renovar creativos\n\nhasta el martes, todos los días a las 19hs te dejo acá algo para que llegues con la cabeza lista. y un regalo 🎁 por día\n\n📅 martes 15/12\n🇦🇷 18:00 · 🇺🇾 18:00 · 🇨🇱 18:00 · 🇵🇾 18:00 · 🇨🇴 16:00 · 🇲🇽 15:00 · 🇪🇸 22:00\n\nagendala acá 👉 [LINK CALENDARIO]",
+    "t": ""
+   }
+  ],
+  "group": "Clase Privada – Martes 15/12 – 18:00",
+  "desc": "Acá te llega el link de la clase y todo lo que voy soltando hasta el martes. Los 3 regalos de la clase son para los que estén en vivo."
+ },
+ {
+  "key": "d1",
+  "label": "Mié 9",
+  "date": "Miércoles 9 de diciembre",
+  "sub": "Hay un orden, y casi todos lo hacen al revés",
+  "info": [
+   "Creencias que se rompen: «No sé por dónde empezar» · «Tengo que encontrar un winner».",
+   "Objetivo: que cada uno vea en qué escalón está y que el winner no es el objetivo.",
+   "Regalo: 🆕 El mapa de los 5 escalones."
+  ],
+  "msgs": [
+   {
+    "k": "text",
+    "text": "genteee cómo va\n\nhoy arrancamos\n\na las 19hs les dejo el primer video. son 10 minutos y toda la semana arranca por acá, véanlo entero",
+    "t": "12:00"
+   },
+   {
+    "k": "video",
+    "dur": "10 min",
+    "title": "Por qué el winner no es lo que buscás",
+    "t": "19:00",
+    "caption": "si no tenés 10 minutos ahora, esta es la idea del video 👇\n\nun winner te deja un buen mes, no un negocio\n\nte compra una vez, se va, y el mes que viene volvés a pagar el anuncio para buscar a otro. por ende, cada mes arrancás de cero\n\nlo que hace que algo dure es que el mismo cliente te vuelva a comprar todos los meses. eso se llama modelo de suscripción. yo tengo 3.943 personas que me compran así"
+   },
+   {
+    "k": "img",
+    "text": "el mapa (los 5 escalones, con «cómo sabés que estás acá» y «tu próximo paso»).",
+    "t": "19:05"
+   },
+   {
+    "k": "text",
+    "text": "🎁 el regalo de hoyy: el mapa de los 5 escalones\n\n👉 https://claude.ai/artifact/9daLpibsLR3kJQjUFKThbM\n\nfijate en cuál estás y mandame el número por privado ⬇️⬇️⬇️\n\nte leo yo 🫡",
+    "t": "19:05"
+   },
+   {
+    "k": "text",
+    "text": "ya me llegaron un montón de escalones jaja\n\nla mayoría está en el [ESCALONES QUE MÁS LLEGARON: completar con lo que respondieron]. mañana es para ustedes\n\nte muestro por qué el producto que elegís el primer día decide si tu marca dura o se cae al mes 👀\n\n🚨 clase: martes 15, 18 hs 🚨\nagendala 👉 [LINK CALENDARIO]",
+    "t": "21:30"
+   }
+  ]
+ },
+ {
+  "key": "d2",
+  "label": "Jue 10",
+  "date": "Jueves 10 de diciembre",
+  "sub": "El producto que elegís ya es la marca",
+  "info": [
+   "Creencia que se rompe: «Primero testeo y después armo la marca».",
+   "Objetivo: que elija el producto pensando en que se vuelva a comprar, no en que explote.",
+   "Regalo: 🆕 Las 7 preguntas antes de testear un producto."
+  ],
+  "msgs": [
+   {
+    "k": "text",
+    "text": "martes 15, 18 hs. clase en vivo: cómo facturo $275M por mes con clientes que me compran todos los meses, y cómo llegar a tu primer millón por día estable 🫡\n\nhoy a las 19 te dejo las 7 preguntas que me hago antes de testear cualquier producto 👀",
+    "t": "12:00"
+   },
+   {
+    "k": "text",
+    "text": "para el que ya testeó y no le pegó ninguno 👇",
+    "t": "14:00"
+   },
+   {
+    "k": "note",
+    "dur": "1 a 2 min",
+    "title": "",
+    "t": "14:00",
+    "caption": "si no podés escucharla ahora:\n\nno es que testeás poco. es qué testeás\n\nte enseñaron a buscar un producto que explote. yo busco uno que se termine y que el cliente tenga que volver a comprar"
+   },
+   {
+    "k": "text",
+    "text": "buenaaas\n\nte cuento lo que hace casi todo el que arranca\n\nprimero testea, a ver qué pega. y cuando algo pega, recién ahí piensa en la marca\n\nel problema es que lo que elegiste el día 1 ya decidió todo",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "si elegiste un producto que se compra una sola vez, tu marca va a vivir de clientes nuevos. para siempre. cada venta pagando su anuncio\n\nsi elegiste uno que se termina y se repone, ese mismo cliente te puede comprar todos los meses\n\nmismo esfuerzo. negocio totalmente distinto",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "por eso no arranco por el testeo. arranco por estas preguntas 👇",
+    "t": "19:00"
+   },
+   {
+    "k": "img",
+    "text": "el checklist de las 7 preguntas.",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "🎁 el regalo de hoyy: las 7 preguntas que me hago antes de testear un producto\n\n👉 https://claude.ai/artifact/AZNT2d6xdVPerM7A2sCUSk\n\nsi una da que no, ese producto no lo testeo",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "y el martes en la clase te regalo el agente que te hace estas preguntas solo 🎁✅\n\nle pasás tu producto y te dice si lo podés testear o no, antes de gastar un peso en pauta\n\nes solo para los que estén en vivo 🫡",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "una que siempre me preguntan: «y si ya gasté plata en testeos y en una mentoría y no me funcionó?»\n\nmañana te respondo eso. y te muestro lo que me mandan los alumnos cuando hacen la cuenta bien 👀\n\n🚨 clase: martes 15, 18 hs 🚨",
+    "t": "21:30"
+   }
+  ]
+ },
+ {
+  "key": "d3",
+  "label": "Vie 11",
+  "date": "Viernes 11 de diciembre",
+  "sub": "No era falta de esfuerzo",
+  "info": [
+   "Creencias que se rompen: «Tengo miedo de perder mis ahorros» · «Ya pagué una mentoría y no me sirvió».",
+   "Objetivo: sacarle la culpa, mostrar prueba de margen y que mire cuánto gana de verdad.",
+   "Regalo: ♻️ La calculadora de cuánto ganás de verdad en cada venta."
+  ],
+  "msgs": [
+   {
+    "k": "text",
+    "text": "martes 15, 18 hs. clase privada en vivo\n\nhoy a las 19 te dejo la calculadora que uso para saber cuánto gano de verdad en cada venta. con impuestos incluidos 👀",
+    "t": "12:00"
+   },
+   {
+    "k": "text",
+    "text": "para el que ya pagó una mentoría y le dijeron \"venís bien\" 👇",
+    "t": "14:00"
+   },
+   {
+    "k": "note",
+    "dur": "1 a 2 min",
+    "title": "",
+    "t": "14:00",
+    "caption": "si ya pagaste una mentoría y no te sirvió: no fue falta de esfuerzo\n\nte enseñaron a mirar la venta. nadie te enseñó a mirar cuánto te queda"
+   },
+   {
+    "k": "text",
+    "text": "genteee\n\n«tengo miedo de perder mis ahorros»\n\nes lo que más me escriben los que están arrancando\n\ny tienen razón. así como se enseña, se pierden\n\ntesteás a ciegas, apagás sin saber por qué, y cuando algo vende no sabés si te está dejando plata o te la está sacando",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "mirá lo que pasa cuando un alumno aprende a mirar el margen desde el día 1 👇",
+    "t": "19:00"
+   },
+   {
+    "k": "img",
+    "text": "Dashboard del alumno · $1,7M · 43,6% (07)",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "arrancó de cero. 1,7 millones en un día con 43% de margen",
+    "t": "19:00"
+   },
+   {
+    "k": "img",
+    "text": "Dashboard del alumno · $10,4M · 32,5% (05)",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "otro. 10,4 millones con 32%",
+    "t": "19:00"
+   },
+   {
+    "k": "img",
+    "text": "José · 1/11 · 810 órdenes · $45,0M (jose-07)",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "y josé, un día de cyber. 810 pedidos y 45 millones 🐐",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "ninguno dependió de pegar un winner\n\n❌ sin testear 20 productos\n❌ sin renovar creativos todos los días\n❌ sin pagar menos que la competencia por cada cliente\n\nhicieron la cuenta bien antes de escalar",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "🎁 el regalo de hoyy: la calculadora que uso para saber cuánto gano de verdad en cada venta, con impuestos (responsable inscripto, SAS y SRL)\n\n👉 https://claude.ai/artifact/KAMUYWeZ3epgDLnT3ReQuY\n\ncargás tus números y te dice tu margen real. hacela antes del martes",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "si ya la hiciste y te dio un margen más bajo del que pensabas, tranqui. le pasa a casi todos\n\nmañana te muestro de dónde sale la plata para vivir de esto. spoiler: no es vendiendo más\n\n🚨 clase: martes 15, 18 hs 🚨",
+    "t": "21:30"
+   }
+  ]
+ },
+ {
+  "key": "d4",
+  "label": "Sáb 12",
+  "date": "Sábado 12 de diciembre",
+  "sub": "Saber cuánto entra el mes que viene",
+  "info": [
+   "Creencia que se rompe: «Para vivir de esto tengo que vender más».",
+   "Objetivo: que vea con la cuenta de un cliente por qué la plata está en la segunda venta, y que pida el simulador por privado para llevarlo a la clase.",
+   "Regalo: ♻️ La cuenta de cuánto te entra el mes que viene (el simulador), por privado con la palabra «SIMULADOR»."
+  ],
+  "msgs": [
+   {
+    "k": "text",
+    "text": "martes 15, 18 hs 🚨\n\nhoy a las 19 te muestro la cuenta que hago yo para saber cuánto me entra el mes que viene, antes de prender un solo anuncio",
+    "t": "12:00"
+   },
+   {
+    "k": "text",
+    "text": "para el que factura bien y a fin de mes no le queda nada 👇",
+    "t": "14:00"
+   },
+   {
+    "k": "note",
+    "dur": "1 a 2 min",
+    "title": "",
+    "t": "14:00",
+    "caption": "un cliente facturó 60 millones en un mes. con −5% de margen\n\nvender más no lo salvaba. cada venta seguía pagando su anuncio"
+   },
+   {
+    "k": "text",
+    "text": "buenaaaaas\n\nte hago la cuenta de un solo cliente, que es donde se entiende todo",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "con compra única: pagás el anuncio, te compra, y en esa venta en una de mis marcas me queda un 5%\n\ny el mes que viene ese cliente no está. para vender de nuevo, otro anuncio",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "con suscripción la primera venta es igual. 5%\n\npero el mes 2 ese cliente te vuelve a pagar solo. y ahí no pagás anuncio\n\nesa venta te deja un 45%. el mes 3, 45%. el mes 4, 45%",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "por eso no me importa ganar poco en la primera venta. la plata está en la segunda\n\nasí llego a $275M por mes con 40% de margen. y el 1 de cada mes ya sé cuánto me va a entrar",
+    "t": "19:00"
+   },
+   {
+    "k": "img",
+    "text": "Panel de suscriptores (3.943 · 7,2%).",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "les armé algo para que hagan esta cuenta con su marca\n\nes el simulador que uso yo 🎁",
+    "t": "19:00"
+   },
+   {
+    "k": "img",
+    "text": "captura del simulador con un resultado cargado.",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "PASO 1: cargás cuánto vendés hoy (o los números de tu producto si estás arrancando)\n\nPASO 2: cargás cuánto te cuesta cada cliente y cada cuánto se termina el producto\n\n✅ cuánto te queda hoy\n✅ cuánto te quedaría con clientes que te compran todos los meses\n✅ cuánto te entra el mes que viene sin prender un anuncio",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "mandame «SIMULADOR» por privado y te lo paso ⬇️⬇️⬇️\n\ny llevá a la clase lo que te dio. el martes te muestro qué número mover primero",
+    "t": "19:00"
+   },
+   {
+    "k": "trigger",
+    "text": "Respuesta automática al «SIMULADOR» · la manda WhatsApp Business por privado"
+   },
+   {
+    "k": "text",
+    "text": "acá lo tenés 🎁 👉 https://claude.ai/artifact/Da322JsJroGQQVhEQMDPHm?sk=M53fse_xVzsmn2nVJZzDCQ\n\ncuando lo cargues mandame la captura y contame qué vendés y cada cuánto se termina. te digo si sirve para esto 🫡",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "ya me llegaron un montón de «SIMULADOR» jaja, si todavía no lo pediste mandame la palabra por privado\n\nmañana vamos con la que más me dicen: «en Argentina nadie se suscribe». te muestro mi panel por dentro 👀\n\n🚨 faltan 3 días. martes 15, 18 hs 🚨\nagendala 👉 [LINK CALENDARIO]",
+    "t": "21:30"
+   }
+  ]
+ },
+ {
+  "key": "d5",
+  "label": "Dom 13",
+  "date": "Domingo 13 de diciembre",
+  "sub": "Lo que ningún mentor te puede mostrar",
+  "info": [
+   "Creencias que se rompen: «Si fuera tan bueno, lo haría todo el mundo» · «En Argentina nadie se suscribe».",
+   "Objetivo: la oportunidad (afuera ya pasó, acá casi nadie) y la prueba (el panel).",
+   "Regalos: ♻️ Los mensajes que hacen que tu cliente te vuelva a comprar solo · 🆕 Video: mi panel por dentro · Adelanto del video de Operaciones (se manda el lunes)."
+  ],
+  "msgs": [
+   {
+    "k": "text",
+    "text": "domingo pero hay data igual jaja\n\nhoy a las 19 te muestro algo que no conozco otro mentor en Argentina que te pueda mostrar 👀\n\nmartes 15, 18 hs",
+    "t": "12:00"
+   },
+   {
+    "k": "video",
+    "dur": "10 min",
+    "title": "En Argentina nadie se suscribe",
+    "t": "19:00",
+    "caption": "si no tenés 10 minutos ahora 👇\n\n«en Argentina nadie se suscribe»\n\ntengo 3.943 personas que me compran todos los meses. se me da de baja un 7,2%\n\nafuera así escalaron AG1, Grüns e IM8. acá casi nadie lo hace, porque ningún mentor lo enseña\n\nel que llega primero se queda con los clientes"
+   },
+   {
+    "k": "text",
+    "text": "🎁 el regalo de hoyy: los mensajes de mail y WhatsApp que hacen que tu cliente te vuelva a comprar solo. los uso en mis marcas\n\n👉 https://claude.ai/artifact/DKfo3RdvAohQnNeRZJT1rh\n\nun mail antes de que se le termine el producto, un WhatsApp si se le cae la tarjeta, un beneficio que solo tiene el que vuelve. si eso está armado, el cliente no tiene motivo para irse",
+    "t": "19:05"
+   },
+   {
+    "k": "text",
+    "text": "genteee",
+    "t": "20:30"
+   },
+   {
+    "k": "img",
+    "text": "Fotograma del video de Operaciones (la pizarra de creativos $30M / $100M / $500M).",
+    "t": "20:30"
+   },
+   {
+    "k": "text",
+    "text": "no sé si debería mandar esto\n\nes un video de adentro de Génesis. lo grabamos para las marcas que trabajan conmigo y nunca lo mostré afuera\n\ncómo se organiza por dentro una marca de $100M por mes: creativos, pedidos, atención al cliente, todo\n\n🎁 video de Operaciones (40 min)\n\nsi reaccionan mucho a este mensaje lo mando mañana ja",
+    "t": "20:30"
+   },
+   {
+    "k": "text",
+    "text": "bueno, parece que lo voy a tener que mandar jajaj\n\nmañana al mediodía va el video\n\ny a las 17hs abro el grupo para que me hagan todas las preguntas antes de la clase. vayan pensando la suya 👀\n\n🚨 faltan 2 días. martes 15, 18 hs 🚨",
+    "t": "21:30"
+   }
+  ]
+ },
+ {
+  "key": "d6",
+  "label": "Lun 14",
+  "date": "Lunes 14 de diciembre",
+  "sub": "Ya voy a tener tiempo de probarlo» + «mañana es la clase",
+  "info": [
+   "Creencia que se rompe: «Ya voy a tener tiempo de probarlo».",
+   "Objetivo: por qué ahora, un resumen para los que entraron tarde y, a la noche, las promesas de la clase con su imagen.",
+   "Regalos: ♻️ Video de Operaciones · grupo abierto para preguntas."
+  ],
+  "msgs": [
+   {
+    "k": "text",
+    "text": "para los que entraron recién al grupo",
+    "t": "12:30"
+   },
+   {
+    "k": "img",
+    "text": "Captura del mensaje «No sé si debería mandar esto» de ayer, con las reacciones.",
+    "t": "12:30"
+   },
+   {
+    "k": "text",
+    "text": "ayer dije esto, así que acá va",
+    "t": "12:30"
+   },
+   {
+    "k": "img",
+    "text": "José · 1/11 · 810 órdenes · $45,0M (jose-07)",
+    "t": "12:30"
+   },
+   {
+    "k": "text",
+    "text": "pov: josé un día de cyber 🐐",
+    "t": "12:30"
+   },
+   {
+    "k": "text",
+    "text": "es la información que no te cuenta nadie que hace ecom. la forma real de escalar a +$100M por mes, la misma estructura que usa josé\n\n🎁 cómo se organiza por dentro una marca de $100M por mes\n\n👉 https://applygenesis.com/data",
+    "t": "12:30"
+   },
+   {
+    "k": "text",
+    "text": "🚨 AVISO 🚨\n\nhoy a las 17hs abro el grupo para que pregunten todo lo que quieran antes de la clase\n\nuna pregunta cada uno, con qué vendés (o qué querés vender) y cuánto facturás. yo voy respondiendo con notas de video\n\nsi les gusta la idea reaccionen este mensaje 🫡",
+    "t": "13:00"
+   },
+   {
+    "k": "img",
+    "text": "Captura del aviso de las 13:00",
+    "t": "16:45"
+   },
+   {
+    "k": "text",
+    "text": "genteee en 15 abrimos el grupo, preparen las preguntas",
+    "t": "16:45"
+   },
+   {
+    "k": "sep",
+    "text": "17:00 a 18:00 · Grupo abierto: todos pueden escribir. Manu responde cada pregunta citándola, con una nota de video"
+   },
+   {
+    "k": "text",
+    "text": "quedo atento genteee",
+    "t": "17:00"
+   },
+   {
+    "k": "note",
+    "dur": "1 min",
+    "caption": "",
+    "title": "Respuesta a una pregunta (citada)",
+    "t": "17:05"
+   },
+   {
+    "k": "text",
+    "text": "de diez gente, buenas preguntas. mañana a las 18hs, el link lo mando por acá nada más",
+    "t": "18:00"
+   },
+   {
+    "k": "text",
+    "text": "una más antes de mañana\n\n«ya voy a tener tiempo de probarlo»\n\ncon un winner, el que llega último pierde. llegás cuando ya hay 7 marcas vendiendo lo mismo y el CPA por las nubes\n\ncon clientes que te compran todos los meses es al revés. el primero se queda con ellos. y esa base no te la copia nadie\n\nen Argentina casi nadie vende así todavía. hoy estás a tiempo",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "para los que se sumaron recién, la semana en una cuenta 👇\n\nun winner te deja un buen mes, no un negocio\nel producto que elegís el día 1 ya decide si dura\ncon un cliente, la primera venta me deja 5%. desde la segunda, 45%\npor eso puedo pagar $50.000 por cliente y seguir con 40% de margen\ny por eso el 1 de cada mes ya sé cuánto me entra\n\nlos regalos de la semana siguen arriba, en el grupo ☝🏻",
+    "t": "19:00"
+   },
+   {
+    "k": "img",
+    "text": "«pov: mañana te enterás de que la plata estaba en la segunda venta».",
+    "t": "21:30"
+   },
+   {
+    "k": "text",
+    "text": "en fin\n\nmañana es la clase\n\nmañana vamos a ver",
+    "t": "21:30"
+   },
+   {
+    "k": "text",
+    "text": "✅ la escalera de los 5 escalones, desde tu primer producto hasta los $100M por mes. y en cuál estás vos",
+    "t": "21:30"
+   },
+   {
+    "k": "img",
+    "text": "La diapositiva de la escalera.",
+    "t": "21:30"
+   },
+   {
+    "k": "text",
+    "text": "✅ cómo pago $50.000 por cliente, más que casi cualquier marca, y sigo con 40% de margen",
+    "t": "21:30"
+   },
+   {
+    "k": "img",
+    "text": "El panel de suscriptores (3.943 · 7,2%).",
+    "t": "21:30"
+   },
+   {
+    "k": "text",
+    "text": "✅ el Método B.A.S.E.: cómo se arma en tu marca, sin frenar lo que hoy vendés",
+    "t": "21:30"
+   },
+   {
+    "k": "img",
+    "text": "Un zoom out del Método B.A.S.E. («un poquito de zoom out 👀»).",
+    "t": "21:30"
+   },
+   {
+    "k": "text",
+    "text": "🎁✅ el agente que filtra tu producto antes de testear, la estrategia para tu primer millón por día estable con 30% de margen y el sistema de agentes que me renueva los creativos todos los días\n\nsolo para los que estén en vivo",
+    "t": "21:30"
+   },
+   {
+    "k": "img",
+    "text": "La página de los 3 regalos en el iPad.",
+    "t": "21:30"
+   },
+   {
+    "k": "text",
+    "text": "es para vos si estás arrancando y querés llegar a tu primer millón por día estable, sin perder plata en testeos\n\ny si ya vendés con marca y estás estancado, sumate que también es para vos: te muestro cómo escalarla a $100M por mes sin depender de renovar creativos",
+    "t": "21:30"
+   },
+   {
+    "k": "text",
+    "text": "para mañana tené:\n📝 algo para anotar, porque va a haber MUCHA data\n💻 la compu, no el celu\n📊 lo que te dio el simulador (si no lo pediste, mandame «SIMULADOR» por privado)\n\n📅 martes 15/12 · 🇦🇷 18:00\n\nagendala 👉 [LINK CALENDARIO]",
+    "t": "21:30"
+   }
+  ]
+ },
+ {
+  "key": "d7",
+  "label": "Mar 15 · Clase",
+  "date": "Martes 15 de diciembre",
+  "sub": "El día de la clase",
+  "info": [],
+  "msgs": [
+   {
+    "k": "video",
+    "dur": "15 a 25 s",
+    "title": "",
+    "t": "12:00",
+    "script": "Genteee, hoy es EL día. Hoy a las 18 les muestro todo: cómo facturo 275 millones por mes con clientes que me compran todos los meses, y cómo lo armás vos, estés arrancando o ya vendiendo. Déjense la hora libre.",
+    "caption": "HOY es la clase 🚨\n\na las 18hs te muestro cómo facturo $275M por mes con 40% de margen, con clientes que me compran todos los meses\n\ndejate esa hora libre"
+   },
+   {
+    "k": "note",
+    "dur": "1 a 2 min",
+    "title": "",
+    "t": "14:00",
+    "caption": "si ya viste mil clases y ninguna te cambió nada, esta es para vos\n\nhoy no te pido que me creas. te muestro mi panel"
+   },
+   {
+    "k": "img",
+    "text": "Foto de la notebook en el escritorio con la escalera en pantalla.",
+    "t": "15:00"
+   },
+   {
+    "k": "text",
+    "text": "últimos retoques 👀\n\nHOY 18:00 es la clase\n\nsi usaste el simulador, ya sabés cuánto te entra el mes que viene\n\nsi no lo usaste, mandame «SIMULADOR» por privado ⬇️⬇️⬇️\n\na las 18 te muestro qué número mover primero",
+    "t": "15:00"
+   },
+   {
+    "k": "text",
+    "text": "✅ la escalera de los 5 escalones, desde tu primer producto hasta los $100M por mes",
+    "t": "15:00"
+   },
+   {
+    "k": "img",
+    "text": "La diapositiva de la escalera.",
+    "t": "15:00"
+   },
+   {
+    "k": "text",
+    "text": "✅ cómo pago $50.000 por cliente y sigo con 40% de margen",
+    "t": "15:00"
+   },
+   {
+    "k": "img",
+    "text": "El panel de suscriptores.",
+    "t": "15:00"
+   },
+   {
+    "k": "text",
+    "text": "🎁✅ el agente filtro de productos, la estrategia del primer millón por día y el sistema de agentes de creativos. solo para los que estén en vivo",
+    "t": "15:00"
+   },
+   {
+    "k": "img",
+    "text": "La página de los 3 regalos.",
+    "t": "15:00"
+   },
+   {
+    "k": "text",
+    "text": "si estás arrancando y querés tu primer millón por día estable, decile a quien tengas que decirle que a las 18 no estás\n\ny si ya vendés con marca, sumate que también es para vos\n\n🇦🇷 18:00\n\nagendala 👉 [LINK CALENDARIO]",
+    "t": "15:00"
+   },
+   {
+    "k": "img",
+    "text": "«pov: tenés clase de 18 a 19:30 para dejar de arrancar cada mes de cero».",
+    "t": "16:00"
+   },
+   {
+    "k": "text",
+    "text": "faltan 2 horas ⏳\n\ntengo un montón de agentes y sistemas con los que manejamos las marcas. mañana no te los muestro a vos, hoy sí 👀",
+    "t": "16:00"
+   },
+   {
+    "k": "img",
+    "text": "Captura del agente filtro de productos (o del sistema de agentes de creativos).",
+    "t": "16:00"
+   },
+   {
+    "k": "text",
+    "text": "1 HORA 🚨",
+    "t": "17:00"
+   },
+   {
+    "k": "video",
+    "dur": "10 s",
+    "title": "Grabación de pantalla de 10 s pasando por los 3 regalos (sin que se lean enteros).",
+    "caption": "",
+    "t": "17:00"
+   },
+   {
+    "k": "text",
+    "text": "los 3 regalos son solo para los que estén en vivo\n\nentrá desde acá 👉 [LINK CLASE]",
+    "t": "17:00"
+   },
+   {
+    "k": "img",
+    "text": "El escritorio con la diapositiva de los regalos en el monitor (como el 17/11).",
+    "t": "17:20"
+   },
+   {
+    "k": "text",
+    "text": "ya tengo todo listo\n\nahora tenés 2 opciones\n\n1️⃣ seguir vendiendo una vez a cada cliente, arrancando cada mes de cero\n2️⃣✅ o entrar y ver cómo se arma una marca con clientes que te compran todos los meses\n\nno te duermas",
+    "t": "17:20"
+   },
+   {
+    "k": "text",
+    "text": "30 minutos ⏰\n\nantes de entrar tené a mano:\n📝 algo para anotar\n📊 lo que te dio el simulador\n\n👉 [LINK CLASE]",
+    "t": "17:30"
+   },
+   {
+    "k": "text",
+    "text": "20 MINUTOS 🚨\n\nsi tu marca factura lo mismo todos los meses y cada mes arrancás de cero, seguir haciendo lo mismo no te va a cambiar nada\n\nbuscate algo para anotar y entrá\n\n👉 [LINK CLASE]",
+    "t": "17:40"
+   },
+   {
+    "k": "text",
+    "text": "15 MINUTOS 🚨\n\narranco puntual\n\nno espero a nadie\n\n👉 [LINK CLASE]",
+    "t": "17:45"
+   },
+   {
+    "k": "text",
+    "text": "🚨 EN 10 ARRANCAMOS GENTE 🚨",
+    "t": "17:50"
+   },
+   {
+    "k": "text",
+    "text": "@all",
+    "t": "17:50"
+   },
+   {
+    "k": "text",
+    "text": "5 MINUTOS ⚠️⚠️⚠️⚠️⚠️\n\nlink para ingresar:\n\n[LINK CLASE]",
+    "t": "17:55"
+   },
+   {
+    "k": "text",
+    "text": "🔴 ARRANCAMOS 🔴\n\n[LINK CLASE]",
+    "t": "18:00"
+   },
+   {
+    "k": "text",
+    "text": "🔴 ARRANCAMOS 🔴\n\n[LINK CLASE]",
+    "t": "18:00"
+   },
+   {
+    "k": "text",
+    "text": "🔴 ARRANCAMOS 🔴\n\n[LINK CLASE]",
+    "t": "18:00"
+   },
+   {
+    "k": "text",
+    "text": "@all 🔴 ARRANCAMOS 🔴\n\n[LINK CLASE]",
+    "t": "18:01"
+   },
+   {
+    "k": "sep",
+    "text": "Durante la clase · lo manda el equipo cuando aparece cada diapositiva"
+   },
+   {
+    "k": "trigger",
+    "text": "Cuando aparece: A los 5 a 8 min (la portada o la escalera)"
+   },
+   {
+    "k": "img",
+    "text": "Captura: El Zoom con la portada",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all recién empezamos, estamos por mostrar la escalera de los 5 escalones, desde el primer producto hasta los $100M por mes\n\ntodavía llegás 👉 [LINK CLASE]",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "trigger",
+    "text": "Cuando aparece: La escalera (escalón 1 y 2)"
+   },
+   {
+    "k": "img",
+    "text": "Captura: La escalera",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all estamos mostrando por qué el winner no es lo que buscás\n\nsi estás arrancando, esto es para vos 👉 [LINK CLASE]",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "trigger",
+    "text": "Cuando aparece: El panel de Manu"
+   },
+   {
+    "k": "img",
+    "text": "Captura: El panel (3.943 · 7,2%)",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all ya estamos mostrando el panel por dentro: 3.943 personas que compran todos los meses\n\nesto no te lo muestra ningún mentor en Argentina 👉 [LINK CLASE]",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "trigger",
+    "text": "Cuando aparece: Antes del caso de −5% a 40%"
+   },
+   {
+    "k": "img",
+    "text": "Captura: La diapositiva anterior",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all estamos por mostrar cómo una marca pasó de −5% a 40% de margen sin vender más\n\nsi estás afuera, te lo estás perdiendo 👉 [LINK CLASE]",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "trigger",
+    "text": "Cuando aparece: Un caso de alumno"
+   },
+   {
+    "k": "img",
+    "text": "Captura: El dashboard del alumno",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all quienes están adentro saben que esta data es invaluable 🔥\n\nno te quedes afuera 👉 [LINK CLASE]",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "trigger",
+    "text": "Cuando aparece: La diapositiva de los regalos"
+   },
+   {
+    "k": "img",
+    "text": "Captura: Los 3 regalos",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all acabamos de mostrar los 3 regalos 🎁\n\nson solo para los que están adentro 👉 [LINK CLASE]",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "trigger",
+    "text": "Cuando aparece: Si se entrega un regalo en vivo"
+   },
+   {
+    "k": "img",
+    "text": "Captura: La entrega",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all primer regalo entregado 🎁\n\nsolo para los que están adentro 👉 [LINK CLASE]",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "trigger",
+    "text": "Cuando aparece: Antes del Método B.A.S.E. (a la hora, aprox.)"
+   },
+   {
+    "k": "img",
+    "text": "Captura: La diapositiva anterior",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all última llamada 🚪\n\nestamos por mostrar el Método B.A.S.E.: cómo se arma en tu marca paso a paso 👉 [LINK CLASE]",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "trigger",
+    "text": "Cuando aparece: Mitad del B.A.S.E."
+   },
+   {
+    "k": "img",
+    "text": "Captura: El B.A.S.E.",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all con esta data podés cerrar el año de la mejor manera\n\nen serio te la vas a perder? 👉 [LINK CLASE]",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "trigger",
+    "text": "Cuando aparece: La oferta en pantalla (cuando aparece, no a una hora fija)"
+   },
+   {
+    "k": "img",
+    "text": "Captura: La diapositiva de la oferta",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "1 · @all estás listo para que tu marca tenga clientes que te compran todos los meses?\n\nManu se mete en tu tienda y deciden juntos. hacé click y completá la aplicación 👇 [LINK APLICACIÓN]",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "trigger",
+    "text": "Cuando aparece: 15 a 20 min después"
+   },
+   {
+    "k": "text",
+    "text": "2 · @all querés saber cómo lo aplicaríamos en tu marca en particular?\n\nagendá tu llamada para revisar tu tienda 👇 [LINK AGENDA]",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "trigger",
+    "text": "Cuando aparece: Cada aplicación"
+   },
+   {
+    "k": "text",
+    "text": "bienvenido [NOMBRE] 🔥 ya aplicó. quedan [X] de los 10 bonus",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "sep",
+    "text": "Después de la clase"
+   },
+   {
+    "k": "text",
+    "text": "terminamos 🫡",
+    "t": "19:35"
+   },
+   {
+    "k": "text",
+    "text": "gracias a todos los que se quedaron hasta el final\n\nlos regalos 🎁 te los mando por privado:\n\n1 - escribime «REGALOS» acá, a este número ⬇️⬇️⬇️\n\n2 - contame qué número de la clase te voló la cabeza\n\n3 - te mando el agente filtro, la estrategia del primer millón y el sistema de creativos",
+    "t": "19:35"
+   },
+   {
+    "k": "trigger",
+    "text": "Respuesta automática al «REGALOS» · la manda WhatsApp Business por privado"
+   },
+   {
+    "k": "text",
+    "text": "acá manu 🫡 gracias por quedarte hasta el final\n\ncontame qué número de la clase te voló la cabeza y te paso los 3 regalos. si son muchos los mensajes, tené paciencia que los voy pasando 1 por 1",
+    "t": "19:35"
+   },
+   {
+    "k": "note",
+    "dur": "40 a 60 s, cansado y feliz",
+    "title": "",
+    "t": "20:00",
+    "caption": "los que se la bancaron hasta el final van a hacer demasiada guita jaja\n\nsi todavía no me escribiste «REGALOS», mandámelo y te los paso 🎁"
+   },
+   {
+    "k": "text",
+    "text": "[N] personas en vivo, [X] aplicaciones y 1 hora y media de data\n\ngracias de verdad 🫡",
+    "t": "22:00"
+   }
+  ]
+ },
+ {
+  "key": "post",
+  "label": "Post-clase",
+  "date": "Después de la clase",
+  "sub": "",
+  "info": [],
+  "msgs": [
+   {
+    "k": "date",
+    "text": "Miércoles 16 de diciembre"
+   },
+   {
+    "k": "text",
+    "text": "después de pasar mi marca de $60M a $275M por mes, con 40% de margen",
+    "t": "20:00"
+   },
+   {
+    "k": "img",
+    "text": "Captura del panel o de la facturación del mes (sin el nombre de la marca).",
+    "t": "20:00"
+   },
+   {
+    "k": "text",
+    "text": "muchos me lo estuvieron pidiendo",
+    "t": "20:00"
+   },
+   {
+    "k": "text",
+    "text": "en la clase de ayer mostré cómo se hace\n\n❌ sin depender del CPA\n❌ sin renovar creativos todos los días\n❌ sin frenar lo que hoy vendés",
+    "t": "20:00"
+   },
+   {
+    "k": "text",
+    "text": "para los que no pudieron entrar 🚨\n\nacá está la repetición 👉 [LINK REPETICIÓN]",
+    "t": "20:00"
+   },
+   {
+    "k": "text",
+    "text": "cópienlo y péguenlo en su marca\n\ndespués me agradecen jaja",
+    "t": "20:00"
+   },
+   {
+    "k": "date",
+    "text": "Jueves 17 de diciembre"
+   },
+   {
+    "k": "text",
+    "text": "paso rápido a aclarar\n\nvarios con la misma duda: «y si toco el modelo y rompo lo que hoy ya me vende?»\n\nla suscripción no reemplaza a la compra única. va al lado, en paralelo. seguís vendiendo como hoy\n\ny si estás arrancando, la armás desde tu primer producto\n\nlos que no pudieron entrar tienen la repetición 👉 [LINK REPETICIÓN]",
+    "t": "18:00"
+   },
+   {
+    "k": "date",
+    "text": "[Fecha de cierre]"
+   },
+   {
+    "k": "text",
+    "text": "gente, hoy a la noche cierra Génesis\n\nquedan [LUGARES] lugares. si todavía no aplicaste, hoy es el día\n\n👉 [LINK APLICACIÓN]",
+    "t": "12:30"
+   },
+   {
+    "k": "text",
+    "text": "por qué cierra de verdad: lo trabajo 1 a 1 con cada marca, así que son pocos lugares a propósito\n\nla landing te la copian en dos días. tu base de clientes, no\n\ncierra hoy 👇\n\n[LINK APLICACIÓN]",
+    "t": "19:00"
+   }
+  ]
+ }
+]

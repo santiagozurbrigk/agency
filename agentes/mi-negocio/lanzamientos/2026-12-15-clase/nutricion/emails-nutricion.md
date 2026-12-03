@@ -281,7 +281,7 @@ Hoy en el grupo:
 
 👉 [GRUPO DE WHATSAPP][grupo]
 
-Para mañana tené listo: una hora y media sin interrupciones, la compu (no el celu) y algo para anotar. El link llega por el grupo 15 minutos antes.
+Para mañana tené listo: una hora y media sin interrupciones, la compu (no el celu) y algo para anotar. El link llega por el grupo 1 hora antes. Y si cargaste el simulador, tené a mano lo que te dio.
 
 📅 **Falta 1 día: mañana, martes 15 de diciembre, a las 18 hs (Argentina) es la CLASE. En vivo.** 👉 [AGENDA][agenda]
 

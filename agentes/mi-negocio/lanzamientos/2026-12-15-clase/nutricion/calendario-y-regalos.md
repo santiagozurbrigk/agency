@@ -51,7 +51,7 @@ Base de `whatsapp-nutricion.md` y `emails-nutricion.md`. Versión 1 del 02/12/20
 | 1 · Mié 9/12 | 1 «No sé por dónde empezar» · 2 «Tengo que encontrar un winner» | 🆕 **El mapa de los 5 escalones** | Hay un orden y casi todos lo hacen al revés | Tanda + mapa + «mandame tu escalón» |
 | 2 · Jue 10/12 | 3 «Primero testeo y después armo la marca» | 🆕 **Las 7 preguntas antes de testear un producto** | El producto que elegís ya es la marca | Tanda + checklist |
 | 3 · Vie 11/12 | 4 «Tengo miedo de perder mis ahorros» · 5 «Ya pagué una mentoría y no me sirvió» | ♻️ **La calculadora de cuánto ganás de verdad en cada venta** (la calculadora RI, SAS y SRL) | No era falta de esfuerzo | Tanda + alumnos + calculadora |
-| 4 · Sáb 12/12 | 6 «Para vivir de esto tengo que vender más» | ♻️ **La cuenta de cuánto te entra el mes que viene** (el simulador) | Cuánto entra el mes que viene | Tanda + cuenta 5% → 45% + simulador |
+| 4 · Sáb 12/12 | 6 «Para vivir de esto tengo que vender más» | ♻️ **La cuenta de cuánto te entra el mes que viene** (el simulador) | Cuánto entra el mes que viene | Tanda + cuenta 5% → 45% + simulador **por privado con «SIMULADOR»** (respuesta automática) |
 | 5 · Dom 13/12 | 7 «Si fuera tan bueno lo haría todo el mundo» · 8 «En Argentina nadie se suscribe» | ♻️ **Los mensajes que hacen que tu cliente te vuelva a comprar solo** (los flujos) + 🆕 **video: mi panel por dentro** | Lo que ningún mentor te muestra | Panel + AG1/Grüns/IM8 + flujos + «no sé si mandar esto» |
 | 6 · Lun 14/12 | 9 «Ya voy a tener tiempo de probarlo» + resumen | ♻️ **Cómo se organiza por dentro una marca de $100M por mes** (video de Operaciones) + grupo abierto 17 hs | Mañana te muestro todo | Operaciones + preguntas abiertas + resumen + qué tener listo |
 | 7 · Mar 15/12 | — | Los 3 regalos en vivo | Escalera de 9 mails | Escalera del día + capturas en vivo + resumen |
@@ -103,13 +103,16 @@ Para este lanzamiento o el próximo. Ninguna repite los 3 regalos en vivo.
 
 | Marca | Qué es | Estado |
 |---|---|---|
-| Grupo de WhatsApp | `https://chat.whatsapp.com/HBbSIYz620WJgSQp0ZuVDJ` (el del 17/11, que todavía está en `landing/thank-you.html`) | **Confirmar** si se recicla el grupo (renombrarlo «Clase Privada – Martes 15 Diciembre 18:00hs») o si se arma uno nuevo. Si es nuevo, cambiar el link en la thank you y en estos textos. |
+| Grupo de WhatsApp | `https://chat.whatsapp.com/HBbSIYz620WJgSQp0ZuVDJ` (el del 17/11, que todavía está en `landing/thank-you.html`) | **Confirmar** si se recicla el grupo (renombrarlo «Clase Privada – Martes 15/12 – 18:00») o si se arma uno nuevo. Si es nuevo, cambiar el link en la thank you y en estos textos. |
 | Agenda | Google Calendar, martes 15/12, 18 a 19:30 hs (Argentina) | Listo (link en los mails) |
-| [LINK CLASE] | Zoom | Pendiente |
+| [LINK CLASE] | Link corto propio `applygenesis.com/zoom` que redirige al Zoom (se manda desde 1 hora antes) | Pendiente: crear la redirección |
+| [LINK CALENDARIO] | Link corto `applygenesis.com/calendario` para agendar la clase (o el link de Google Calendar de los mails) | Pendiente |
+| [LINK AGENDA] | Paso 2 del pitch en el grupo: agendar la llamada para revisar la tienda | **Decidir** si existe; si no, queda solo la aplicación |
+| Respuestas automáticas | WhatsApp Business: «SIMULADOR» (día 4) y «REGALOS» (cierre de la clase) | Pendiente: configurar antes del 12/12 |
 | https://claude.ai/artifact/9daLpibsLR3kJQjUFKThbM · https://claude.ai/artifact/AZNT2d6xdVPerM7A2sCUSk · [LINK VIDEO PANEL] | Regalos nuevos: mapa, 7 preguntas, video del panel | Mapa y 7 preguntas publicados (02/12). El video del panel, a grabar |
 | [LINK APLICACIÓN] | Aplicación post-clase | Pendiente (el 24/10 fue `applygenesis.com/aplication`) |
 | [LINK REPETICIÓN] | La repetición | Pendiente (el 17/11 fue `applygenesis.com/replay`) |
 | [FECHA DE CIERRE] · [LUGARES] | Cierre de la venta | Pendiente |
 | Regalos 1 y 3 en vivo | Agente filtro de productos y sistema de agentes de creativos | **Confirmar que existen** antes del 9/12: se nombran todos los días |
 
-**Para el equipo de setting:** las respuestas son leads calientes. Anotar en el campus: el escalón (mail 0 y día 1), «quiero el agente» (día 2), el producto y cada cuánto se termina (día 4), la captura del simulador (día 4) y las preguntas del grupo abierto (día 6).
+**Para el equipo de setting:** las respuestas son leads calientes. Anotar en el campus: el escalón (mail 0 y día 1), «quiero el agente» (día 2), el producto y cada cuánto se termina (día 4), los que mandaron «SIMULADOR» y su captura (día 4), los que mandaron «REGALOS» con el número que les voló la cabeza (día 7) y las preguntas del grupo abierto (día 6).

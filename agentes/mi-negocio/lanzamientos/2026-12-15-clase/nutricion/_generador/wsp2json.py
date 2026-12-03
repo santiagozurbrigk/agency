@@ -63,8 +63,14 @@ while i<len(lines):
     mb=re.match(r'^\*\*Antes de mandarla:\*\*\s*«(.+)»',l)
     if mb: add({'k':'text','text':mb.group(1)}); i+=1; continue
     if l.startswith('🖼️'):
-        tx=l[2:].strip().lstrip('️').strip(); tx=re.sub(r'^\*\*(Imagen|Álbum)[^*]*:\*\*\s*','',tx)
+        tx=l[2:].strip().lstrip('️').strip(); tx=re.sub(r'^\*\*[^*]*:\*\*\s*','',tx)
         add({'k':'img','text':tx}); i+=1; continue
+    if l.startswith('🎥'):
+        tx=l[1:].strip(); d=re.search(r'(\d+ s)',tx)
+        add({'k':'video','dur':d.group(1) if d else '','title':tx,'caption':''}); i+=1; continue
+    if l.startswith('**Respuesta automática'):
+        mm2=re.match(r'^\*\*(.+?)\*\*\s*(.*)$',l)
+        cur['msgs'].append({'k':'trigger','text':mm2.group(1)+' · la manda WhatsApp Business por privado'}); i+=1; continue
     if l.startswith('Guion:') and pending_video:
         g=re.search(r'«(.+)»',l); pending_video['script']=g.group(1) if g else ''
         if pending_video.get('k')=='video' and 'selfie' in (pending_video.get('title','')+'selfie'):
@@ -90,14 +96,16 @@ while i<len(lines):
     if l.startswith('|') and mode=='durante':
         cells=[c.strip() for c in l.strip().strip('|').split('|')]
         if cells[0] not in ('Cuando aparece','---') and not set(cells[0])<=set('-'):
-            cur['msgs'].append({'k':'trigger','text':'Cuando aparece: '+cells[0]})
-            if cells[1] and cells[1]!='—': cur['msgs'].append({'k':'img','text':'Captura: '+cells[1],'t':''})
+            cur['msgs'].append({'k':'trigger','text':'Cuando aparece: '+clean(cells[0])})
+            if cells[1] and cells[1]!='—': cur['msgs'].append({'k':'img','text':'Captura: '+cells[1],'t':'','from':'equipo'})
             txt=cells[2]
             q=re.findall(r'«(.+?)»',txt)
-            body='\n'.join(q) if q else txt
-            if '+ link' in txt or '+ [LINK' in txt:
-                body+='\n[LINK CLASE]' if 'APLICACIÓN' not in txt else '\n[LINK APLICACIÓN]'
+            body='\n\n'.join(q) if q else txt
+            lk=re.search(r'\+ (\[LINK [A-ZÁÉÍÓÚ ]+\])',txt)
+            if lk: body+=' '+lk.group(1) if body.endswith(('👉','👇')) else '\n'+lk.group(1)
+            elif '+ link' in txt: body+=' [LINK CLASE]' if body.endswith('👉') else '\n[LINK CLASE]'
             cur['msgs'].append({'k':'text','text':body,'t':'','from':'equipo'})
+            if '@all aparte' in txt: cur['msgs'].append({'k':'text','text':'@all','t':'','from':'equipo'})
         i+=1; continue
     if l.startswith('- ') and cur['key']=='d6' and time=='17:00':
         i+=1; continue
@@ -109,11 +117,11 @@ for d in days:
     if d['key']=='d6':
         idx=next(j for j,m in enumerate(d['msgs']) if m.get('t')=='19:00')
         ins=[{'k':'img','text':'Captura del aviso de las 13:00','t':'16:45'},
-             {'k':'text','text':'Genteee en 15 abrimos el grupo, preparen las preguntas','t':'16:45'},
+             {'k':'text','text':'genteee en 15 abrimos el grupo, preparen las preguntas','t':'16:45'},
              {'k':'sep','text':'17:00 a 18:00 · Grupo abierto: todos pueden escribir. Manu responde cada pregunta citándola, con una nota de video'},
-             {'k':'text','text':'Quedo atento genteee','t':'17:00'},
+             {'k':'text','text':'quedo atento genteee','t':'17:00'},
              {'k':'note','dur':'1 min','caption':'','title':'Respuesta a una pregunta (citada)','t':'17:05'},
-             {'k':'text','text':'De diez gente, buenas preguntas. Mañana a las 18hs, el link lo mando por acá nada más','t':'18:00'}]
+             {'k':'text','text':'de diez gente, buenas preguntas. mañana a las 18hs, el link lo mando por acá nada más','t':'18:00'}]
         d['msgs'][idx:idx]=ins
 json.dump(days,open(__import__('os').path.join(__import__('os').path.dirname(__file__),'wsp.json'),'w'),ensure_ascii=False,indent=1)
 for d in days:

@@ -104,7 +104,7 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-
     <div class="chathead">
       <span class="back" aria-hidden="true">‹</span>
       <span class="avatar" aria-hidden="true">G</span>
-      <div class="gname"><b id="gname">Clase Privada – Martes 15 Diciembre 18:00hs</b><span>Manu domz Wsp bsns, Vos y 600 más</span></div>
+      <div class="gname"><b id="gname">Clase Privada – Martes 15/12 – 18:00</b><span>Manu domz Wsp bsns, Vos y 600 más</span></div>
       <span class="hicons" aria-hidden="true">📹 📞</span>
     </div>
     <div class="chat" id="chat"></div>
@@ -131,7 +131,7 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-
   function render(){
     var d=D[cur]; chat.innerHTML='';
     var h='<div class="datechip">'+esc(d.label==='Bienvenida'?'Hoy':d.date)+'</div>';
-    if(d.key==='bienvenida')h+='<div class="syschip">🔒 Manu domz Wsp bsns creó el grupo «'+esc(d.group||'Clase Privada – Martes 15 Diciembre 18:00hs')+'»</div>';
+    if(d.key==='bienvenida')h+='<div class="syschip">🔒 Manu domz Wsp bsns creó el grupo «'+esc(d.group||'Clase Privada – Martes 15/12 – 18:00')+'»</div>';
     var last=null;
     d.msgs.forEach(function(m,i){
       var t=m.t||'en vivo', from=m.from==='equipo'?'equipo':'manu';
