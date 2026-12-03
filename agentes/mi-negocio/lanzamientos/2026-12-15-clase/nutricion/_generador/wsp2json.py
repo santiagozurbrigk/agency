@@ -76,7 +76,9 @@ while i<len(lines):
         if pending_video.get('k')=='video' and 'selfie' in (pending_video.get('title','')+'selfie'):
             pass
         i+=1; continue
-    if l.startswith('**Texto que va debajo'):
+    if l.startswith(('**Guion','Guion (modo Manu):')) and not re.search(r'«.+»',l):
+        mode='longvideo'; i+=1; continue
+    if l.startswith('**Texto'):
         mode='caption'; i+=1; continue
     if l.startswith('>') and mode=='longvideo':
         while i<len(lines) and lines[i].startswith('>'): i+=1

@@ -24,6 +24,20 @@ Todos los mensajes del grupo, del miércoles 9/12 al post-clase. Versión 2 del 
 
 **Lo que mantenemos nuestro** (Naza no lo tiene): los dashboards de alumnos, el grupo abierto con notas de video, el «no sé si debería mandar esto» y un regalo por día.
 
+**Modo Manu en los guiones** (los videos, las notas y las selfies). Sale de cómo habla de verdad en sus dos anuncios ganadores (D3_V6 y D4_V3, transcriptos palabra por palabra en `../../2026-10-19-clase/analisis/guiones-ads-ganadores.md`) y de las llamadas:
+
+- **Arranca por el número, dicho entero y en pesos:** «275 millones de pesos», «3.943 suscriptores», «7 lucas». Nunca «$275M» en la boca.
+- **Repite la idea con «es decir»** para que quede: «facturé 275 millones. Es decir, …».
+- **Conecta con «entonces», «y ahora pensá al revés», «pero bueno», «sobre todo», «hoy en día».**
+- **«La realidad es que…»** para dar vuelta lo que el otro cree. **«Y no, …»** para negar antes de que pregunten.
+- **«Lo que es el/la…»** como muletilla natural («lo que es la cuenta publicitaria», «lo que es tu base de clientes»). Una o dos por bloque, no más.
+- **Intensificadores de él:** «absolutamente todo», «muchísimo margen», «márgenes altísimos», «una y otra vez, y otra vez», «de la A a la Z», «100% en vivo».
+- **Remates secos:** «y ya está», «y listo», «al pedo», «probablemente cero».
+- **Cierre de siempre:** «así que nada…», «como te digo…», «yo que vos, aprovecho», «te veo ahí».
+- **Plata como costo y margen, nunca lifestyle:** «de cada venta me quedan…», «voy tanto de ganancia».
+- **Cero palabras de gurú:** nada de «secreto», «hack», «mindset», «transformación», «libertad financiera». Y en esta clase, sin MRR, LTV, CAC, churn ni retención: se dice «clientes que te compran todos los meses».
+- **Lo SCRIPTED se dice así, tal cual. Lo IMPROVISADO son beats:** los dice con sus palabras.
+
 **Voz de Manu en el grupo:** mensajes cortos, una idea por línea, sin «¿» de apertura, sin punto final, letras estiradas al saludar («genteee», «buenaaas»), «ja», «literalmente», «por ende», «tal cual». Una idea larga se parte en varios mensajes seguidos. Un sticker o meme con «pov:» por tanda para cortar la seriedad. Cada bloque `>` de este documento es **un mensaje aparte**.
 
 **Leyenda:** 📝 texto · 🎥 video o nota de video · 🖼️ imagen o captura · 🎁 regalo · 🔗 link.
@@ -82,16 +96,16 @@ Si el grupo se recicla (el del 17/11), **antes** de la bienvenida va esto, una s
 
 **1. Apertura · SCRIPTED · 90 s**
 
-> Ey, bienvenido. Si estás acá es porque te anotaste a la clase del martes 15, y antes de que llegue quiero que entiendas una sola cosa, porque si no la entendés, todo lo que te muestre el martes no te va a servir.
-> Casi todos los que me escriben me dicen lo mismo, con distintas palabras: «no sé por dónde empezar». O «ya probé varios productos y ninguno me duró». O «facturo, pero no me queda nada».
-> Y lo que tienen en común es que están buscando lo mismo: un winner. Un producto que explote en Meta y les cambie el mes.
-> Hoy te quiero mostrar por qué ese es justo el problema.
+> Bueno, si estás viendo esto es porque te anotaste a la clase del martes 15. Así que antes de que llegue el martes te quiero explicar una sola cosa, porque si no la entendés, la realidad es que todo lo que te muestre en la clase no te va a servir.
+> Casi todos los que me escriben me dicen lo mismo, con distintas palabras. «Manu, no sé por dónde empezar.» «Ya probé un montón de productos y ninguno me duró.» «Facturo, pero no me queda nada.»
+> Y todos están buscando lo mismo: un winner. Es decir, un producto que explote en Meta y te cambie el mes.
+> Y hoy te quiero mostrar por qué ese es justamente el problema.
 
 **2. Promesa del día · SCRIPTED · 60 s**
 
-> Si mirás este video hasta el final te llevás dos cosas.
-> Primero, vas a saber en qué escalón estás. Porque hay un orden para armar un ecommerce que dure, y casi todos lo hacen al revés.
-> Y segundo, te regalo el mapa con los 5 escalones, para que sepas cuál es tu próximo paso. Es el mismo mapa que vamos a recorrer el martes.
+> Así que si mirás este video hasta el final, te llevás dos cosas.
+> Primero, vas a saber en qué escalón estás. Porque hay un orden para armar un ecommerce que dure, y casi todo el mundo lo hace al revés.
+> Y segundo, te regalo el mapa con los 5 escalones, para que sepas específicamente cuál es tu próximo paso. Es el mismo mapa que vamos a recorrer el martes en la clase.
 
 **3. Historia y casos · IMPROVISADO · 3 a 4 min**
 
@@ -104,16 +118,16 @@ Beats, en este orden:
 **4. Insight central · SCRIPTED · 90 s**
 
 > Un winner te deja un buen mes. No te deja un negocio.
-> Porque un winner es una compra. Alguien te compra una vez, se va, y el mes que viene tenés que salir a buscar a otro, pagando el anuncio de nuevo. Por ende, cada mes arrancás de cero.
-> Lo que hace que algo dure es otra cosa: que el mismo cliente te vuelva a comprar. Todos los meses.
-> Y para llegar ahí hay un orden. Primero elegís el producto. Después lo validás y lo lanzás. Después escalás estable. Después escalás sin depender de los creativos. Y arriba de todo: clientes que te compran todos los meses. Eso se llama modelo de suscripción.
-> Yo hoy tengo 3.943 personas que me compran así. Y casi ninguna marca en Argentina vende de esta forma.
+> ¿Por qué? Porque un winner es una compra. Alguien te compra una vez, se va, y el mes que viene tenés que salir a buscar a otro, pagando lo que es el anuncio de nuevo. Por ende, cada mes arrancás de cero. Y ya está, así todos los meses.
+> Y ahora pensá al revés. ¿Qué pasa si el mismo cliente te vuelve a comprar? Y el mes que viene otra vez, y otra vez, y otra vez. Sin pagar otro anuncio.
+> Para llegar ahí hay un orden. Primero elegís el producto. Después lo validás y lo lanzás. Después escalás estable. Después escalás sin depender de los creativos. Y arriba de todo, clientes que te compran todos los meses. Eso se llama modelo de suscripción.
+> Hoy en día tengo 3.943 personas que me compran así, todos los meses. Y la realidad es que casi ninguna marca en Argentina vende de esta forma.
 
 **5. Cierre · SCRIPTED · 60 s**
 
-> Abajo te dejo el mapa con los 5 escalones. Fijate en cuál estás y mandámelo al privado, con el número nada más. Te leo yo.
-> El martes 15 a las 18 hs, en la clase, recorremos los 5 escalones en vivo, y vas a ver cuál es tu próximo paso.
-> Y mañana te cuento el error que comete casi todo el que arranca: elegir el producto pensando en el testeo y no en la marca. Nos vemos mañana.
+> Así que nada, abajo del video te dejo el mapa con los 5 escalones. Fijate en cuál estás y mandámelo por privado, con el número nada más. Te leo yo.
+> El martes 15 a las 18 horas, en la clase, recorremos los 5 escalones en vivo, de la A a la Z, y vas a ver cuál es tu próximo paso.
+> Y mañana te cuento el error que comete casi todo el que arranca: elegir el producto pensando en el testeo y no en la marca. Así que nada, te veo mañana.
 
 **Texto que va debajo del video (para el que no lo mira):**
 
@@ -171,6 +185,13 @@ Beats:
 - El problema no es que testeás poco. Es qué testeás: te enseñaron a buscar algo que explote, no algo que dure.
 - Él trabaja con químicos porque se terminan y hay que reponerlos. El cliente lo va a volver a comprar igual. La pregunta es si te lo compra a vos.
 - A las 19 deja las 7 preguntas.
+
+**Guion (modo Manu):**
+
+> Una de las cosas que más me escriben es «Manu, ya tiré un montón de plata en testeos y no pegué ni uno».
+> Y la realidad es que el problema no es que testeás poco. Es qué testeás. Te enseñaron a buscar un producto que explote, no uno que dure.
+> Yo trabajo con químicos por una sola razón: se terminan. Es decir, el cliente lo va a tener que volver a comprar sí o sí. La pregunta es si te lo compra a vos o a otro.
+> Así que hoy a las 19 te dejo las 7 preguntas que me hago antes de testear cualquier producto. Si una da que no, no lo testeo, y listo.
 
 **Texto debajo:**
 
@@ -243,6 +264,13 @@ Beats:
 - No fue falta de esfuerzo. Les enseñaron a mirar la venta de hoy y nadie les enseñó a mirar el margen.
 - El miedo de perder los ahorros tiene sentido: así como se enseña, se pierden.
 - A las 19 muestra lo que pasa cuando un alumno mira bien los números.
+
+**Guion (modo Manu):**
+
+> Un montón de los que hoy trabajan conmigo vienen de otra mentoría. Y siempre me cuentan lo mismo: les enseñaron a testear, a pegar un winner y a escalarlo. Y los números no cerraban.
+> Y no, no fue falta de esfuerzo. Les enseñaron a mirar lo que es la venta de hoy. Nadie les enseñó a mirar cuánto les queda de esa venta.
+> Entonces, el miedo de perder los ahorros tiene sentido. Así como se enseña, se pierden.
+> Hoy a las 19 te muestro qué pasa cuando un alumno mira bien los números desde el día uno. Te veo ahí.
 
 **Texto debajo:**
 
@@ -321,6 +349,13 @@ Beats:
 - El cliente que facturó $60M en un mes con −5% de margen: vendía un montón y se estaba fundiendo.
 - Lo que hace todo el mundo: subir el ticket, el 3x1, las cuotas. Sirve un poco, pero cada venta sigue pagando su anuncio.
 - Lo que te deja vivir de esto es saber cuánto entra el mes que viene. Hoy a las 19 hace la cuenta.
+
+**Guion (modo Manu):**
+
+> «Para vivir de esto tengo que vender más.» Es lo que piensa casi todo el mundo.
+> Te cuento algo. Un cliente que entró a trabajar conmigo facturó 60 millones de pesos en un mes. Con menos 5% de margen. Es decir, vendía un montón y se estaba fundiendo.
+> ¿Y qué hace todo el mundo ahí? Sube el ticket, arma el 3x1, las cuotas. Sirve un poco, pero cada venta sigue pagando su anuncio. Por ende, vender más no te salva.
+> Lo que te deja vivir de esto es saber cuánto te entra el mes que viene. Hoy a las 19 te hago la cuenta con un solo cliente, y vas a ver dónde está la plata.
 
 **Texto debajo:**
 
@@ -405,15 +440,15 @@ Beats:
 
 **1. Apertura · SCRIPTED · 90 s**
 
-> Hoy te quiero responder las dos cosas que más me dicen cuando hablo de esto.
-> La primera: «si fuera tan bueno, lo haría todo el mundo».
-> La segunda: «en Argentina nadie se suscribe».
-> Y en vez de explicarte por qué no es así, te lo voy a mostrar. Porque las dos se responden con lo mismo: mi panel.
+> Bueno, hoy te quiero responder las dos cosas que más me dicen cuando hablo de esto.
+> La primera: «Manu, si fuera tan bueno, lo haría todo el mundo».
+> La segunda: «Manu, en Argentina nadie se suscribe».
+> Y en vez de explicarte por qué no es así, te lo voy a mostrar. Porque las dos se responden con lo mismo: mi panel. Es decir, los números de mi marca, de adentro.
 
 **2. Promesa del día · SCRIPTED · 60 s**
 
-> Si mirás hasta el final, vas a ver cómo se ve por dentro una marca que vende con clientes que le compran todos los meses. En Argentina. Con números reales.
-> Y te regalo los mensajes que uso para que esos clientes no se vayan.
+> Así que si mirás hasta el final, vas a ver cómo se ve por dentro una marca que vende con clientes que le compran todos los meses. En Argentina. Con números reales, no con un Excel inventado.
+> Y además te regalo absolutamente todos los mensajes que uso para que esos clientes no se vayan.
 
 **3. Historia y casos · IMPROVISADO · 3 a 4 min**
 
@@ -428,16 +463,16 @@ Beats, con la pantalla:
 
 **4. Insight central · SCRIPTED · 90 s**
 
-> No lo hace todo el mundo porque nadie lo enseña. No porque no funcione.
-> Los mentores te enseñan a vender una vez, porque es lo que ellos hicieron. Y en Argentina la gente no se da de baja: lo que pasa es que se le cae la tarjeta. Eso se arregla con un sistema, no con suerte.
-> Y acá está la oportunidad: con un winner, el que llega último pierde. Con clientes que te compran todos los meses, el que llega primero se queda con ellos. Y la base de clientes no te la puede copiar nadie.
-> Hoy en Argentina todavía estás a tiempo de llegar primero.
+> Entonces, ¿por qué no lo hace todo el mundo? Porque nadie lo enseña. No porque no funcione.
+> Los mentores te enseñan a vender una vez, porque es lo que ellos hicieron. Y lo de «en Argentina nadie se suscribe»… la realidad es que la gente no se da de baja. Lo que pasa es que se le cae la tarjeta. Y eso se arregla con un sistema, no con suerte.
+> Y acá está la oportunidad. Con un winner, el que llega último pierde: llegás cuando ya hay siete marcas vendiendo lo mismo. Con clientes que te compran todos los meses es al revés: el que llega primero se queda con ellos. Y lo que es tu base de clientes no te la puede copiar nadie. La landing te la copian en dos días. Tu base, no.
+> Hoy en día, en Argentina, todavía estás a tiempo de llegar primero.
 
 **5. Cierre · SCRIPTED · 60 s**
 
-> Abajo te dejo los mensajes que uso en mis marcas para que el cliente que ya me compró no se vaya.
-> El martes 15 a las 18 hs, en la clase, te muestro cómo se arma todo esto en tu marca, paso por paso, con el Método B.A.S.E.
-> Y tengo algo más. Pero no sé si mandarlo. Ahora te cuento.
+> Así que nada, abajo te dejo los mensajes que uso en mis marcas para que el cliente que ya me compró no se vaya. Copialos y pegalos en tu marca y listo.
+> El martes 15 a las 18 horas, en la clase, te muestro cómo se arma todo esto en tu marca, paso por paso, con el Método B.A.S.E.
+> Y tengo algo más. Pero no sé si mandarlo… Ahora te cuento por el grupo.
 
 **Texto que va debajo del video:**
 
@@ -603,7 +638,7 @@ La escalera de Naza adaptada: un mensaje por escalón (2 h, 1 h, 30, 20, 15, 10,
 
 **12:00 · 🎥 Video selfie (15 a 25 s) + texto**
 
-Guion: «Genteee, hoy es EL día. Hoy a las 18 les muestro todo: cómo facturo 275 millones por mes con clientes que me compran todos los meses, y cómo lo armás vos, estés arrancando o ya vendiendo. Déjense la hora libre.»
+Guion: «Genteee, hoy es el día. Hoy a las 18 te muestro absolutamente todo: cómo facturo 275 millones de pesos por mes con clientes que me compran todos los meses, y cómo lo armás vos, estés arrancando o ya vendiendo. Así que nada, dejate la hora libre, te veo ahí.»
 
 > HOY es la clase 🚨
 >
@@ -613,11 +648,12 @@ Guion: «Genteee, hoy es EL día. Hoy a las 18 les muestro todo: cómo facturo 2
 
 **14:00 · 🎥 Nota de voz (1 a 2 min)**
 
-Guion (beats):
-- Para el que duda de conectarse porque «ya vio mil clases».
-- Esta noche va a entender por qué todo lo que probó (testear más, renovar creativos, bajar el CPA) no le duró. Sin decir la respuesta.
-- No le pide que le crea: le muestra su panel.
-- «Te espero a las 18.»
+Guion (modo Manu):
+
+> Esto es para vos, que capaz estás dudando de conectarte porque ya viste mil clases y ninguna te cambió nada.
+> Te entiendo. Pero hoy vas a entender por qué todo lo que probaste, testear más productos, renovar creativos, bajar el CPA, no te duró. Y no te lo voy a decir acá, te lo muestro a las 18.
+> Y no te pido que me creas. Te muestro mi panel, con los números de mi marca, 100% en vivo.
+> Así que nada, yo que vos me hago la hora. Te espero a las 18.
 
 **Texto debajo:**
 
@@ -801,7 +837,7 @@ Lo maneja **[QUIÉN MANEJA EL GRUPO]**, desde el celu de Manu y en primera perso
 
 **20:00 · 🎥 Nota de video (40 a 60 s, cansado y feliz)**
 
-Guion (beats): gracias de corazón a los que se bancaron la clase · lo que más le gusta es que se vayan con cosas para aplicar · los regalos van por privado con la palabra «REGALOS» · que le cuenten qué número les voló la cabeza.
+Guion (modo Manu): «Genteee, gracias de verdad a todos los que se bancaron la clase hasta el final. Lo que más me gusta es que se vayan con cosas para aplicar mañana mismo, no con teoría. Así que nada, los regalos se los paso por privado: mándenme "REGALOS", cuéntenme qué número de la clase les voló la cabeza y se los mando uno por uno. Gracias, gente.»
 
 > los que se la bancaron hasta el final van a hacer demasiada guita jaja
 >
