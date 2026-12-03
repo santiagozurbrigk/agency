@@ -165,7 +165,7 @@ Beats, en este orden:
 >
 > lo que hace que algo dure es que el mismo cliente te vuelva a comprar todos los meses
 >
-> y a eso le aplicamos el modelo de suscripción, para asegurarnos de que ese cliente nos vuelva a comprar. yo tengo 3.943 personas que me compran así
+> y a eso le aplicamos el modelo de suscripción, para asegurarnos de que ese cliente nos vuelva a comprar
 
 ### 19:05 · 🎁 El regalo
 
