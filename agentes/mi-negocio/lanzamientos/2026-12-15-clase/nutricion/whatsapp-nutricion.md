@@ -358,64 +358,68 @@ Beats:
 
 ---
 
-## DÍA 3 · Viernes 11/12 · «No era falta de esfuerzo»
+## DÍA 3 · Viernes 11/12 · «Facturar no es ganar»
 
-**Creencias que se rompen:** «Tengo miedo de perder mis ahorros» · «Ya pagué una mentoría y no me sirvió».
-**Objetivo:** sacarle la culpa, mostrar prueba de margen y que mire cuánto gana de verdad.
-**Regalo:** ♻️ La calculadora de cuánto ganás de verdad en cada venta.
+**Creencia que se rompe:** «Si vendo mucho, estoy ganando».
+**Objetivo:** seguir con el criterio de ayer, ahora con las ventas: cuando algo vende, saber si te deja plata o te la saca. Casi nadie sabe cuánto le queda de cada venta. Les habla a los dos: al que arranca (su primera venta le va a parecer un éxito) y al que ya vende (factura y no le queda nada).
+**Regalo:** ♻️ La calculadora de cuánto te queda de verdad en cada venta.
 
 ### 12:00 · 📝 Gancho del día
 
-**Gancho de los anuncios:** A2 y B2. El día arranca entregando: nada de «a las 19 te dejo…». Un mensaje por idea.
+**Gancho de los anuncios:** O1 y O2 («10% de profit» y «50 palos y sin sueldo»). El día arranca entregando: nada de «a las 19 te dejo…». Un mensaje por idea.
 
-> sumá todo lo que gastaste en testeos estos últimos 3 meses
+> si facturás 50 palos por mes y a fin de mes no te podés pagar un sueldo, no tenés un problema de ventas
 
-> ahora decime qué aprendiste con esa plata
-
-🖼️ Slide p071 · Plata quemada: $36.000 USD en información y +$300.000 USD perdidos en prueba y error
-
-> si la plata para arrancar es la que ahorraste, no la gastes buscando un winner
+> facturar no es ganar
 >
-> primero hacé la cuenta de cuánto te queda de cada venta. con impuestos
+> podés vender cada vez más y perder cada vez más. y no enterarte
+
+> si ya vendés: con 10% de margen, un día que te sube el CPA te come todo
+>
+> si estás arrancando: tu primera venta te va a parecer un éxito. y capaz te está sacando plata
 
 ### 14:00 · 🎥 Nota de video (1 a 2 min)
 
-**Antes de mandarla:** «para el que ya pagó una mentoría y le dijeron "venís bien" 👇»
+**Antes de mandarla:** «lo primero que le pregunto a cualquiera que entra a trabajar conmigo 👇»
 
 Beats:
-- Muchos de los que trabajan con él vienen de otra mentoría. Les enseñaron a testear y escalar un winner, y los números no cerraban.
-- No fue falta de esfuerzo. Les enseñaron a mirar la venta de hoy y nadie les enseñó a mirar el margen.
-- El miedo de perder los ahorros tiene sentido: así como se enseña, se pierden.
-- Cierra con qué hacer: antes de testear otro producto, la cuenta de cuánto te queda de cada venta, con impuestos.
+- Lo primero que pregunta: «¿cuánto te queda de cada venta?». Casi nadie sabe.
+- Le responden cuánto facturan, cuántos pedidos, el ROAS. Pero no cuánto les queda después del producto, el envío, la pasarela, los impuestos y el anuncio.
+- Si no sabés eso, no sabés si estás ganando o perdiendo. Escalar así es multiplicar lo que no sabés.
+- Cierra: hacé la cuenta, con impuestos, antes de escalar cualquier cosa.
 
 **Guion (modo Manu):**
 
-> Un montón de los que hoy trabajan conmigo vienen de otra mentoría. Y siempre me cuentan lo mismo: les enseñaron a testear, a pegar un winner y a escalarlo. Y los números no cerraban.
-> Y no, no fue falta de esfuerzo. Les enseñaron a mirar lo que es la venta de hoy. Nadie les enseñó a mirar cuánto les queda de esa venta.
-> Entonces, el miedo de perder los ahorros tiene sentido. Así como se enseña, se pierden.
-> Así que antes de testear otro producto, hacé la cuenta de cuánto te queda de cada venta. Con impuestos. Y ya está, ahí sabés si estás ganando o perdiendo.
+> Lo primero que le pregunto a cualquiera que entra a trabajar conmigo es: ¿cuánto te queda de cada venta? Y casi nadie me sabe responder.
+> Me dicen cuánto facturan, cuántos pedidos hicieron, el ROAS. Pero cuánto les queda después del producto, el envío, la pasarela, los impuestos y lo que pagaron de anuncio, no.
+> Y ahí está el problema. Si no sabés eso, no sabés si estás ganando o perdiendo. Podés estar facturando cada vez más y perdiendo cada vez más. Y si escalás así, lo único que multiplicás es lo que no sabés.
+> Así que hacé la cuenta. Con impuestos. Antes de escalar cualquier cosa.
 
 **Texto debajo:**
 
-> si ya pagaste una mentoría y no te sirvió: no fue falta de esfuerzo
+> si no podés escucharla ahora:
 >
-> te enseñaron a mirar la venta. nadie te enseñó a mirar cuánto te queda
+> ¿cuánto te queda de cada venta? con producto, envío, pasarela, impuestos y anuncio
+>
+> si no lo sabés, no sabés si estás ganando o perdiendo
 
 ### 19:00 · 📝 Tanda fuerte con prueba + 🎁
 
 > genteee
 >
-> «tengo miedo de perder mis ahorros»
+> te cuento lo que veo en casi todas las marcas que entran a trabajar conmigo
 >
-> es lo que más me escriben los que están arrancando
->
-> y tienen razón. así como se enseña, se pierden
->
-> testeás a ciegas, apagás sin saber por qué, y cuando algo vende no sabés si te está dejando plata o te la está sacando
+> me muestran la facturación. los pedidos. el ROAS
+
+> y cuando les pregunto cuánto les queda de cada venta, silencio
 
 🖼️ Slide p076 · Errores que no tenés que repetir (donde perdí mucha plata)
 
-> mirá lo que pasa cuando un alumno aprende a mirar el margen desde el día 1 👇
+> yo también lo hice. y ahí perdí mucha plata
+>
+> es lo mismo que te dije ayer con los testeos: sin criterio, terminás en cero. con las ventas pasa igual
+
+> mirá lo que pasa cuando un alumno mira cuánto le queda desde el día 1 👇
 
 🖼️ Captura alumno-07.jpg · Dashboard del alumno · $1,7M · 43,6%
 
@@ -429,27 +433,27 @@ Beats:
 
 > y josé, un día de cyber. 810 pedidos y 45 millones 🐐
 
-> ninguno dependió de pegar un winner
+> lo que tienen en común no es cuánto facturan
 >
-> ❌ sin testear 20 productos
-> ❌ sin renovar creativos todos los días
-> ❌ sin pagar menos que la competencia por cada cliente
->
-> hicieron la cuenta bien antes de escalar
+> es que saben cuánto les queda de cada venta antes de escalar
 
-> 🎁 el regalo de hoyy: la calculadora que uso para saber cuánto gano de verdad en cada venta, con impuestos (responsable inscripto, SAS y SRL)
+> 🎁 el regalo de hoyy: la calculadora que uso para saber cuánto me queda de verdad en cada venta, con impuestos (responsable inscripto, SAS y SRL)
 >
 > 👉 https://claude.ai/artifact/KAMUYWeZ3epgDLnT3ReQuY
+
+> cargás tus números y te dice cuánto te queda
 >
-> cargás tus números y te dice tu margen real. hacela antes del martes
+> si te da menos de lo que pensabas, mejor saberlo hoy que después de escalar
 
 ### 20:30 · 🖼️ Win de la comunidad: Nico
 
 **Si Manu lo manda en video:** idea V3 en `wins-discord.md`.
 
-> te acordás del «tengo miedo de perder mis ahorros»?
+> nico entró facturando unos 40 millones por mes
+
+> cuando le preguntamos qué lo trababa, escribió: «margen de ganancia bajo y otros días pérdida»
 >
-> nico entró facturando unos 40 millones por mes. cuando le preguntamos su traba escribió: «margen de ganancia bajo y otros días pérdida»
+> facturaba bien. no le quedaba nada
 
 🖼️ Captura w0373_0.jpg · #wins 31/10 · $4,06M · 61 pedidos
 
@@ -457,19 +461,19 @@ Beats:
 
 🖼️ Captura w2795_0.jpg · 07/11 · 52 órdenes · $3,3M · ganancia $998,7K · 30,6%
 
-> y una semana después: «casi llego al palo profit por primera vez»
+> una semana después: «casi llego al palo profit por primera vez»
 >
 > 30% de margen
 
-> no fue falta de esfuerzo. le faltaba mirar el margen
->
 > si hiciste la calculadora y te dio bajo, estás donde estaba nico hace un mes
 
 ### 21:30 · 📝 Cierre y adelanto de mañana
 
-> si ya la hiciste y te dio un margen más bajo del que pensabas, tranqui. le pasa a casi todos
+> si la hiciste y te dio menos de lo que pensabas, tranqui. le pasa a casi todos
+
+> y acá viene lo bueno: el margen que te falta no está en la primera venta
 >
-> mañana te muestro de dónde sale la plata para vivir de esto. spoiler: no es vendiendo más
+> mañana te muestro dónde está 👀
 >
 > 🚨 clase: martes 15, 18 hs 🚨
 

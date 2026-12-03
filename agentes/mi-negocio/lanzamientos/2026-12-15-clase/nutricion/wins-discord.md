@@ -16,7 +16,7 @@ Las wins del Discord de Genesis OS (artifact «Casos de éxito del Discord Genes
 |---|---|---|---|---|---|
 | 1 · Mié 9 | «Tengo que encontrar un winner» | **Tiago y Santi:** sin producto → $1,8M en un día en dos semanas, «sin acelerar los procesos» | 20:30 | P.D. del mail 1 | V1 |
 | 2 · Jue 10 | «Si testeo suficientes productos, en algún momento uno pega» | **Andrés:** 94 pedidos y 24,5% de margen en un día, «sin meli y siendo RI» | 20:30 | P.D. del mail 2 | V2 |
-| 3 · Vie 11 | «Tengo miedo de perder mis ahorros» | **Nico:** «margen bajo y otros días pérdida» → salió del break even → 30% de margen | 20:30 | P.D. del mail 3 | V3 |
+| 3 · Vie 11 | «Si vendo mucho, estoy ganando» | **Nico:** «margen bajo y otros días pérdida» → salió del break even → 30% de margen | 20:30 | P.D. del mail 3 | V3 |
 | 4 · Sáb 12 | «Para vivir de esto tengo que vender más» | **Julián y Lionel:** lo que les quedó en el mes ($11,7M y $34,2M) | 20:30 | P.D. del mail 4 | V4 |
 | 5 · Dom 13 | «Si fuera tan bueno, lo haría todo el mundo» | **José:** noviembre en $1.000M (el que responde en el canal todos los días) | (lunes 12:30, con el video de Operaciones) | P.D. del mail 5 | V5 |
 | 6 · Lun 14 | «Ya voy a tener tiempo de probarlo» | **El muro de noviembre:** Alan, Santi (cyber), Santi y Santi | 18:05, después del grupo abierto | P.D. del mail 6 | V6 |

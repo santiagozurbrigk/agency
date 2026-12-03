@@ -277,38 +277,31 @@
   "key": "d3",
   "label": "Vie 11",
   "date": "Viernes 11 de diciembre",
-  "sub": "No era falta de esfuerzo",
+  "sub": "Facturar no es ganar",
   "info": [
-   "Creencias que se rompen: «Tengo miedo de perder mis ahorros» · «Ya pagué una mentoría y no me sirvió».",
-   "Objetivo: sacarle la culpa, mostrar prueba de margen y que mire cuánto gana de verdad.",
-   "Regalo: ♻️ La calculadora de cuánto ganás de verdad en cada venta."
+   "Creencia que se rompe: «Si vendo mucho, estoy ganando».",
+   "Objetivo: seguir con el criterio de ayer, ahora con las ventas: cuando algo vende, saber si te deja plata o te la saca. Casi nadie sabe cuánto le queda de cada venta. Les habla a los dos: al que arranca (su primera venta le va a parecer un éxito) y al que ya vende (factura y no le queda nada).",
+   "Regalo: ♻️ La calculadora de cuánto te queda de verdad en cada venta."
   ],
   "msgs": [
    {
     "k": "text",
-    "text": "sumá todo lo que gastaste en testeos estos últimos 3 meses",
+    "text": "si facturás 50 palos por mes y a fin de mes no te podés pagar un sueldo, no tenés un problema de ventas",
     "t": "12:00"
    },
    {
     "k": "text",
-    "text": "ahora decime qué aprendiste con esa plata",
-    "t": "12:00"
-   },
-   {
-    "k": "img",
-    "text": "Plata quemada: $36.000 USD en información y +$300.000 USD perdidos en prueba y error",
-    "src": "capturas-webinar/p071.jpg",
-    "lab": "Slide p071 del webinar",
+    "text": "facturar no es ganar\n\npodés vender cada vez más y perder cada vez más. y no enterarte",
     "t": "12:00"
    },
    {
     "k": "text",
-    "text": "si la plata para arrancar es la que ahorraste, no la gastes buscando un winner\n\nprimero hacé la cuenta de cuánto te queda de cada venta. con impuestos",
+    "text": "si ya vendés: con 10% de margen, un día que te sube el CPA te come todo\n\nsi estás arrancando: tu primera venta te va a parecer un éxito. y capaz te está sacando plata",
     "t": "12:00"
    },
    {
     "k": "text",
-    "text": "para el que ya pagó una mentoría y le dijeron \"venís bien\" 👇",
+    "text": "lo primero que le pregunto a cualquiera que entra a trabajar conmigo 👇",
     "t": "14:00"
    },
    {
@@ -316,11 +309,16 @@
     "dur": "1 a 2 min",
     "title": "",
     "t": "14:00",
-    "caption": "si ya pagaste una mentoría y no te sirvió: no fue falta de esfuerzo\n\nte enseñaron a mirar la venta. nadie te enseñó a mirar cuánto te queda"
+    "caption": "si no podés escucharla ahora:\n\n¿cuánto te queda de cada venta? con producto, envío, pasarela, impuestos y anuncio\n\nsi no lo sabés, no sabés si estás ganando o perdiendo"
    },
    {
     "k": "text",
-    "text": "genteee\n\n«tengo miedo de perder mis ahorros»\n\nes lo que más me escriben los que están arrancando\n\ny tienen razón. así como se enseña, se pierden\n\ntesteás a ciegas, apagás sin saber por qué, y cuando algo vende no sabés si te está dejando plata o te la está sacando",
+    "text": "genteee\n\nte cuento lo que veo en casi todas las marcas que entran a trabajar conmigo\n\nme muestran la facturación. los pedidos. el ROAS",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "y cuando les pregunto cuánto les queda de cada venta, silencio",
     "t": "19:00"
    },
    {
@@ -332,7 +330,12 @@
    },
    {
     "k": "text",
-    "text": "mirá lo que pasa cuando un alumno aprende a mirar el margen desde el día 1 👇",
+    "text": "yo también lo hice. y ahí perdí mucha plata\n\nes lo mismo que te dije ayer con los testeos: sin criterio, terminás en cero. con las ventas pasa igual",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "mirá lo que pasa cuando un alumno mira cuánto le queda desde el día 1 👇",
     "t": "19:00"
    },
    {
@@ -373,17 +376,27 @@
    },
    {
     "k": "text",
-    "text": "ninguno dependió de pegar un winner\n\n❌ sin testear 20 productos\n❌ sin renovar creativos todos los días\n❌ sin pagar menos que la competencia por cada cliente\n\nhicieron la cuenta bien antes de escalar",
+    "text": "lo que tienen en común no es cuánto facturan\n\nes que saben cuánto les queda de cada venta antes de escalar",
     "t": "19:00"
    },
    {
     "k": "text",
-    "text": "🎁 el regalo de hoyy: la calculadora que uso para saber cuánto gano de verdad en cada venta, con impuestos (responsable inscripto, SAS y SRL)\n\n👉 https://claude.ai/artifact/KAMUYWeZ3epgDLnT3ReQuY\n\ncargás tus números y te dice tu margen real. hacela antes del martes",
+    "text": "🎁 el regalo de hoyy: la calculadora que uso para saber cuánto me queda de verdad en cada venta, con impuestos (responsable inscripto, SAS y SRL)\n\n👉 https://claude.ai/artifact/KAMUYWeZ3epgDLnT3ReQuY",
     "t": "19:00"
    },
    {
     "k": "text",
-    "text": "te acordás del «tengo miedo de perder mis ahorros»?\n\nnico entró facturando unos 40 millones por mes. cuando le preguntamos su traba escribió: «margen de ganancia bajo y otros días pérdida»",
+    "text": "cargás tus números y te dice cuánto te queda\n\nsi te da menos de lo que pensabas, mejor saberlo hoy que después de escalar",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "nico entró facturando unos 40 millones por mes",
+    "t": "20:30"
+   },
+   {
+    "k": "text",
+    "text": "cuando le preguntamos qué lo trababa, escribió: «margen de ganancia bajo y otros días pérdida»\n\nfacturaba bien. no le quedaba nada",
     "t": "20:30"
    },
    {
@@ -407,17 +420,22 @@
    },
    {
     "k": "text",
-    "text": "y una semana después: «casi llego al palo profit por primera vez»\n\n30% de margen",
+    "text": "una semana después: «casi llego al palo profit por primera vez»\n\n30% de margen",
     "t": "20:30"
    },
    {
     "k": "text",
-    "text": "no fue falta de esfuerzo. le faltaba mirar el margen\n\nsi hiciste la calculadora y te dio bajo, estás donde estaba nico hace un mes",
+    "text": "si hiciste la calculadora y te dio bajo, estás donde estaba nico hace un mes",
     "t": "20:30"
    },
    {
     "k": "text",
-    "text": "si ya la hiciste y te dio un margen más bajo del que pensabas, tranqui. le pasa a casi todos\n\nmañana te muestro de dónde sale la plata para vivir de esto. spoiler: no es vendiendo más\n\n🚨 clase: martes 15, 18 hs 🚨",
+    "text": "si la hiciste y te dio menos de lo que pensabas, tranqui. le pasa a casi todos",
+    "t": "21:30"
+   },
+   {
+    "k": "text",
+    "text": "y acá viene lo bueno: el margen que te falta no está en la primera venta\n\nmañana te muestro dónde está 👀\n\n🚨 clase: martes 15, 18 hs 🚨",
     "t": "21:30"
    }
   ]

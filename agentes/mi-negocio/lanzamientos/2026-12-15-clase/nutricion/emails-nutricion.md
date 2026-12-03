@@ -27,7 +27,7 @@ Confirmación, un mail por día del miércoles 9/12 al lunes 14/12 (días 1 a 6)
 | 0 | Al registrarse | Todavía NO estás adentro ⚠️ | te falta un paso para la clase del martes 15 👇 |
 | 1 | Mié 9 · 08:30 | El winner no es lo que buscás 👀 | (y en cuál de los 5 escalones estás vos) |
 | 2 | Jue 10 · 08:30 | 🤡 «Si testeo suficientes productos, en algún momento uno pega» | por qué terminás de testear en cero |
-| 3 | Vie 11 · 08:30 | No era falta de esfuerzo | (+ la calculadora de cuánto ganás de verdad en cada venta) |
+| 3 | Vie 11 · 08:30 | Facturar no es ganar | (+ la calculadora de cuánto te queda de verdad en cada venta) |
 | 4 | Sáb 12 · 08:30 | POV: facturaste 60M y te quedó −5% 💀 | pero abriste este mail (y te regalo la cuenta del mes que viene) 📈 |
 | 5 | Dom 13 · 09:00 | «En Argentina nadie se suscribe» | te muestro mi panel por dentro 👀 |
 | 6 | Lun 14 · 08:30 | Mañana te muestro TODO 👀 | y tengo 3 🎁 ⚠️SOLO⚠️ para los que estén en vivo |
@@ -160,42 +160,43 @@ P.D. Andrés, un día de noviembre: 94 pedidos y $1,6M de ganancia. 24,5% de mar
 
 ## Mail 3 · Día 3 · Viernes 11/12 · 08:30
 
-**Header:** No era falta de esfuerzo
-**Sub header:** (+ la calculadora de cuánto ganás de verdad en cada venta)
+**Header:** Facturar no es ganar
+**Sub header:** (+ la calculadora de cuánto te queda de verdad en cada venta)
 
-*Sumá todo lo que gastaste en testeos estos últimos tres meses. Ahora decime qué aprendiste con esa plata.*
+*Si facturás 50 palos por mes y a fin de mes no te podés pagar un sueldo, no tenés un problema de ventas.*
 
-**«Tengo miedo de perder mis ahorros.»**
+Holaa. Lo primero que le pregunto a cualquiera que entra a trabajar conmigo es: **¿cuánto te queda de cada venta?**
 
-Es lo que más me escriben los que están arrancando. Y tienen razón: **así como se enseña, se pierden.**
+Y casi nadie me sabe responder.
 
-Testeás a ciegas. Apagás sin saber por qué. Y cuando algo vende, no sabés si te está dejando plata o te la está sacando.
+Me dicen cuánto facturan, cuántos pedidos hicieron, el ROAS. Pero cuánto les queda después del producto, el envío, la pasarela, los impuestos y lo que pagaron de anuncio, no.
 
-Y si ya pagaste una mentoría, seguro alguien te dijo «venís bien» mientras los números no cerraban.
+Ayer te dije que testear sin criterio te deja en cero. **Con las ventas pasa lo mismo:** si no sabés cuánto te queda, podés vender cada vez más y perder cada vez más. Y no enterarte.
 
-No fue falta de esfuerzo. **Te enseñaron a mirar la venta. Nadie te enseñó a mirar cuánto te queda.**
+* Si ya vendés: con 10% de margen, un día que te sube el CPA te come todo.
+* Si estás arrancando: tu primera venta te va a parecer un éxito. Y capaz te está sacando plata.
 
-Mirá lo que pasa cuando un alumno aprende a mirar el margen desde el día 1:
+Mirá lo que pasa cuando un alumno mira cuánto le queda desde el día 1:
 
 * Uno arrancó de cero e hizo **1,7 millones en un día con 43% de margen.**
 * Otro, **10,4 millones con 32%.**
 * Y José, en un día de cyber: **810 pedidos y 45 millones.**
 
-[IMAGEN: dashboard del alumno · $1,7M · 43,6% (07), sin nombre ni marca]
+[IMAGEN: dashboard del alumno · $1,7M · 43,6% (alumno-07), sin nombre ni marca]
 
-Ninguno dependió de pegar un winner. Hicieron la cuenta bien antes de escalar.
+Lo que tienen en común no es cuánto facturan. **Es que saben cuánto les queda de cada venta antes de escalar.**
 
-El regalo de hoy es **la calculadora que uso para saber cuánto gano de verdad en cada venta, con impuestos** (responsable inscripto, SAS y SRL). Cargás tus números y te dice tu margen real.
+El regalo de hoy es **la calculadora que uso para saber cuánto me queda de verdad en cada venta, con impuestos** (responsable inscripto, SAS y SRL). Cargás tus números y te dice cuánto te queda.
 
 Te la dejo hoy a las **19 hs** en el grupo 👉 [GRUPO DE WHATSAPP][grupo]
 
 📅 **Faltan 4 días: el martes 15 de diciembre a las 18 hs (Argentina) es la CLASE. En vivo.** 👉 [AGENDA][agenda]
 
-Mañana te muestro de dónde sale la plata para vivir de esto. Spoiler: no es vendiendo más.
+Mañana te muestro dónde está el margen que te falta. Spoiler: no es en la primera venta.
 
 Manu
 
-P.D. Nico entró facturando unos $40M por mes. Su traba, textual: «margen de ganancia bajo y otros días pérdida». Tres semanas después me escribió «casi llego al palo profit por primera vez»: $3,3M en un día con 30% de margen. No fue falta de esfuerzo.
+P.D. Nico entró facturando unos $40M por mes. Su traba, textual: «margen de ganancia bajo y otros días pérdida». Facturaba bien y no le quedaba nada. Tres semanas después me escribió «casi llego al palo profit por primera vez»: $3,3M en un día con 30% de margen.
 
 [CAPTURA: Nico · 07/11 · $3,3M · ganancia $998,7K · 30,6% (w2795_0)]
 
@@ -564,7 +565,7 @@ Manu
 | 0 | Al registrarse | Automático | Todavía NO estás adentro ⚠️ | Grupo |
 | 1 | Mié 9/12 | 08:30 | El winner no es lo que buscás 👀 | Grupo · Agenda |
 | 2 | Jue 10/12 | 08:30 | 🤡 «Si testeo suficientes productos, en algún momento uno pega» | Grupo · Agenda |
-| 3 | Vie 11/12 | 08:30 | No era falta de esfuerzo | Grupo · Agenda |
+| 3 | Vie 11/12 | 08:30 | Facturar no es ganar | Grupo · Agenda |
 | 4 | Sáb 12/12 | 08:30 | POV: facturaste 60M y te quedó −5% 💀 | Grupo · Agenda |
 | 5 | Dom 13/12 | 09:00 | «En Argentina nadie se suscribe» | Grupo · Agenda |
 | 6 | Lun 14/12 | 08:30 | Mañana te muestro TODO 👀 | Grupo · Agenda |

@@ -16,7 +16,7 @@ Todos los videos y audios de Manu para el grupo de WhatsApp, día por día: de q
 | Jue 10 | 14:00 | «La plata es lo de menos: terminaste en cero» | Nota de video | 1–2 min | Sí |
 | Jue 10 | 19:00 | «Cómo elijo qué testear para no terminar en cero» | Pantalla + cara | 8 min | Sí |
 | Jue 10 | 20:30 | V2 · Andrés: 94 pedidos, 24,5%, «sin meli y siendo RI» | Pantalla + cara | 60–90 s | Opcional |
-| Vie 11 | 14:00 | «No fue falta de esfuerzo» | Nota de video | 1–2 min | Sí |
+| Vie 11 | 14:00 | «¿Cuánto te queda de cada venta?» | Nota de video | 1–2 min | Sí |
 | Vie 11 | 20:30 | V3 · Nico: del break even al 30% de margen | Pantalla + cara | 60–90 s | Opcional |
 | Sáb 12 | 14:00 | «Facturó 60 millones con −5% de margen» | Nota de video | 1–2 min | Sí |
 | Sáb 12 | 20:30 | V4 · Julián y Lionel: «mirá la línea de abajo» | Pantalla + cara | 60–90 s | Opcional |
@@ -79,11 +79,11 @@ Todos los videos y audios de Manu para el grupo de WhatsApp, día por día: de q
 - **Qué se ve:** el reporte del 02/11, con zoom en la ganancia y el margen.
 - **Guion:** `wins-discord.md` → V2.
 
-## Día 3 · Viernes 11/12 · «No era falta de esfuerzo»
+## Día 3 · Viernes 11/12 · «Facturar no es ganar»
 
-### 14:00 · Nota de video: «No fue falta de esfuerzo» · 1–2 min · obligatorio
+### 14:00 · Nota de video: «¿Cuánto te queda de cada venta?» · 1–2 min · obligatorio
 
-- **De qué es:** para el que ya pagó una mentoría y no le sirvió. Le enseñaron a mirar la venta, nadie le enseñó a mirar el margen. El miedo de perder los ahorros tiene sentido: así como se enseña, se pierden.
+- **De qué es:** lo primero que le pregunta a cualquiera que entra a trabajar con él: ¿cuánto te queda de cada venta? Casi nadie sabe. Te dicen facturación, pedidos y ROAS, pero no cuánto queda después de producto, envío, pasarela, impuestos y anuncio. Escalar sin saberlo es multiplicar lo que no sabés.
 - **Cómo se graba:** nota de video redonda, selfie.
 - **Guion:** `whatsapp-nutricion.md` → Día 3 → 14:00.
 

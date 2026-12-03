@@ -100,20 +100,20 @@
   "d3": [
    {
     "hora": "14:00",
-    "titulo": "Nota de video: «No fue falta de esfuerzo»",
+    "titulo": "Nota de video: «¿Cuánto te queda de cada venta?»",
     "dura": "1–2 min",
     "req": "obligatorio",
     "fields": [
      [
       "De qué es",
-      "para el que ya pagó una mentoría y no le sirvió. Le enseñaron a mirar la venta, nadie le enseñó a mirar el margen. El miedo de perder los ahorros tiene sentido: así como se enseña, se pierden."
+      "lo primero que le pregunta a cualquiera que entra a trabajar con él: ¿cuánto te queda de cada venta? Casi nadie sabe. Te dicen facturación, pedidos y ROAS, pero no cuánto queda después de producto, envío, pasarela, impuestos y anuncio. Escalar sin saberlo es multiplicar lo que no sabés."
      ],
      [
       "Cómo se graba",
       "nota de video redonda, selfie."
      ]
     ],
-    "guion": "Un montón de los que hoy trabajan conmigo vienen de otra mentoría. Y siempre me cuentan lo mismo: les enseñaron a testear, a pegar un winner y a escalarlo. Y los números no cerraban.\nY no, no fue falta de esfuerzo. Les enseñaron a mirar lo que es la venta de hoy. Nadie les enseñó a mirar cuánto les queda de esa venta.\nEntonces, el miedo de perder los ahorros tiene sentido. Así como se enseña, se pierden.\nAsí que antes de testear otro producto, hacé la cuenta de cuánto te queda de cada venta. Con impuestos. Y ya está, ahí sabés si estás ganando o perdiendo."
+    "guion": "Lo primero que le pregunto a cualquiera que entra a trabajar conmigo es: ¿cuánto te queda de cada venta? Y casi nadie me sabe responder.\nMe dicen cuánto facturan, cuántos pedidos hicieron, el ROAS. Pero cuánto les queda después del producto, el envío, la pasarela, los impuestos y lo que pagaron de anuncio, no.\nY ahí está el problema. Si no sabés eso, no sabés si estás ganando o perdiendo. Podés estar facturando cada vez más y perdiendo cada vez más. Y si escalás así, lo único que multiplicás es lo que no sabés.\nAsí que hacé la cuenta. Con impuestos. Antes de escalar cualquier cosa."
    },
    {
     "hora": "20:30",
@@ -383,7 +383,7 @@
   [
    "Vie 11",
    "14:00",
-   "«No fue falta de esfuerzo»",
+   "«¿Cuánto te queda de cada venta?»",
    "Nota de video",
    "1–2 min",
    "Sí"
