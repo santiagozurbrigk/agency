@@ -201,9 +201,13 @@ Beats, en este orden:
 
 **Gancho de los anuncios:** A1 y A1-piz («buen CTR, buen CPC y cero ventas» y «si apagaste más de 20 testeos…»). El día arranca entregando: nada de «a las 19 te dejo…». Un mensaje por idea.
 
-> si apagaste 20 testeos y hoy no sabés decirme por qué no funcionó ninguno, no perdiste plata
+> si apagaste 20 testeos y hoy no sabés decirme por qué no funcionó ninguno, no estuviste testeando
 >
-> perdiste algo peor: terminaste en cero
+> estuviste apostando a un producto
+
+> y lo peor no es la plata
+>
+> es que no estás adquiriendo criterio. cada testeo termina y vos quedás en cero
 
 > buen CTR, buen CPC y cero ventas
 >

@@ -151,7 +151,12 @@
   "msgs": [
    {
     "k": "text",
-    "text": "si apagaste 20 testeos y hoy no sabés decirme por qué no funcionó ninguno, no perdiste plata\n\nperdiste algo peor: terminaste en cero",
+    "text": "si apagaste 20 testeos y hoy no sabés decirme por qué no funcionó ninguno, no estuviste testeando\n\nestuviste apostando a un producto",
+    "t": "12:00"
+   },
+   {
+    "k": "text",
+    "text": "y lo peor no es la plata\n\nes que no estás adquiriendo criterio. cada testeo termina y vos quedás en cero",
     "t": "12:00"
    },
    {
