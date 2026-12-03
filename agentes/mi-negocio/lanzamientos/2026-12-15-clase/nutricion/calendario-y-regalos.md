@@ -49,7 +49,7 @@ Base de `whatsapp-nutricion.md` y `emails-nutricion.md`. Versión 1 del 02/12/20
 |---|---|---|---|---|
 | 0 · al registrarse | — | (Ninguno. Se pide responder con el escalón) | Confirmación | Bienvenida fijada |
 | 1 · Mié 9/12 | 1 «No sé por dónde empezar» · 2 «Tengo que encontrar un winner» | Sin regalo (el día 1 es solo contenido: el video) | Hay un orden y casi todos lo hacen al revés | Tanda + mapa + «mandame tu escalón» |
-| 2 · Jue 10/12 | 3 «Primero testeo y después armo la marca» | 🆕 **Las 7 preguntas antes de testear un producto** | El producto que elegís ya es la marca | Tanda + checklist |
+| 2 · Jue 10/12 | 3 «Primero testeo y después armo la marca» | 🔒 **Kit de búsqueda, por privado** (ficha de candidatos + 7 preguntas + filtros) | El producto que elegís ya es la marca | Video de pantalla + pedido por privado |
 | 3 · Vie 11/12 | 4 «Tengo miedo de perder mis ahorros» · 5 «Ya pagué una mentoría y no me sirvió» | ♻️ **La calculadora de cuánto ganás de verdad en cada venta** (la calculadora RI, SAS y SRL) | No era falta de esfuerzo | Tanda + alumnos + calculadora |
 | 4 · Sáb 12/12 | 6 «Para vivir de esto tengo que vender más» | ♻️ **La cuenta de cuánto te entra el mes que viene** (el simulador) | Cuánto entra el mes que viene | Tanda + cuenta 5% → 45% + simulador **por privado con «SIMULADOR»** (respuesta automática) |
 | 5 · Dom 13/12 | 7 «Si fuera tan bueno lo haría todo el mundo» · 8 «En Argentina nadie se suscribe» | ♻️ **Los mensajes que hacen que tu cliente te vuelva a comprar solo** (los flujos) + 🆕 **video: mi panel por dentro** | Lo que ningún mentor te muestra | Panel + AG1/Grüns/IM8 + flujos + «no sé si mandar esto» |
@@ -79,7 +79,7 @@ El roadmap no tiene día: se lo manda el setter por privado a los que respondan 
 
 | Día | Regalo | Qué tiene | Por qué ahora | Esfuerzo |
 |---|---|---|---|---|
-| 2 | **Las 7 preguntas antes de testear un producto** | Checklist: ¿se termina y se repone? ¿Se usa todos los días? ¿Deja margen desde la segunda venta? ¿Al cliente le molesta quedarse sin él? ¿Cuántos lo venden igual? ¿Se puede armar marca? ¿Cuánto podés pagar por cliente? | Es la versión manual del regalo 1. El cierre es: «en la clase te regalo el agente que te hace estas preguntas solo». Funciona de adelanto y no le quita nada al regalo en vivo. | Bajo: 1 imagen o 1 PDF |
+| 2 | **Kit de búsqueda (por privado):** la ficha de candidatos, los filtros y **las 7 preguntas antes de testear un producto** | Checklist: ¿se termina y se repone? ¿Se usa todos los días? ¿Deja margen desde la segunda venta? ¿Al cliente le molesta quedarse sin él? ¿Cuántos lo venden igual? ¿Se puede armar marca? ¿Cuánto podés pagar por cliente? | Es la versión manual del regalo 1. El cierre es: «en la clase te regalo el agente que te hace estas preguntas solo». Funciona de adelanto y no le quita nada al regalo en vivo. | Bajo: 1 imagen o 1 PDF |
 | 5 | **Video: mi panel por dentro** (3 a 5 min) | Manu recorre su panel en pantalla: los 3.943, el 7,2%, los cobros del día 1 del mes y el CPA de $50.000 en el Ads Manager. Sin nombre de marca. | Es la prueba de «en Argentina nadie se suscribe» y lo que «ningún mentor te puede mostrar». | Medio: una grabación de pantalla |
 
 ### Más ideas para el banco de regalos (según lo nuevo que comunicamos)

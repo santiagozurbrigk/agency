@@ -74,6 +74,8 @@ while i<len(lines):
     if l.startswith('🎥'):
         tx=l[1:].strip(); d=re.search(r'(\d+ s)',tx)
         add({'k':'video','dur':d.group(1) if d else '','title':tx,'caption':''}); i+=1; continue
+    if l.startswith('**Respuesta por privado'):
+        cur['msgs'].append({'k':'trigger','text':'Por privado, a cada uno que escribe PRODUCTO · lo manda el equipo'}); i+=1; continue
     if l.startswith('**Respuesta automática'):
         mm2=re.match(r'^\*\*(.+?)\*\*\s*(.*)$',l)
         cur['msgs'].append({'k':'trigger','text':mm2.group(1)+' · la manda WhatsApp Business por privado'}); i+=1; continue

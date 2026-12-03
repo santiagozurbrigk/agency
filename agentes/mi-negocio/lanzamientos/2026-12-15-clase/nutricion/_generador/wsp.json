@@ -146,7 +146,7 @@
   "info": [
    "Creencia que se rompe: «Primero testeo y después armo la marca».",
    "Objetivo: que elija el producto pensando en que se vuelva a comprar, no en que explote.",
-   "Regalo: 🆕 Las 7 preguntas antes de testear un producto."
+   "Regalo: 🔒 el kit de búsqueda, solo por privado. El video muestra cómo buscamos y validamos un producto; las herramientas no se dejan en el grupo: hay que escribir PRODUCTO por privado. No se entrega todo gratis y cada pedido abre una conversación."
   ],
   "msgs": [
    {
@@ -190,28 +190,49 @@
    },
    {
     "k": "text",
-    "text": "si elegiste un producto que se compra una sola vez, tu marca va a vivir de clientes nuevos. para siempre. cada venta pagando su anuncio\n\nsi elegiste uno que se termina y se repone, ese mismo cliente te puede comprar todos los meses\n\nmismo esfuerzo. negocio totalmente distinto",
+    "text": "si elegiste un producto que se compra una sola vez, tu marca va a vivir de clientes nuevos. para siempre. cada venta pagando su anuncio\n\nsi elegiste uno que se termina y se repone, ese mismo cliente te puede comprar todos los meses",
     "t": "19:00"
    },
    {
     "k": "text",
-    "text": "por eso no arranco por el testeo. arranco por estas preguntas 👇",
+    "text": "por eso no arranco por el testeo. arranco buscando así 👇\n\nte grabé mi pantalla 🎥",
     "t": "19:00"
    },
    {
-    "k": "img",
-    "text": "el checklist de las 7 preguntas.",
-    "t": "19:00"
-   },
-   {
-    "k": "text",
-    "text": "🎁 el regalo de hoyy: las 7 preguntas que me hago antes de testear un producto\n\n👉 https://claude.ai/artifact/AZNT2d6xdVPerM7A2sCUSk\n\nsi una da que no, ese producto no lo testeo",
-    "t": "19:00"
+    "k": "video",
+    "dur": "8 min, pantalla + cara",
+    "title": "Cómo busco un producto antes de gastar un peso en pauta",
+    "t": "19:00",
+    "caption": "si no tenés 8 minutos ahora, esta es la idea 👇\n\nno busco lo que explota. busco marcas que ya escalaron: nadie sostiene más de 100 anuncios prendidos si no le deja plata\n\nsolo en nichos donde el producto se termina y se repone\n\nmiro cómo comunican, lo bajo a una ficha y lo paso por un semáforo antes de gastar un peso"
    },
    {
     "k": "text",
-    "text": "y el martes en la clase te regalo el agente que te hace estas preguntas solo 🎁✅\n\nle pasás tu producto y te dice si lo podés testear o no, antes de gastar un peso en pauta\n\nes solo para los que estén en vivo 🫡",
-    "t": "19:00"
+    "text": "las herramientas no las dejo acá 🔒\n\nsi las querés, escribime PRODUCTO por privado ⬇️⬇️⬇️",
+    "t": "19:05"
+   },
+   {
+    "k": "text",
+    "text": "te mando:\n\n✅ la ficha donde bajo cada producto candidato\n✅ las 7 preguntas que me hago antes de testear\n✅ los filtros exactos que uso para encontrar marcas que ya escalaron",
+    "t": "19:05"
+   },
+   {
+    "k": "text",
+    "text": "y el martes en la clase te regalo el agente que hace este filtro solo 🎁✅\n\nle pasás tu producto y te dice si lo podés testear o no, antes de gastar un peso en pauta\n\nes solo para los que estén en vivo 🫡",
+    "t": "19:05"
+   },
+   {
+    "k": "trigger",
+    "text": "Por privado, a cada uno que escribe PRODUCTO · lo manda el equipo"
+   },
+   {
+    "k": "text",
+    "text": "acá va 👇\n\n📄 la ficha: [LINK FICHA DE CANDIDATOS]\n✅ las 7 preguntas: https://claude.ai/artifact/AZNT2d6xdVPerM7A2sCUSk\n🔎 los filtros: más de 120 anuncios activos por marca, máximo 4 anuncios por marca, y solo cuidado de la piel, suplementos y salud y bienestar",
+    "t": "19:05"
+   },
+   {
+    "k": "text",
+    "text": "contame, ¿ya tenés producto o estás buscando? 👀",
+    "t": "19:05"
    },
    {
     "k": "text",

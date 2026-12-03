@@ -194,7 +194,8 @@ Beats, en este orden:
 
 **Creencia que se rompe:** «Primero testeo y después armo la marca».
 **Objetivo:** que elija el producto pensando en que se vuelva a comprar, no en que explote.
-**Regalo:** 🆕 Las 7 preguntas antes de testear un producto.
+**Regalo:** 🔒 el kit de búsqueda, **solo por privado**. El video muestra cómo buscamos y validamos un producto; las herramientas no se dejan en el grupo: hay que escribir PRODUCTO por privado. No se entrega todo gratis y cada pedido abre una conversación.
+**Base:** el Loom «Cómo buscar y validar productos» del programa. No se manda el Loom (es contenido pago): Manu graba una versión corta para el grupo, mostrando el método pero sin el paso a paso de la herramienta.
 
 ### 12:00 · 📝 Gancho del día
 
@@ -233,7 +234,7 @@ Beats:
 >
 > te enseñaron a buscar un producto que explote. yo busco uno que se termine y que el cliente tenga que volver a comprar
 
-### 19:00 · 📝 Tanda fuerte + 🎁
+### 19:00 · 📝 Antes del video (uno abajo del otro)
 
 > buenaaas
 >
@@ -248,24 +249,73 @@ Beats:
 > si elegiste un producto que se compra una sola vez, tu marca va a vivir de clientes nuevos. para siempre. cada venta pagando su anuncio
 >
 > si elegiste uno que se termina y se repone, ese mismo cliente te puede comprar todos los meses
+
+> por eso no arranco por el testeo. arranco buscando así 👇
 >
-> mismo esfuerzo. negocio totalmente distinto
+> te grabé mi pantalla 🎥
 
-> por eso no arranco por el testeo. arranco por estas preguntas 👇
+### 19:00 · 🎥 Video (8 min, pantalla + cara): «Cómo busco un producto antes de gastar un peso en pauta»
 
-🖼️ **Imagen:** el checklist de las 7 preguntas.
+**Formato:** grabación de pantalla con la cara en un costado, como el Loom del programa. Se ve la herramienta de espionaje de anuncios, una marca de ejemplo y la ficha de candidatos, pero **no** se nombra la herramienta ni se muestran los filtros en detalle: eso va en el kit.
 
-> 🎁 el regalo de hoyy: las 7 preguntas que me hago antes de testear un producto
+**Beats:**
+- Gancho: buen CTR, buen CPC y cero ventas. No es que testeaste poco: es de dónde sacaste el producto.
+- Paso 1 · No busco lo que explota: busco marcas que ya escalaron. Una marca no sostiene más de 100 anuncios prendidos si no le está dejando plata.
+- Paso 2 · Solo nichos donde el producto se termina: cuidado de la piel, suplementos, salud y bienestar. Ahí se puede aplicar el modelo de suscripción. Lo que no se termina (o la proteína en polvo, que compite por precio) lo descarto.
+- Paso 3 · Entro a la marca y miro cómo comunica: qué formato corre más y a qué página manda. No copio la marca: copio cómo comunica. Ejemplo del Loom: una marca de Colombia con más de 500 anuncios, casi todos imágenes con texto largo. Fácil de replicar, resuelve un dolor que abarca mucho mercado y existe en Argentina.
+- Paso 4 · Cada producto lo bajo a una ficha: marca, producto estrella, país, categoría, anuncios activos, formato que más usa y por qué me gustó. Junto varios candidatos, no me caso con uno.
+- Paso 5 · Los paso por un semáforo: verde, amarillo o rojo. Y antes de salir a testear, mis alumnos nos presentan los productos y les damos una opinión. El producto sale validado por la IA y por nosotros.
+- Cierre: las herramientas no te las dejo acá. Escribime PRODUCTO por privado. Y el martes en la clase te regalo el agente que hace el filtro solo.
+
+**Guion (modo Manu):**
+
+> Si tu último testeo tuvo buen CTR, buen CPC y cero ventas, no es que testeaste poco. El problema es de dónde sacaste el producto. Así que hoy te muestro mi pantalla y cómo busco un producto antes de gastar un peso en pauta.
+> Primero: yo no busco lo que está explotando. Busco marcas que ya escalaron. ¿Cómo me doy cuenta? Por la cantidad de anuncios que tienen prendidos. Una marca no sostiene más de 100 anuncios corriendo si no le está dejando plata. Es decir, alguien ya validó por mí.
+> Segundo: solo miro nichos donde el producto se termina. Cuidado de la piel, suplementos, salud y bienestar. ¿Por qué? Porque se terminan, el cliente lo tiene que volver a comprar, y a eso le puedo aplicar el modelo de suscripción. La proteína en polvo, por ejemplo, no la recomiendo: compite por precio.
+> Tercero: entro a la marca y miro cómo comunica. Qué formato de anuncio corre más, a qué página manda. Mirá esta, de Colombia: más de 500 anuncios, casi todos imágenes con texto largo. Ojo, no te digo que copies la marca. Te digo que te bases en cómo comunica. Es fácil de replicar, resuelve un dolor que abarca un montón de mercado y existe en Argentina.
+> Cuarto: cada producto que me gusta lo bajo a una ficha. Marca, producto estrella, país, categoría, cuántos anuncios tiene, qué formato usa y por qué me gustó. Y junto varios. No me caso con uno.
+> Y quinto: los paso por un semáforo. Verde, amarillo o rojo. Y antes de salir a testear, mis alumnos nos presentan los productos y nosotros les damos una opinión. Así sale al mercado validado por la IA y por nosotros, no a ciegas.
+> Ahora, las herramientas no te las voy a dejar acá abajo. Si las querés, escribime PRODUCTO por privado y te mando la ficha, las 7 preguntas que me hago antes de testear y los filtros exactos que uso. Y el martes 15 a las 18, en la clase, te regalo el agente que hace este filtro solo. Te veo ahí.
+
+**Texto que va debajo del video (para el que no lo mira):**
+
+> si no tenés 8 minutos ahora, esta es la idea 👇
 >
-> 👉 https://claude.ai/artifact/AZNT2d6xdVPerM7A2sCUSk
+> no busco lo que explota. busco marcas que ya escalaron: nadie sostiene más de 100 anuncios prendidos si no le deja plata
 >
-> si una da que no, ese producto no lo testeo
+> solo en nichos donde el producto se termina y se repone
+>
+> miro cómo comunican, lo bajo a una ficha y lo paso por un semáforo antes de gastar un peso
 
-> y el martes en la clase te regalo el agente que te hace estas preguntas solo 🎁✅
+### 19:05 · 🔒 Las herramientas, por privado
+
+> las herramientas no las dejo acá 🔒
+>
+> si las querés, escribime PRODUCTO por privado ⬇️⬇️⬇️
+
+> te mando:
+>
+> ✅ la ficha donde bajo cada producto candidato
+> ✅ las 7 preguntas que me hago antes de testear
+> ✅ los filtros exactos que uso para encontrar marcas que ya escalaron
+
+> y el martes en la clase te regalo el agente que hace este filtro solo 🎁✅
 >
 > le pasás tu producto y te dice si lo podés testear o no, antes de gastar un peso en pauta
 >
 > es solo para los que estén en vivo 🫡
+
+**Respuesta por privado a cada PRODUCTO:** la manda el equipo, con la voz de Manu.
+
+> acá va 👇
+>
+> 📄 la ficha: [LINK FICHA DE CANDIDATOS]
+> ✅ las 7 preguntas: https://claude.ai/artifact/AZNT2d6xdVPerM7A2sCUSk
+> 🔎 los filtros: más de 120 anuncios activos por marca, máximo 4 anuncios por marca, y solo cuidado de la piel, suplementos y salud y bienestar
+
+> contame, ¿ya tenés producto o estás buscando? 👀
+
+**[CONFIRMAR]** Qué ficha se manda: la del programa (programa-genesis.com/documento-productos-candidato) o una copia más liviana para el grupo. El nombre de la herramienta y el descuento quedan para los alumnos.
 
 ### 20:30 · 🖼️ Win de la comunidad: Andrés
 

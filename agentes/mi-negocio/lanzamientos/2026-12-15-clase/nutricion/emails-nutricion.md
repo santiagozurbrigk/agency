@@ -141,13 +141,13 @@ Mismo esfuerzo. **Negocio totalmente distinto.**
 
 Por eso yo trabajo con químicos. Se terminan, se usan todos los días y al cliente no le gusta quedarse sin ellos. Lo va a volver a comprar igual. La pregunta es si te lo compra a vos o a otro.
 
-Y por eso no arranco por el testeo. Arranco por 7 preguntas.
+Y por eso no arranco por el testeo. Arranco buscando el producto de otra forma.
 
-El regalo de hoy son **las 7 preguntas que me hago antes de testear cualquier producto.** Si una da que no, ese producto no lo testeo.
+Hoy a las **19 hs** te dejo en el grupo un video donde te muestro mi pantalla: **cómo busco y valido un producto antes de gastar un peso en pauta.** Marcas que ya escalaron, nichos donde el producto se termina y un semáforo antes de testear 👉 [GRUPO DE WHATSAPP][grupo]
 
-Te las dejo hoy a las **19 hs** en el grupo 👉 [GRUPO DE WHATSAPP][grupo]
+Las herramientas que uso (la ficha, las 7 preguntas y los filtros) no las dejo en el grupo: se las mando por privado al que me las pida.
 
-Y el martes, en la clase, te regalo **el agente que te hace estas preguntas solo**: le pasás tu producto y te dice si lo podés testear o no, antes de gastar un peso en pauta.
+Y el martes, en la clase, te regalo **el agente que hace este filtro solo**: le pasás tu producto y te dice si lo podés testear o no.
 
 📅 **Faltan 5 días: el martes 15 de diciembre a las 18 hs (Argentina) es la CLASE. En vivo.** 👉 [AGENDA][agenda]
 
