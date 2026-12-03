@@ -156,6 +156,11 @@ Qué es cada cosa:
 - Inter Tight, blancos hueso con borde negro, la palabra que se está diciendo en naranja Genesis.
 - Se apagan mientras hay una placa a pantalla completa (pasos, título).
 
+## La velocidad
+
+- **El reel va a 1.1x.** Se acelera al final, imagen y audio en una sola pasada, con el tono
+  corregido (`atempo`) para que la voz no suene aguda, y manteniendo los fps nativos.
+
 ## Lo que no quiero nunca
 
 - **Segundos muertos al final.** El video termina unas décimas después de la última palabra, no
@@ -168,6 +173,7 @@ Qué es cada cosa:
 
 ## Correcciones
 
+- 2026-12-03 · pidió el reel a 1.1x · quedó la regla en *La velocidad*.
 - 2026-12-03 · la captura partía la pantalla en dos, el cartel del hook le tapaba la cara y
   sobraban 2,2 s al final · quedaron las tres reglas en *Cuándo cambio de plano*, *El hook* y
   *Lo que no quiero nunca*.

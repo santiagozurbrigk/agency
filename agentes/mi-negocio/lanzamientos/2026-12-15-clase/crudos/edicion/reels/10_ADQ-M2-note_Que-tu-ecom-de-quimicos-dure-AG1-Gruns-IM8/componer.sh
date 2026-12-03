@@ -39,3 +39,8 @@ ffmpeg -v error -y -i con-panel.mp4 -i voz-con-sfx.wav -map 0:v:0 -map 1:a:0 \
  -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart "$SAL"
 rm -f voz.wav voz-con-sfx.wav con-panel.mp4
 echo "LISTO $SAL"
+
+# 3. el reel va a 1.1x: imagen y audio en una pasada, con el tono corregido
+# ffmpeg -i "$SAL" -filter_complex "[0:v]setpts=PTS/1.1[v];[0:a]atempo=1.1[a]" \
+#   -map "[v]" -map "[a]" -r 30 -fps_mode cfr -c:v libx264 -preset veryfast -crf 19 \
+#   -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -movflags +faststart final.mp4
