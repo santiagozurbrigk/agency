@@ -104,6 +104,13 @@ Qué es cada cosa:
 
 ## Cómo corto
 
+- **Cuando una frase tiene varias tomas, no alcanza con leer la transcripción corrida.** En las
+  tomas largas la transcripción se pierde palabras, los límites de los tramos quedan corridos y el
+  corte termina pegando la cola de una toma con la cabeza de otra: se escucha «Porque no te…
+  venden… Porque no te venden un producto». Hay que detectar los bloques de voz por la energía del
+  audio y transcribir cada bloque por separado, con su propio contexto. Ahí se ve limpio cuántos
+  intentos hay de cada frase y cuál es el último completo, que es el que queda.
+
 ## Cuándo cambio de plano
 
 ## Cuándo hago zoom
@@ -140,6 +147,8 @@ Qué es cada cosa:
 
 ## Correcciones
 
+- 2026-12-03 · en el crudo 10 se escuchaban frases repetidas y otras cortadas a la mitad · quedó la
+  regla de segmentar por energía del audio y transcribir bloque por bloque en *Cómo corto*.
 - 2026-12-02 · pidió todo a 60 fps y después prefirió lo contrario al ver que en la cámara de 25
   son cuadros repetidos · quedó la regla "cuadros inventados" en *Lo que no quiero nunca*.
 
