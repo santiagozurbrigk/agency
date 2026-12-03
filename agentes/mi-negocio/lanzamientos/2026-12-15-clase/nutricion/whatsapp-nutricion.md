@@ -1033,6 +1033,8 @@ Si hay otra clase, ese día se cambia el nombre del grupo a la próxima fecha (c
 
 ## Checklist de producción
 
+**Todos los videos de Manu, día por día:** `videos-a-grabar.md` (pestaña «Videos a grabar»).
+
 **Grabar antes del miércoles 9/12:**
 - Video largo del día 1 (10 min, selfie con el mapa en el iPad).
 - Video largo del día 5 (10 min, grabación del panel). Es también el «video: mi panel por dentro».

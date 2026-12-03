@@ -63,17 +63,18 @@ th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute
 </div>
 </div></header>
 <nav class="tabs" aria-label="Secciones"><div class="wrap">
-<a href="#calendario">Calendario y regalos</a><a href="#whatsapp">WhatsApp</a><a href="#mails">Mails</a><a href="#wins">Wins y videos</a>
+<a href="#calendario">Calendario y regalos</a><a href="#whatsapp">WhatsApp</a><a href="#mails">Mails</a><a href="#videos">Videos a grabar</a><a href="#wins">Wins</a>
 </div></nav>
 <main><div class="wrap">
 <section id="sec-calendario">{{CAL}}</section>
 <section id="sec-whatsapp" hidden>{{WSP}}</section>
 <section id="sec-mails" hidden>{{MAIL}}</section>
+<section id="sec-videos" hidden>{{VIDEOS}}</section>
 <section id="sec-wins" hidden>{{WINS}}</section>
 </div></main>
 <script>
 (function(){
-  var names=['calendario','whatsapp','mails','wins'];
+  var names=['calendario','whatsapp','mails','videos','wins'];
   function show(){
     var h=(location.hash||'').slice(1); var cur=names.indexOf(h)>=0?h:'calendario';
     names.forEach(function(n){document.getElementById('sec-'+n).hidden=(n!==cur);

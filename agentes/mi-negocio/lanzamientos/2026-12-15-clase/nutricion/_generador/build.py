@@ -9,6 +9,7 @@ def body(f):
 cal,wsp,mail=body('calendario-y-regalos.md'),body('whatsapp-nutricion.md'),body('emails-nutricion.md')
 tpl=open('tpl.html').read()
 wins=body('wins-discord.md')
-out=tpl.replace('{{WINS}}',wins).replace('{{CAL}}',cal).replace('{{WSP}}',wsp).replace('{{MAIL}}',mail)
+videos=body('videos-a-grabar.md')
+out=tpl.replace('{{VIDEOS}}',videos).replace('{{WINS}}',wins).replace('{{CAL}}',cal).replace('{{WSP}}',wsp).replace('{{MAIL}}',mail)
 open(base+'nutricion-15-12.html','w').write(out)
 print(len(out))
