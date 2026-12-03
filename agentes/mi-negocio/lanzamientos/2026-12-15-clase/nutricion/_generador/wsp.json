@@ -142,31 +142,31 @@
   "key": "d2",
   "label": "Jue 10",
   "date": "Jueves 10 de diciembre",
-  "sub": "El producto que elegís ya es la marca",
+  "sub": "Testeaste y saliste en cero",
   "info": [
-   "Creencia que se rompe: «Primero testeo y después armo la marca».",
-   "Objetivo: que elija el producto pensando en que se vuelva a comprar, no en que explote.",
+   "Creencia que se rompe: «Si testeo suficientes productos, en algún momento uno pega».",
+   "Objetivo: que vea que el problema no es la plata que perdió testeando: es que terminó de testear en cero, sin criterio. No sabe por qué no funcionó lo que no funcionó, ni por qué funcionó lo que funcionó. El método (de dónde saco el producto, la ficha y el semáforo) es lo que te deja criterio, venda o no venda.",
    "Regalo: 🔒 el kit de búsqueda, solo por privado. El video muestra cómo buscamos y validamos un producto; las herramientas no se dejan en el grupo: hay que escribir PRODUCTO por privado. No se entrega todo gratis y cada pedido abre una conversación."
   ],
   "msgs": [
    {
     "k": "text",
-    "text": "si tu último testeo tuvo buen CTR, buen CPC y cero ventas, no estuviste testeando: estuviste apostando tu plata",
+    "text": "si apagaste 20 testeos y hoy no sabés decirme por qué no funcionó ninguno, no perdiste plata\n\nperdiste algo peor: terminaste en cero",
     "t": "12:00"
    },
    {
     "k": "text",
-    "text": "el problema no es cuánto testeás. es qué producto testeás",
+    "text": "buen CTR, buen CPC y cero ventas\n\napagás, pasás al siguiente y arrancás de nuevo. sin saber qué falló",
     "t": "12:00"
    },
    {
     "k": "text",
-    "text": "todos te dicen que el mejor nicho es el de químicos. y es verdad: se terminan y hay que reponerlos\n\npero casi nadie le saca el máximo provecho: que ese cliente te lo vuelva a comprar a vos",
+    "text": "el problema no es testear. es testear sin criterio\n\nsi testeás con criterio, aunque el producto no venda, sabés por qué. y el próximo lo elegís mejor",
     "t": "12:00"
    },
    {
     "k": "text",
-    "text": "para el que ya testeó y no le pegó ninguno 👇",
+    "text": "para el que ya testeó un montón y sigue sin saber por qué no le pega 👇",
     "t": "14:00"
    },
    {
@@ -174,11 +174,16 @@
     "dur": "1 a 2 min",
     "title": "",
     "t": "14:00",
-    "caption": "si no podés escucharla ahora:\n\nno es que testeás poco. es qué testeás\n\nte enseñaron a buscar un producto que explote. yo busco uno que se termine y que el cliente tenga que volver a comprar"
+    "caption": "si no podés escucharla ahora:\n\nla plata que perdiste testeando es lo de menos\n\nlo grave es terminar en cero: no saber por qué no funcionó, ni por qué funcionaría"
    },
    {
     "k": "text",
-    "text": "buenaaas\n\nte cuento lo que hace casi todo el que arranca\n\nprimero testea, a ver qué pega. y cuando algo pega, recién ahí piensa en la marca\n\nel problema es que lo que elegiste el día 1 ya decidió todo",
+    "text": "buenaaas\n\nte cuento cómo testea casi todo el que arranca\n\nagarra un producto que vio por ahí, lo pauta, no vende, lo apaga. agarra otro. y así",
+    "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "después de 10 testeos, ¿qué aprendió?\n\nnada. no sabe si falló el producto, el anuncio, la página o el precio\n\nterminó en cero",
     "t": "19:00"
    },
    {
@@ -190,20 +195,20 @@
    },
    {
     "k": "text",
-    "text": "si elegiste un producto que se compra una sola vez, tu marca va a vivir de clientes nuevos. para siempre. cada venta pagando su anuncio\n\nsi elegiste uno que se termina y se repone, ese mismo cliente te puede comprar todos los meses",
+    "text": "y aunque uno pegue, si no sabés por qué pegó, no lo podés repetir. y si es un producto que se compra una sola vez, al mes siguiente volvés a arrancar de cero igual",
     "t": "19:00"
    },
    {
     "k": "text",
-    "text": "por eso no arranco por el testeo. arranco buscando así 👇\n\nte grabé mi pantalla 🎥",
+    "text": "por eso yo antes de testear elijo con criterio. así 👇\n\nte grabé mi pantalla 🎥",
     "t": "19:00"
    },
    {
     "k": "video",
     "dur": "8 min, pantalla + cara",
-    "title": "Cómo busco un producto antes de gastar un peso en pauta",
+    "title": "Cómo elijo qué testear para no terminar en cero",
     "t": "19:00",
-    "caption": "si no tenés 8 minutos ahora, esta es la idea 👇\n\nno busco lo que explota. busco marcas que ya escalaron: nadie sostiene más de 100 anuncios prendidos si no le deja plata\n\nsolo en nichos donde el producto se termina y se repone\n\nmiro cómo comunican, lo bajo a una ficha y lo paso por un semáforo antes de gastar un peso"
+    "caption": "si no tenés 8 minutos ahora, esta es la idea 👇\n\nel problema no es testear. es terminar de testear en cero, sin saber por qué no funcionó\n\npor eso elijo con criterio: productos de marcas que ya escalaron, en nichos que se reponen, todo escrito en una ficha y pasado por un semáforo\n\nasí, venda o no venda, siempre sabés por qué"
    },
    {
     "k": "text",
@@ -217,7 +222,7 @@
    },
    {
     "k": "text",
-    "text": "y el martes en la clase te regalo el agente que hace este filtro solo 🎁✅\n\nle pasás tu producto y te dice si lo podés testear o no, antes de gastar un peso en pauta\n\nes solo para los que estén en vivo 🫡",
+    "text": "y el martes en la clase te regalo el agente que hace este filtro solo 🎁✅\n\nle pasás tu producto y te dice si lo podés testear o no, y por qué\n\nes solo para los que estén en vivo 🫡",
     "t": "19:05"
    },
    {

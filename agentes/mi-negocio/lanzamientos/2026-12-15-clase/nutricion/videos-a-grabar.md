@@ -13,8 +13,8 @@ Todos los videos y audios de Manu para el grupo de WhatsApp, día por día: de q
 |---|---|---|---|---|---|
 | Mié 9 | 19:00 | «Por qué el winner no es lo que buscás» | Video largo, selfie + iPad | 10 min | Sí |
 | Mié 9 | 20:30 | V1 · Tiago y Santi: de no tener producto a $1,8M en un día | Pantalla + cara | 60–90 s | Opcional |
-| Jue 10 | 14:00 | «No es que testeás poco, es qué testeás» | Nota de video | 1–2 min | Sí |
-| Jue 10 | 19:00 | «Cómo busco un producto antes de gastar un peso en pauta» | Pantalla + cara | 8 min | Sí |
+| Jue 10 | 14:00 | «La plata es lo de menos: terminaste en cero» | Nota de video | 1–2 min | Sí |
+| Jue 10 | 19:00 | «Cómo elijo qué testear para no terminar en cero» | Pantalla + cara | 8 min | Sí |
 | Jue 10 | 20:30 | V2 · Andrés: 94 pedidos, 24,5%, «sin meli y siendo RI» | Pantalla + cara | 60–90 s | Opcional |
 | Vie 11 | 14:00 | «No fue falta de esfuerzo» | Nota de video | 1–2 min | Sí |
 | Vie 11 | 20:30 | V3 · Nico: del break even al 30% de margen | Pantalla + cara | 60–90 s | Opcional |
@@ -58,17 +58,17 @@ Todos los videos y audios de Manu para el grupo de WhatsApp, día por día: de q
 - **Qué se ve:** captura del 18/11 ($209.996) → corte seco → captura del 02/12 ($1,8M, 27 pedidos).
 - **Guion:** `wins-discord.md` → V1.
 
-## Día 2 · Jueves 10/12 · «El producto que elegís ya es la marca»
+## Día 2 · Jueves 10/12 · «Testeaste y saliste en cero»
 
-### 14:00 · Nota de video: «No es que testeás poco, es qué testeás» · 1–2 min · obligatorio
+### 14:00 · Nota de video: «La plata es lo de menos: terminaste en cero» · 1–2 min · obligatorio
 
-- **De qué es:** para el que ya tiró plata en testeos. Te enseñaron a buscar un producto que explote; él busca uno que se termine. Trabaja con químicos porque se reponen. Cierra con la regla: si no se termina o no te lo pueden volver a comprar a vos, no se testea.
+- **De qué es:** para el que ya tiró plata en testeos. Lo grave no es la plata: es terminar en cero, sin saber por qué no funcionó ni por qué funcionaría. Testear con criterio es saber de antemano qué estás probando. Cierra con «esta noche te muestro cómo elijo qué testear».
 - **Cómo se graba:** nota de video redonda de WhatsApp, selfie, de una.
 - **Guion:** `whatsapp-nutricion.md` → Día 2 → 14:00.
 
-### 19:00 · Video: «Cómo busco un producto antes de gastar un peso en pauta» · 8 min · obligatorio
+### 19:00 · Video: «Cómo elijo qué testear para no terminar en cero» · 8 min · obligatorio
 
-- **De qué es:** la versión corta del Loom del programa «Cómo buscar y validar productos». Cinco pasos: marcas que ya escalaron (más de 100 anuncios prendidos), solo nichos que se terminan, cómo comunican, la ficha de candidatos y el semáforo. Cierra pidiendo PRODUCTO por privado para las herramientas.
+- **De qué es:** la versión corta del Loom del programa «Cómo buscar y validar productos». El enfoque: el problema es terminar de testear en cero, sin criterio. Cinco criterios: marcas que ya escalaron (más de 100 anuncios prendidos), solo nichos que se terminan, cómo comunican, la ficha de candidatos y el semáforo. Cierra pidiendo PRODUCTO por privado para las herramientas.
 - **Cómo se graba:** pantalla con la cara en un costado. Se ve la herramienta, una marca de ejemplo y la ficha, pero sin nombrar la herramienta ni mostrar los filtros en detalle.
 - **No mandar el Loom del programa:** es contenido pago.
 - **Guion:** `whatsapp-nutricion.md` → Día 2 → 19:00.

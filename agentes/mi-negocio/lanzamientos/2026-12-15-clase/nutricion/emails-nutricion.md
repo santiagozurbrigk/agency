@@ -26,7 +26,7 @@ Confirmación, un mail por día del miércoles 9/12 al lunes 14/12 (días 1 a 6)
 |---|---|---|---|
 | 0 | Al registrarse | Todavía NO estás adentro ⚠️ | te falta un paso para la clase del martes 15 👇 |
 | 1 | Mié 9 · 08:30 | El winner no es lo que buscás 👀 | (y en cuál de los 5 escalones estás vos) |
-| 2 | Jue 10 · 08:30 | 🤡 «Primero testeo y después armo la marca» | por qué el producto que elegís ya decide si dura |
+| 2 | Jue 10 · 08:30 | 🤡 «Si testeo suficientes productos, en algún momento uno pega» | por qué terminás de testear en cero |
 | 3 | Vie 11 · 08:30 | No era falta de esfuerzo | (+ la calculadora de cuánto ganás de verdad en cada venta) |
 | 4 | Sáb 12 · 08:30 | POV: facturaste 60M y te quedó −5% 💀 | pero abriste este mail (y te regalo la cuenta del mes que viene) 📈 |
 | 5 | Dom 13 · 09:00 | «En Argentina nadie se suscribe» | te muestro mi panel por dentro 👀 |
@@ -123,31 +123,28 @@ P.D. Hace un mes, Tiago y Santi no tenían producto. El 18/11 cerraron su primer
 
 ## Mail 2 · Día 2 · Jueves 10/12 · 08:30
 
-**Header:** 🤡 «Primero testeo y después armo la marca»
-**Sub header:** por qué el producto que elegís ya decide si dura
+**Header:** 🤡 «Si testeo suficientes productos, en algún momento uno pega»
+**Sub header:** por qué terminás de testear en cero
 
-*Si tu último testeo tuvo buen CTR, buen CPC y cero ventas, no estuviste testeando: estuviste apostando tu plata.*
+*Si apagaste 20 testeos y hoy no sabés decirme por qué no funcionó ninguno, no perdiste plata. Perdiste algo peor.*
 
 Holaa. Ayer te prometí contarte el error que comete casi todo el que arranca.
 
-Es este: **primero testea, a ver qué pega, y recién cuando algo pega piensa en la marca.**
+Es este: **agarra un producto que vio por ahí, lo pauta, no vende, lo apaga. Agarra otro. Y así.**
 
-Suena lógico. Pero lo que elegiste el día 1 ya decidió todo:
+Después de 10 testeos, ¿qué aprendió? Nada. No sabe si falló el producto, el anuncio, la página o el precio.
 
-* Si elegiste un producto que se compra **una sola vez**, tu marca va a vivir de clientes nuevos. Para siempre. Cada venta pagando su anuncio.
-* Si elegiste uno que **se termina y se repone**, ese mismo cliente te puede comprar todos los meses.
+**Terminó en cero.**
 
-Mismo esfuerzo. **Negocio totalmente distinto.**
+Y lo peor no es la plata. Es que aunque uno pegue, si no sabe por qué pegó, no lo puede repetir.
 
-Por eso yo trabajo con químicos. Se terminan, se usan todos los días y al cliente no le gusta quedarse sin ellos. Lo va a volver a comprar igual. La pregunta es si te lo compra a vos o a otro.
+Testear no es el problema. **Testear sin criterio, sí.** Si elegís con criterio, venda o no venda, cada testeo te deja algo y el próximo lo elegís mejor.
 
-Y por eso no arranco por el testeo. Arranco buscando el producto de otra forma.
-
-Hoy a las **19 hs** te dejo en el grupo un video donde te muestro mi pantalla: **cómo busco y valido un producto antes de gastar un peso en pauta.** Marcas que ya escalaron, nichos donde el producto se termina y un semáforo antes de testear 👉 [GRUPO DE WHATSAPP][grupo]
+Hoy a las **19 hs** te dejo en el grupo un video donde te muestro mi pantalla: **cómo elijo qué testear para no terminar en cero.** De dónde saco el producto, qué nichos miro, la ficha donde anoto todo y el semáforo antes de gastar un peso 👉 [GRUPO DE WHATSAPP][grupo]
 
 Las herramientas que uso (la ficha, las 7 preguntas y los filtros) no las dejo en el grupo: se las mando por privado al que me las pida.
 
-Y el martes, en la clase, te regalo **el agente que hace este filtro solo**: le pasás tu producto y te dice si lo podés testear o no.
+Y el martes, en la clase, te regalo **el agente que hace este filtro solo**: le pasás tu producto y te dice si lo podés testear o no, y por qué.
 
 📅 **Faltan 5 días: el martes 15 de diciembre a las 18 hs (Argentina) es la CLASE. En vivo.** 👉 [AGENDA][agenda]
 
@@ -566,7 +563,7 @@ Manu
 |---|---|---|---|---|
 | 0 | Al registrarse | Automático | Todavía NO estás adentro ⚠️ | Grupo |
 | 1 | Mié 9/12 | 08:30 | El winner no es lo que buscás 👀 | Grupo · Agenda |
-| 2 | Jue 10/12 | 08:30 | 🤡 «Primero testeo y después armo la marca» | Grupo · Agenda |
+| 2 | Jue 10/12 | 08:30 | 🤡 «Si testeo suficientes productos, en algún momento uno pega» | Grupo · Agenda |
 | 3 | Vie 11/12 | 08:30 | No era falta de esfuerzo | Grupo · Agenda |
 | 4 | Sáb 12/12 | 08:30 | POV: facturaste 60M y te quedó −5% 💀 | Grupo · Agenda |
 | 5 | Dom 13/12 | 09:00 | «En Argentina nadie se suscribe» | Grupo · Agenda |

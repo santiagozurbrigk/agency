@@ -152,7 +152,7 @@ Beats, en este orden:
 
 > Así que nada, fijate en cuál de los 5 escalones estás y mandámelo por privado, con el número nada más. Te leo yo.
 > El martes 15 a las 18 horas, en la clase, recorremos los 5 escalones en vivo, de la A a la Z, y vas a ver cuál es tu próximo paso.
-> Y mañana te cuento el error que comete casi todo el que arranca: elegir el producto pensando en el testeo y no en la marca. Así que nada, te veo mañana.
+> Y mañana te cuento el error que comete casi todo el que arranca: testear sin criterio y terminar en cero, sin saber por qué no funcionó. Así que nada, te veo mañana.
 
 **Texto que va debajo del video (para el que no lo mira):**
 
@@ -190,102 +190,110 @@ Beats, en este orden:
 
 ---
 
-## DÍA 2 · Jueves 10/12 · «El producto que elegís ya es la marca»
+## DÍA 2 · Jueves 10/12 · «Testeaste y saliste en cero»
 
-**Creencia que se rompe:** «Primero testeo y después armo la marca».
-**Objetivo:** que elija el producto pensando en que se vuelva a comprar, no en que explote.
+**Creencia que se rompe:** «Si testeo suficientes productos, en algún momento uno pega».
+**Objetivo:** que vea que el problema no es la plata que perdió testeando: es que terminó de testear en cero, sin criterio. No sabe por qué no funcionó lo que no funcionó, ni por qué funcionó lo que funcionó. El método (de dónde saco el producto, la ficha y el semáforo) es lo que te deja criterio, venda o no venda.
 **Regalo:** 🔒 el kit de búsqueda, **solo por privado**. El video muestra cómo buscamos y validamos un producto; las herramientas no se dejan en el grupo: hay que escribir PRODUCTO por privado. No se entrega todo gratis y cada pedido abre una conversación.
 **Base:** el Loom «Cómo buscar y validar productos» del programa. No se manda el Loom (es contenido pago): Manu graba una versión corta para el grupo, mostrando el método pero sin el paso a paso de la herramienta.
 
 ### 12:00 · 📝 Gancho del día
 
-**Gancho de los anuncios:** A1 y Q1. El día arranca entregando: nada de «a las 19 te dejo…». Un mensaje por idea.
+**Gancho de los anuncios:** A1 y A1-piz («buen CTR, buen CPC y cero ventas» y «si apagaste más de 20 testeos…»). El día arranca entregando: nada de «a las 19 te dejo…». Un mensaje por idea.
 
-> si tu último testeo tuvo buen CTR, buen CPC y cero ventas, no estuviste testeando: estuviste apostando tu plata
-
-> el problema no es cuánto testeás. es qué producto testeás
-
-> todos te dicen que el mejor nicho es el de químicos. y es verdad: se terminan y hay que reponerlos
+> si apagaste 20 testeos y hoy no sabés decirme por qué no funcionó ninguno, no perdiste plata
 >
-> pero casi nadie le saca el máximo provecho: que ese cliente te lo vuelva a comprar a vos
+> perdiste algo peor: terminaste en cero
+
+> buen CTR, buen CPC y cero ventas
+>
+> apagás, pasás al siguiente y arrancás de nuevo. sin saber qué falló
+
+> el problema no es testear. es testear sin criterio
+>
+> si testeás con criterio, aunque el producto no venda, sabés por qué. y el próximo lo elegís mejor
 
 ### 14:00 · 🎥 Nota de video (1 a 2 min)
 
-**Antes de mandarla:** «para el que ya testeó y no le pegó ninguno 👇»
+**Antes de mandarla:** «para el que ya testeó un montón y sigue sin saber por qué no le pega 👇»
 
 Beats:
 - «Ya tiré un montón de plata en testeos y no pegué ni uno.» Es lo que más le escriben.
-- El problema no es que testeás poco. Es qué testeás: te enseñaron a buscar algo que explote, no algo que dure.
-- Él trabaja con químicos porque se terminan y hay que reponerlos. El cliente lo va a volver a comprar igual. La pregunta es si te lo compra a vos.
-- Cierra con la regla: si el producto no se termina o no te lo pueden volver a comprar a vos, no se testea.
+- La plata es lo de menos. Lo grave es que terminás de testear en cero: no sabés por qué no funcionó, y si algo funciona tampoco sabés por qué, así que no lo podés repetir.
+- Testear sin criterio es tirar productos a ver cuál pega. Testear con criterio es saber de antemano qué estás probando, para que cada testeo te deje algo.
+- Cierra: «esta noche te muestro cómo elijo qué testear, para que cada testeo te deje criterio».
 
 **Guion (modo Manu):**
 
 > Una de las cosas que más me escriben es «Manu, ya tiré un montón de plata en testeos y no pegué ni uno».
-> Y la realidad es que el problema no es que testeás poco. Es qué testeás. Te enseñaron a buscar un producto que explote, no uno que dure.
-> Yo trabajo con químicos por una sola razón: se terminan. Es decir, el cliente lo va a tener que volver a comprar sí o sí. La pregunta es si te lo compra a vos o a otro.
-> Así que antes de testear cualquier producto, preguntate dos cosas: ¿se termina? ¿Y me lo pueden volver a comprar a mí? Si una da que no, no lo testeo, y listo.
+> Y te voy a decir algo: la plata es lo de menos. Lo grave es que terminaste de testear en cero. Si te pregunto por qué no funcionó ninguno, no sabés. Y si uno te hubiese funcionado, tampoco sabrías por qué, así que no lo podrías repetir.
+> Eso es testear sin criterio: tirar productos a ver cuál pega. Testear con criterio es saber de antemano qué estás probando y por qué. Entonces, venda o no venda, cada testeo te deja algo.
+> Esta noche te muestro mi pantalla y cómo elijo qué testear. Te leo.
 
 **Texto debajo:**
 
 > si no podés escucharla ahora:
 >
-> no es que testeás poco. es qué testeás
+> la plata que perdiste testeando es lo de menos
 >
-> te enseñaron a buscar un producto que explote. yo busco uno que se termine y que el cliente tenga que volver a comprar
+> lo grave es terminar en cero: no saber por qué no funcionó, ni por qué funcionaría
 
 ### 19:00 · 📝 Antes del video (uno abajo del otro)
 
 > buenaaas
 >
-> te cuento lo que hace casi todo el que arranca
+> te cuento cómo testea casi todo el que arranca
 >
-> primero testea, a ver qué pega. y cuando algo pega, recién ahí piensa en la marca
+> agarra un producto que vio por ahí, lo pauta, no vende, lo apaga. agarra otro. y así
+
+> después de 10 testeos, ¿qué aprendió?
 >
-> el problema es que lo que elegiste el día 1 ya decidió todo
+> nada. no sabe si falló el producto, el anuncio, la página o el precio
+>
+> terminó en cero
 
 🖼️ Slide p026 · El ciclo de la compra única: cada venta te cuesta lo mismo y salís a buscar de nuevo
 
-> si elegiste un producto que se compra una sola vez, tu marca va a vivir de clientes nuevos. para siempre. cada venta pagando su anuncio
->
-> si elegiste uno que se termina y se repone, ese mismo cliente te puede comprar todos los meses
+> y aunque uno pegue, si no sabés por qué pegó, no lo podés repetir. y si es un producto que se compra una sola vez, al mes siguiente volvés a arrancar de cero igual
 
-> por eso no arranco por el testeo. arranco buscando así 👇
+> por eso yo antes de testear elijo con criterio. así 👇
 >
 > te grabé mi pantalla 🎥
 
-### 19:00 · 🎥 Video (8 min, pantalla + cara): «Cómo busco un producto antes de gastar un peso en pauta»
+### 19:00 · 🎥 Video (8 min, pantalla + cara): «Cómo elijo qué testear para no terminar en cero»
 
 **Formato:** grabación de pantalla con la cara en un costado, como el Loom del programa. Se ve la herramienta de espionaje de anuncios, una marca de ejemplo y la ficha de candidatos, pero **no** se nombra la herramienta ni se muestran los filtros en detalle: eso va en el kit.
 
 **Beats:**
-- Gancho: buen CTR, buen CPC y cero ventas. No es que testeaste poco: es de dónde sacaste el producto.
-- Paso 1 · No busco lo que explota: busco marcas que ya escalaron. Una marca no sostiene más de 100 anuncios prendidos si no le está dejando plata.
-- Paso 2 · Solo nichos donde el producto se termina: cuidado de la piel, suplementos, salud y bienestar. Ahí se puede aplicar el modelo de suscripción. Lo que no se termina (o la proteína en polvo, que compite por precio) lo descarto.
-- Paso 3 · Entro a la marca y miro cómo comunica: qué formato corre más y a qué página manda. No copio la marca: copio cómo comunica. Ejemplo del Loom: una marca de Colombia con más de 500 anuncios, casi todos imágenes con texto largo. Fácil de replicar, resuelve un dolor que abarca mucho mercado y existe en Argentina.
-- Paso 4 · Cada producto lo bajo a una ficha: marca, producto estrella, país, categoría, anuncios activos, formato que más usa y por qué me gustó. Junto varios candidatos, no me caso con uno.
-- Paso 5 · Los paso por un semáforo: verde, amarillo o rojo. Y antes de salir a testear, mis alumnos nos presentan los productos y les damos una opinión. El producto sale validado por la IA y por nosotros.
-- Cierre: las herramientas no te las dejo acá. Escribime PRODUCTO por privado. Y el martes en la clase te regalo el agente que hace el filtro solo.
+- Gancho: testeaste, apagaste, y si te pregunto por qué no funcionó no sabés. Terminaste en cero. Hoy te muestro cómo elijo qué testear para que cada testeo te deje criterio.
+- Criterio 1 · De dónde saco el producto: de marcas que ya escalaron. Una marca no sostiene más de 100 anuncios prendidos si no le está dejando plata. Ya sé que el producto vende; si a mí no me vende, el problema está en otro lado y lo puedo encontrar.
+- Criterio 2 · Solo nichos donde el producto se termina: cuidado de la piel, suplementos, salud y bienestar. Ahí se puede aplicar el modelo de suscripción. Lo que no se termina lo descarto antes de gastar.
+- Criterio 3 · Cómo comunica esa marca: qué formato corre más y a qué página manda. No copio la marca: copio cómo comunica. Ejemplo: una marca de Colombia con más de 500 anuncios, casi todos imágenes con texto largo.
+- Criterio 4 · Todo queda escrito en una ficha: marca, producto estrella, país, categoría, anuncios activos, formato y por qué me gustó. Cuando el testeo termina, comparo contra la ficha y sé qué falló.
+- Criterio 5 · Semáforo antes de testear: verde, amarillo o rojo. Y mis alumnos nos presentan los productos antes de salir; les damos una opinión. Sale validado por la IA y por nosotros.
+- Cierre: así, venda o no venda, nunca terminás en cero. Las herramientas no van acá: escribime PRODUCTO por privado. Y el martes en la clase te regalo el agente que hace este filtro solo.
 
 **Guion (modo Manu):**
 
-> Si tu último testeo tuvo buen CTR, buen CPC y cero ventas, no es que testeaste poco. El problema es de dónde sacaste el producto. Así que hoy te muestro mi pantalla y cómo busco un producto antes de gastar un peso en pauta.
-> Primero: yo no busco lo que está explotando. Busco marcas que ya escalaron. ¿Cómo me doy cuenta? Por la cantidad de anuncios que tienen prendidos. Una marca no sostiene más de 100 anuncios corriendo si no le está dejando plata. Es decir, alguien ya validó por mí.
-> Segundo: solo miro nichos donde el producto se termina. Cuidado de la piel, suplementos, salud y bienestar. ¿Por qué? Porque se terminan, el cliente lo tiene que volver a comprar, y a eso le puedo aplicar el modelo de suscripción. La proteína en polvo, por ejemplo, no la recomiendo: compite por precio.
-> Tercero: entro a la marca y miro cómo comunica. Qué formato de anuncio corre más, a qué página manda. Mirá esta, de Colombia: más de 500 anuncios, casi todos imágenes con texto largo. Ojo, no te digo que copies la marca. Te digo que te bases en cómo comunica. Es fácil de replicar, resuelve un dolor que abarca un montón de mercado y existe en Argentina.
-> Cuarto: cada producto que me gusta lo bajo a una ficha. Marca, producto estrella, país, categoría, cuántos anuncios tiene, qué formato usa y por qué me gustó. Y junto varios. No me caso con uno.
-> Y quinto: los paso por un semáforo. Verde, amarillo o rojo. Y antes de salir a testear, mis alumnos nos presentan los productos y nosotros les damos una opinión. Así sale al mercado validado por la IA y por nosotros, no a ciegas.
+> Si testeaste, apagaste, y hoy te pregunto por qué no funcionó y no sabés qué decirme, terminaste en cero. No es la plata. Es que no te llevaste nada. Y si alguno te hubiese funcionado, tampoco sabrías por qué, así que no lo podrías repetir.
+> Así que hoy te muestro mi pantalla y cómo elijo qué testear, para que cada testeo te deje criterio.
+> Primero: de dónde saco el producto. Yo no agarro lo que vi por ahí. Busco marcas que ya escalaron. ¿Cómo me doy cuenta? Por la cantidad de anuncios que tienen prendidos. Una marca no sostiene más de 100 anuncios corriendo si no le está dejando plata. Es decir, ya sé que ese producto vende. Si a mí no me vende, sé que el problema no es el producto: está en el anuncio, en la página o en el precio, y lo puedo encontrar.
+> Segundo: solo miro nichos donde el producto se termina. Cuidado de la piel, suplementos, salud y bienestar. Porque el cliente lo tiene que volver a comprar, y a eso le puedo aplicar el modelo de suscripción. Lo que no se termina, lo descarto antes de gastar un peso.
+> Tercero: entro a la marca y miro cómo comunica. Qué formato de anuncio corre más, a qué página manda. Mirá esta, de Colombia: más de 500 anuncios, casi todos imágenes con texto largo. Ojo, no te digo que copies la marca. Te digo que te bases en cómo comunica.
+> Cuarto: todo eso lo bajo a una ficha. Marca, producto estrella, país, categoría, cuántos anuncios tiene, qué formato usa y por qué me gustó. ¿Para qué? Para que cuando termine el testeo, compare contra la ficha y sepa qué falló y qué no.
+> Y quinto: antes de testear, los paso por un semáforo. Verde, amarillo o rojo. Y mis alumnos nos presentan los productos y nosotros les damos una opinión. Así salen validados por la IA y por nosotros, no a ciegas.
+> Con esto, venda o no venda, nunca terminás en cero. Siempre sabés por qué.
 > Ahora, las herramientas no te las voy a dejar acá abajo. Si las querés, escribime PRODUCTO por privado y te mando la ficha, las 7 preguntas que me hago antes de testear y los filtros exactos que uso. Y el martes 15 a las 18, en la clase, te regalo el agente que hace este filtro solo. Te veo ahí.
 
 **Texto que va debajo del video (para el que no lo mira):**
 
 > si no tenés 8 minutos ahora, esta es la idea 👇
 >
-> no busco lo que explota. busco marcas que ya escalaron: nadie sostiene más de 100 anuncios prendidos si no le deja plata
+> el problema no es testear. es terminar de testear en cero, sin saber por qué no funcionó
 >
-> solo en nichos donde el producto se termina y se repone
+> por eso elijo con criterio: productos de marcas que ya escalaron, en nichos que se reponen, todo escrito en una ficha y pasado por un semáforo
 >
-> miro cómo comunican, lo bajo a una ficha y lo paso por un semáforo antes de gastar un peso
+> así, venda o no venda, siempre sabés por qué
 
 ### 19:05 · 🔒 Las herramientas, por privado
 
@@ -301,7 +309,7 @@ Beats:
 
 > y el martes en la clase te regalo el agente que hace este filtro solo 🎁✅
 >
-> le pasás tu producto y te dice si lo podés testear o no, antes de gastar un peso en pauta
+> le pasás tu producto y te dice si lo podés testear o no, y por qué
 >
 > es solo para los que estén en vivo 🫡
 
