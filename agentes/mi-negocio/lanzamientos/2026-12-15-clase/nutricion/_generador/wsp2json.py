@@ -55,6 +55,7 @@ while i<len(lines):
             # day 7 selfies with Guion: get guion
         elif '🔗' in rest or '📝' in rest or '🖼️' in rest or '🎁' in rest: pending_video=None
         i+=1; continue
+    if cur['key']=='bienvenida' and l.startswith('Si el grupo se recicla'): cur['rs']=len(cur['msgs'])
     if l.startswith('Grupo abierto') or l.startswith('### 17:00 a 18:00'): pass
     # bienvenida meta
     if l.startswith('**Nombre del grupo:**'): cur['group']=l.split(':**')[1].strip(); i+=1; continue
@@ -115,8 +116,8 @@ while i<len(lines):
     i+=1
 for d in days:
     if d['key']=='bienvenida':
-        a,b=d['msgs'][0],d['msgs'][1]
-        d['msgs']=[{'k':'trigger','text':'Solo si se recicla el grupo del 17/11 (va una vez, antes de la bienvenida)'},b,{'k':'trigger','text':'Mensaje fijado'},a]
+        rs=d.pop('rs'); fx,rc=d['msgs'][:rs],d['msgs'][rs:]
+        d['msgs']=[{'k':'trigger','text':'Solo si se recicla el grupo del 17/11 (van una vez, antes de la bienvenida)'}]+rc+[{'k':'trigger','text':'Mensaje fijado (solo este se fija)'},fx[0],{'k':'trigger','text':'Enseguida, uno abajo del otro'}]+fx[1:]
     if d['key']=='d6':
         idx=next(j for j,m in enumerate(d['msgs']) if m.get('t')=='19:00')
         ins=[{'k':'img','text':'Captura del aviso de las 13:00','t':'16:45'},

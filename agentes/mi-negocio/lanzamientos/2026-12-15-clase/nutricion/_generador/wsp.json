@@ -8,20 +8,54 @@
   "msgs": [
    {
     "k": "trigger",
-    "text": "Solo si se recicla el grupo del 17/11 (va una vez, antes de la bienvenida)"
+    "text": "Solo si se recicla el grupo del 17/11 (van una vez, antes de la bienvenida)"
    },
    {
     "k": "text",
-    "text": "genteee, los que ya estaban del martes 17: el 15/12 hay clase nueva\n\ny les tengo información nueva, no es la misma clase. esta vez arranco desde el primer producto y llego hasta los $100M por mes 👀",
+    "text": "genteee, los que ya estaban del martes 17: el 15/12 hay clase nueva",
+    "t": ""
+   },
+   {
+    "k": "text",
+    "text": "no es la misma clase, les tengo información nueva\n\nesta vez arranco desde el primer producto y llego hasta los $100M por mes 👀",
     "t": ""
    },
    {
     "k": "trigger",
-    "text": "Mensaje fijado"
+    "text": "Mensaje fijado (solo este se fija)"
    },
    {
     "k": "text",
-    "text": "bienvenidoss!! acá manu 🫡\n\nel martes 15 a las 18hs doy una clase privada en vivo\n\n✅ cómo facturo $275M por mes con 40% de margen, con clientes que me compran todos los meses\n✅ si estás arrancando: cómo llegar a tu primer millón por día estable con un ecommerce de químicos, sin perder plata en testeos\n✅ si ya vendés con marca: cómo escalarla a $100M por mes sin depender de renovar creativos\n\nhasta el martes, todos los días a las 19hs te dejo acá algo para que llegues con la cabeza lista. y un regalo 🎁 por día\n\n📅 martes 15/12\n🇦🇷 18:00 · 🇺🇾 18:00 · 🇨🇱 18:00 · 🇵🇾 18:00 · 🇨🇴 16:00 · 🇲🇽 15:00 · 🇪🇸 22:00\n\nagendala acá 👉 [LINK CALENDARIO]",
+    "text": "bienvenidoss!! acá manu 🫡\n\nel martes 15 a las 18hs doy una clase privada en vivo\n\nagendala acá 👉 [LINK CALENDARIO]",
+    "t": ""
+   },
+   {
+    "k": "trigger",
+    "text": "Enseguida, uno abajo del otro"
+   },
+   {
+    "k": "text",
+    "text": "en la clase te muestro 👇\n\n✅ cómo facturo $275M por mes con 40% de margen, con clientes que me compran todos los meses",
+    "t": ""
+   },
+   {
+    "k": "text",
+    "text": "✅ si estás arrancando: cómo llegar a tu primer millón por día estable con un ecommerce de químicos, sin perder plata en testeos",
+    "t": ""
+   },
+   {
+    "k": "text",
+    "text": "✅ si ya vendés con marca: cómo escalarla a $100M por mes sin depender de renovar creativos",
+    "t": ""
+   },
+   {
+    "k": "text",
+    "text": "hasta el martes, todos los días a las 19hs te dejo acá algo para que llegues con la cabeza lista\n\ny un regalo 🎁 por día",
+    "t": ""
+   },
+   {
+    "k": "text",
+    "text": "📅 martes 15/12\n\n🇦🇷 18:00 · 🇺🇾 18:00 · 🇨🇱 18:00 · 🇵🇾 18:00 · 🇨🇴 16:00 · 🇲🇽 15:00 · 🇪🇸 22:00",
     "t": ""
    }
   ],

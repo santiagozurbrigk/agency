@@ -56,30 +56,41 @@ Todos los mensajes del grupo, del miércoles 9/12 al post-clase. Versión 2 del 
 **Nombre del grupo:** Clase Privada – Martes 15/12 – 18:00
 **Descripción del grupo:** Acá te llega el link de la clase y todo lo que voy soltando hasta el martes. Los 3 regalos de la clase son para los que estén en vivo.
 
+📝 **Cómo se manda:** un mensaje por idea, nunca un bloque largo. Se fija **solo el primero** (fecha, hora y link para agendar) y los otros 5 salen enseguida, uno abajo del otro, con unos segundos entre cada uno.
+
 📝 Mensaje fijado:
 
 > bienvenidoss!! acá manu 🫡
 >
 > el martes 15 a las 18hs doy una clase privada en vivo
 >
-> ✅ cómo facturo $275M por mes con 40% de margen, con clientes que me compran todos los meses
-> ✅ si estás arrancando: cómo llegar a tu primer millón por día estable con un ecommerce de químicos, sin perder plata en testeos
-> ✅ si ya vendés con marca: cómo escalarla a $100M por mes sin depender de renovar creativos
->
-> hasta el martes, todos los días a las 19hs te dejo acá algo para que llegues con la cabeza lista. y un regalo 🎁 por día
->
-> 📅 martes 15/12
-> 🇦🇷 18:00 · 🇺🇾 18:00 · 🇨🇱 18:00 · 🇵🇾 18:00 · 🇨🇴 16:00 · 🇲🇽 15:00 · 🇪🇸 22:00
->
 > agendala acá 👉 [LINK CALENDARIO]
+
+> en la clase te muestro 👇
+>
+> ✅ cómo facturo $275M por mes con 40% de margen, con clientes que me compran todos los meses
+
+> ✅ si estás arrancando: cómo llegar a tu primer millón por día estable con un ecommerce de químicos, sin perder plata en testeos
+
+> ✅ si ya vendés con marca: cómo escalarla a $100M por mes sin depender de renovar creativos
+
+> hasta el martes, todos los días a las 19hs te dejo acá algo para que llegues con la cabeza lista
+>
+> y un regalo 🎁 por día
+
+> 📅 martes 15/12
+>
+> 🇦🇷 18:00 · 🇺🇾 18:00 · 🇨🇱 18:00 · 🇵🇾 18:00 · 🇨🇴 16:00 · 🇲🇽 15:00 · 🇪🇸 22:00
 
 Las banderas van solo si hay registrados de otros países (mirar la planilla de registros). Si son todos de Argentina, dejar solo 🇦🇷.
 
-Si el grupo se recicla (el del 17/11), **antes** de la bienvenida va esto, una sola vez (y se cambia el nombre del grupo):
+Si el grupo se recicla (el del 17/11), **antes** de la bienvenida van estos dos, una sola vez (y se cambia el nombre del grupo):
 
 > genteee, los que ya estaban del martes 17: el 15/12 hay clase nueva
+
+> no es la misma clase, les tengo información nueva
 >
-> y les tengo información nueva, no es la misma clase. esta vez arranco desde el primer producto y llego hasta los $100M por mes 👀
+> esta vez arranco desde el primer producto y llego hasta los $100M por mes 👀
 
 ---
 
