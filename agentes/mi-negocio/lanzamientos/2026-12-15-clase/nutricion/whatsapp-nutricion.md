@@ -80,9 +80,9 @@ Todos los mensajes del grupo, del miércoles 9/12 al post-clase. Versión 2 del 
 
 > 📅 martes 15/12
 >
-> 🇦🇷 18:00 · 🇺🇾 18:00 · 🇨🇱 18:00 · 🇵🇾 18:00 · 🇨🇴 16:00 · 🇲🇽 15:00 · 🇪🇸 22:00
+> 🇦🇷 18:00 hs
 
-Las banderas van solo si hay registrados de otros países (mirar la planilla de registros). Si son todos de Argentina, dejar solo 🇦🇷.
+La clase es solo para Argentina: va únicamente el horario de Argentina.
 
 Si el grupo se recicla (el del 17/11), **antes** de la bienvenida van estos dos, una sola vez (y se cambia el nombre del grupo):
 
@@ -1162,4 +1162,4 @@ Si hay otra clase, ese día se cambia el nombre del grupo a la próxima fecha (c
 
 **Programable:** todos los textos de los días 1 a 6 y los recordatorios del día 7 hasta las 18:01.
 
-**Antes de empezar:** confirmar el grupo (se recicla o es nuevo), los links que faltan (clase, calendario; aplicación = dominio de la landing + `/aplication`; repetición = dominio de la landing + `/replay`), si hay registrados de otros países (banderas) y quién maneja el grupo durante la clase.
+**Antes de empezar:** confirmar el grupo (se recicla o es nuevo), los links que faltan (clase, calendario; aplicación = dominio de la landing + `/aplication`; repetición = dominio de la landing + `/replay`) y quién maneja el grupo durante la clase.
