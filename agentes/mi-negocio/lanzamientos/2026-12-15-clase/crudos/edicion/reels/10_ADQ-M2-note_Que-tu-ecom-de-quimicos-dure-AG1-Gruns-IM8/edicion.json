@@ -1,0 +1,136 @@
+{
+ "toma": "toma.mp4",
+ "segmentos": [
+  {
+   "n": 1,
+   "in": 1.56,
+   "out": 3.48,
+   "texto": "Si querés que"
+  },
+  {
+   "n": 2,
+   "in": 6.68,
+   "out": 8.76,
+   "texto": "tu e -commerce de químicos dure, mire lo que"
+  },
+  {
+   "n": 3,
+   "in": 15.7,
+   "out": 20.74,
+   "texto": "EDM8, Athletic Greens y Grunz."
+  },
+  {
+   "n": 4,
+   "in": 23.56,
+   "out": 25.26,
+   "texto": "Porque no te"
+  },
+  {
+   "n": 5,
+   "in": 29.88,
+   "out": 31.04,
+   "texto": "venden"
+  },
+  {
+   "n": 6,
+   "in": 36.56,
+   "out": 42.16,
+   "texto": "un producto, sino que te cobran todos los meses por un servicio que nadie en argentina está hablando"
+  },
+  {
+   "n": 7,
+   "in": 68.76,
+   "out": 71.86,
+   "texto": "El cliente se suscribe una sola vez y"
+  },
+  {
+   "n": 8,
+   "in": 76.76,
+   "out": 78.28,
+   "texto": "se le"
+  },
+  {
+   "n": 9,
+   "in": 84.56,
+   "out": 87.6,
+   "texto": "cobra todos los meses de manera automática"
+  },
+  {
+   "n": 10,
+   "in": 93.06,
+   "out": 98.42,
+   "texto": "sin que tenga que volver a pagar el CPA constantemente y eso se llama modelo de suscripción."
+  },
+  {
+   "n": 11,
+   "in": 177.04,
+   "out": 183.88,
+   "texto": "Sin tener que salir a buscar al cliente de nuevo y sobre todo sin tener que volver a salir a pagar el CPA y eso es el modelo de suscripción."
+  },
+  {
+   "n": 12,
+   "in": 193.16,
+   "out": 198.52,
+   "texto": "Afuera así es como ganaron las marcas más grandes del mundo y acá en Argentina todavía nadie lo está haciendo,"
+  },
+  {
+   "n": 13,
+   "in": 220.28,
+   "out": 235.96,
+   "texto": "pero bueno yo hoy en día aplico este modelo de suscripciones en Argentina donde tengo más de 4 .000 suscriptores activos en mi marca con un 7 ,2 % de cancelaciones en unos ingresos recurrentes que representan 275 millones de pesos por mes, solamente de re -compras con un 40 % de margen."
+  },
+  {
+   "n": 14,
+   "in": 253.68,
+   "out": 262.3,
+   "texto": "Y esto me funciona porque vendo un suplemento, y cualquier producto químico que se termine y se vuelve a reponer funciona exactamente igual."
+  },
+  {
+   "n": 15,
+   "in": 279.84,
+   "out": 282.56,
+   "texto": "El martes 15 a"
+  },
+  {
+   "n": 16,
+   "in": 285.42,
+   "out": 292.4,
+   "texto": "las 18 horas te voy a dar una clase gratis donde te voy a mostrar como o aplico todo lo de Atleti Green, Grunz y M8 para que los puedas replicar en tu marca."
+  },
+  {
+   "n": 17,
+   "in": 311.8,
+   "out": 319.92,
+   "texto": "Todo esto para que puedas lanzar tu marca de e -commerce y tengas un producto químico que te facture más de un millón de pesos por día de manera estable, sin necesidad de estar testeando para pegar un producto Winner."
+  },
+  {
+   "n": 18,
+   "in": 351.32,
+   "out": 354.08,
+   "texto": "Y si asistís te regalo la"
+  },
+  {
+   "n": 19,
+   "in": 356.94,
+   "out": 370.36,
+   "texto": "gente que filtra tus productos antes de testear, todo tu roma paso a paso para que puedas facturar un millón de pesos por día de manera estable, y tercero todo un sistema de inteligencia artificial que te arrenova todos tus creativos en automático para que lo puedas copiar y pegar para tu marca."
+  },
+  {
+   "n": 20,
+   "in": 387.46,
+   "out": 392.68,
+   "texto": "Pero bueno, si te anotas acá abajo te puedes registrar a la clase y ahí es donde te voy a dar todos los regalos."
+  }
+ ],
+ "planos": [
+  {
+   "cue": null,
+   "t": 0,
+   "plano": "cam",
+   "por": "arranque"
+  }
+ ],
+ "zooms": [],
+ "hook": null,
+ "cta": null
+}

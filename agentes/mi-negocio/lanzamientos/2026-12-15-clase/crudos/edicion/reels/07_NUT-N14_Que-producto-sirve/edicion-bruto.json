@@ -1,0 +1,172 @@
+{
+ "toma": "toma.mp4",
+ "segmentos": [
+  {
+   "n": 1,
+   "in": 1.2,
+   "out": 3.26,
+   "texto": "¿Ya tiré un montón de plata en testeos?"
+  },
+  {
+   "n": 2,
+   "in": 16.14,
+   "out": 19.3,
+   "texto": "Ya tiré un montón de plata en testeos, pero no pego ni uno."
+  },
+  {
+   "n": 3,
+   "in": 25.38,
+   "out": 28.5,
+   "texto": "El problema no es que testigas poco, es que estás testiando."
+  },
+  {
+   "n": 4,
+   "in": 32.54,
+   "out": 34.58,
+   "texto": "Te enseñaron a mojar un producto Winner,"
+  },
+  {
+   "n": 5,
+   "in": 39.26,
+   "out": 41.1,
+   "texto": "algo que explote en meta,"
+  },
+  {
+   "n": 6,
+   "in": 45.3,
+   "out": 48.9,
+   "texto": "y el producto Winner si lo pegás te dura un mes, como muchísimo."
+  },
+  {
+   "n": 7,
+   "in": 54.78,
+   "out": 57.74,
+   "texto": "Para el modelo de suscripción buscas otra cosa."
+  },
+  {
+   "n": 8,
+   "in": 66.3,
+   "out": 68.06,
+   "texto": "Un producto que se termina y que hay que"
+  },
+  {
+   "n": 9,
+   "in": 74.16,
+   "out": 77.7,
+   "texto": "Un producto que se usa todos los días, que te deje margen para la segunda venta."
+  },
+  {
+   "n": 10,
+   "in": 83.82,
+   "out": 86.2,
+   "texto": "Y que al cliente de verdad no le guste quedarse sin él."
+  },
+  {
+   "n": 11,
+   "in": 90.7,
+   "out": 93.24,
+   "texto": "Por eso es que yo personalmente trabajo con productos químicos."
+  },
+  {
+   "n": 12,
+   "in": 96.7,
+   "out": 100.12,
+   "texto": "Porque con ese criterio el testigo deja de ser una apuesta,"
+  },
+  {
+   "n": 13,
+   "in": 103.22,
+   "out": 106.7,
+   "texto": "y sabes que mirar antes de poner un solo peso en anuncios."
+  },
+  {
+   "n": 14,
+   "in": 110.54,
+   "out": 112.8,
+   "texto": "Porque mirado que me mandan los alumnos que"
+  },
+  {
+   "n": 15,
+   "in": 116.3,
+   "out": 117.64,
+   "texto": "aprendieron a elegir"
+  },
+  {
+   "n": 16,
+   "in": 122.12,
+   "out": 129.7,
+   "texto": "Uno arrancó de cero e hizo 1 .7 millones de pesos de facturación en un solo día lanzando su marca con más de un 40 por ciento de margen."
+  },
+  {
+   "n": 17,
+   "in": 131.14,
+   "out": 131.96,
+   "texto": "Bajamos ahí un"
+  },
+  {
+   "n": 18,
+   "in": 137.24,
+   "out": 138.68,
+   "texto": "Otro 9 .5"
+  },
+  {
+   "n": 19,
+   "in": 138.9,
+   "out": 141.98,
+   "texto": "Otro 9 .5 millones con 33 por ciento de margen."
+  },
+  {
+   "n": 20,
+   "in": 144.54,
+   "out": 147.8,
+   "texto": "Otro 6 .4 millones con un 30 % de margen."
+  },
+  {
+   "n": 21,
+   "in": 150.98,
+   "out": 154.64,
+   "texto": "Y otro más de 10 millones con más de un 30 % de margen."
+  },
+  {
+   "n": 22,
+   "in": 173.68,
+   "out": 178.36,
+   "texto": "Y es que ninguno dependió de un producto Buinar, simplemente eligieron bien el producto."
+  },
+  {
+   "n": 23,
+   "in": 183.04,
+   "out": 187.66,
+   "texto": "Y para que no tengas que estar adivinando, en la clase te voy a regalar el producto que filtra."
+  },
+  {
+   "n": 24,
+   "in": 188.5,
+   "out": 194.3,
+   "texto": "Y para que no tengas que estar adivinando, en la clase te voy a regalar la gente que filtra tu producto antes de que salgas al mercado."
+  },
+  {
+   "n": 25,
+   "in": 200.92,
+   "out": 207.18,
+   "texto": "Simplemente le vas a pasar tu producto y te dice si te sirve, si no te sirve o que otros alternativas tenés para poder salir al mercado."
+  },
+  {
+   "n": 26,
+   "in": 209.84,
+   "out": 212.88,
+   "texto": "Pero bueno, solamente te lo doy si te veo en la clase. Chau."
+  }
+ ],
+ "planos": [
+  {
+   "cue": null,
+   "t": 0,
+   "plano": "cam",
+   "por": "arranque"
+  }
+ ],
+ "zooms": [],
+ "hook": null,
+ "cta": null
+}

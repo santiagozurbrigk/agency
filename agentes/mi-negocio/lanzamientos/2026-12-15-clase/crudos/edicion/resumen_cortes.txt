@@ -1,0 +1,34 @@
+  #  pieza                                 toma   corte   se va   qué se sacó
+ 01  VSL-REGISTRO                       15:56.6  4:22.6 11:34.0   queda la apertura Lite y la ultima toma de cada frase; saque cadenas de hasta seis intentos y la charla de produccion
+ 02  VSL-THANKYOU                        5:42.7  1:58.0  3:44.6   seis tomas de «ahora que estas aca», mas las primeras de tres frases
+ 03  NUT-N10                             5:48.4  1:37.2  4:11.2   tres tomas del saludo, tres del «hoy casi todos venden asi», cuatro del «no le vuelves a vender» y un «perfecto» final
+ 04  NUT-N11                             3:47.1  1:30.6  2:16.5   la segunda toma del hook, que sale entrecortada, y un «pero bueno» suelto
+ 05  NUT-N12                             4:03.8  1:16.7  2:47.0   dos tomas del hook, dos del «tu competencia le vende una sola vez» y un «ahi bajamos un poco»
+ 06  NUT-N13                             5:17.5  1:20.2  3:57.3   primera toma del hook, un arranque fallido y dos indicaciones de produccion
+ 07  NUT-N14                             3:34.1  1:14.8  2:19.3   primera toma del hook, un «bajamos ahi» y dos arranques cortados
+ 08  REM-R1                              3:17.1  1:14.1  2:03.0   primera toma del hook y cinco tomas del «ya tenes tu lugar»; queda la mas completa
+ 09  REM-R2                              2:49.8  1:09.9  1:39.9   primera toma de la fecha, primera del cierre, un «bajamos» y el tartamudeo del «y los regalos son son»
+ 10  ADQ-M2-note                         6:34.7  1:46.3  4:48.4   siete intentos encadenados del «sin tener que salir a buscar al cliente», tres del cierre y dos arranques sueltos
+ 11  ADQ-O5-bn                           2:51.2  0:55.6  1:55.6   un arranque que se traba en «ni nada, ni nada»
+ 12  ADQ-A1-pod                          2:21.9  1:13.7  1:08.2   saqué «a ver» del arranque y la primera toma del CTA; corté la cola donde empieza a repetir «la estrategia para»
+ 13  ADQ-B2-pod                          1:46.6  1:13.8  0:32.8   primera toma de «con plata limitada»; corté antes de «y si asistís» que vuelve a arrancar en el tramo siguiente
+ 14  ADQ-B3-pod                          1:54.7  1:10.0  0:44.7   primera toma del hook y la toma donde dice «810 dólares» en vez de «810 órdenes»
+ 15  ADQ-O1-pod                          1:43.3  1:12.9  0:30.4   dos arranques fallidos del CTA y del regalo; queda la última toma de cada uno
+ 16  ADQ-O2-pod                          1:27.4  1:05.3  0:22.2   dijo dos veces seguidas «no tenés que salir a buscarlos desde cero»
+ 17  ADQ-A6-piz                          1:14.5  1:00.2  0:14.3   un «no lo sé» suelto entre tomas
+ 18  ADQ-A1-piz                          1:22.4  1:10.6  0:11.8   arranca con una frase suelta antes del hook
+ 19  ADQ-A2-piz                          1:33.7  1:16.7  0:17.0   primera toma del cierre y un «listo» del final
+ 20  ADQ-A4-piz                          1:50.4  1:11.5  0:38.9   primera toma del hook, dos arranques fallidos de «no te pido que me creas» y la primera toma del cierre
+ 21  ADQ-A5-piz                          1:37.4  1:08.9  0:28.5   un «volvemos» de producción
+ 22  ADQ-A6-piz-t2                       1:18.7  1:03.3  0:15.4   dijo dos veces «y te muestro lo de mis alumnos»
+ 23  ADQ-B4-piz                          2:20.3  1:06.8  1:13.5   una toma entera del bloque de competidores y copias, más dos arranques sueltos
+ 24  ADQ-B5-piz                          1:36.2  1:03.6  0:32.6   la primera toma del hook entera, que además arranca cortada
+ 25  ADQ-O4-piz                          1:08.8  0:55.8  0:12.9   no hay repeticiones
+ 26  ADQ-O1-piz                          1:52.8  1:09.9  0:42.8   dos tomas fallidas del cuerpo y toda la charla de producción del medio; queda el hook y la toma buena
+ 27  ADQ-O6-piz                          1:46.9  1:15.6  0:31.3   primera toma del bloque del CPA, que queda cortada
+ 28  ADQ-M1-piz                          1:18.8  0:53.5  0:25.2   arranque fallido del CTA, un «volvamos» y el primer cierre
+ 29  ADQ-M3-piz                          1:38.2  1:09.6  0:28.6   primera toma del hook, que queda a medias, y un «volvemos»
+ 30  ADQ-M6-piz                          1:20.8  0:56.1  0:24.8   segunda toma repetida del «pasa al revés»; empalmo con la buena
+ 31  ADQ-Q2-piz                          1:18.0  1:05.4  0:12.6   no hay repeticiones
+
+TOTAL  92 min de toma  ->  41 min de corte  (51 min menos)

@@ -1,0 +1,88 @@
+{
+ "toma": "toma.mp4",
+ "segmentos": [
+  {
+   "n": 1,
+   "in": 1.22,
+   "out": 4.86,
+   "texto": "Con 10 % de profit un día que te sube"
+  },
+  {
+   "n": 2,
+   "in": 6.14,
+   "out": 14.4,
+   "texto": "el CPA te come todo el margen. Y mirá por qué, la primera venta la pagaste con un CPA que te deja 5 % de margen. Ahora, si la segunda la"
+  },
+  {
+   "n": 3,
+   "in": 15.92,
+   "out": 16.94,
+   "texto": "Lo vemos ahí un"
+  },
+  {
+   "n": 4,
+   "in": 19.14,
+   "out": 19.66,
+   "texto": "Un poco más."
+  },
+  {
+   "n": 5,
+   "in": 21.12,
+   "out": 21.42,
+   "texto": "Ahí está."
+  },
+  {
+   "n": 6,
+   "in": 22.48,
+   "out": 24.9,
+   "texto": "Mirá por qué, la primera venta la pagas con un"
+  },
+  {
+   "n": 7,
+   "in": 27.0,
+   "out": 36.68,
+   "texto": "CPA que te deja un 5 % de margen. Ahora, la segunda, al mismo cliente y sin pagar el CPA, 45%. Y el problema es que con compra única, el cliente se olvida de vos. Y esa,"
+  },
+  {
+   "n": 8,
+   "in": 37.32,
+   "out": 38.38,
+   "texto": "volvemos ahí un poco,"
+  },
+  {
+   "n": 9,
+   "in": 40.18,
+   "out": 40.72,
+   "texto": "un poco más,"
+  },
+  {
+   "n": 10,
+   "in": 42.24,
+   "out": 42.78,
+   "texto": "poco"
+  },
+  {
+   "n": 11,
+   "in": 44.18,
+   "out": 44.6,
+   "texto": "ahí está."
+  },
+  {
+   "n": 12,
+   "in": 46.96,
+   "out": 110.96,
+   "texto": "Mirá por qué, la primera venta la paste con un CPA que te deja un 5 % de margen. Ahora, la segunda venta, al mismo cliente, sin pagar el CPA, 45%. Y el problema es que en modelo de compra única, el cliente se olvida de vos y esa segunda venta nunca llega. A una marca que trabaja conmigo le pasaba eso, perdía plata con cada venta y nosotros nos metimos en sus números y hoy tiene un 40 % de margen. Esto es gracias al modelo de suscripción con cobro automático todos los meses, donde la segunda, la tercera y la cuarta se cobran absolutamente de manera automática y solas donde entra con todo el margen entero y si ya tenés una base de clientes, ahí están tus primeros suscriptores. Nos tienen que salir a buscarlos completamente de cero y así es como yo trabajo con 3943 suscriptores activos y en Argentina ningún mentor te lo muestra con sus propias marcas. y por eso el martes 15 a las 18 horas te voy a dar una clase gratis cómo cobrar la segunda, la tercera y la cuarta venta sin necesidad de estar pautando y escalar a 100 millones de pesos por mes con altos márgenes. Así que si asistís, te regalo el sistema que uso en mis propias marcas para que dejes de renovar los creativos y puedas renovar creativos en automático todos los días así tu marca deja de depender de que vos saques anuncios constantemente. Anotate acá abajo y te veo hoy."
+  }
+ ],
+ "planos": [
+  {
+   "cue": null,
+   "t": 0,
+   "plano": "cam",
+   "por": "arranque"
+  }
+ ],
+ "zooms": [],
+ "hook": null,
+ "cta": null
+}

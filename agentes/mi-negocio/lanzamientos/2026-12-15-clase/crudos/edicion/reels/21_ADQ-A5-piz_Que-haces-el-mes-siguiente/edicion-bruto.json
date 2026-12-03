@@ -1,0 +1,70 @@
+{
+ "toma": "toma.mp4",
+ "segmentos": [
+  {
+   "n": 1,
+   "in": 1.14,
+   "out": 5.48,
+   "texto": "Te enseñaron a pegar un producto, pero nunca te dijeron qué haces el mes siguiente."
+  },
+  {
+   "n": 2,
+   "in": 7.54,
+   "out": 17.02,
+   "texto": "Més uno, pegas tu producto, vendes y estás feliz. Pero ahora, el mes dos, tres tiendas salen a vender exactamente el mismo producto que vos, más barato y ahí es donde tus vendas se caen."
+  },
+  {
+   "n": 3,
+   "in": 20.94,
+   "out": 21.52,
+   "texto": "¿Volemos?"
+  },
+  {
+   "n": 4,
+   "in": 31.58,
+   "out": 33.2,
+   "texto": "Y ahí es donde volvés"
+  },
+  {
+   "n": 5,
+   "in": 34.34,
+   "out": 40.1,
+   "texto": "a empezar de cero, buscando otro producto porque nadie te enseñó a quedarte con los clientes que ya conseguiste."
+  },
+  {
+   "n": 6,
+   "in": 41.34,
+   "out": 44.62,
+   "texto": "Así como un alumno que dejó de buscar productos que peguen llegó a"
+  },
+  {
+   "n": 7,
+   "in": 48.0,
+   "out": 73.1,
+   "texto": "facturar 9 .5 millones de pesos en un solo día con 33 % de margen, porque la plata está en el mes siguiente. Y así como en mi marca, la primera venta me deja un 5 % de margen, pero la segunda me deja un 45 % y así porque con un químico que se termina y hay que reponer esa segunda venta te puede llegar solo a todos los meses si aplicas el modelo de suscripción en donde el cliente se suscribe una sola vez y se le cobra solo cada mes y casi nadie en Argentina lo está haciendo"
+  },
+  {
+   "n": 8,
+   "in": 74.12,
+   "out": 77.68,
+   "texto": "por eso el martes 15 a las 18 horas te va a mostrar en una clase gratis"
+  },
+  {
+   "n": 9,
+   "in": 79.86,
+   "out": 95.56,
+   "texto": "cómo quedarte con tus clientes y venderles todos los meses para que tu facturación deje caerse. Si asistís te voy a regalar el agente que filtra tus productos antes de testear, la estrategia para tu primer millón de pesos por día y el sistema que reanuda todos tus creativos de manera automática. Anotate acá abajo que te va a llegar absolutamente todo."
+  }
+ ],
+ "planos": [
+  {
+   "cue": null,
+   "t": 0,
+   "plano": "cam",
+   "por": "arranque"
+  }
+ ],
+ "zooms": [],
+ "hook": null,
+ "cta": null
+}

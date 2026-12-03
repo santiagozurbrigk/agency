@@ -1,0 +1,64 @@
+{
+ "toma": "toma.mp4",
+ "segmentos": [
+  {
+   "n": 1,
+   "in": 1.12,
+   "out": 6.44,
+   "texto": "Si facturas 50 palos por mes o más y al fin de mes no te puedes pagar un sueldo, el problema no es la pauta."
+  },
+  {
+   "n": 2,
+   "in": 7.3,
+   "out": 12.24,
+   "texto": "Es que cada vez le vendes a gente nueva y a la gente nueva la pagas con pauta cada vez más cara."
+  },
+  {
+   "n": 3,
+   "in": 13.82,
+   "out": 15.82,
+   "texto": "Una marca que trabajaba conmigo"
+  },
+  {
+   "n": 4,
+   "in": 17.58,
+   "out": 22.72,
+   "texto": "subió su margen un 25 % y su ganancia un 49 % en el mismo periodo."
+  },
+  {
+   "n": 5,
+   "in": 24.04,
+   "out": 43.74,
+   "texto": "Es que el margen está en el cliente que vuelve. En mi marca la primera venta me deja un 5 % de margen justamente por el CPA y la segunda, sin pagar CPA, un 45 % de margen. Con modelo de suscripción, el cliente se suscribe y se le cobran automático todos los meses. Y si ya tenés una base de clientes, ahí están tus primeros suscriptores. No tenés que salir a buscarlos desde cero. No tenés que salir a buscarlos desde cero."
+  },
+  {
+   "n": 6,
+   "in": 44.2,
+   "out": 54.92,
+   "texto": "Yo hoy tengo 50 .000 pesos de CPA y facturo 275 millones de pesos por mes. Solamente recompras con un 45 % de margen. Y me cierra porque ese cliente no me compra una vez. Me compra todos los meses."
+  },
+  {
+   "n": 7,
+   "in": 56.18,
+   "out": 64.74,
+   "texto": "Por eso, el martes 15 a las 18 horas en una clase gratis te muestro cómo tengo 50 .000 pesos de CPA y soy rentable igual para que puedas escalar vos a 100 millones de pesos por mes."
+  },
+  {
+   "n": 8,
+   "in": 74.82,
+   "out": 85.62,
+   "texto": "Y si asistís, te regalo todo el sistema que usas mis marcas para que me renueve los creativos en automático todos los días y así tu marca deja de depender de que vos saques anuncios nuevos constantemente. Anotate en el link de acá abajo y te veo ahí."
+  }
+ ],
+ "planos": [
+  {
+   "cue": null,
+   "t": 0,
+   "plano": "cam",
+   "por": "arranque"
+  }
+ ],
+ "zooms": [],
+ "hook": null,
+ "cta": null
+}

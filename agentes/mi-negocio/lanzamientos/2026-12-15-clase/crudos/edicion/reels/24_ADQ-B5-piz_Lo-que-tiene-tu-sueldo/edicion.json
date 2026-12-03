@@ -1,0 +1,70 @@
+{
+ "toma": "toma.mp4",
+ "segmentos": [
+  {
+   "n": 1,
+   "in": 21.4,
+   "out": 24.34,
+   "texto": "Tu sueldo tiene una sola cosa que tu e -commerce no tiene,"
+  },
+  {
+   "n": 2,
+   "in": 24.96,
+   "out": 27.08,
+   "texto": "y es que sabés cuánto te entra el mes que viene."
+  },
+  {
+   "n": 3,
+   "in": 29.12,
+   "out": 31.3,
+   "texto": "Por eso es que da miedo largar el laburo."
+  },
+  {
+   "n": 4,
+   "in": 32.72,
+   "out": 36.66,
+   "texto": "En el e -commerce, como te lo enseñaron, cada mes arranca completamente desde cero."
+  },
+  {
+   "n": 5,
+   "in": 38.62,
+   "out": 41.72,
+   "texto": "Pero se puede saber. Si tus clientes te compraran todos los meses,"
+  },
+  {
+   "n": 6,
+   "in": 42.0,
+   "out": 45.02,
+   "texto": "el mes arranca con un piso, ya sabes cuántos te van a comprar."
+  },
+  {
+   "n": 7,
+   "in": 45.68,
+   "out": 64.18,
+   "texto": "Y así es como un alumno que arrancó completamente de cero, ya hace días, de 16 .2 millones de pesos. Gracias a que con productos que se terminan, como los productos químicos, eso se arma, sí, y eso se llama modelo de suscripción. Funciona así, tu cliente se suscribe una sola vez a tu tienda y se le cobra todos los meses de manera automática y el producto le llega a su casa sin que tenga que volver a comprarlo."
+  },
+  {
+   "n": 8,
+   "in": 65.62,
+   "out": 74.2,
+   "texto": "Yo arranco cada mes con 3943 clientes que me compran de manera automática y son 275 millones de pesos. Casi nadie en Argentina trabaja así todavía."
+  },
+  {
+   "n": 9,
+   "in": 75.2,
+   "out": 94.46,
+   "texto": "Y por eso es que el martes 15 a las 18 horas, en una clase gratis te voy a mostrar cómo arrancar cada mes con un piso de clientes y cambiar tu sueldo por tu e -commerce. Si asistís, te voy a arreglar en la gente que filtra tus productos antes de testear, la estrategia para tu primer millón de pesos por día y el sistema que renueva tus creativos de manera automática. Anotate acá abajo y registrate, así te llega absolutamente todo."
+  }
+ ],
+ "planos": [
+  {
+   "cue": null,
+   "t": 0,
+   "plano": "cam",
+   "por": "arranque"
+  }
+ ],
+ "zooms": [],
+ "hook": null,
+ "cta": null
+}

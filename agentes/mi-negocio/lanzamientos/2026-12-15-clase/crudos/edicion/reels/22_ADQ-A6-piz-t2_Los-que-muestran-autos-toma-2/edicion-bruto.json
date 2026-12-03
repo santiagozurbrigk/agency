@@ -1,0 +1,70 @@
+{
+ "toma": "toma.mp4",
+ "segmentos": [
+  {
+   "n": 1,
+   "in": 1.18,
+   "out": 4.24,
+   "texto": "Este video les va a caer mal a los"
+  },
+  {
+   "n": 2,
+   "in": 5.18,
+   "out": 7.9,
+   "texto": "que te muestran autos para poder venderte cursos de e -commerce."
+  },
+  {
+   "n": 3,
+   "in": 9.08,
+   "out": 14.84,
+   "texto": "Te muestran el auto, la ropa de lujo, el viaje y la facturación de un día buenísimo. Nunca te muestran el mes siguiente."
+  },
+  {
+   "n": 4,
+   "in": 16.14,
+   "out": 21.64,
+   "texto": "Porque lo que enseñan detrás del auto es a pegar productos winners, exprimirlos y salir a buscar otro producto."
+  },
+  {
+   "n": 5,
+   "in": 22.74,
+   "out": 25.0,
+   "texto": "Y eso no se puede mostrar en un panel de 12 meses."
+  },
+  {
+   "n": 6,
+   "in": 25.72,
+   "out": 42.5,
+   "texto": "Y yo no te voy a mostrar un auto, te voy a mostrar números de todos los meses. 3943 suscriptores son los que tengo actualmente mi marca, que me compran todos los meses y se suscribieron una sola vez y se les cobra todos los meses de manera automática. Y eso es el modelo de suscripción, y es lo que ningún mentor en Argentina te puede mostrar con sus propias marcas."
+  },
+  {
+   "n": 7,
+   "in": 44.92,
+   "out": 46.56,
+   "texto": "Y te muestro lo de mis alumnos."
+  },
+  {
+   "n": 8,
+   "in": 47.64,
+   "out": 72.5,
+   "texto": "Y te muestro lo de mis alumnos. Uno que arrancó completamente de cero hizo 6 .4 millones de pesos en un solo día con 30 % de margen. Y por eso el martes 15 a las 18 horas te abren la clase 100 % gratis donde te voy a mostrar el panel de mis marcas mes por mes y cómo armar el tuyo para poder vivir de esto. Así que, si asistís, te voy a regalar a la gente que filtra tus productos antes de testear, la estrategia para poder tener tu primer millón de pesos por día y el sistema que renuncia a tus creativos en automático. Anotate acá abajo"
+  },
+  {
+   "n": 9,
+   "in": 74.4,
+   "out": 76.7,
+   "texto": "y te llega absolutamente todo si te registras."
+  }
+ ],
+ "planos": [
+  {
+   "cue": null,
+   "t": 0,
+   "plano": "cam",
+   "por": "arranque"
+  }
+ ],
+ "zooms": [],
+ "hook": null,
+ "cta": null
+}

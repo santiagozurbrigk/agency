@@ -1,0 +1,52 @@
+{
+ "toma": "toma.mp4",
+ "segmentos": [
+  {
+   "n": 1,
+   "in": 1.1,
+   "out": 10.28,
+   "texto": "Con un producto Winner, el que llega último pierde. ¿Por qué? Porque pegás un producto, al mes tenés 10 vendiendo exactamente lo mismo y el último de entrar paga el CPM más caro."
+  },
+  {
+   "n": 2,
+   "in": 13.96,
+   "out": 19.92,
+   "texto": "Con clientes que te compran todos los meses, pasa completamente al revés. El primero que llega se queda con todo."
+  },
+  {
+   "n": 3,
+   "in": 21.92,
+   "out": 22.68,
+   "texto": "con todo."
+  },
+  {
+   "n": 4,
+   "in": 29.6,
+   "out": 50.5,
+   "texto": "que te compran todos los meses pasa exactamente al revés. El primero que llega primero se queda con absolutamente todo y hoy yo tengo 50 mil pesos de CPA y no me preocupa. Ese cliente me compra todos los meses y no se lo lleva a la competencia y eso es exactamente lo que es el modelo de suscripción que es un cobro automático todos los meses y hoy en Argentina estás a tiempo de ser el primero. Casi ninguna marca que veo lo haciendo."
+  },
+  {
+   "n": 5,
+   "in": 51.88,
+   "out": 72.92,
+   "texto": "Y si ya tienes una base de clientes, ahí están tus primeros suscriptores. No tienes que salir a buscarlos completamente desde cero. Así que por eso el martes 15 a las 18 horas en una clase gratis te muestro cómo llegar primero a este modelo y escalar a más de 100 millones de pesos por mes antes de que se llene. Si asistís te voy a arreglar todo el sistema que uso mis marcas para que renueve los creativos en automático todos los días y así tu"
+  },
+  {
+   "n": 6,
+   "in": 73.02,
+   "out": 77.84,
+   "texto": "marca deja de depender de que vos saques anuncios nuevos constantemente. Anotate acá abajo y te veo ahí."
+  }
+ ],
+ "planos": [
+  {
+   "cue": null,
+   "t": 0,
+   "plano": "cam",
+   "por": "arranque"
+  }
+ ],
+ "zooms": [],
+ "hook": null,
+ "cta": null
+}

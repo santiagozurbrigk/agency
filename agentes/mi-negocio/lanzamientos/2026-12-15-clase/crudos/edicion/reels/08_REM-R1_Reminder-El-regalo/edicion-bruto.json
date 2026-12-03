@@ -1,0 +1,160 @@
+{
+ "toma": "toma.mp4",
+ "segmentos": [
+  {
+   "n": 1,
+   "in": 1.2,
+   "out": 8.52,
+   "texto": "Falta muy poco para que te muestre como facturo 275 millones de pesos por mes solamente de recompras gracias a suscriptores que tengo mi marca."
+  },
+  {
+   "n": 2,
+   "in": 13.84,
+   "out": 16.7,
+   "texto": "Falta muy poco para que te muestre como facturo"
+  },
+  {
+   "n": 3,
+   "in": 18.18,
+   "out": 26.76,
+   "texto": "más de 275 millones de pesos al mes con recompras con un 40 % de margen gracias a clientes que me compran todos los meses de manera automática."
+  },
+  {
+   "n": 4,
+   "in": 31.74,
+   "out": 33.36,
+   "texto": "Este martes 15 a las 18 horas"
+  },
+  {
+   "n": 5,
+   "in": 33.86,
+   "out": 35.26,
+   "texto": "es"
+  },
+  {
+   "n": 6,
+   "in": 37.54,
+   "out": 39.26,
+   "texto": "la clase privada en la que te anotaste."
+  },
+  {
+   "n": 7,
+   "in": 43.7,
+   "out": 46.68,
+   "texto": "Y ahí es donde te muestro el método base 100 % completo."
+  },
+  {
+   "n": 8,
+   "in": 52.34,
+   "out": 56.44,
+   "texto": "Cómo llegar a tu primer millón de pesos por día estable, sin necesidad de estar testeando."
+  },
+  {
+   "n": 9,
+   "in": 61.54,
+   "out": 68.06,
+   "texto": "Y si ya tienes una marca y estás escalando, te digo cómo puedes llevar la más de 100 millones de pesos por mes con altísimos márgenes."
+  },
+  {
+   "n": 10,
+   "in": 71.24,
+   "out": 71.96,
+   "texto": "Y si venís,"
+  },
+  {
+   "n": 11,
+   "in": 76.16,
+   "out": 78.18,
+   "texto": "te voy a regalar tres cosas que son clave."
+  },
+  {
+   "n": 12,
+   "in": 85.94,
+   "out": 104.66,
+   "texto": "Primero, el agente que filtra tus productos antes de que salgas a testear, segundo, tu plan paso a paso para que puedas facturar más de un millón de pesos por día de manera estable y tercero, todo el sistema de inteligencia artificial que uso yo mis marcas para que puedas renovar creativos de manera automática desde lo que es la creación de los vídeos, edición y sobre todo que te los publiquen en"
+  },
+  {
+   "n": 13,
+   "in": 112.4,
+   "out": 112.74,
+   "texto": "Incrível"
+  },
+  {
+   "n": 14,
+   "in": 113.44,
+   "out": 119.88,
+   "texto": "y esto es lo que uso para justamente tener mis marcas 4 .000 suscriptores activos con 7 ,2 % de cancelaciones."
+  },
+  {
+   "n": 15,
+   "in": 130.18,
+   "out": 135.12,
+   "texto": "Y los regalos son solamente para todos los que estén en vivo, si no entras te los"
+  },
+  {
+   "n": 16,
+   "in": 140.88,
+   "out": 142.98,
+   "texto": "Este martes 15 solamente vos y"
+  },
+  {
+   "n": 17,
+   "in": 147.66,
+   "out": 150.0,
+   "texto": "Ya tenés tu lugar, agéndalo en"
+  },
+  {
+   "n": 18,
+   "in": 151.56,
+   "out": 153.7,
+   "texto": "tu calendario y guardá en el grupo."
+  },
+  {
+   "n": 19,
+   "in": 156.58,
+   "out": 158.78,
+   "texto": "Ya tenes tu lugar, agendalo y"
+  },
+  {
+   "n": 20,
+   "in": 161.32,
+   "out": 163.06,
+   "texto": "Ya tenes tu lugar, agendalo."
+  },
+  {
+   "n": 21,
+   "in": 164.34,
+   "out": 167.54,
+   "texto": "Ya tenes tu lugar, agendalo en el calendario y entra al grupo."
+  },
+  {
+   "n": 22,
+   "in": 171.88,
+   "out": 176.44,
+   "texto": "Ya tenes tu lugar, agendalo en el calendario y entra al grupo en la hora que hay es donde voy a mandar el link."
+  },
+  {
+   "n": 23,
+   "in": 184.42,
+   "out": 187.04,
+   "texto": "15 a las 18. ¿Te espero en vivo?"
+  },
+  {
+   "n": 24,
+   "in": 190.2,
+   "out": 194.98,
+   "texto": "Este martes 15 a las 18 horas. Es en vivo así que no faltes."
+  }
+ ],
+ "planos": [
+  {
+   "cue": null,
+   "t": 0,
+   "plano": "cam",
+   "por": "arranque"
+  }
+ ],
+ "zooms": [],
+ "hook": null,
+ "cta": null
+}

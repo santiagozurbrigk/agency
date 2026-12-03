@@ -1,0 +1,106 @@
+{
+ "toma": "toma.mp4",
+ "segmentos": [
+  {
+   "n": 1,
+   "in": 1.28,
+   "out": 6.24,
+   "texto": "Falta muy poco para que te muestre cómo hago 275 millones de pesos por mes con mis números."
+  },
+  {
+   "n": 2,
+   "in": 23.1,
+   "out": 26.6,
+   "texto": "Este martes 15 a las 18 horas es la clase privada a la que te anotaste."
+  },
+  {
+   "n": 3,
+   "in": 34.6,
+   "out": 38.64,
+   "texto": "Y ahí es donde te voy a mostrar todo el método con el que hice esto, que es el método base."
+  },
+  {
+   "n": 4,
+   "in": 43.3,
+   "out": 46.24,
+   "texto": "Te voy a mostrar cómo puedes llegar a tu primer millón de pesos por día de manera"
+  },
+  {
+   "n": 5,
+   "in": 48.64,
+   "out": 53.94,
+   "texto": "Y si ya tienes marca, ¿cómo puedes escargarla a más de 100 millones de pesos por mes con márgenes altísimos?"
+  },
+  {
+   "n": 6,
+   "in": 57.04,
+   "out": 60.14,
+   "texto": "Y tres regalos específicos para todos los que vengan."
+  },
+  {
+   "n": 7,
+   "in": 64.54,
+   "out": 71.04,
+   "texto": "Hoy tengo 3 .943 clientes que están suscriptos en mi marca y solamente un 7 .2 % se me dan de baja."
+  },
+  {
+   "n": 8,
+   "in": 77.6,
+   "out": 85.18,
+   "texto": "En la primera venta, cuando pago un CPA, tengo un 5 % de margen, pero a partir de la segunda, tercera, cuarta, quinta, sexta venta tengo un 45 % de margen."
+  },
+  {
+   "n": 9,
+   "in": 96.86,
+   "out": 106.1,
+   "texto": "Y no solo se mi marca. Un cliente que arrancó completamente desde cero el primer día que lanzó su marca hizo 1 .7 millones de pesos de facturación con un 43 % de margen."
+  },
+  {
+   "n": 10,
+   "in": 113.62,
+   "out": 120.1,
+   "texto": "Otro facturó 10 millones de pesos, otro facturó más de 10 millones de pesos en un solo día con más de un 30 % de margen."
+  },
+  {
+   "n": 11,
+   "in": 129.9,
+   "out": 132.66,
+   "texto": "Y nada, esto te lo cuento, te lo voy a mostrar en vivo el día de la clase."
+  },
+  {
+   "n": 12,
+   "in": 141.92,
+   "out": 146.5,
+   "texto": "Y los regalos son solamente para la gente que esté en vivo. martes"
+  },
+  {
+   "n": 13,
+   "in": 148.7,
+   "out": 150.98,
+   "texto": "15 a las 18 horas, solamente vos y"
+  },
+  {
+   "n": 14,
+   "in": 153.78,
+   "out": 158.68,
+   "texto": "Ya tenés tu lugar, agéndalo, entra al grupo que por ahí es donde voy a mandar el link para entrar a la clase."
+  },
+  {
+   "n": 15,
+   "in": 166.24,
+   "out": 168.08,
+   "texto": "Dale, te espero en vivo, no me falles."
+  }
+ ],
+ "planos": [
+  {
+   "cue": null,
+   "t": 0,
+   "plano": "cam",
+   "por": "arranque"
+  }
+ ],
+ "zooms": [],
+ "hook": null,
+ "cta": null
+}

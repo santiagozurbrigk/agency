@@ -1,0 +1,124 @@
+{
+ "toma": "toma.mp4",
+ "segmentos": [
+  {
+   "n": 1,
+   "in": 11.06,
+   "out": 15.76,
+   "texto": "Hey, te anotaste la clase, te voy a explicar rápido que es el modelo de suscripción porque es de lo que vamos a estar hablando."
+  },
+  {
+   "n": 2,
+   "in": 57.82,
+   "out": 62.96,
+   "texto": "Hoy casi todos los e -commerce venden así, vos pones plata en un anuncio, ese mismo cliente te compra una vez"
+  },
+  {
+   "n": 3,
+   "in": 71.3,
+   "out": 77.08,
+   "texto": "para por hacer que ese cliente te vuelva a comprar tenes que volver a pagar anuncios y cada mes empezas completamente desde cero."
+  },
+  {
+   "n": 4,
+   "in": 91.14,
+   "out": 96.2,
+   "texto": "En el modelo de suscripción, un cliente se suscribe una sola vez y se le cobra todos los meses de manera automática."
+  },
+  {
+   "n": 5,
+   "in": 169.5,
+   "out": 174.44,
+   "texto": "No le vuelves a vender, le llega el producto a la puerta de su gasa todos los meses con un débito automático."
+  },
+  {
+   "n": 6,
+   "in": 189.22,
+   "out": 197.28,
+   "texto": "¿Y para qué tipo de producto sirve esto? Simple. Para los que se terminan y se vuelven a reponer, como un suplemento, un producto de cosmética, en general un producto químico."
+  },
+  {
+   "n": 7,
+   "in": 206.1,
+   "out": 214.22,
+   "texto": "donde simplemente el cliente lo iba a volver a comprar igual pero con el modelo de suscripción no volvies a pagar anuncios para adquirir a ese cliente constantemente para"
+  },
+  {
+   "n": 8,
+   "in": 231.5,
+   "out": 237.28,
+   "texto": "Y este es el tema, si tu cliente no se suscribe y te compra una sábado a vez, quizás la próxima vez le compra la competencia."
+  },
+  {
+   "n": 9,
+   "in": 249.92,
+   "out": 257.82,
+   "texto": "Y te lo digo porque este modelo de suscripciones lo uso en mis marcas y hoy en día en una mis marcas tengo 4000 suscriptores activos con una tasa de cancelaciones del 7 ,2."
+  },
+  {
+   "n": 10,
+   "in": 263.4,
+   "out": 267.62,
+   "texto": "Eso facturar más es 275 millones de pesos por mes de ingresos recurrentes."
+  },
+  {
+   "n": 11,
+   "in": 270.36,
+   "out": 277.56,
+   "texto": "Es decir, son 275 millones de pesos que me entran todos los meses de manera automática sin necesidad de pagar CPA con más de un 40 % de margen."
+  },
+  {
+   "n": 12,
+   "in": 286.58,
+   "out": 296.88,
+   "texto": "que... lo mejor de todo es que no tengo que volver a empezar de cero todos los meses y si Meta me lleva a bajar la cuenta sigo facturando esa cantidad de plata con ese margen gracias a tener suscriptores que ya están en mi marca."
+  },
+  {
+   "n": 13,
+   "in": 303.22,
+   "out": 306.58,
+   "texto": "En la clase te voy a mostrar cómo se arma paso a paso con el método base."
+  },
+  {
+   "n": 14,
+   "in": 311.92,
+   "out": 316.44,
+   "texto": "Y si venís, te regalo la gente que filtra tus productos antes de salir a correrlos en el mercado,"
+  },
+  {
+   "n": 15,
+   "in": 319.44,
+   "out": 321.18,
+   "texto": "la estrategia para que puedas"
+  },
+  {
+   "n": 16,
+   "in": 322.64,
+   "out": 325.34,
+   "texto": "hacer tu primer millón de pesos por día de manera estable,"
+  },
+  {
+   "n": 17,
+   "in": 329.5,
+   "out": 334.54,
+   "texto": "y el sistema de inteligencia artificial que uso mi marca para que me renueve todos los días creativos en automático"
+  },
+  {
+   "n": 18,
+   "in": 344.12,
+   "out": 346.76,
+   "texto": "tenés tu lugar solamente tenés que presentarte a la clase"
+  }
+ ],
+ "planos": [
+  {
+   "cue": null,
+   "t": 0,
+   "plano": "cam",
+   "por": "arranque"
+  }
+ ],
+ "zooms": [],
+ "hook": null,
+ "cta": null
+}

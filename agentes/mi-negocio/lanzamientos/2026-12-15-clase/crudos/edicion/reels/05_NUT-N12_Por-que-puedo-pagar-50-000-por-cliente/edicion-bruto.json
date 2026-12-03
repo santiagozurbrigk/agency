@@ -1,0 +1,190 @@
+{
+ "toma": "toma.mp4",
+ "segmentos": [
+  {
+   "n": 1,
+   "in": 1.06,
+   "out": 4.88,
+   "texto": "En meta los clientes están carísimos y eso es lo que escucho con..."
+  },
+  {
+   "n": 2,
+   "in": 9.42,
+   "out": 13.22,
+   "texto": "En meta los clientes están carísimos y si, es lo que escucho siempre,"
+  },
+  {
+   "n": 3,
+   "in": 17.8,
+   "out": 21.2,
+   "texto": "En meta los clientes están carísimos, es lo que más escucho."
+  },
+  {
+   "n": 4,
+   "in": 23.94,
+   "out": 26.54,
+   "texto": "Y es verdad, pero solamente si le vendes una sola vez."
+  },
+  {
+   "n": 5,
+   "in": 31.44,
+   "out": 36.96,
+   "texto": "Mira, Meta es simplemente una subasta, gana el que puede permitirse pagar más para adquirir cada cliente."
+  },
+  {
+   "n": 6,
+   "in": 40.94,
+   "out": 42.92,
+   "texto": "O sea, el que más se vea puede pagar."
+  },
+  {
+   "n": 7,
+   "in": 52.1,
+   "out": 54.4,
+   "texto": "Tu competencia le vende una sola vez."
+  },
+  {
+   "n": 8,
+   "in": 67.64,
+   "out": 70.76,
+   "texto": "Tu competencia le vende una sola vez."
+  },
+  {
+   "n": 9,
+   "in": 73.34,
+   "out": 76.02,
+   "texto": "Entonces esa compra tiene que pagar el anuncio entero."
+  },
+  {
+   "n": 10,
+   "in": 78.5,
+   "out": 83.42,
+   "texto": "Entonces tu competencia le vende una sola vez. entonces esa venta tiene que pagar el anuncio"
+  },
+  {
+   "n": 11,
+   "in": 95.2,
+   "out": 100.4,
+   "texto": "Si el anuncio le sale caro, pierde plata y"
+  },
+  {
+   "n": 12,
+   "in": 106.54,
+   "out": 112.44,
+   "texto": "Con suscripciones, ese mismo cliente te compra una sola vez y el mes que viene y el otro y el otro y el otro."
+  },
+  {
+   "n": 13,
+   "in": 115.56,
+   "out": 117.42,
+   "texto": "Entonces te puedes permitir pagar,"
+  },
+  {
+   "n": 14,
+   "in": 117.86,
+   "out": 121.06,
+   "texto": "entonces te puedes permitir pagar mucho más para traer a ese cliente."
+  },
+  {
+   "n": 15,
+   "in": 122.12,
+   "out": 123.96,
+   "texto": "Ahí bajamos un poco."
+  },
+  {
+   "n": 16,
+   "in": 134.74,
+   "out": 139.42,
+   "texto": "Yo actualmente pago 50 mil pesos"
+  },
+  {
+   "n": 17,
+   "in": 146.42,
+   "out": 149.28,
+   "texto": "Muchísimo más que lo que"
+  },
+  {
+   "n": 18,
+   "in": 158.4,
+   "out": 159.58,
+   "texto": "la mayoría de las marcas"
+  },
+  {
+   "n": 19,
+   "in": 164.08,
+   "out": 166.14,
+   "texto": "que venden exactamente mismo producto que yo."
+  },
+  {
+   "n": 20,
+   "in": 169.56,
+   "out": 172.0,
+   "texto": "Y aun así tengo un margen del 40%."
+  },
+  {
+   "n": 21,
+   "in": 180.68,
+   "out": 182.78,
+   "texto": "sea, cuando a todos les sube el CPA,"
+  },
+  {
+   "n": 22,
+   "in": 183.06,
+   "out": 186.0,
+   "texto": "ellos apagan y yo simplemente escalo los anuncios."
+  },
+  {
+   "n": 23,
+   "in": 191.18,
+   "out": 195.12,
+   "texto": "Y justamente ahí es donde me quedo con los clientes que ellos no pueden pagar."
+  },
+  {
+   "n": 24,
+   "in": 201.26,
+   "out": 203.88,
+   "texto": "Y no hace falta ser una marca enorme para pensar así."
+  },
+  {
+   "n": 25,
+   "in": 207.4,
+   "out": 210.1,
+   "texto": "José, el que trabaja conmigo, hizo 810 pedidos"
+  },
+  {
+   "n": 26,
+   "in": 212.44,
+   "out": 215.2,
+   "texto": "45 millones de pesos en un solo día."
+  },
+  {
+   "n": 27,
+   "in": 219.98,
+   "out": 223.16,
+   "texto": "Se metió en los números en serio y por eso es que pudo escalar tanto."
+  },
+  {
+   "n": 28,
+   "in": 228.82,
+   "out": 235.34,
+   "texto": "En la clase te voy a mostrar como vos podés hacer para poder pagar cada vez más por cada cliente y justamente mostrandolo con tus números específicamente."
+  },
+  {
+   "n": 29,
+   "in": 238.9,
+   "out": 242.92,
+   "texto": "Pero bueno, como ya estás registrado en la clase, solamente te queda presentarte. Te veo ahí."
+  }
+ ],
+ "planos": [
+  {
+   "cue": null,
+   "t": 0,
+   "plano": "cam",
+   "por": "arranque"
+  }
+ ],
+ "zooms": [],
+ "hook": null,
+ "cta": null
+}

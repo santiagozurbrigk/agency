@@ -116,3 +116,46 @@ Tres cosas que costaron varias vueltas:
 - Al cortar del archivo sparse, `ffmpeg` escupe `Invalid NAL unit size` / `Error splitting the input into NAL units`: es que lee los agujeros. Es ruido, no afecta el corte.
 - Los videos de cámara vienen **girados 90°** y sin metadato de rotación: la cámara grabó acostada. Es igual en el original. Para mirarlos derechos, `-vf transpose=1`.
 - Hay un segundo rodaje de septiembre en el Drive (`04.09.26/AUDIO`, `TRACK02_*.wav`) que no tiene nada que ver con esto.
+
+## Fase 1 de edición: el corte limpio
+
+Hecho. Los 31 creativos quedaron cortados: sin silencios, sin tomas repetidas y sin charla de
+producción. **De 92 minutos de toma quedan 41.** El detalle por creativo está en
+`edicion/resumen_cortes.txt`, y el porqué de cada decisión en `edicion/decisiones.json`.
+
+El VSL de registro sale en **dos versiones**, porque en el rodaje grabó dos aperturas distintas
+que no son tomas repetidas sino dos ofertas: `-corte-lite.mp4` («Llegar a tu primer millón por día
+estable…») y `-corte-os.mp4` («Escalar tu e-commerce de químicos a 100 millones de pesos por mes…»).
+
+### Cómo se hizo
+
+```
+python3 edicion/armar_tomas.py     # toma.mp4 por creativo, en su formato nativo
+python3 edicion/palabras.py        # transcripción palabra por palabra -> palabras.json
+python3 edicion/cortar.py          # tramos sin silencios -> edicion.json + tramos.txt
+python3 edicion/aplicar.py         # saca las tomas repetidas segun decisiones.json
+python3 edicion/render_corte.py    # <base>-corte.mp4
+```
+
+Los `edicion.json` y `palabras.json` de cada creativo quedan en `edicion/reels/`: son la entrada
+de la fase 2 (planos, zooms, subtítulos y motion graphics con la skill `editar-reel`).
+
+### Tres cosas que costaron encontrar
+
+- **El filtro de voz de Whisper se come el arranque de las frases que vienen después de un silencio
+  largo.** En un crudo se perdían 42 palabras, y el corte habría empezado a mitad de frase. Hay que
+  transcribir con `vad_filter=False` y descartar después, por energía, lo que caiga en silencio
+  (sin filtro Whisper a veces inventa texto donde no hay nada).
+- **Whisper estira el fin de una palabra para tapar una pausa**, así que un silencio de 5 s puede
+  quedar escondido adentro de un tramo y no cortarse. Por eso `cortar.py` usa las palabras para
+  saber DÓNDE hay voz y la energía del audio para medir CUÁNTO silencio hay entre dos palabras.
+- **Al pegar los tramos, el archivo terminaba declarando el doble de fps**: el cuadro AAC no
+  termina donde termina el cuadro de video y cada empalme se corre unos milisegundos. La solución
+  es armar video y audio por separado — el video con un número entero de cuadros por tramo, el
+  audio concatenado en crudo — y juntarlos recién al final.
+
+### Lo que quedó sin resolver
+
+Algunas frases se cortan solas porque Manu las dejó a medias y no hay otra toma: «y tus creativos
+rinden mucho», «gano un 45% porque no estoy», «esto específicamente para». Se dejaron: son
+contenido único, sacarlas sería sacar información y no limpieza.

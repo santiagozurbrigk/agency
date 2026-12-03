@@ -1,0 +1,166 @@
+{
+ "toma": "toma.mp4",
+ "segmentos": [
+  {
+   "n": 1,
+   "in": 1.5,
+   "out": 5.18,
+   "texto": "¿Sabes cuánto vas a facturar el mes que viene? Porque la mayoría no tiene ni idea."
+  },
+  {
+   "n": 2,
+   "in": 19.78,
+   "out": 23.42,
+   "texto": "¿Sabes cuánto vas a facturar el mes que viene? Porque la mayoría no tiene ni idea."
+  },
+  {
+   "n": 3,
+   "in": 31.66,
+   "out": 35.7,
+   "texto": "El primero del mes arrancan en cero y rezan para que los anuncios le"
+  },
+  {
+   "n": 4,
+   "in": 40.64,
+   "out": 43.92,
+   "texto": "Con el modelo de suscripción arranca todo completamente diferente."
+  },
+  {
+   "n": 5,
+   "in": 48.64,
+   "out": 53.36,
+   "texto": "Porque el primero de cada mes, ya sabes exactamente cuántas personas te van a comprar ese mismo mes."
+  },
+  {
+   "n": 6,
+   "in": 59.72,
+   "out": 64.14,
+   "texto": "En una de mis marcas tengo 4000 personas que me compran constantemente todos los meses."
+  },
+  {
+   "n": 7,
+   "in": 75.56,
+   "out": 79.96,
+   "texto": "Y solamente un 7 ,2 % se me da de baja en esa recurrencia mensual."
+  },
+  {
+   "n": 8,
+   "in": 85.6,
+   "out": 89.32,
+   "texto": "O sea, de cada 100 clientes que entran como suscriptores a mi marca,"
+  },
+  {
+   "n": 9,
+   "in": 90.78,
+   "out": 97.46,
+   "texto": "o sea, de cada 100 clientes que se suscriben a mi marca, solamente 8 personas son las que se van y 92 personas se quedan."
+  },
+  {
+   "n": 10,
+   "in": 104.86,
+   "out": 108.1,
+   "texto": "Y ese número lo sé antes de preentar cada anuncio que voy a correr."
+  },
+  {
+   "n": 11,
+   "in": 114.84,
+   "out": 117.5,
+   "texto": "Entonces los anuncios dejan de ser para justamente poder..."
+  },
+  {
+   "n": 12,
+   "in": 120.22,
+   "out": 124.4,
+   "texto": "Entonces los anuncios dejan de ser para ser rentable en la primera compra y llegar a fin de vez,"
+  },
+  {
+   "n": 13,
+   "in": 130.14,
+   "out": 135.7,
+   "texto": "y justamente son para crecer arriba de lo que hoy en día ya tenés corriendo, que son tus suscriptores, que esas es tu base de la facturación."
+  },
+  {
+   "n": 14,
+   "in": 153.58,
+   "out": 158.32,
+   "texto": "Si un día no sacas una renovación de creativos o te sube el CPM, igualmente sabes que vas"
+  },
+  {
+   "n": 15,
+   "in": 163.68,
+   "out": 167.72,
+   "texto": "Porque tu marca deja de depender de que vos saques anuncios todos los días."
+  },
+  {
+   "n": 16,
+   "in": 176.1,
+   "out": 182.1,
+   "texto": "Igual, los creativos tampoco los hago yo, porque tengo un sistema que me hace todos los creativos en automático y me los publica por mí."
+  },
+  {
+   "n": 17,
+   "in": 186.74,
+   "out": 190.44,
+   "texto": "¿Pero ese sistema solamente te lo regalo si venís a la clase? ¿Qué?"
+  },
+  {
+   "n": 18,
+   "in": 191.76,
+   "out": 194.82,
+   "texto": "¿Pero ese sistema te lo regalo solamente si te presentás a la clase?"
+  },
+  {
+   "n": 19,
+   "in": 195.68,
+   "out": 196.56,
+   "texto": "Bajamos un poco ahí."
+  },
+  {
+   "n": 20,
+   "in": 271.64,
+   "out": 273.38,
+   "texto": "Ese sistema te lo regalo"
+  },
+  {
+   "n": 21,
+   "in": 280.86,
+   "out": 283.94,
+   "texto": "mira lo que pasa cuando un alumno ordena su marca."
+  },
+  {
+   "n": 22,
+   "in": 289.32,
+   "out": 295.0,
+   "texto": "Un domingo a cualquiera 6 .6 millones de facturación y 1 .6 millones de ganancias."
+  },
+  {
+   "n": 23,
+   "in": 302.52,
+   "out": 306.24,
+   "texto": "Ahora, imaginate ese día pero con el mes arrancado ya cobrando."
+  },
+  {
+   "n": 24,
+   "in": 307.52,
+   "out": 308.66,
+   "texto": "Ahí bajamos un"
+  },
+  {
+   "n": 25,
+   "in": 314.32,
+   "out": 316.38,
+   "texto": "Pero bueno, ya estás adentro. Te veo ahí."
+  }
+ ],
+ "planos": [
+  {
+   "cue": null,
+   "t": 0,
+   "plano": "cam",
+   "por": "arranque"
+  }
+ ],
+ "zooms": [],
+ "hook": null,
+ "cta": null
+}

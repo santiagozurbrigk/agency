@@ -1,0 +1,160 @@
+{
+ "toma": "toma.mp4",
+ "segmentos": [
+  {
+   "n": 1,
+   "in": 1.16,
+   "out": 6.04,
+   "texto": "Te hago la cuenta de un solo cliente que es donde se entiende absolutamente todo."
+  },
+  {
+   "n": 2,
+   "in": 8.1,
+   "out": 11.76,
+   "texto": "Te hago la cuenta de un solo cliente que es donde se entiende"
+  },
+  {
+   "n": 3,
+   "in": 14.6,
+   "out": 15.68,
+   "texto": "absolutamente todo."
+  },
+  {
+   "n": 4,
+   "in": 20.12,
+   "out": 24.92,
+   "texto": "Con el modelo de compra única, pagas el anuncio, ese cliente te compra una sola vez y te queda poco profit."
+  },
+  {
+   "n": 5,
+   "in": 30.1,
+   "out": 32.24,
+   "texto": "En una de mis marcas"
+  },
+  {
+   "n": 6,
+   "in": 38.74,
+   "out": 41.42,
+   "texto": "en la primera venta solo gano un 5%."
+  },
+  {
+   "n": 7,
+   "in": 47.96,
+   "out": 50.48,
+   "texto": "Y el mes que viene, si ese cliente no está,"
+  },
+  {
+   "n": 8,
+   "in": 56.96,
+   "out": 59.12,
+   "texto": "otro anuncio para poder vender de nuevo."
+  },
+  {
+   "n": 9,
+   "in": 68.76,
+   "out": 71.52,
+   "texto": "Con el modelo de suscripción la"
+  },
+  {
+   "n": 10,
+   "in": 74.36,
+   "out": 77.72,
+   "texto": "primer venta es igual, 5 % de margen, pero después"
+  },
+  {
+   "n": 11,
+   "in": 78.22,
+   "out": 79.62,
+   "texto": "te"
+  },
+  {
+   "n": 12,
+   "in": 85.42,
+   "out": 94.34,
+   "texto": "deja un 5 % de margen. Ahora, en el mes 2, cuando ese cliente te vuelve a comprar de manera automática sin pagar ese CPA, esa venta te entra con un 45 % de margen."
+  },
+  {
+   "n": 13,
+   "in": 98.82,
+   "out": 108.84,
+   "texto": "Y después, en el mes 3, 45 % de margen de vuelta y en el mes 4, 45 % de margen. Y así en el mes 5, mes 6, mes 7, hasta todo el tiempo que dure el cliente como suscriptor en tu marca."
+  },
+  {
+   "n": 14,
+   "in": 116.26,
+   "out": 121.58,
+   "texto": "Porque ese cliente lo pagaste una sola vez con anuncios y te sigue pagando todos los meses de manera automática."
+  },
+  {
+   "n": 15,
+   "in": 130.58,
+   "out": 136.72,
+   "texto": "Por eso es que realmente me importa ganar poco en la primera venta, porque la plata de verdad hasta en la segunda, tercera, cuarta, quinta y sexta"
+  },
+  {
+   "n": 16,
+   "in": 143.02,
+   "out": 149.0,
+   "texto": "Así es como yo iba a facturar 275 millones de pesos solamente de re -compras gracias a este modelo de suscripciones."
+  },
+  {
+   "n": 17,
+   "in": 166.92,
+   "out": 172.88,
+   "texto": "Y a los que trabajan conmigo les enseño siempre a cuidar el margen porque es lo más importante de tu e -commerce."
+  },
+  {
+   "n": 18,
+   "in": 182.24,
+   "out": 190.08,
+   "texto": "Un alumno que arrancó de cero hizo 1 .7 millones de pesos en un solo día con 43 % de margen recién lanzando su marca,"
+  },
+  {
+   "n": 19,
+   "in": 194.2,
+   "out": 195.98,
+   "texto": "otro hizo más de 10 millones de pesos"
+  },
+  {
+   "n": 20,
+   "in": 196.94,
+   "out": 198.34,
+   "texto": "en"
+  },
+  {
+   "n": 21,
+   "in": 200.28,
+   "out": 202.72,
+   "texto": "un solo día con más de un 30 % de margen,"
+  },
+  {
+   "n": 22,
+   "in": 208.48,
+   "out": 213.12,
+   "texto": "pero lo que te voy a mostrar en la clase es como hacer para eso se repita todos los meses constantemente."
+  },
+  {
+   "n": 23,
+   "in": 217.18,
+   "out": 219.9,
+   "texto": "Pero bueno, como ya estás adentro, pero bueno,"
+  },
+  {
+   "n": 24,
+   "in": 220.62,
+   "out": 224.1,
+   "texto": "pero bueno, como ya te registraste solamente te espero ahí. Nos vemos en la clase."
+  }
+ ],
+ "planos": [
+  {
+   "cue": null,
+   "t": 0,
+   "plano": "cam",
+   "por": "arranque"
+  }
+ ],
+ "zooms": [],
+ "hook": null,
+ "cta": null
+}
