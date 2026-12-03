@@ -33,7 +33,7 @@
   },
   {
    "n": 6,
-   "in": 219.68,
+   "in": 219.95,
    "out": 236.02,
    "texto": "Pero bueno, yo hoy en día aplico este modelo de suscripciones en Argentina, donde tengo más de 4.000 suscriptores activos en mi marca, con un 7,2% de cancelaciones en unos ingresos recurrentes que representan 275 millones de pesos por mes, solamente de recompras con un 40% de margen."
   },
@@ -45,7 +45,7 @@
   },
   {
    "n": 8,
-   "in": 283.72,
+   "in": 284.38,
    "out": 292.4,
    "texto": "El martes 15 a las 18 horas te voy a dar una clase gratis donde te voy a mostrar cómo aplico todo lo de Athletic Greens, Grüns y IM8 para que los puedas replicar en tu marca."
   },
@@ -72,7 +72,18 @@
   {
    "t": 0,
    "plano": "cam",
-   "por": "no hay material para mostrar arriba: el enfasis lo hacen el zoom y los graficos"
+   "por": "arranque"
+  },
+  {
+   "cue": "yo hoy en día aplico",
+   "plano": "split",
+   "broll": "panel-manu.png",
+   "por": "prueba: son sus numeros, el panel los muestra mientras los dice"
+  },
+  {
+   "cue": "Y esto me funciona",
+   "plano": "cam",
+   "por": "vuelve a la cara cuando deja los numeros"
   }
  ],
  "zooms": [
@@ -93,75 +104,5 @@
   "texto": "Lo que hicieron AG1, Grüns y IM8"
  },
  "cta": null,
- "graficos": [
-  {
-   "tipo": "rotulo",
-   "cue": "eso es el modelo",
-   "dur": 2.2,
-   "icono": "check",
-   "texto": "Modelo de suscripción",
-   "por": "veredicto corto: le pone nombre a lo que acaba de explicar"
-  },
-  {
-   "tipo": "cifra",
-   "t": 31.4,
-   "dur": 2.6,
-   "valores": [
-    "4.000"
-   ],
-   "etiqueta": "Suscriptores activos",
-   "por": "prueba"
-  },
-  {
-   "tipo": "cifra",
-   "t": 34.0,
-   "dur": 4.0,
-   "valores": [
-    "7,2%"
-   ],
-   "etiqueta": "Cancelaciones",
-   "por": "prueba"
-  },
-  {
-   "tipo": "cifra",
-   "t": 38.0,
-   "dur": 4.2,
-   "valores": [
-    "275M"
-   ],
-   "etiqueta": "Por mes, de recompras",
-   "por": "prueba"
-  },
-  {
-   "tipo": "cifra",
-   "t": 42.2,
-   "dur": 1.8,
-   "valores": [
-    "40%"
-   ],
-   "etiqueta": "De margen",
-   "por": "prueba"
-  },
-  {
-   "tipo": "pasos",
-   "cue": "si asistís",
-   "hasta": "Pero bueno",
-   "texto": "Si asistís, te regalo",
-   "items": [
-    {
-     "titulo": "El agente que filtra tus productos",
-     "icono": "objetivo"
-    },
-    {
-     "titulo": "Tu roadmap paso a paso",
-     "icono": "grafico"
-    },
-    {
-     "titulo": "El sistema que renueva tus creativos",
-     "icono": "engranaje"
-    }
-   ],
-   "por": "lista: son tres regalos, se pueden VER mientras los nombra"
-  }
- ]
+ "graficos": []
 }

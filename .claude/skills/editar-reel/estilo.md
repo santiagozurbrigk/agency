@@ -104,6 +104,9 @@ Qué es cada cosa:
 
 ## Cómo corto
 
+- **El corte no arranca antes de que hable.** Si en el primer cuadro está mirando el guión o el
+  teleprompter, se corre el arranque hasta donde levanta la vista. Lo único que lo frena es que
+  mover el corte se coma la primera palabra: ahí se deja.
 - **Cuando una frase tiene varias tomas, no alcanza con leer la transcripción corrida.** En las
   tomas largas la transcripción se pierde palabras, los límites de los tramos quedan corridos y el
   corte termina pegando la cola de una toma con la cabeza de otra: se escucha «Porque no te…
@@ -112,6 +115,14 @@ Qué es cada cosa:
   intentos hay de cada frase y cuál es el último completo, que es el que queda.
 
 ## Cuándo cambio de plano
+
+- **Si Manu está mostrando algo en pantalla —un iPad, una Mac, lo que sea— no va ninguna animación
+  encima.** Que se vea cómo lo muestra él. Vale sobre todo para los regalos, que los abre en la
+  tablet, pero también para cualquier otra cosa que esté enseñando.
+- **Cuando nombra su marca y da sus números, va la captura de su panel** en mitad y mitad
+  (`agentes/mi-negocio/ventas/oferta-genesis-img/manu-panel-compacto.webp`: 3943 suscripciones
+  activas, 1626 nuevos, 275.2M de ingresos recurrentes, 7,2% de cancelaciones). Reemplaza a las
+  tarjetas de cifra: si está el panel, no van las tarjetas.
 
 ## Cuándo hago zoom
 
@@ -147,6 +158,11 @@ Qué es cada cosa:
 
 ## Correcciones
 
+- 2026-12-03 · animaciones encima de lo que Manu muestra en la tablet, y faltaba su panel cuando da
+  los números · quedaron las dos reglas en *Cuándo cambio de plano*.
+- 2026-12-03 · cortes que arrancan con él mirando el guión · quedó la regla en *Cómo corto*.
+- 2026-12-03 · pidió música; no hay librería propia a mano, se usaron dos whooshes sintetizados a
+  −18 dBFS solo en los cambios de plano · si aparece su librería de efectos, reemplazarlos.
 - 2026-12-03 · en el crudo 10 se escuchaban frases repetidas y otras cortadas a la mitad · quedó la
   regla de segmentar por energía del audio y transcribir bloque por bloque en *Cómo corto*.
 - 2026-12-02 · pidió todo a 60 fps y después prefirió lo contrario al ver que en la cámara de 25
