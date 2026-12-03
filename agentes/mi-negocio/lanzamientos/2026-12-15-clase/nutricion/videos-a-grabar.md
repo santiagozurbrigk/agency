@@ -1,4 +1,6 @@
-# Videos que graba Manu · nutrición del 15/12
+# Videos a grabar Manu · nutrición del 15/12
+
+## Videos a grabar Manu
 
 Todos los videos y audios de Manu para el grupo de WhatsApp, día por día: de qué es cada uno, cuánto dura, cómo se graba y dónde está el guion. Los guiones completos están en `whatsapp-nutricion.md` (en modo Manu) y los de las wins en `wins-discord.md`.
 
