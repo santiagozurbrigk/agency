@@ -34,3 +34,15 @@ Los guiones de los Google Docs son copias. Si se cambia un guion, se cambia prim
 ## Investigación relacionada
 
 - `../../investigacion/2026-12-01-proximo-ciclo-agentes-ia.md`: qué dolores dejó en EE.UU. la moda de las oficinas de agentes de IA.
+
+## Landings (`../../landing/`, actualizadas el 03/12)
+
+| Qué | Link | Qué muestra |
+|---|---|---|
+| Landing A · Genesis Lite | dominio + `/lite` | Reparte entre a1, a2 y a3 (también `/` y `/clase`) |
+| Landing B · Genesis OS | dominio + `/os` | Reparte entre b1, b2 y b3 |
+| Cada versión sola, para revisar | dominio + `/a1` … `/b3` | Una versión fija |
+| Thank you | dominio + `/thank-you` | Grupo de WhatsApp con el roadmap y los 3 regalos |
+| Repetición | dominio + `/replay` | Arriba hasta el viernes 18/12 a las 23:59 |
+
+Falta cargar: los ids de vTurb (`VSL_ID` en `index.html`, `VSL_TY_ID` en `thank-you.html`, `REPLAY_VSL_ID` en `replay.html`) y el link del grupo de WhatsApp nuevo (`WHATSAPP_URL` en `thank-you.html`).

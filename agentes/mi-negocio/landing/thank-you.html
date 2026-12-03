@@ -324,12 +324,23 @@ try {
     <h1 id="titular">Tengo 3 <span class="marca">regalos</span> para vos</h1>
 
     <div class="video-sec">
-      <div class="flota f1"><div class="notif"><div class="ic wa"><svg><use href="#i-wa"/></svg></div><div class="nb"><div class="nt"><b>Grupo Génesis</b><time>hace 3 min</time></div><p><strong>Manu:</strong> Les dejo el SOP de onboarding que uso en mi marca 📎</p></div></div></div>
+      <div class="flota f1"><div class="notif"><div class="ic wa"><svg><use href="#i-wa"/></svg></div><div class="nb"><div class="nt"><b>Grupo Génesis</b><time>hace 3 min</time></div><p><strong>Manu:</strong> Les dejo el roadmap para migrar su marca al modelo de suscripción 📎</p></div></div></div>
       <div class="flota f2"><div class="notif"><div class="ic tienda"><svg><use href="#i-bolsa"/></svg></div><div class="nb"><div class="nt"><b>Mi tienda</b><time>ahora</time></div><p>Cobro recurrente aprobado. Suscripción mensual.</p><span class="badge">Sin pauta</span></div></div></div>
-      <div class="flota f3"><div class="notif claro"><div class="ic genesis"><svg><use href="#i-genesis"/></svg></div><div class="nb"><div class="nt"><b>Génesis</b><time>regalo 2</time></div><p><strong>El simulador de suscripción</strong> te espera en la clase.</p></div></div></div>
+      <div class="flota f3"><div class="notif claro"><div class="ic genesis"><svg><use href="#i-genesis"/></svg></div><div class="nb"><div class="nt"><b>Génesis</b><time>regalo 2</time></div><p><strong>El agente que filtra tu producto</strong> te espera en la clase.</p></div></div></div>
       <!-- VSL de la thank you (vTurb) -->
       <div class="video" id="video">
-        <vturb-smartplayer id="vid-6af03e180b42ce3fc9fa53e3" style="display: block; margin: 0 auto; width: 100%; "><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 56.25% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer> <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/f742aa68-fd02-43e3-862f-368d962ade9f/players/6af03e180b42ce3fc9fa53e3/v4/player.js", s.async=!0,document.head.appendChild(s); </script>
+        <script>
+        /* VSL de la thank you del 15/12: el id de vTurb (lo que va después de "vid-"). Vacío = sin video. */
+        var VSL_TY_ID = "";
+        if (VSL_TY_ID) {
+          document.getElementById("video").innerHTML = '<vturb-smartplayer id="vid-' + VSL_TY_ID + '" style="display: block; margin: 0 auto; width: 100%; "><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 56.25% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer>';
+          var s = document.createElement("script"); s.async = true;
+          s.src = "https://scripts.converteai.net/f742aa68-fd02-43e3-862f-368d962ade9f/players/" + VSL_TY_ID + "/v4/player.js";
+          document.head.appendChild(s);
+        } else {
+          document.getElementById("video").style.display = "none";
+        }
+        </script>
       </div>
     </div>
 
@@ -338,24 +349,14 @@ try {
       <span class="paso-tag"><i></i>Paso 1 · Obligatorio</span>
       <h2>Entrá al grupo de WhatsApp</h2>
       <p class="aviso">⚠️ <b>INDISPENSABLE:</b> el link para entrar a la clase llega solo por el grupo, 15 minutos antes. No llega por mail.</p>
-      <p class="pedido">Ahí también te paso los <b>SOPs y recursos EXCLUSIVOS</b> que uso en mis marcas.</p>
+      <p class="pedido">Ahí te dejo <b>el roadmap para meterle a Claude y migrar tu marca al modelo de suscripción</b>: el mismo camino que seguí en mis marcas.</p>
       <a class="btn btn-wa" id="btn-wa" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Entrar al grupo de WhatsApp</a>
     </div>
     <div class="paso p2">
       <span class="paso-tag"><i></i>Paso 2 · Muy importante</span>
       <div class="paso-ic tel-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg></div>
-      <h2>Atendé nuestra llamada y recibí de regalo <span class="marca">un recurso</span> de mi marca propia</h2>
-      <p class="pedido">Mi equipo te va a llamar al número que dejaste. En esa llamada te llevás <b>un recurso de los que uso en mi propia marca</b>, el que más te sirva, así que estate atento 📲</p>
-      <p class="estos">Sale de mi biblioteca de <b>agentes de IA y SOPs</b> 👇</p>
-      <div class="biblio-ty">
-        <img src="bonus-ty/b1.webp" width="580" height="401" loading="lazy" decoding="async" alt="Biblioteca de agentes de Génesis, parte 1">
-        <img src="bonus-ty/b2.webp" width="580" height="401" loading="lazy" decoding="async" alt="Biblioteca de agentes de Génesis, parte 2">
-        <img src="bonus-ty/b3.webp" width="580" height="401" loading="lazy" decoding="async" alt="Biblioteca de agentes de Génesis, parte 3">
-        <img src="bonus-ty/b4.webp" width="580" height="401" loading="lazy" decoding="async" alt="Biblioteca de agentes de Génesis, parte 4">
-        <img src="bonus-ty/b5.webp" width="580" height="401" loading="lazy" decoding="async" alt="Biblioteca de agentes de Génesis, parte 5">
-        <img src="bonus-ty/b6.webp" width="580" height="401" loading="lazy" decoding="async" alt="Biblioteca de agentes de Génesis, parte 6">
-      </div>
-      <p class="pie">Y la biblioteca completa cubre <b>todo el negocio</b>: producto, finanzas, proveedores, landings, oferta, WhatsApp, retención y más.</p>
+      <h2>Respondele a <span class="marca">mi equipo</span> cuando te escriba</h2>
+      <p class="pedido">En estos días alguien de mi equipo te va a escribir para preguntarte por tus números y qué te está trabando. Aprovechalo: tienen una banda de data y te van a dar mucha claridad 📲</p>
     </div>
 
     <div class="horas" id="horas" aria-label="Horario de la clase en Argentina">
@@ -366,12 +367,12 @@ try {
 </section>
 
 <section class="regalos">
-  <h2>Por asistir te llevás <span class="marca">3 de los mejores sistemas</span> de mi marca, a elección</h2>
-  <p class="sub">Los mismos agentes de IA y SOPs que uso en mi marca. Los elegís en la clase y te llegan por el grupo.</p>
+  <h2>Si asistís en vivo, te llevás <span class="marca">3 regalos</span></h2>
+  <p class="sub">Son solo para los que estén en la clase en vivo. Se entregan al final.</p>
   <div class="previas">
-    <div class="notif previa"><div class="fila-n"><div class="ic genesis"><svg><use href="#i-genesis"/></svg></div><div class="nb"><div class="nt"><b>Génesis</b><time>regalo 1</time></div><p><strong>Sistema 1, a elección.</strong> El que más le sirva a tu marca.</p></div></div></div>
-    <div class="notif previa"><div class="fila-n"><div class="ic genesis"><svg><use href="#i-genesis"/></svg></div><div class="nb"><div class="nt"><b>Génesis</b><time>regalo 2</time></div><p><strong>Sistema 2, a elección.</strong> El que más le sirva a tu marca.</p></div></div></div>
-    <div class="notif previa"><div class="fila-n"><div class="ic genesis"><svg><use href="#i-genesis"/></svg></div><div class="nb"><div class="nt"><b>Génesis</b><time>regalo 3</time></div><p><strong>Sistema 3, a elección.</strong> El que más le sirva a tu marca.</p></div></div></div>
+    <div class="notif previa"><div class="fila-n"><div class="ic genesis"><svg><use href="#i-genesis"/></svg></div><div class="nb"><div class="nt"><b>Génesis</b><time>regalo 1</time></div><p><strong>El agente que filtra tu producto antes de testear.</strong> Le pasás un producto y te dice si testearlo o no.</p></div></div></div>
+    <div class="notif previa"><div class="fila-n"><div class="ic genesis"><svg><use href="#i-genesis"/></svg></div><div class="nb"><div class="nt"><b>Génesis</b><time>regalo 2</time></div><p><strong>La estrategia para tu primer $1.000.000 por día.</strong> Estable y con 30% de margen.</p></div></div></div>
+    <div class="notif previa"><div class="fila-n"><div class="ic genesis"><svg><use href="#i-genesis"/></svg></div><div class="nb"><div class="nt"><b>Génesis</b><time>regalo 3</time></div><p><strong>El sistema que renueva tus creativos en automático.</strong> El que uso en mis marcas, todos los días.</p></div></div></div>
   </div>
 </section>
 
@@ -393,10 +394,10 @@ try {
    - PAISES: los horarios que se muestran (los que coinciden en hora se agrupan).
    ========================================== */
 var CONFIG = {
-  EVENT_DATE: "2026-11-17T18:00:00-03:00",
+  EVENT_DATE: "2026-12-15T18:00:00-03:00",
   EVENT_DURATION_MIN: 90,
   EVENT_TITLE: "Clase en vivo privada · Manu Dominguez",
-  EVENT_DETAILS: "El roadmap con el que pasé mi marca de consumibles de 60 a más de 270 millones por mes con el modelo de suscripción. El link para entrar te llega por el grupo de WhatsApp.",
+  EVENT_DETAILS: "Clase privada en vivo: cómo construir un ecommerce de químicos con clientes que te compran todos los meses, sin perder plata en testeos ni renovar creativos cada semana. Los 3 regalos son para los que estén en vivo. El link para entrar te llega por el grupo de WhatsApp.",
   EVENT_LOCATION: "#",
   WHATSAPP_URL: "https://chat.whatsapp.com/HBbSIYz620WJgSQp0ZuVDJ",
   PAISES: [

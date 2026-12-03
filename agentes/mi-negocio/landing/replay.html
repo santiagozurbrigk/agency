@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Replay · Clase Génesis · Manu Dominguez</title>
-<meta name="description" content="Grabación exclusiva de la clase: el roadmap con el que pasé mi marca de consumibles de 60 a más de 270 millones por mes con el modelo de suscripción.">
+<meta name="description" content="Grabación exclusiva de la clase del 15/12: cómo construir un ecommerce de químicos con clientes que te compran todos los meses.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -14,7 +14,6 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <!-- VTurb: player del replay -->
 <script>!function(i,n){i._plt=i._plt||(n&&n.timeOrigin?n.timeOrigin+n.now():Date.now())}(window,performance);</script>
-<link rel="preload" href="https://scripts.converteai.net/f742aa68-fd02-43e3-862f-368d962ade9f/players/6afe42fbc5d07a6e9c537b6a/v4/player.js" as="script">
 <link rel="preload" href="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js" as="script">
 <link rel="dns-prefetch" href="https://cdn.converteai.net">
 <link rel="dns-prefetch" href="https://scripts.converteai.net">
@@ -224,7 +223,7 @@ footer .logo{justify-content:center;margin-bottom:14px;color:#fff}
 <header class="top">
   <div class="fila">
     <a class="logo" href="#replay"><svg><use href="#logo"/></svg><span>GÉNESIS</span></a>
-    <div class="board">Board: de 60M a +270M por mes <span class="vivo">Replay</span></div>
+    <div class="board">Board: de 60M a $275M por mes <span class="vivo">Replay</span></div>
     <div class="der">
       <div class="avs" aria-hidden="true"><span>M</span><span>J</span><span>+9</span></div>
       <a class="btn-top" href="#aplicar" data-offer>Aplicar a Génesis</a>
@@ -235,25 +234,37 @@ footer .logo{justify-content:center;margin-bottom:14px;color:#fff}
 
 <main>
   <section class="hero" id="replay">
-    <div class="nota n1" aria-hidden="true"><small>En la clase #1</small>El roadmap que seguí, paso a paso</div>
+    <div class="nota n1" aria-hidden="true"><small>En la clase #1</small>Escalón por escalón, desde tu primer producto</div>
     <div class="cursor manu" aria-hidden="true"><svg><use href="#cur"/></svg><span>Manu</span></div>
     <div class="cursor vos" aria-hidden="true"><svg><use href="#cur"/></svg><span>VOS</span></div>
     <div class="wrap">
       <span class="pill-rec"><i></i>GRABACIÓN EXCLUSIVA</span>
       <div class="sel-box"><i></i><i></i><i></i><i></i>
-        <h1>Cómo un ecommerce hizo <span class="hl nar">+$270M</span> con <span class="hl ver">+40% de margen</span> y <span class="hl azul">sin pautar un solo peso en Meta</span>, cambiando al <span class="hl vio">modelo de suscripción</span></h1>
+        <h1>Cómo construir un ecommerce de químicos con <span class="hl nar">clientes que te compran todos los meses</span>, <span class="hl ver">sin perder plata en testeos</span> y <span class="hl azul">sin renovar creativos cada semana</span></h1>
       </div>
-      <div class="tags"><span>Suscripción</span><span>Retención</span><span>Márgenes</span><span>Sin depender de Meta</span></div>
-      <p class="sub">En esta <b>GRABACIÓN EXCLUSIVA</b> te muestro <span class="t-nar">el roadmap</span> con el que pasé mi marca de consumibles de <b>60 a más de 270 millones por mes</b> con el <span class="hl nar">modelo de suscripción</span>.</p>
-      <p class="sub">La grabación no se va a subir a ningún lado, <span class="t-nar">SOLO SE VE ACÁ</span>.</p>
+      <div class="tags"><span>Químicos</span><span>Primer millón por día</span><span>40% de margen</span><span>Método B.A.S.E.</span></div>
+      <p class="sub">En esta <b>GRABACIÓN EXCLUSIVA</b> te muestro cómo facturo <b>275 millones por mes con 40% de margen</b>, con <b>3.943 clientes</b> que me compran todos los meses. Eso se llama <span class="hl nar">modelo de suscripción</span>.</p>
+      <p class="sub">La grabación no se va a subir a ningún lado: <span class="t-nar">SOLO SE VE ACÁ</span>, hasta el viernes 18 a las 23:59.</p>
 
-      <!-- Embed de VTurb, tal cual lo da VTurb (player de la grabación de la clase del 17/11) -->
-      <div class="video" id="video"><vturb-smartplayer id="vid-6afe42fbc5d07a6e9c537b6a" style="display: block; margin: 0 auto; width: 100%; "><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 56.25% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer> <script type="text/javascript"> var s=document.createElement("script"); s.src="https://scripts.converteai.net/f742aa68-fd02-43e3-862f-368d962ade9f/players/6afe42fbc5d07a6e9c537b6a/v4/player.js", s.async=!0,document.head.appendChild(s); </script></div>
+      <!-- Grabación de la clase del 15/12 (vTurb). El id va en REPLAY_VSL_ID; vacío = sin video. -->
+      <div class="video" id="video"></div>
+      <script>
+      /* Id del video de la grabación en vTurb (lo que va después de "vid-"). Se carga apenas esté subido. */
+      var REPLAY_VSL_ID = "";
+      if (REPLAY_VSL_ID) {
+        document.getElementById("video").innerHTML = '<vturb-smartplayer id="vid-' + REPLAY_VSL_ID + '" style="display: block; margin: 0 auto; width: 100%; "><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 56.25% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer>';
+        var s = document.createElement("script"); s.async = true;
+        s.src = "https://scripts.converteai.net/f742aa68-fd02-43e3-862f-368d962ade9f/players/" + REPLAY_VSL_ID + "/v4/player.js";
+        document.head.appendChild(s);
+      } else {
+        document.getElementById("video").style.display = "none";
+      }
+      </script>
       <div class="cta-wrap"><a class="cta" href="#aplicar" data-offer>Aplicar a Génesis</a></div>
     </div>
     <div class="notas-bajo" aria-hidden="true">
       <div class="nota osc n2"><small>En la clase #2</small>Por qué cada venta te cuesta lo mismo</div>
-      <div class="nota n3"><small>En la clase #3</small>Cómo pasar tu marca a suscripción</div>
+      <div class="nota n3"><small>En la clase #3</small>Cómo hacer que el cliente te compre todos los meses</div>
     </div>
   </section>
 
@@ -262,7 +273,7 @@ footer .logo{justify-content:center;margin-bottom:14px;color:#fff}
     <section class="frame" id="frame-prueba">
       <span class="frame-tag">Frame 01 · La prueba</span>
       <span class="kick">esto es lo que hice con mi marca ↓</span>
-      <h2>De <span class="hl nar">60 a más de 270 millones</span> por mes, resumido en una clase</h2>
+      <h2>De <span class="hl nar">60 a 275 millones</span> por mes, resumido en una clase</h2>
       <div id="pruebas"></div>
     </section>
     <div class="cta-wrap" data-tras="frame-prueba"><a class="cta" href="#aplicar" data-offer>Aplicar a Génesis</a></div>
@@ -290,15 +301,15 @@ footer .logo{justify-content:center;margin-bottom:14px;color:#fff}
     <section class="frame" id="aplicar">
       <span class="frame-tag"><span id="n-apl">Frame 04</span> · Tu aplicación</span>
       <span class="kick">último paso ↓</span>
-      <h2>¿Estás listo para pasar tu marca al <span class="hl nar">modelo de suscripción</span>?</h2>
-      <p class="intro-apl">Si querés <b>implementarlo en tu marca con nosotros</b>, completá la aplicación acá abajo.</p>
+      <h2>¿Querés aplicarlo en tu ecommerce, <span class="hl nar">conmigo al lado</span>?</h2>
+      <p class="intro-apl">Completá la aplicación acá abajo. En la llamada vemos juntos <b>desde qué escalón arrancás</b>, arranques de cero o ya tengas una marca que factura.</p>
       <div class="pasos">
         <div class="paso"><div class="num">1</div><div class="tarj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Completá la aplicación</h3><p>Te lleva 2 minutos.</p></div>
         <div class="paso"><div class="num">2</div><div class="tarj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><h3>La llamada de diagnóstico</h3><p>1 a 1, sobre tu marca.</p></div>
-        <div class="paso"><div class="num">3</div><div class="tarj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-6"/></svg></div><h3>Tu roadmap de migración</h3><p>Específico para tu marca.</p></div>
+        <div class="paso"><div class="num">3</div><div class="tarj"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-6"/></svg></div><h3>Revisamos tu producto o tu tienda</h3><p>Juntos, 1 a 1.</p></div>
       </div>
       <div class="form-apl"><iframe id="apl-frame" title="Aplicación a Génesis" loading="lazy"></iframe></div>
-      <p class="nota-fin">Los lugares son <b>limitados</b>. ¿Todavía no viste la clase? <a href="#replay">Volvé al replay</a>.</p>
+      <p class="nota-fin">Cierra el <b>viernes 18 a las 23:59</b>. Los primeros 10 que entran se llevan un <b>bonus de USD 1.000</b>. ¿Todavía no viste la clase? <a href="#replay">Volvé al replay</a>.</p>
     </section>
   </div>
 </main>
@@ -320,8 +331,7 @@ footer .logo{justify-content:center;margin-bottom:14px;color:#fff}
 <script>
 /* ================= CONFIG DEL REPLAY =================
    Lo único que cambia entre lanzamientos.
-   1) Video          -> el embed de VTurb va pegado tal cual en el HTML (<div id="video">). Para cambiar
-                          la grabación, se reemplaza ese embed y las precargas del <head>.
+   1) Video          -> REPLAY_VSL_ID, en el script que está junto al <div id="video"> (el id de vTurb).
    2) REPLAY_DEADLINE  -> hasta cuándo queda arriba el replay (con zona horaria). Hoy: cierre del carrito.
    3) MOSTRAR_CUENTA   -> true = barra naranja con la cuenta regresiva arriba.
    4) CERRAR_AL_VENCER -> true = al vencer se saca el video y queda el cartel de "replay cerrado"
@@ -329,14 +339,14 @@ footer .logo{justify-content:center;margin-bottom:14px;color:#fff}
    5) OFFER_LABEL      -> texto de todos los botones (todos bajan a la aplicación).
    6) PRUEBAS / GRANDES -> capturas para cada frame: { src: "/replay-assets/archivo.jpg", alt: "…", pie: "…" }.
       TESTIMONIOS        -> recortes del chat en vivo: { src, w, h } (ancho y alto reales del recorte).
-                          PRUEBAS vacío = se muestra el informe de facturación de la landing (60M → 270M).
+                          PRUEBAS vacío = se muestra el informe de facturación de la landing (60M → 275M).
                           GRANDES o TESTIMONIOS vacíos = ese frame no se muestra.
    ===================================================== */
-var REPLAY_DEADLINE  = "2026-11-20T23:59:00-03:00";
+var REPLAY_DEADLINE  = "2026-12-18T23:59:00-03:00";
 var MOSTRAR_CUENTA   = true;
 var CERRAR_AL_VENCER = false;
 var OFFER_LABEL      = "Aplicar a Génesis";
-var APLICACION_URL   = "/aplication?utm_source=replay&utm_medium=pagina&utm_campaign=genesis-17-11&utm_content=replay&embed=1";
+var APLICACION_URL   = "/aplication?utm_source=replay&utm_medium=pagina&utm_campaign=genesis-15-12&utm_content=replay&embed=1";
 var PRUEBAS     = [
   { src: "/replay-assets/manu-panel.webp", alt: "Panel de suscripciones de la marca de Manu: 3943 suscripciones activas, 1626 nuevos suscriptores, 275.2M de ingresos recurrentes y 7,2% de cancelaciones", pie: "el panel de mi marca, hoy" }
 ];
@@ -374,7 +384,7 @@ var TESTIMONIOS = [
   /* Frames con capturas */
   var pola = function (x) { return '<figure class="pola"><img src="' + esc(x.src) + '" alt="' + esc(x.alt || "") + '" loading="lazy">' + (x.pie ? '<figcaption>' + esc(x.pie) + '</figcaption>' : "") + '</figure>'; };
   if (PRUEBAS.length) $("#pruebas").innerHTML = '<div class="polas' + (PRUEBAS.length === 1 ? " una" : "") + '">' + PRUEBAS.map(pola).join("") + '</div>';
-  else $("#pruebas").innerHTML = '<div class="informe" role="img" aria-label="Facturación mensual de mi marca: antes 60 millones, hoy más de 270 millones"><div class="cab"><span>Facturación mensual</span><span>Mi marca</span></div><span class="sello">×4,5</span><div class="cols2"><div class="col"><div class="b"></div><small>Antes</small><b>60.000.000</b></div><div class="col hoy"><div class="b"></div><small>Hoy</small><b>+270.000.000</b></div></div></div>';
+  else $("#pruebas").innerHTML = '<div class="informe" role="img" aria-label="Facturación mensual de mi marca: antes 60 millones, hoy 275 millones"><div class="cab"><span>Facturación mensual</span><span>Mi marca</span></div><span class="sello">×4,5</span><div class="cols2"><div class="col"><div class="b"></div><small>Antes</small><b>60.000.000</b></div><div class="col hoy"><div class="b"></div><small>Hoy</small><b>275.000.000</b></div></div></div>';
   function mostrar(id, lista, cont, html) {
     if (!lista.length) return false;
     $("#" + id).hidden = false;
