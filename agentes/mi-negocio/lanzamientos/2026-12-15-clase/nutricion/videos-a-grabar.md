@@ -61,7 +61,7 @@ Todos los videos y audios de Manu para el grupo de WhatsApp, día por día: de q
 
 ### 14:00 · Nota de video: «No es que testeás poco, es qué testeás» · 1–2 min · obligatorio
 
-- **De qué es:** para el que ya tiró plata en testeos. Te enseñaron a buscar un producto que explote; él busca uno que se termine. Trabaja con químicos porque se reponen. A las 19 deja las 7 preguntas.
+- **De qué es:** para el que ya tiró plata en testeos. Te enseñaron a buscar un producto que explote; él busca uno que se termine. Trabaja con químicos porque se reponen. Cierra con la regla: si no se termina o no te lo pueden volver a comprar a vos, no se testea.
 - **Cómo se graba:** nota de video redonda de WhatsApp, selfie, de una.
 - **Guion:** `whatsapp-nutricion.md` → Día 2 → 14:00.
 
@@ -89,7 +89,7 @@ Todos los videos y audios de Manu para el grupo de WhatsApp, día por día: de q
 
 ### 14:00 · Nota de video: «Facturó 60 millones con −5% de margen» · 1–2 min · obligatorio
 
-- **De qué es:** «para vivir de esto tengo que vender más» es mentira. El cliente que facturó $60M con −5%. Subir el ticket o el 3x1 no lo salva: cada venta sigue pagando su anuncio. A las 19 hace la cuenta de un cliente.
+- **De qué es:** «para vivir de esto tengo que vender más» es mentira. El cliente que facturó $60M con −5%. Subir el ticket o el 3x1 no lo salva: cada venta sigue pagando su anuncio. La plata está en la segunda venta.
 - **Cómo se graba:** nota de video redonda, selfie.
 - **Guion:** `whatsapp-nutricion.md` → Día 4 → 14:00.
 

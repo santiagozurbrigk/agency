@@ -110,6 +110,8 @@ Si el grupo se recicla (el del 17/11), **antes** de la bienvenida van estos dos,
 
 > te enseñaron a pegar un producto. nunca te dijeron qué hacés el mes siguiente
 
+🖼️ Slide p053 · «Todos te enseñan este método»: testeás, pegás el winner, lo escalás, salen competidores, te sube el CPA y otra vez
+
 > si querés vivir del ecom, un winner no te alcanza
 >
 > te deja un buen mes. y el mes que viene arrancás de cero otra vez
@@ -263,6 +265,8 @@ Beats:
 >
 > el problema es que lo que elegiste el día 1 ya decidió todo
 
+🖼️ Slide p026 · El ciclo de la compra única: cada venta te cuesta lo mismo y salís a buscar de nuevo
+
 > si elegiste un producto que se compra una sola vez, tu marca va a vivir de clientes nuevos. para siempre. cada venta pagando su anuncio
 >
 > si elegiste uno que se termina y se repone, ese mismo cliente te puede comprar todos los meses
@@ -328,6 +332,8 @@ Beats:
 
 > ahora decime qué aprendiste con esa plata
 
+🖼️ Slide p071 · Plata quemada: $36.000 USD en información y +$300.000 USD perdidos en prueba y error
+
 > si la plata para arrancar es la que ahorraste, no la gastes buscando un winner
 >
 > primero hacé la cuenta de cuánto te queda de cada venta. con impuestos
@@ -366,6 +372,8 @@ Beats:
 > y tienen razón. así como se enseña, se pierden
 >
 > testeás a ciegas, apagás sin saber por qué, y cuando algo vende no sabés si te está dejando plata o te la está sacando
+
+🖼️ Slide p076 · Errores que no tenés que repetir (donde perdí mucha plata)
 
 > mirá lo que pasa cuando un alumno aprende a mirar el margen desde el día 1 👇
 
@@ -474,6 +482,8 @@ Beats:
 >
 > te hago la cuenta de un solo cliente, que es donde se entiende todo
 
+🖼️ Slide p027 · Compra única mes a mes: el margen baja y el CPA sube hasta el breakeven
+
 > con compra única: pagás el anuncio, te compra, y en esa venta en una de mis marcas me queda un 5%
 >
 > y el mes que viene ese cliente no está. para vender de nuevo, otro anuncio
@@ -484,11 +494,13 @@ Beats:
 >
 > esa venta te deja un 45%. el mes 3, 45%. el mes 4, 45%
 
+🖼️ Slide p029 · Compra única vs. suscripción, fila por fila
+
 > por eso no me importa ganar poco en la primera venta. la plata está en la segunda
 >
 > así llego a $275M por mes con 40% de margen. y el 1 de cada mes ya sé cuánto me va a entrar
 
-🖼️ Panel de suscriptores (3.943 · 7,2%).
+🖼️ Slide p031 · El panel: 3.943 activas · $275,2M · 7,2% de bajas
 
 > les armé algo para que hagan esta cuenta con su marca
 >
@@ -569,6 +581,8 @@ Beats:
 >
 > se me da de baja un 7,2% por mes
 
+🖼️ Slide p031 · «Pero Manu, en Argentina nadie se suscribe»: el panel con 3.943 activas y 7,2% de bajas
+
 ### 19:00 · 🎥 Video largo (10 min): «En Argentina nadie se suscribe»
 
 **Formato:** grabación de pantalla con la cara de Manu en un costado. Recorre el panel sin mostrar el nombre de la marca. Si se arma el 🆕 «video: mi panel por dentro», es este mismo video.
@@ -622,6 +636,8 @@ Beats, con la pantalla:
 > el que llega primero se queda con los clientes
 
 ### 19:05 · 🎁 El regalo
+
+🖼️ Slide p036 · La tienda de AG1: así escalaron afuera, con suscripción
 
 > 🎁 el regalo de hoyy: los mensajes de mail y WhatsApp que hacen que tu cliente te vuelva a comprar solo. los uso en mis marcas
 >
@@ -746,6 +762,8 @@ Beats, con la pantalla:
 >
 > y si vas a arrancar en 2027 con tus ahorros, no lo hagas testeando a ciegas
 
+🖼️ Slide p032 · Mismo CPA, mínimo 3 veces más ventas: si tu competencia gasta 50 por cliente y vos podés gastar 75, ganaste
+
 > para los que se sumaron recién, la semana en una cuenta 👇
 >
 > un winner te deja un buen mes, no un negocio
@@ -755,6 +773,8 @@ Beats, con la pantalla:
 > y por eso el 1 de cada mes ya sé cuánto me entra
 >
 > los regalos de la semana siguen arriba, en el grupo ☝🏻
+
+🖼️ Slide p040 · Tres razones: no dependés de Meta, facturación previsible y mayor margen
 
 ### 21:30 · 📝 «En fin, mañana es la clase» (promesas con imagen + segmentación + agenda)
 
@@ -772,11 +792,11 @@ Beats, con la pantalla:
 
 > ✅ cómo pago $50.000 por cliente, más que casi cualquier marca, y sigo con 40% de margen
 
-🖼️ El panel de suscriptores (3.943 · 7,2%).
+🖼️ Slide p031 · El panel de suscriptores (3.943 · 7,2%)
 
 > ✅ el Método B.A.S.E.: cómo se arma en tu marca, sin frenar lo que hoy vendés
 
-🖼️ Un zoom out del Método B.A.S.E. («un poquito de zoom out 👀»).
+🖼️ Slide p052 · El Método B.A.S.E. en zoom out («un poquito de zoom out 👀»)
 
 > 🎁✅ el agente que filtra tu producto antes de testear, la estrategia para tu primer millón por día estable con 30% de margen y el sistema de agentes que me renueva los creativos todos los días
 >
@@ -850,7 +870,7 @@ Guion (modo Manu):
 
 > ✅ cómo pago $50.000 por cliente y sigo con 40% de margen
 
-🖼️ El panel de suscriptores.
+🖼️ Slide p031 · El panel de suscriptores
 
 > 🎁✅ el agente filtro de productos, la estrategia del primer millón por día y el sistema de agentes de creativos. solo para los que estén en vivo
 
@@ -1038,7 +1058,7 @@ Si hay otra clase, ese día se cambia el nombre del grupo a la próxima fecha (c
 
 > después de pasar mi marca de $60M a $275M por mes, con 40% de margen
 
-🖼️ Captura del panel o de la facturación del mes (sin el nombre de la marca).
+🖼️ Slide p012 · ¿Quién soy?: $275M el mes pasado con una de mis marcas · 3.943 suscriptores
 
 > muchos me lo estuvieron pidiendo
 
@@ -1127,6 +1147,30 @@ Si hay otra clase, ese día se cambia el nombre del grupo a la próxima fecha (c
 > último aviso, después no lo abro más hasta la próxima
 >
 > 👉 [LINK APLICACIÓN]
+
+## Capturas del webinar
+
+Las capturas salen de las slides del webinar (https://claude.ai/artifact/6JgcmmuR6LDCxQ6TdxUVbr) y están en `capturas-webinar/` (1920×1080, listas para mandar). En el grupo se escriben como «🖼️ Slide pNNN»; el número es el de la slide en el deck.
+
+| Archivo | Qué muestra | Dónde va |
+|---|---|---|
+| p053 | «Todos te enseñan este método»: el ciclo del winner | Mié 9 · 12:00 |
+| p026 | El ciclo de la compra única | Jue 10 · 19:00 |
+| p071 | Plata quemada: $36.000 USD en información, +$300.000 USD en prueba y error | Vie 11 · 12:00 |
+| p076 | Errores que no tenés que repetir | Vie 11 · 19:00 |
+| p027 | Compra única mes a mes: margen que baja, CPA que sube | Sáb 12 · 19:00 |
+| p029 | Compra única vs. suscripción | Sáb 12 · 19:00 |
+| p031 | El panel: 3.943 activas · $275,2M · 7,2% | Sáb 12 · 19:00 · Dom 13 · 12:00 · Lun 14 · 21:30 · Mar 15 · 15:00 |
+| p036 | La tienda de AG1 | Dom 13 · 19:05 |
+| p032 | Mismo CPA, 3 veces más ventas | Lun 14 · 19:00 |
+| p040 | Tres razones | Lun 14 · 19:00 |
+| p052 | El Método B.A.S.E. (zoom out) | Lun 14 · 21:30 |
+| p012 | ¿Quién soy?: $275M el mes pasado | Post-clase · mié 16 · 20:00 |
+| p003 · p004 | Tableros de clientes de un día ($1,8M a $2,9M de ganancia) | De reserva (caso de alumno en vivo o post-clase) |
+| p023 | «Yo era exactamente igual que vos»: $60M con compra única | De reserva |
+| p028 · p054 · p059 · p083 · p136 | El modelo, «nosotros te enseñamos este método», unit economics, «hoy tendrías…», «en Argentina nadie se suscribe» | De reserva |
+
+**Faltan en el deck:** la escalera de los 5 escalones (Lun 14 · 21:30 y Mar 15 · 15:00) y la página de los 3 regalos de esta clase. Las slides de regalos del deck son las del 17/11 (otros regalos): no usarlas. Tampoco las de la oferta (precio, bonus y cupos del 17/11).
 
 ---
 

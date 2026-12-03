@@ -66,7 +66,10 @@ while i<len(lines):
     if mb: add({'k':'text','text':mb.group(1)}); i+=1; continue
     if l.startswith('🖼️'):
         tx=l[2:].strip().lstrip('️').strip(); tx=re.sub(r'^\*\*[^*]*:\*\*\s*','',tx)
-        add({'k':'img','text':tx}); i+=1; continue
+        sm=re.match(r'Slide (p\d{3}) · (.*)',tx)
+        if sm: add({'k':'img','text':sm.group(2),'src':'capturas-webinar/'+sm.group(1)+'.jpg','slide':sm.group(1)})
+        else: add({'k':'img','text':tx})
+        i+=1; continue
     if l.startswith('🎥'):
         tx=l[1:].strip(); d=re.search(r'(\d+ s)',tx)
         add({'k':'video','dur':d.group(1) if d else '','title':tx,'caption':''}); i+=1; continue
