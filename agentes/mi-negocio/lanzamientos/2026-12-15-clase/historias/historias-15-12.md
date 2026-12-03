@@ -73,7 +73,7 @@ Cada secuencia nace de **algo que el lead piensa**, en primera persona y entre c
 | Vie 18 · 12 hs, 21 hs y 23:59 | **POST-4** | Cierre | «Lo arranco en enero.» | Enero arranca el 1. Podés arrancarlo en cero o con clientes que ya te pagan. |
 | Sáb 19 | Suelta | Cierre, sin CTA | — | «Se cerró.» |
 
-> **Si el registro abre otro día,** el ANUNCIO va la noche anterior a que abra y la nutrición se corre: NUT-1 a NUT-8 se pueden comprimir en menos días sacando NUT-5 (su idea vuelve en NUT-7). NUT-3 tiene que quedar siempre: es el único día sin CTA.
+> **La adquisición arranca el domingo 06/12** (confirmado el 03/12): el ANUNCIO sale esa noche y desde ahí todas las historias con CTA mandan al registro. La landing tiene que estar actualizada para el 15/12 antes de que salga.
 
 ---
 
@@ -403,7 +403,7 @@ Las creencias son las que llegaron a la caja. Cada una es un par: la captura de 
 | «Ya pagué otra mentoría.» | No te digo «venís bien»: me meto en tu tienda. | «Te entiendo, muchos llegaron así. La diferencia es que acá me meto en tu tienda con vos, con tus números.» |
 | «No sé nada de Meta.» | Arrancás desde tu escalón. | «Tranqui. La mitad de los que entran no sabían. Por eso arrancamos por el producto, no por el anuncio.» |
 | «En Argentina nadie se suscribe.» | 3.943 activos y 7,2% de bajas, con la captura. | «Yo también lo pensaba. Tengo 3.943. En Argentina. Se me va el 7,2%.» |
-| «No tengo la plata ahora.» | Lo vemos en la llamada. | «Escribime igual. En la llamada vemos tu situación y qué opción te sirve.» (Si la financiación está confirmada, se nombra; si no, solo esto.) |
+| «No tengo la plata ahora.» | Lo vemos en la llamada. | «Escribime igual. En la llamada vemos tu situación y qué opción te sirve.» (La financiación no se nombra.) |
 | «Si toco el modelo, rompo lo que hoy vende.» | No tocás nada: va al lado. | «Tiene sentido tenerle miedo. Pero no tocás nada de lo que hoy te vende: esto va al lado.» |
 
 **Cierre de la secuencia:** texto: «si tenés otra, escribime. y si ya lo tenés claro, aplicá. cierra mañana, viernes 18, a las 23:59.» + sticker de link a `/aplication`.
@@ -424,7 +424,7 @@ Las creencias son las que llegaron a la caja. Cada una es un par: la captura de 
 | 2 | Por qué tiene sentido | **Foto + texto**, en el escritorio. | **Qué cuenta:** que es lo que más falta: no la información, sino alguien que mire tu caso y te diga qué haría. **Algo así:** «Es lo que más falta. Información sobra. Lo que no tenés es alguien que mire tu caso y te diga "yo haría esto".» |
 | 3 | Por dentro | Captura del campus por dentro, de lejos y sin que se lea. Texto: «esto es génesis por dentro.» `[CARGAR: captura del campus]` | — |
 | 4 | Por dentro | **Foto + texto**, la misma toma. | **Qué cuenta:** que lo aplicás vos en tu marca, con él al lado; el chat 1 a 1 y los encuentros cada semana; que arranca con la revisión 1 a 1 de tu producto o tu tienda. **Algo así:** «Lo aplicás vos en tu marca, conmigo al lado. Me escribís por chat cuando te trabás y nos vemos todas las semanas. Y arrancamos revisando tu producto o tu tienda, uno a uno.» |
-| 5 | Bonus | Texto: «los primeros 10 que entran se llevan además un bonus de USD 1.000.» Si se sabe el número real, abajo: «quedan [N].» `[CARGAR: número real]` | — |
+| 5 | Bonus | Texto: «los primeros 10 que entran se llevan además un bonus de USD 1.000.» (Vale para Lite y para OS.) Si se sabe el número real, abajo: «quedan [N].» `[CARGAR: número real]` | — |
 | 6 | CTA | Texto: «cierra mañana, viernes 18, a las 23:59. aplicá acá» + sticker de link a `/aplication`. | — |
 
 **Al terminar tiene que pensar:** «No voy a estar decidiendo solo.»
@@ -491,13 +491,19 @@ Nada obligatorio: todo es foto + texto. Si prefiere grabar, las historias con **
 - **Ya están:** el panel (`../../../landing/ventas/marca-panel.webp`) y los dashboards de alumnos 04, 05, 06 y 07 (`../../../testimonios/alumnos/`).
 - **En el momento:** las respuestas de las cajas, los resultados de las encuestas, los DMs con ADENTRO, la sala, el chat de la clase, los que entraron y los bonus que quedan.
 
+## Decisiones (03/12)
+
+| Tema | Decisión |
+| --- | --- |
+| Arranque de la adquisición | Domingo 06/12. El ANUNCIO sale esa noche. |
+| Palabra clave | ADENTRO, sin choque con las palabras de los reels en ManyChat. |
+| Regalos 1 a 3 | Ya existen. Se pueden nombrar desde NUT-2. |
+| Financiación | No se nombra en las historias, tampoco en las objeciones del 17/12. |
+| Bonus de USD 1.000 | Vale para los primeros 10 que entran, a Lite o a OS. |
+
 ## Para confirmar
 
-1. **Cuándo abre el registro.** El calendario asume que abre el domingo 06/12 a la noche (el ANUNCIO). Hoy la landing todavía dice 17/11.
-2. **Palabra clave.** Se mantiene ADENTRO, como el 17/11. Hay que chequear que la automatización de ManyChat no choque con las palabras de los reels de esa semana (ROADMAP, CPA, FILTRO, CREATIVOS, MILLÓN).
-3. **¿El link de la clase va en historias desde las 17:50?** Igual que el 17/11: con el link directo, el que no se anotó entra sin quedar medido.
-4. **Quién sube las historias durante la clase.**
-5. **Financiación:** si está confirmada, se nombra en POST-2; si no, solo «lo vemos en la llamada».
-6. **Los regalos 1 y 3 tienen que existir** antes del 08/12 (NUT-2 nombra el agente filtro) y del 12/12 (NUT-6 nombra el sistema de creativos). Si no existen, esas líneas se sacan del CTA.
-7. **El bonus de USD 1.000 aplica también a OS?** POST-3 lo dice para «los primeros 10 que entran», sin distinguir.
-8. **La frase de POST-3** («qué decisión tomarías?») viene del onboarding: confirmar que se puede atribuir a alguien que trabaja con Manu.
+1. **La landing del 15/12** tiene que estar arriba el domingo 06/12 antes del ANUNCIO: hoy todavía dice 17/11. Sin eso no hay `[LINK REGISTRO]`.
+2. **¿El link de la clase va en historias desde las 17:50?** Igual que el 17/11: con el link directo, el que no se anotó entra sin quedar medido.
+3. **Quién sube las historias durante la clase.**
+4. **La frase de POST-3** («qué decisión tomarías?») viene del onboarding: confirmar que se puede atribuir a alguien que trabaja con Manu.
