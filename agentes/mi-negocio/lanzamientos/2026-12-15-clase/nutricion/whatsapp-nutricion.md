@@ -174,7 +174,7 @@ Beats, en este orden:
 
 🖼️ Captura w4083_0.jpg · 18/11 · $209.996 · 4 pedidos
 
-> 18/11, su primer día fuerte. 4 pedidos
+> 18/11, su primer día. 4 pedidos
 
 🖼️ Captura w4463_0.jpg · 02/12 · $1,8M · 27 pedidos
 
@@ -187,17 +187,6 @@ Beats, en este orden:
 > no salieron a buscar un winner. siguieron el orden: primero el producto, después validar, después escalar estable
 >
 > eso es lo que te conté en el video de hoy ☝🏻
-
-### 21:30 · 📝 Cierre y adelanto de mañana
-
-> ya me llegaron un montón de escalones jaja
->
-> la mayoría está en el [ESCALONES QUE MÁS LLEGARON: completar con lo que respondieron]. mañana es para ustedes
->
-> te muestro por qué el producto que elegís el primer día decide si tu marca dura o se cae al mes 👀
->
-> 🚨 clase: martes 15, 18 hs 🚨
-> agendala 👉 [LINK CALENDARIO]
 
 ---
 

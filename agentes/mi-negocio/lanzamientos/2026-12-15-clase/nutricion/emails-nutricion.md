@@ -115,7 +115,7 @@ Mañana te cuento el error que comete casi todo el que arranca.
 
 Manu
 
-P.D. Hace un mes, Tiago y Santi no tenían producto. El 18/11 cerraron su primer día fuerte: 4 pedidos. El 2/12 me escribieron «1,8 M terminamos hoy», y abajo: «sin acelerar los procesos para lograr algo estable». No buscaron un winner: siguieron el orden.
+P.D. Hace un mes, Tiago y Santi no tenían producto. El 18/11 cerraron su primer día: 4 pedidos. El 2/12 me escribieron «1,8 M terminamos hoy», y abajo: «sin acelerar los procesos para lograr algo estable». No buscaron un winner: siguieron el orden.
 
 [CAPTURA: Tiago y Santi · 02/12 · $1,8M · 27 pedidos (w4463_0)]
 

@@ -28,7 +28,7 @@ Las wins del Discord de Genesis OS (artifact «Casos de éxito del Discord Genes
 ### W1 · Tiago y Santi · de no tener producto a $1,8M en un día
 
 - **Antes:** entraron en la etapa «sin producto».
-- **18/11:** primer día fuerte. $209.996 · 4 pedidos. «se cambió el mp y se prendió la campaña». Captura `w4083_0.jpg`.
+- **18/11:** primer día. $209.996 · 4 pedidos. «se cambió el mp y se prendió la campaña». Captura `w4083_0.jpg`.
 - **30/11 y 01/12:** $1M (15 pedidos) y $1,4M (21 pedidos). «así cerramos ayer, 25% margen a seguir laburando, vamos a mandar a fabricar / escalar progresivo». Capturas `w4414_0.jpg`, `w4415_0.jpg`.
 - **02/12:** «sin acelerar los procesos para lograr algo estable» y «1,8 M terminamos hoy.» $1,8M · 27 pedidos. Captura `w4463_0.jpg`.
 - **Qué prueba:** el orden de los escalones. Y es exactamente la promesa del avatar Lite: el primer millón por día estable.
@@ -87,7 +87,7 @@ Cada win se puede mandar como texto + capturas (está armado en `whatsapp-nutric
 
 > Te quiero mostrar algo que me mandaron Tiago y Santi, dos chicos que trabajan conmigo.
 > Cuando entraron, no tenían producto. Es decir, estaban en el escalón uno de lo que te mostré hoy.
-> Mirá. Este es el 18 de noviembre: 4 pedidos, 209 mil pesos. Su primer día fuerte.
+> Mirá. Este es el 18 de noviembre: 4 pedidos, 209 mil pesos. Su primer día.
 > Y este es el 2 de diciembre: un millón ochocientos mil pesos en un día. 27 pedidos. Dos semanas después.
 > Y lo que más me gustó no es el número. Es lo que escribieron abajo: «sin acelerar los procesos para lograr algo estable».
 > La realidad es que no salieron a buscar un winner. Siguieron el orden: primero el producto, después validar, después escalar estable. Y ya está.
