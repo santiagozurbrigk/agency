@@ -70,7 +70,7 @@
   "info": [
    "Creencias que se rompen: «No sé por dónde empezar» · «Tengo que encontrar un winner».",
    "Objetivo: que cada uno vea en qué escalón está y que el winner no es el objetivo.",
-   "Regalo: ninguno. El día 1 es solo contenido: el video y los 5 escalones."
+   "Regalo: ninguno. El día 1 es solo contenido: el video. Los 5 escalones se explican en el video; no se mandan aparte en el grupo."
   ],
   "msgs": [
    {
@@ -104,16 +104,6 @@
    },
    {
     "k": "text",
-    "text": "los 5 escalones 👇\n\n1 · elegir el producto\n2 · validarlo y lanzarlo\n3 · escalar estable\n4 · escalar sin depender de los creativos\n5 · clientes que te compran todos los meses",
-    "t": "19:05"
-   },
-   {
-    "k": "text",
-    "text": "fijate en cuál estás y mandame el número por privado ⬇️⬇️⬇️\n\nte leo yo 🫡",
-    "t": "19:05"
-   },
-   {
-    "k": "text",
     "text": "pov: hace un mes tiago y santi no tenían producto",
     "t": "20:30"
    },
@@ -139,7 +129,7 @@
    },
    {
     "k": "text",
-    "text": "y lo que más me gustó no es el número. es lo que escribieron: «sin acelerar los procesos para lograr algo estable»\n\nno salieron a buscar un winner. siguieron el orden: primero el producto, después validar, después escalar estable\n\nesos son los escalones de hoy ☝🏻",
+    "text": "y lo que más me gustó no es el número. es lo que escribieron: «sin acelerar los procesos para lograr algo estable»\n\nno salieron a buscar un winner. siguieron el orden: primero el producto, después validar, después escalar estable\n\neso es lo que te conté en el video de hoy ☝🏻",
     "t": "20:30"
    },
    {

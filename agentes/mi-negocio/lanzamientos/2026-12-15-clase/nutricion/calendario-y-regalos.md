@@ -48,7 +48,7 @@ Base de `whatsapp-nutricion.md` y `emails-nutricion.md`. Versión 1 del 02/12/20
 | Día | Creencia que se rompe (narrativa) | Regalo del día | Mail (08:30) | Grupo (12:00 · **19:00** · 21:30) |
 |---|---|---|---|---|
 | 0 · al registrarse | — | (Ninguno. Se pide responder con el escalón) | Confirmación | Bienvenida fijada |
-| 1 · Mié 9/12 | 1 «No sé por dónde empezar» · 2 «Tengo que encontrar un winner» | Sin regalo (el día 1 es solo contenido: video + los 5 escalones) | Hay un orden y casi todos lo hacen al revés | Tanda + mapa + «mandame tu escalón» |
+| 1 · Mié 9/12 | 1 «No sé por dónde empezar» · 2 «Tengo que encontrar un winner» | Sin regalo (el día 1 es solo contenido: el video) | Hay un orden y casi todos lo hacen al revés | Tanda + mapa + «mandame tu escalón» |
 | 2 · Jue 10/12 | 3 «Primero testeo y después armo la marca» | 🆕 **Las 7 preguntas antes de testear un producto** | El producto que elegís ya es la marca | Tanda + checklist |
 | 3 · Vie 11/12 | 4 «Tengo miedo de perder mis ahorros» · 5 «Ya pagué una mentoría y no me sirvió» | ♻️ **La calculadora de cuánto ganás de verdad en cada venta** (la calculadora RI, SAS y SRL) | No era falta de esfuerzo | Tanda + alumnos + calculadora |
 | 4 · Sáb 12/12 | 6 «Para vivir de esto tengo que vender más» | ♻️ **La cuenta de cuánto te entra el mes que viene** (el simulador) | Cuánto entra el mes que viene | Tanda + cuenta 5% → 45% + simulador **por privado con «SIMULADOR»** (respuesta automática) |

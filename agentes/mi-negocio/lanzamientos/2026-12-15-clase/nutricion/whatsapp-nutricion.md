@@ -100,7 +100,7 @@ Si el grupo se recicla (el del 17/11), **antes** de la bienvenida van estos dos,
 
 **Creencias que se rompen:** «No sé por dónde empezar» · «Tengo que encontrar un winner».
 **Objetivo:** que cada uno vea en qué escalón está y que el winner no es el objetivo.
-**Regalo:** ninguno. El día 1 es solo contenido: el video y los 5 escalones.
+**Regalo:** ninguno. El día 1 es solo contenido: el video. Los 5 escalones se explican en el video; no se mandan aparte en el grupo.
 
 ### 12:00 · 📝 Gancho del día
 
@@ -166,20 +166,6 @@ Beats, en este orden:
 >
 > y a eso le aplicamos el modelo de suscripción, para asegurarnos de que ese cliente nos vuelva a comprar
 
-### 19:05 · 📝 Los 5 escalones (sin regalo: el día 1 es solo contenido)
-
-> los 5 escalones 👇
->
-> 1 · elegir el producto
-> 2 · validarlo y lanzarlo
-> 3 · escalar estable
-> 4 · escalar sin depender de los creativos
-> 5 · clientes que te compran todos los meses
-
-> fijate en cuál estás y mandame el número por privado ⬇️⬇️⬇️
->
-> te leo yo 🫡
-
 ### 20:30 · 🖼️ Win de la comunidad: Tiago y Santi
 
 **Si Manu lo manda en video:** idea V1 en `wins-discord.md` (reemplaza a estos mensajes).
@@ -200,7 +186,7 @@ Beats, en este orden:
 >
 > no salieron a buscar un winner. siguieron el orden: primero el producto, después validar, después escalar estable
 >
-> esos son los escalones de hoy ☝🏻
+> eso es lo que te conté en el video de hoy ☝🏻
 
 ### 21:30 · 📝 Cierre y adelanto de mañana
 
