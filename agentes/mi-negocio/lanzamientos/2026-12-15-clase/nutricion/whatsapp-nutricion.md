@@ -172,11 +172,11 @@ Beats, en este orden:
 
 > pov: hace un mes tiago y santi no tenían producto
 
-🖼️ Captura 18/11 · $209.996 · 4 pedidos (w4083_0)
+🖼️ Captura w4083_0.jpg · 18/11 · $209.996 · 4 pedidos
 
 > 18/11, su primer día fuerte. 4 pedidos
 
-🖼️ Captura 02/12 · $1,8M · 27 pedidos (w4463_0)
+🖼️ Captura w4463_0.jpg · 02/12 · $1,8M · 27 pedidos
 
 > 02/12: «1,8 M terminamos hoy»
 >
@@ -284,7 +284,7 @@ Beats:
 
 > mirá lo que me mandó andrés al canal 👇
 
-🖼️ Reporte 02/11 · 94 órdenes · $6,6M · ganancia $1,6M · 24,5% (w0516_0)
+🖼️ Captura w0516_0.jpg · Reporte 02/11 · 94 órdenes · $6,6M · ganancia $1,6M · 24,5%
 
 > «me quedé ahiii de las 100» jaja
 >
@@ -366,15 +366,15 @@ Beats:
 
 > mirá lo que pasa cuando un alumno aprende a mirar el margen desde el día 1 👇
 
-🖼️ Dashboard del alumno · $1,7M · 43,6% (07)
+🖼️ Captura alumno-07.jpg · Dashboard del alumno · $1,7M · 43,6%
 
 > arrancó de cero. 1,7 millones en un día con 43% de margen
 
-🖼️ Dashboard del alumno · $10,4M · 32,5% (05)
+🖼️ Captura alumno-05.jpg · Dashboard del alumno · $10,4M · 32,5%
 
 > otro. 10,4 millones con 32%
 
-🖼️ José · 1/11 · 810 órdenes · $45,0M (jose-07)
+🖼️ Captura w0106_0.jpg · José · 1/11 · 810 órdenes · $45,0M
 
 > y josé, un día de cyber. 810 pedidos y 45 millones 🐐
 
@@ -400,11 +400,11 @@ Beats:
 >
 > nico entró facturando unos 40 millones por mes. cuando le preguntamos su traba escribió: «margen de ganancia bajo y otros días pérdida»
 
-🖼️ Captura #wins 31/10 · $4,06M · 61 pedidos (w0373_0)
+🖼️ Captura w0373_0.jpg · #wins 31/10 · $4,06M · 61 pedidos
 
 > a las dos semanas: «aumenté las ventas al doble y salí de break even»
 
-🖼️ Captura 07/11 · 52 órdenes · $3,3M · ganancia $998,7K · 30,6% (w2795_0)
+🖼️ Captura w2795_0.jpg · 07/11 · 52 órdenes · $3,3M · ganancia $998,7K · 30,6%
 
 > y una semana después: «casi llego al palo profit por primera vez»
 >
@@ -523,13 +523,13 @@ Beats:
 >
 > así que mirá la línea de abajo de estos dos 👇
 
-🖼️ Julián · octubre · $50,8M · profit $11,7M · 23,1% (w0387_0)
+🖼️ Captura w0387_0.jpg · Julián · octubre · $50,8M · profit $11,7M · 23,1%
 
 > julián, octubre: 50,8 millones. le quedaron 11,7. 23,1% de margen
 >
 > y lo que escribió: «más allá del número, me quedo con todo lo que aprendí»
 
-🖼️ Lionel · octubre · $161,2M · ganancia $34,2M · 21,2% (w0389_0)
+🖼️ Captura w0389_0.jpg · Lionel · octubre · $161,2M · ganancia $34,2M · 21,2%
 
 > lionel, octubre: 161 millones. ganancia: 34,2 millones
 
@@ -674,11 +674,11 @@ Beats, con la pantalla:
 
 > ayer dije esto, así que acá va
 
-🖼️ José · 1/11 · 810 órdenes · $45,0M (jose-07)
+🖼️ Captura w0106_0.jpg · José · 1/11 · 810 órdenes · $45,0M
 
 > pov: josé un día de cyber 🐐
 
-🖼️ José · 1–30/11 · 17.092 órdenes · $1.000,3M (w0317_0)
+🖼️ Captura w0317_0.jpg · José · 1–30/11 · 17.092 órdenes · $1.000,3M
 
 > y así cerró noviembre. mil millones en un mes
 >
@@ -719,15 +719,15 @@ Beats, con la pantalla:
 >
 > esto es lo que me mandaron al canal de wins en noviembre 👇
 
-🖼️ Alan · $1,5M · 24 órdenes · 16,95% (w0382_0)
+🖼️ Captura w0382_0.jpg · Alan · $1,5M · 24 órdenes · 16,95%
 
 > alan: «no salía de las 8/10 ventas antes de ingresar». ese día, 24
 
-🖼️ Santi · cyber 2–4/11 · $8,6M · ganancia $2,1M · 24,4% (w0381_0)
+🖼️ Captura w0381_0.jpg · Santi · cyber 2–4/11 · $8,6M · ganancia $2,1M · 24,4%
 
 > santi: «así cerramos el cyber por acá». 2,1 millones de ganancia en 3 días
 
-🖼️ Santi y Santi · 26/11 · $4,9M · ganancia $1,0M · 20,8% (w1202_0)
+🖼️ Captura w1202_0.jpg · Santi y Santi · 26/11 · $4,9M · ganancia $1,0M · 20,8%
 
 > y santi y santi: un millón de ganancia en un día
 
