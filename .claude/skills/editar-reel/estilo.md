@@ -119,14 +119,21 @@ Qué es cada cosa:
 - **Si Manu está mostrando algo en pantalla —un iPad, una Mac, lo que sea— no va ninguna animación
   encima.** Que se vea cómo lo muestra él. Vale sobre todo para los regalos, que los abre en la
   tablet, pero también para cualquier otra cosa que esté enseñando.
-- **Cuando nombra su marca y da sus números, va la captura de su panel** en mitad y mitad
+- **Cuando nombra su marca y da sus números, va la captura de su panel**
   (`agentes/mi-negocio/ventas/oferta-genesis-img/manu-panel-compacto.webp`: 3943 suscripciones
   activas, 1626 nuevos, 275.2M de ingresos recurrentes, 7,2% de cancelaciones). Reemplaza a las
   tarjetas de cifra: si está el panel, no van las tarjetas.
+- **La captura va FLOTANDO sobre la cabeza, nunca partiendo la pantalla en dos.** La cámara sigue
+  a pantalla completa y la captura se apoya encima, con esquinas redondeadas y una sombra suave,
+  entrando y saliendo con un fundido de 0,35 s. Hay que medir en qué fila arranca la cabeza en ese
+  tramo y dimensionarla para que le quede aire: nunca rozarla.
 
 ## Cuándo hago zoom
 
 ## El hook
+
+- **El cartel del hook no va si le tapa la cara.** Cuando está parado y lejos de cámara, la caja
+  le cae justo encima: ahí no va. Antes de dejarlo, mirar la foto del segundo 0,3.
 
 ## Motion graphics
 
@@ -151,6 +158,9 @@ Qué es cada cosa:
 
 ## Lo que no quiero nunca
 
+- **Segundos muertos al final.** El video termina unas décimas después de la última palabra, no
+  dos segundos después. Se mide dónde cae la energía del audio y se corta ahí.
+
 - **Cuadros inventados.** Cada video se entrega en los fps con los que se grabó: los VSL a 60, los
   verticales de teléfono a 30, la cámara 4K a 25. Nada de subir a 60 duplicando cuadros: el archivo
   diría 60 fps pero no se vería más fluido, y en la cámara de 25 el patrón queda desparejo
@@ -158,6 +168,9 @@ Qué es cada cosa:
 
 ## Correcciones
 
+- 2026-12-03 · la captura partía la pantalla en dos, el cartel del hook le tapaba la cara y
+  sobraban 2,2 s al final · quedaron las tres reglas en *Cuándo cambio de plano*, *El hook* y
+  *Lo que no quiero nunca*.
 - 2026-12-03 · animaciones encima de lo que Manu muestra en la tablet, y faltaba su panel cuando da
   los números · quedaron las dos reglas en *Cuándo cambio de plano*.
 - 2026-12-03 · cortes que arrancan con él mirando el guión · quedó la regla en *Cómo corto*.

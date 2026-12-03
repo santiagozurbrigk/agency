@@ -64,7 +64,7 @@
   {
    "n": 11,
    "in": 387.54,
-   "out": 394.7,
+   "out": 392.75,
    "texto": "Pero bueno, si te anotas acá abajo te puedes registrar a la clase y ahí es donde te voy a dar todos los regalos."
   }
  ],
@@ -72,18 +72,7 @@
   {
    "t": 0,
    "plano": "cam",
-   "por": "arranque"
-  },
-  {
-   "cue": "yo hoy en día aplico",
-   "plano": "split",
-   "broll": "panel-manu.png",
-   "por": "prueba: son sus numeros, el panel los muestra mientras los dice"
-  },
-  {
-   "cue": "Y esto me funciona",
-   "plano": "cam",
-   "por": "vuelve a la cara cuando deja los numeros"
+   "por": "camara todo el tiempo; el panel va flotando encima, sin partir la pantalla"
   }
  ],
  "zooms": [
@@ -100,9 +89,7 @@
    "por": "veredicto final antes de los regalos"
   }
  ],
- "hook": {
-  "texto": "Lo que hicieron AG1, Grüns y IM8"
- },
+ "hook": null,
  "cta": null,
  "graficos": []
 }
