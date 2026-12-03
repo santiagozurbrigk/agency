@@ -27,7 +27,7 @@ Todos los videos y audios de Manu para el grupo de WhatsApp, día por día: de q
 | Mar 15 | 14:00 | «Si ya viste mil clases, esta es para vos» | Nota de voz (audio) | 1–2 min | Sí |
 | Mar 15 | 17:00 | Los 3 regalos pasando en pantalla | Grabación de pantalla, sin voz | 10 s | Sí |
 | Mar 15 | 20:00 | Gracias + regalos por privado («REGALOS») | Nota de video, cansado y feliz | 40–60 s | Sí |
-| [Cierre] | 12:30 | V7 · Tiago y Santi: la última captura | Pantalla + cara | 60–90 s | Opcional |
+| Vie 18 (cierre) | 12:30 | V7 · Tiago y Santi: la última captura | Pantalla + cara | 60–90 s | Opcional |
 
 ## Cuándo grabar (4 tandas)
 
@@ -36,7 +36,7 @@ Todos los videos y audios de Manu para el grupo de WhatsApp, día por día: de q
 | **1 · Antes de arrancar** | Hasta el lunes 7/12 | Los 2 videos largos (días 1 y 5) y las 3 notas de video (días 2, 3 y 4) | ~1 h 30 con repeticiones |
 | **2 · Wins (opcional)** | Hasta el martes 8/12, con los permisos ya pedidos | V1 a V6, una toma por win con la captura en pantalla | ~45 min |
 | **3 · Día de la clase** | Lunes 14 a la noche o martes temprano | Selfie de las 12:00, audio de las 14:00 y video de 10 s de los regalos | ~20 min |
-| **4 · En vivo** | Lunes 14 de 17 a 18, martes 15 al cerrar y el día antes del cierre | Respuestas del grupo abierto, nota del cierre y V7 con la captura más nueva | Lo que dure |
+| **4 · En vivo** | Lunes 14 de 17 a 18, martes 15 al cerrar y el jueves 17, el día antes del cierre | Respuestas del grupo abierto, nota del cierre y V7 con la captura más nueva | Lo que dure |
 
 **Para todas las tomas:** mismo lugar y luz toda la semana (o un cambio de remera por día, como en los ads). Nombre de la tienda y del producto tapados en cualquier captura o panel. Números dichos enteros y en pesos («275 millones de pesos»). Modo Manu: «es decir», «la realidad es que», «y ahora pensá al revés», «así que nada», «te veo ahí».
 
@@ -152,13 +152,13 @@ Todos los videos y audios de Manu para el grupo de WhatsApp, día por día: de q
 - **Cómo se graba:** nota de video redonda, apenas termina la clase, cansado y feliz.
 - **Guion:** «Genteee, gracias de verdad a todos los que se bancaron la clase hasta el final. Lo que más me gusta es que se vayan con cosas para aplicar mañana mismo, no con teoría. Así que nada, los regalos se los paso por privado: mándenme "REGALOS", cuéntenme qué número de la clase les voló la cabeza y se los mando uno por uno. Gracias, gente.»
 
-## Día de cierre · [FECHA DE CIERRE]
+## Día de cierre · Viernes 18/12
 
 ### 12:30 · V7 · Tiago y Santi, la última captura · 60–90 s · opcional
 
-- **De qué es:** hace un mes no tenían producto; hoy cierran días de [NÚMERO]. «¿Dónde estarías vos dentro de un mes si arrancás hoy?» Hoy cierra Génesis.
+- **De qué es:** hace un mes no tenían producto; hoy cierran días de [NÚMERO]. «¿Dónde estarías vos dentro de un mes si arrancás hoy?» Hoy a las 23:59 cierra Génesis.
 - **Qué se ve:** la captura más nueva que manden al canal, al lado de la del 18/11.
-- **Cuándo grabar:** el día antes del cierre, con la captura actualizada.
+- **Cuándo grabar:** el jueves 17, el día antes del cierre, con la captura actualizada.
 - **Guion:** `wins-discord.md` → V7.
 
 ---

@@ -35,14 +35,15 @@ while i<len(lines):
         mode=None; cur['msgs'].append({'k':'sep','text':'Después de la clase'}); i+=1; continue
     if l.startswith('### Antes'): i+=1; continue
     m=re.match(r'^(?:### |\*\*)(.+?)(?:\*\*)?$',l)
-    hm=re.match(r'^(?:### |\*\*)((?:\d{1,2}:\d{2}(?: a \d{1,2}:\d{2})?|Al cerrar|30 minutos después|Esa noche|Miércoles 16/12 · \d+:\d+|Jueves 17/12 · \d+:\d+|\[FECHA DE CIERRE\] · \d+:\d+))\s*·?\s*(.*?)(?:\*\*)?$',l)
+    hm=re.match(r'^(?:### |\*\*)((?:\d{1,2}:\d{2}(?: a \d{1,2}:\d{2})?|Al cerrar|30 minutos después|Esa noche|Miércoles 16/12 · \d+:\d+|Jueves 17/12 · \d+:\d+|Viernes 18/12 · \d+:\d+|\[FECHA DE CIERRE\] · \d+:\d+))\s*·?\s*(.*?)(?:\*\*)?$',l)
     if l.startswith(('### ','**')) and hm:
         if pending_video and not pending_video.get('long'): add(dict(pending_video)); pending_video=None
         t=hm.group(1); rest=hm.group(2)
         mm=re.search(r'(\d{1,2}:\d{2})',t); 
         time=mm.group(1) if mm else t
-        if 'Miércoles 16' in t: cur['msgs'].append({'k':'date','text':'Miércoles 16 de diciembre'})
+        if 'Miércoles 16' in t and not any(x.get('text')=='Miércoles 16 de diciembre' for x in cur['msgs']): cur['msgs'].append({'k':'date','text':'Miércoles 16 de diciembre'})
         if 'Jueves 17' in t: cur['msgs'].append({'k':'date','text':'Jueves 17 de diciembre'})
+        if 'Viernes 18' in t and not any(x.get('text','').startswith('Viernes 18') for x in cur['msgs']): cur['msgs'].append({'k':'date','text':'Viernes 18 de diciembre · cierra a las 23:59'})
         if 'FECHA DE CIERRE' in t and not any(x.get('text')=='[Fecha de cierre]' for x in cur['msgs']): cur['msgs'].append({'k':'date','text':'[Fecha de cierre]'})
         if t in ('Al cerrar','30 minutos después','Esa noche'): time={'Al cerrar':'19:35','30 minutos después':'20:05','Esa noche':'22:00'}[t]
         if '🎥' in rest:

@@ -20,8 +20,14 @@ Todos los mensajes del grupo, del miércoles 9/12 al post-clase. Versión 2 del 
 5. **El simulador se pide por privado** con la palabra «SIMULADOR» (genera la conversación 1 a 1) y se lleva a la clase: «tené a mano lo que te dio».
 6. **Links cortos propios:** [LINK CLASE] = applygenesis.com/zoom (redirige al Zoom; el link del grupo no cambia aunque cambie la reunión) y [LINK CALENDARIO] = applygenesis.com/calendario (agenda la clase). **Un link por mensaje y siempre con contexto.** El de la clase aparece desde 1 hora antes.
 7. **En vivo, nunca un «entren» suelto:** captura del Zoom + @all + qué estamos mostrando o qué viene + lo que te perdés + 👉 link, y un @all aparte.
-8. **Dos pasos numerados para aplicar** y un **cierre con palabra clave** («REGALOS») para los regalos por privado.
-9. **Al día siguiente, el caso** con captura + «muchos me lo estuvieron pidiendo» + ❌ + la repetición.
+8. **Un solo paso para aplicar** (la aplicación; el equipo contacta) y un **cierre con palabra clave** («REGALOS») para los regalos por privado.
+9. **Al día siguiente, el caso** con captura + «muchos me lo estuvieron pidiendo» + ❌ + la aplicación.
+
+**Versión 3 (alineado con los anuncios del 15/12):**
+
+- **Los ganchos de los anuncios vuelven en el grupo:** a las 12:00 de los días 1 a 5 (y a las 19:00 del día 6) va la frase de un anuncio de adquisición (`ads/guiones-ads.md`), el día que se rompe esa creencia. Así el que entró por ese anuncio reconoce lo que lo trajo.
+- **Los datos confirmados de `ads/post-clase-y-vsl.md`:** cierre el **viernes 18/12 a las 23:59**, repetición hasta el cierre, un solo paso (aplicar), regalo 4 (revisión 1 a 1 de tu producto o tu tienda, para todos los que entran) y regalo 5 (USD 1.000 para los primeros 10). Destinos: dominio de la landing + `/aplication` y + `/replay`.
+- **El post-clase va de la mano de los 3 anuncios post-clase:** repetición (mié 16), aplicación (mié 16 y jue 17) y último día (vie 18, con avisos a las 22:00, 23:00 y 23:45).
 
 **Lo que mantenemos nuestro** (Naza no lo tiene): los dashboards de alumnos, el grupo abierto con notas de video, el «no sé si debería mandar esto» y un regalo por día.
 
@@ -85,11 +91,19 @@ Si el grupo se recicla (el del 17/11), **antes** de la bienvenida va esto, una s
 
 ### 12:00 · 📝 Arranque
 
+**Gancho de los anuncios:** B3 y A5 (`ads/guiones-ads.md`). Es la frase que lo trajo al grupo: la retomamos el día que se rompe esa creencia.
+
 > genteee cómo va
 >
 > hoy arrancamos
 >
 > a las 19hs les dejo el primer video. son 10 minutos y toda la semana arranca por acá, véanlo entero
+
+> te enseñaron a pegar un producto. nunca te dijeron qué hacés el mes siguiente
+>
+> si querés vivir del ecom, un winner no te alcanza: te deja un buen mes
+>
+> hoy a las 19 te muestro por qué 👀
 
 ### 19:00 · 🎥 Video largo (10 min): «Por qué el winner no es lo que buscás»
 
@@ -195,6 +209,12 @@ Beats, en este orden:
 
 ### 12:00 · 📝 Recordatorio
 
+**Gancho de los anuncios:** A1 y Q1.
+
+> si tu último testeo tuvo buen CTR, buen CPC y cero ventas, no estuviste testeando: estuviste apostando tu plata
+>
+> todos te dicen que el mejor nicho es el de químicos. pero casi nadie le saca el máximo provecho
+
 > martes 15, 18 hs. clase en vivo: cómo facturo $275M por mes con clientes que me compran todos los meses, y cómo llegar a tu primer millón por día estable 🫡
 >
 > hoy a las 19 te dejo las 7 preguntas que me hago antes de testear cualquier producto 👀
@@ -292,6 +312,14 @@ Beats:
 **Regalo:** ♻️ La calculadora de cuánto ganás de verdad en cada venta.
 
 ### 12:00 · 📝 Recordatorio
+
+**Gancho de los anuncios:** A2 y B2.
+
+> sumá todo lo que gastaste en testeos estos últimos 3 meses
+>
+> ahora decime qué aprendiste con esa plata
+>
+> si la plata para arrancar es la que ahorraste, no la gastes buscando un winner
 
 > martes 15, 18 hs. clase privada en vivo
 >
@@ -399,6 +427,12 @@ Beats:
 **Regalo:** ♻️ La cuenta de cuánto te entra el mes que viene (el simulador), **por privado con la palabra «SIMULADOR»**.
 
 ### 12:00 · 📝 Recordatorio
+
+**Gancho de los anuncios:** B5 y O2.
+
+> tu sueldo tiene una sola cosa que tu ecommerce no tiene: sabés cuánto te entra el mes que viene
+>
+> y si facturás 50 palos por mes o más y a fin de mes no te podés pagar un sueldo, el problema no es la pauta
 
 > martes 15, 18 hs 🚨
 >
@@ -513,6 +547,14 @@ Beats:
 **Regalos:** ♻️ Los mensajes que hacen que tu cliente te vuelva a comprar solo · 🆕 Video: mi panel por dentro · Adelanto del video de Operaciones (se manda el lunes).
 
 ### 12:00 · 📝 Recordatorio
+
+**Gancho de los anuncios:** O5 y M5.
+
+> «manu, en argentina nadie se suscribe»
+>
+> «manu, el modelo de suscripción solo funciona en estados unidos»
+>
+> son las dos cosas que más me escribieron esta semana. hoy te las respondo con mi panel, no con un excel
 
 > domingo pero hay data igual jaja
 >
@@ -685,6 +727,8 @@ Beats, con la pantalla:
 
 ### 19:00 · 📝 Por qué ahora + resumen de la semana
 
+**Gancho de los anuncios:** M6 y M4.
+
 > una más antes de mañana
 >
 > «ya voy a tener tiempo de probarlo»
@@ -694,6 +738,8 @@ Beats, con la pantalla:
 > con clientes que te compran todos los meses es al revés. el primero se queda con ellos. y esa base no te la copia nadie
 >
 > en Argentina casi nadie vende así todavía. hoy estás a tiempo
+>
+> y si vas a arrancar en 2027 con tus ahorros, no lo hagas testeando a ciegas
 
 > para los que se sumaron recién, la semana en una cuenta 👇
 >
@@ -925,11 +971,11 @@ Lo maneja **[QUIÉN MANEJA EL GRUPO]**, desde el celu de Manu y en primera perso
 | Si se entrega un regalo en vivo | La entrega | «@all primer regalo entregado 🎁» «solo para los que están adentro 👉» + link + @all aparte |
 | Antes del Método B.A.S.E. (a la hora, aprox.) | La diapositiva anterior | «@all última llamada 🚪» «estamos por mostrar el Método B.A.S.E.: cómo se arma en tu marca paso a paso 👉» + link + @all aparte |
 | Mitad del B.A.S.E. | El B.A.S.E. | «@all con esta data podés cerrar el año de la mejor manera» «en serio te la vas a perder? 👉» + link + @all aparte |
-| La oferta en pantalla (**cuando aparece, no a una hora fija**) | La diapositiva de la oferta | «1 · @all estás listo para que tu marca tenga clientes que te compran todos los meses?» «Manu se mete en tu tienda y deciden juntos. hacé click y completá la aplicación 👇» + [LINK APLICACIÓN] |
-| 15 a 20 min después | — | «2 · @all querés saber cómo lo aplicaríamos en tu marca en particular?» «agendá tu llamada para revisar tu tienda 👇» + [LINK AGENDA] |
+| La oferta en pantalla (**cuando aparece, no a una hora fija**) | La diapositiva de la oferta | «@all estás listo para que tu marca tenga clientes que te compran todos los meses?» «completá la aplicación y mi equipo te contacta 👇» + [LINK APLICACIÓN] + @all aparte |
+| 15 a 20 min después (los bonus en pantalla) | La diapositiva de los bonus | «🎁 @all los que entran se llevan una revisión 1 a 1 de su producto o su tienda» «🎁 y los primeros 10, un bonus de USD 1.000» «⏰ cierra el viernes 18 a las 23:59. aplicá acá 👇» + [LINK APLICACIÓN] + @all aparte |
 | Cada aplicación | — | «bienvenido [NOMBRE] 🔥 ya aplicó. quedan [X] de los 10 bonus» (solo con permiso de cada uno) |
 
-**[DECIDIR] Los dos pasos (aplicación y agenda).** En Naza son dos formularios numerados, mandados a 1h30–2h de empezar, los dos con @all. Recomendación: hacerlo igual. Si no hay una agenda aparte, el paso 2 se saca y el 1 queda solo. El bonus de los primeros 10 (USD 1.000) va solo si se confirma en la clase. No se dice precio en el grupo.
+**Un solo paso: la aplicación** (confirmado en `ads/post-clase-y-vsl.md`). Se aplica con un formulario y el equipo contacta; qué oferta recibe cada uno se decide en la llamada. Los bonus: regalo 4, revisión 1 a 1 del producto o la tienda para todos los que entran; regalo 5, USD 1.000 para los primeros 10. Cierre: viernes 18/12 a las 23:59. No se dice precio en el grupo.
 
 ### Después de la clase
 
@@ -969,7 +1015,19 @@ Guion (modo Manu): «Genteee, gracias de verdad a todos los que se bancaron la c
 
 ### Post-clase
 
-**Miércoles 16/12 · 20:00 · 🖼️ El caso (patrón de Naza) + la repetición**
+Va de la mano de los 3 anuncios post-clase (`ads/post-clase-y-vsl.md`): **repetición** (mié 16 a vie 18, para los que no entraron), **aplicación** (mié 16 a vie 18, para los que estuvieron y no aplicaron) y **último día** (vie 18). Mismos datos en los tres lados: la repetición está hasta el cierre, se entra aplicando, revisión 1 a 1 para todos, USD 1.000 para los primeros 10, cierra el viernes 18 a las 23:59.
+
+**Miércoles 16/12 · 12:00 · 🔗 La repetición (anuncio de repetición)**
+
+> te anotaste y no pudiste entrar? tranqui, la dejé grabada 🚨
+>
+> 275 millones por mes con 40% de margen. la primera venta me deja 5%, desde la segunda 45%. eso es lo que mostré ayer
+>
+> la repetición está hasta el viernes 18 a las 23:59. después la saco
+>
+> 👉 [LINK REPETICIÓN]
+
+**Miércoles 16/12 · 20:00 · 🖼️ El caso (patrón de Naza) + la aplicación**
 
 Si hay otra clase, ese día se cambia el nombre del grupo a la próxima fecha (como hace Naza).
 
@@ -985,15 +1043,18 @@ Si hay otra clase, ese día se cambia el nombre del grupo a la próxima fecha (c
 > ❌ sin renovar creativos todos los días
 > ❌ sin frenar lo que hoy vendés
 
-> para los que no pudieron entrar 🚨
+> si estuviste y todavía no aplicaste, te hablo a vos
 >
-> acá está la repetición 👉 [LINK REPETICIÓN]
-
-> cópienlo y péguenlo en su marca
+> en génesis lo aplicás en tu marca, conmigo al lado y con los números de tu tienda. no te lo armo yo: lo armás vos, paso por paso, y yo me meto en tu tienda con vos
 >
-> después me agradecen jaja
+> 🎁 los que entran se llevan una revisión 1 a 1 de su producto o su tienda
+> 🎁 los primeros 10, un bonus de USD 1.000
+>
+> ⏰ cierra el viernes 18 a las 23:59
+>
+> 👉 [LINK APLICACIÓN]
 
-**Jueves 17/12 · 18:00 · La duda más repetida**
+**Jueves 17/12 · 18:00 · 📝 La duda más repetida**
 
 > paso rápido a aclarar
 >
@@ -1002,10 +1063,14 @@ Si hay otra clase, ese día se cambia el nombre del grupo a la próxima fecha (c
 > la suscripción no reemplaza a la compra única. va al lado, en paralelo. seguís vendiendo como hoy
 >
 > y si estás arrancando, la armás desde tu primer producto
->
-> los que no pudieron entrar tienen la repetición 👉 [LINK REPETICIÓN]
 
-**[FECHA DE CIERRE] · 12:30**
+> completás la aplicación y mi equipo te contacta. en la llamada vemos tu caso
+>
+> 👉 [LINK APLICACIÓN]
+>
+> los que no pudieron entrar tienen la repetición hasta mañana 👉 [LINK REPETICIÓN]
+
+**Viernes 18/12 · 12:30 · 🖼️ Último día (anuncio de último día)**
 
 **Si Manu lo manda en video:** idea V7 en `wins-discord.md`.
 
@@ -1013,21 +1078,50 @@ Si hay otra clase, ese día se cambia el nombre del grupo a la próxima fecha (c
 
 > hace un mes tiago y santi no tenían producto. esto me mandaron ayer
 
-> gente, hoy a la noche cierra Génesis
+> HOY CIERRA GÉNESIS 🚨
 >
-> quedan [LUGARES] lugares. si todavía no aplicaste, hoy es el día
+> hoy viernes 18, a las 23:59. cuando digo que cierra, cierra
+>
+> si estuviste en la clase o viste la repetición, ya sabés lo que hay adentro
+>
+> 🎁 revisión 1 a 1 de tu tienda para todos los que entran
+> 🎁 y los primeros 10, un bonus de USD 1.000
 >
 > 👉 [LINK APLICACIÓN]
 
-**[FECHA DE CIERRE] · 19:00**
+**Viernes 18/12 · 19:00 · 📝 Por qué cierra de verdad**
 
 > por qué cierra de verdad: lo trabajo 1 a 1 con cada marca, así que son pocos lugares a propósito
 >
 > la landing te la copian en dos días. tu base de clientes, no
 >
-> cierra hoy 👇
+> si no querés seguir arrancando cada mes de cero, completá la aplicación. mi equipo te contacta hoy 👇
 >
 > [LINK APLICACIÓN]
+
+**Viernes 18/12 · 22:00 · 📝 Quedan 2 horas**
+
+> ⏳ QUEDAN 2 HORAS
+>
+> a las 23:59 cierra la aplicación y se va la repetición
+>
+> 👉 [LINK APLICACIÓN]
+
+**Viernes 18/12 · 23:00 · 📝 1 hora**
+
+> ⏰ 1 HORA y cierra génesis
+>
+> el que entra hoy arranca enero con su producto o su tienda revisados conmigo, 1 a 1
+>
+> 👉 [LINK APLICACIÓN]
+
+**Viernes 18/12 · 23:45 · 📝 Últimos 15 minutos**
+
+> 🚨 15 MINUTOS
+>
+> último aviso, después no lo abro más hasta la próxima
+>
+> 👉 [LINK APLICACIÓN]
 
 ---
 
@@ -1046,6 +1140,7 @@ Si hay otra clase, ese día se cambia el nombre del grupo a la próxima fecha (c
 **Configurar antes del sábado 12/12:**
 - WhatsApp Business: respuestas automáticas a «SIMULADOR» y «REGALOS» (textos arriba). Si no se puede automatizar, dejarlas como respuestas rápidas.
 - Links cortos: applygenesis.com/zoom (redirige al Zoom) y applygenesis.com/calendario (agenda la clase).
+- Post-clase: [LINK APLICACIÓN] = dominio de la landing + `/aplication` y [LINK REPETICIÓN] = dominio de la landing + `/replay`. La repetición se baja el viernes 18 a las 23:59.
 
 **Para el lunes 14/12 a la noche:** las imágenes de las promesas (escalera, panel, zoom out del B.A.S.E., página de los regalos) y un meme «pov».
 
@@ -1056,4 +1151,4 @@ Si hay otra clase, ese día se cambia el nombre del grupo a la próxima fecha (c
 
 **Programable:** todos los textos de los días 1 a 6 y los recordatorios del día 7 hasta las 18:01.
 
-**Antes de empezar:** confirmar el grupo (se recicla o es nuevo), los links que faltan (clase, calendario, aplicación, agenda, repetición), si hay registrados de otros países (banderas) y quién maneja el grupo durante la clase.
+**Antes de empezar:** confirmar el grupo (se recicla o es nuevo), los links que faltan (clase, calendario; aplicación = dominio de la landing + `/aplication`; repetición = dominio de la landing + `/replay`), si hay registrados de otros países (banderas) y quién maneja el grupo durante la clase.

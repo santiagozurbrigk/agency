@@ -303,7 +303,7 @@
     "fields": [
      [
       "De qué es",
-      "hace un mes no tenían producto; hoy cierran días de [NÚMERO]. «¿Dónde estarías vos dentro de un mes si arrancás hoy?» Hoy cierra Génesis."
+      "hace un mes no tenían producto; hoy cierran días de [NÚMERO]. «¿Dónde estarías vos dentro de un mes si arrancás hoy?» Hoy a las 23:59 cierra Génesis."
      ],
      [
       "Qué se ve",
@@ -311,10 +311,10 @@
      ],
      [
       "Cuándo grabar",
-      "el día antes del cierre, con la captura actualizada."
+      "el jueves 17, el día antes del cierre, con la captura actualizada."
      ]
     ],
-    "guion": "Qué se ve: la captura más nueva que manden al canal [ACTUALIZAR el día anterior] al lado de la del 18/11.\n\nHoy cierra Génesis y te quiero mostrar la última captura que me mandaron Tiago y Santi.\nHace un mes no tenían producto. Hoy cierran días de [NÚMERO DE LA ÚLTIMA CAPTURA].\nY ahora pensá al revés: ¿dónde estarías vos dentro de un mes si arrancás hoy? ¿Y si no arrancás?\nAsí que nada, si todavía no aplicaste, el link está abajo. Hoy a la noche cierra.\n\nTEXTO DEBAJO\n«hace un mes no tenían producto. hoy cierra génesis 👇 [LINK APLICACIÓN]»"
+    "guion": "Qué se ve: la captura más nueva que manden al canal [ACTUALIZAR el día anterior] al lado de la del 18/11.\n\nHoy cierra Génesis y te quiero mostrar la última captura que me mandaron Tiago y Santi.\nHace un mes no tenían producto. Hoy cierran días de [NÚMERO DE LA ÚLTIMA CAPTURA].\nY ahora pensá al revés: ¿dónde estarías vos dentro de un mes si arrancás hoy? ¿Y si no arrancás?\nLos que entran se llevan una revisión 1 a 1 de su producto o su tienda, y los primeros 10, un bonus de USD 1.000.\nAsí que nada, si todavía no aplicaste, el link está abajo. Hoy a las 23:59 cierra, y cuando digo que cierra, cierra.\n\nTEXTO DEBAJO\n«hace un mes no tenían producto. HOY a las 23:59 cierra génesis 👇 [LINK APLICACIÓN]»"
    }
   ]
  },
@@ -448,7 +448,7 @@
    "Sí"
   ],
   [
-   "[Cierre]",
+   "Vie 18 (cierre)",
    "12:30",
    "V7 · Tiago y Santi: la última captura",
    "Pantalla + cara",
@@ -477,7 +477,7 @@
   ],
   [
    "4 · En vivo",
-   "Lunes 14 de 17 a 18, martes 15 al cerrar y el día antes del cierre",
+   "Lunes 14 de 17 a 18, martes 15 al cerrar y el jueves 17, el día antes del cierre",
    "Respuestas del grupo abierto, nota del cierre y V7 con la captura más nueva",
    "Lo que dure"
   ]

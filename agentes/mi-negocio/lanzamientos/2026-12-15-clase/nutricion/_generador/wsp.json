@@ -45,6 +45,11 @@
     "t": "12:00"
    },
    {
+    "k": "text",
+    "text": "te enseñaron a pegar un producto. nunca te dijeron qué hacés el mes siguiente\n\nsi querés vivir del ecom, un winner no te alcanza: te deja un buen mes\n\nhoy a las 19 te muestro por qué 👀",
+    "t": "12:00"
+   },
+   {
     "k": "video",
     "dur": "10 min",
     "title": "Por qué el winner no es lo que buscás",
@@ -109,6 +114,11 @@
    "Regalo: 🆕 Las 7 preguntas antes de testear un producto."
   ],
   "msgs": [
+   {
+    "k": "text",
+    "text": "si tu último testeo tuvo buen CTR, buen CPC y cero ventas, no estuviste testeando: estuviste apostando tu plata\n\ntodos te dicen que el mejor nicho es el de químicos. pero casi nadie le saca el máximo provecho",
+    "t": "12:00"
+   },
    {
     "k": "text",
     "text": "martes 15, 18 hs. clase en vivo: cómo facturo $275M por mes con clientes que me compran todos los meses, y cómo llegar a tu primer millón por día estable 🫡\n\nhoy a las 19 te dejo las 7 preguntas que me hago antes de testear cualquier producto 👀",
@@ -194,6 +204,11 @@
    "Regalo: ♻️ La calculadora de cuánto ganás de verdad en cada venta."
   ],
   "msgs": [
+   {
+    "k": "text",
+    "text": "sumá todo lo que gastaste en testeos estos últimos 3 meses\n\nahora decime qué aprendiste con esa plata\n\nsi la plata para arrancar es la que ahorraste, no la gastes buscando un winner",
+    "t": "12:00"
+   },
    {
     "k": "text",
     "text": "martes 15, 18 hs. clase privada en vivo\n\nhoy a las 19 te dejo la calculadora que uso para saber cuánto gano de verdad en cada venta. con impuestos incluidos 👀",
@@ -309,6 +324,11 @@
    "Regalo: ♻️ La cuenta de cuánto te entra el mes que viene (el simulador), por privado con la palabra «SIMULADOR»."
   ],
   "msgs": [
+   {
+    "k": "text",
+    "text": "tu sueldo tiene una sola cosa que tu ecommerce no tiene: sabés cuánto te entra el mes que viene\n\ny si facturás 50 palos por mes o más y a fin de mes no te podés pagar un sueldo, el problema no es la pauta",
+    "t": "12:00"
+   },
    {
     "k": "text",
     "text": "martes 15, 18 hs 🚨\n\nhoy a las 19 te muestro la cuenta que hago yo para saber cuánto me entra el mes que viene, antes de prender un solo anuncio",
@@ -428,6 +448,11 @@
    "Regalos: ♻️ Los mensajes que hacen que tu cliente te vuelva a comprar solo · 🆕 Video: mi panel por dentro · Adelanto del video de Operaciones (se manda el lunes)."
   ],
   "msgs": [
+   {
+    "k": "text",
+    "text": "«manu, en argentina nadie se suscribe»\n\n«manu, el modelo de suscripción solo funciona en estados unidos»\n\nson las dos cosas que más me escribieron esta semana. hoy te las respondo con mi panel, no con un excel",
+    "t": "12:00"
+   },
    {
     "k": "text",
     "text": "domingo pero hay data igual jaja\n\nhoy a las 19 te muestro algo que no conozco otro mentor en Argentina que te pueda mostrar 👀\n\nmartes 15, 18 hs",
@@ -596,7 +621,7 @@
    },
    {
     "k": "text",
-    "text": "una más antes de mañana\n\n«ya voy a tener tiempo de probarlo»\n\ncon un winner, el que llega último pierde. llegás cuando ya hay 7 marcas vendiendo lo mismo y el CPA por las nubes\n\ncon clientes que te compran todos los meses es al revés. el primero se queda con ellos. y esa base no te la copia nadie\n\nen Argentina casi nadie vende así todavía. hoy estás a tiempo",
+    "text": "una más antes de mañana\n\n«ya voy a tener tiempo de probarlo»\n\ncon un winner, el que llega último pierde. llegás cuando ya hay 7 marcas vendiendo lo mismo y el CPA por las nubes\n\ncon clientes que te compran todos los meses es al revés. el primero se queda con ellos. y esa base no te la copia nadie\n\nen Argentina casi nadie vende así todavía. hoy estás a tiempo\n\ny si vas a arrancar en 2027 con tus ahorros, no lo hagas testeando a ciegas",
     "t": "19:00"
    },
    {
@@ -1039,17 +1064,35 @@
    },
    {
     "k": "text",
-    "text": "1 · @all estás listo para que tu marca tenga clientes que te compran todos los meses?\n\nManu se mete en tu tienda y deciden juntos. hacé click y completá la aplicación 👇 [LINK APLICACIÓN]",
+    "text": "@all estás listo para que tu marca tenga clientes que te compran todos los meses?\n\ncompletá la aplicación y mi equipo te contacta 👇 [LINK APLICACIÓN]",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all",
     "t": "",
     "from": "equipo"
    },
    {
     "k": "trigger",
-    "text": "Cuando aparece: 15 a 20 min después"
+    "text": "Cuando aparece: 15 a 20 min después (los bonus en pantalla)"
+   },
+   {
+    "k": "img",
+    "text": "Captura: La diapositiva de los bonus",
+    "t": "",
+    "from": "equipo"
    },
    {
     "k": "text",
-    "text": "2 · @all querés saber cómo lo aplicaríamos en tu marca en particular?\n\nagendá tu llamada para revisar tu tienda 👇 [LINK AGENDA]",
+    "text": "🎁 @all los que entran se llevan una revisión 1 a 1 de su producto o su tienda\n\n🎁 y los primeros 10, un bonus de USD 1.000\n\n⏰ cierra el viernes 18 a las 23:59. aplicá acá 👇 [LINK APLICACIÓN]",
+    "t": "",
+    "from": "equipo"
+   },
+   {
+    "k": "text",
+    "text": "@all",
     "t": "",
     "from": "equipo"
    },
@@ -1113,6 +1156,11 @@
    },
    {
     "k": "text",
+    "text": "te anotaste y no pudiste entrar? tranqui, la dejé grabada 🚨\n\n275 millones por mes con 40% de margen. la primera venta me deja 5%, desde la segunda 45%. eso es lo que mostré ayer\n\nla repetición está hasta el viernes 18 a las 23:59. después la saco\n\n👉 [LINK REPETICIÓN]",
+    "t": "12:00"
+   },
+   {
+    "k": "text",
     "text": "después de pasar mi marca de $60M a $275M por mes, con 40% de margen",
     "t": "20:00"
    },
@@ -1133,12 +1181,7 @@
    },
    {
     "k": "text",
-    "text": "para los que no pudieron entrar 🚨\n\nacá está la repetición 👉 [LINK REPETICIÓN]",
-    "t": "20:00"
-   },
-   {
-    "k": "text",
-    "text": "cópienlo y péguenlo en su marca\n\ndespués me agradecen jaja",
+    "text": "si estuviste y todavía no aplicaste, te hablo a vos\n\nen génesis lo aplicás en tu marca, conmigo al lado y con los números de tu tienda. no te lo armo yo: lo armás vos, paso por paso, y yo me meto en tu tienda con vos\n\n🎁 los que entran se llevan una revisión 1 a 1 de su producto o su tienda\n🎁 los primeros 10, un bonus de USD 1.000\n\n⏰ cierra el viernes 18 a las 23:59\n\n👉 [LINK APLICACIÓN]",
     "t": "20:00"
    },
    {
@@ -1147,12 +1190,17 @@
    },
    {
     "k": "text",
-    "text": "paso rápido a aclarar\n\nvarios con la misma duda: «y si toco el modelo y rompo lo que hoy ya me vende?»\n\nla suscripción no reemplaza a la compra única. va al lado, en paralelo. seguís vendiendo como hoy\n\ny si estás arrancando, la armás desde tu primer producto\n\nlos que no pudieron entrar tienen la repetición 👉 [LINK REPETICIÓN]",
+    "text": "paso rápido a aclarar\n\nvarios con la misma duda: «y si toco el modelo y rompo lo que hoy ya me vende?»\n\nla suscripción no reemplaza a la compra única. va al lado, en paralelo. seguís vendiendo como hoy\n\ny si estás arrancando, la armás desde tu primer producto",
+    "t": "18:00"
+   },
+   {
+    "k": "text",
+    "text": "completás la aplicación y mi equipo te contacta. en la llamada vemos tu caso\n\n👉 [LINK APLICACIÓN]\n\nlos que no pudieron entrar tienen la repetición hasta mañana 👉 [LINK REPETICIÓN]",
     "t": "18:00"
    },
    {
     "k": "date",
-    "text": "[Fecha de cierre]"
+    "text": "Viernes 18 de diciembre · cierra a las 23:59"
    },
    {
     "k": "img",
@@ -1166,13 +1214,28 @@
    },
    {
     "k": "text",
-    "text": "gente, hoy a la noche cierra Génesis\n\nquedan [LUGARES] lugares. si todavía no aplicaste, hoy es el día\n\n👉 [LINK APLICACIÓN]",
+    "text": "HOY CIERRA GÉNESIS 🚨\n\nhoy viernes 18, a las 23:59. cuando digo que cierra, cierra\n\nsi estuviste en la clase o viste la repetición, ya sabés lo que hay adentro\n\n🎁 revisión 1 a 1 de tu tienda para todos los que entran\n🎁 y los primeros 10, un bonus de USD 1.000\n\n👉 [LINK APLICACIÓN]",
     "t": "12:30"
    },
    {
     "k": "text",
-    "text": "por qué cierra de verdad: lo trabajo 1 a 1 con cada marca, así que son pocos lugares a propósito\n\nla landing te la copian en dos días. tu base de clientes, no\n\ncierra hoy 👇\n\n[LINK APLICACIÓN]",
+    "text": "por qué cierra de verdad: lo trabajo 1 a 1 con cada marca, así que son pocos lugares a propósito\n\nla landing te la copian en dos días. tu base de clientes, no\n\nsi no querés seguir arrancando cada mes de cero, completá la aplicación. mi equipo te contacta hoy 👇\n\n[LINK APLICACIÓN]",
     "t": "19:00"
+   },
+   {
+    "k": "text",
+    "text": "⏳ QUEDAN 2 HORAS\n\na las 23:59 cierra la aplicación y se va la repetición\n\n👉 [LINK APLICACIÓN]",
+    "t": "22:00"
+   },
+   {
+    "k": "text",
+    "text": "⏰ 1 HORA y cierra génesis\n\nel que entra hoy arranca enero con su producto o su tienda revisados conmigo, 1 a 1\n\n👉 [LINK APLICACIÓN]",
+    "t": "23:00"
+   },
+   {
+    "k": "text",
+    "text": "🚨 15 MINUTOS\n\núltimo aviso, después no lo abro más hasta la próxima\n\n👉 [LINK APLICACIÓN]",
+    "t": "23:45"
    }
   ]
  }

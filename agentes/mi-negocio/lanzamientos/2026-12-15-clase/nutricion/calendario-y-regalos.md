@@ -55,7 +55,7 @@ Base de `whatsapp-nutricion.md` y `emails-nutricion.md`. Versión 1 del 02/12/20
 | 5 · Dom 13/12 | 7 «Si fuera tan bueno lo haría todo el mundo» · 8 «En Argentina nadie se suscribe» | ♻️ **Los mensajes que hacen que tu cliente te vuelva a comprar solo** (los flujos) + 🆕 **video: mi panel por dentro** | Lo que ningún mentor te muestra | Panel + AG1/Grüns/IM8 + flujos + «no sé si mandar esto» |
 | 6 · Lun 14/12 | 9 «Ya voy a tener tiempo de probarlo» + resumen | ♻️ **Cómo se organiza por dentro una marca de $100M por mes** (video de Operaciones) + grupo abierto 17 hs | Mañana te muestro todo | Operaciones + preguntas abiertas + resumen + qué tener listo |
 | 7 · Mar 15/12 | — | Los 3 regalos en vivo | Escalera de 9 mails | Escalera del día + capturas en vivo + resumen |
-| Post | — | Repetición | — | 16/12 repetición · 17/12 duda frecuente · cierre [FECHA DE CIERRE] |
+| Post | — | Repetición (hasta el cierre) · regalo 4: revisión 1 a 1 de tu producto o tienda para todos los que entran · regalo 5: USD 1.000 para los primeros 10 | 4 mails: repetición (mié 16), aplicación (jue 17), último día (vie 18 a las 10:00 y a las 21:00) | Mié 16 repetición + caso + aplicación · jue 17 duda frecuente + aplicación · **vie 18 cierre a las 23:59** (12:30, 19:00, 22:00, 23:00, 23:45). Va de la mano de los 3 anuncios post-clase (`ads/post-clase-y-vsl.md`) |
 
 Los mails de los días 1 a 6 salen a las 08:30 (09:00 el domingo) y anuncian lo que pasa a las 19 en el grupo. Así el que abre el mail tiene un motivo para entrar al grupo.
 
@@ -107,12 +107,11 @@ Para este lanzamiento o el próximo. Ninguna repite los 3 regalos en vivo.
 | Agenda | Google Calendar, martes 15/12, 18 a 19:30 hs (Argentina) | Listo (link en los mails) |
 | [LINK CLASE] | Link corto propio `applygenesis.com/zoom` que redirige al Zoom (se manda desde 1 hora antes) | Pendiente: crear la redirección |
 | [LINK CALENDARIO] | Link corto `applygenesis.com/calendario` para agendar la clase (o el link de Google Calendar de los mails) | Pendiente |
-| [LINK AGENDA] | Paso 2 del pitch en el grupo: agendar la llamada para revisar la tienda | **Decidir** si existe; si no, queda solo la aplicación |
 | Respuestas automáticas | WhatsApp Business: «SIMULADOR» (día 4) y «REGALOS» (cierre de la clase) | Pendiente: configurar antes del 12/12 |
 | https://claude.ai/artifact/9daLpibsLR3kJQjUFKThbM · https://claude.ai/artifact/AZNT2d6xdVPerM7A2sCUSk · [LINK VIDEO PANEL] | Regalos nuevos: mapa, 7 preguntas, video del panel | Mapa y 7 preguntas publicados (02/12). El video del panel, a grabar |
-| [LINK APLICACIÓN] | Aplicación post-clase | Pendiente (el 24/10 fue `applygenesis.com/aplication`) |
-| [LINK REPETICIÓN] | La repetición | Pendiente (el 17/11 fue `applygenesis.com/replay`) |
-| [FECHA DE CIERRE] · [LUGARES] | Cierre de la venta | Pendiente |
+| [LINK APLICACIÓN] | Aplicación post-clase (un solo paso: formulario y el equipo contacta) | Confirmado: dominio de la landing + `/aplication` |
+| [LINK REPETICIÓN] | La repetición, disponible hasta el cierre | Confirmado: dominio de la landing + `/replay`. Se baja el viernes 18/12 a las 23:59 |
+| Cierre de la venta | Viernes 18/12 a las 23:59. Bonus: revisión 1 a 1 para todos los que entran y USD 1.000 para los primeros 10 | Confirmado (`ads/post-clase-y-vsl.md`) |
 | Regalos 1 y 3 en vivo | Agente filtro de productos y sistema de agentes de creativos | **Confirmar que existen** antes del 9/12: se nombran todos los días |
 
 **Para el equipo de setting:** las respuestas son leads calientes. Anotar en el campus: el escalón (mail 0 y día 1), «quiero el agente» (día 2), el producto y cada cuánto se termina (día 4), los que mandaron «SIMULADOR» y su captura (día 4), los que mandaron «REGALOS» con el número que les voló la cabeza (día 7) y las preguntas del grupo abierto (día 6).

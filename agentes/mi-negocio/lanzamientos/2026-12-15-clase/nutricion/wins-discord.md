@@ -21,7 +21,7 @@ Las wins del Discord de Genesis OS (artifact «Casos de éxito del Discord Genes
 | 5 · Dom 13 | «Si fuera tan bueno, lo haría todo el mundo» | **José:** noviembre en $1.000M (el que responde en el canal todos los días) | (lunes 12:30, con el video de Operaciones) | P.D. del mail 5 | V5 |
 | 6 · Lun 14 | «Ya voy a tener tiempo de probarlo» | **El muro de noviembre:** Alan, Santi (cyber), Santi y Santi | 18:05, después del grupo abierto | P.D. del mail 6 | V6 |
 | 7 · Mar 15 | — | **Carlos:** ganancia +140% en un día | — | P.D. del mail 8 (15:00) | — |
-| Cierre | — | **Tiago y Santi, la última captura** | [FECHA DE CIERRE] 12:30 | — | V7 |
+| Cierre | — | **Tiago y Santi, la última captura** | Vie 18/12 12:30 | — | V7 |
 
 ## Las wins, una por una
 
@@ -161,13 +161,14 @@ Cada win se puede mandar como texto + capturas (está armado en `whatsapp-nutric
 
 **Texto debajo:** «alan, santi y santi y santi. no es un caso aislado. es un orden»
 
-### V7 · Tiago y Santi, la actualización · «Hace un mes no tenían producto» (día de cierre, 12:30)
+### V7 · Tiago y Santi, la actualización · «Hace un mes no tenían producto» (viernes 18/12, día de cierre, 12:30)
 
 **Qué se ve:** la captura más nueva que manden al canal **[ACTUALIZAR el día anterior]** al lado de la del 18/11.
 
 > Hoy cierra Génesis y te quiero mostrar la última captura que me mandaron Tiago y Santi.
 > Hace un mes no tenían producto. Hoy cierran días de [NÚMERO DE LA ÚLTIMA CAPTURA].
 > Y ahora pensá al revés: ¿dónde estarías vos dentro de un mes si arrancás hoy? ¿Y si no arrancás?
-> Así que nada, si todavía no aplicaste, el link está abajo. Hoy a la noche cierra.
+> Los que entran se llevan una revisión 1 a 1 de su producto o su tienda, y los primeros 10, un bonus de USD 1.000.
+> Así que nada, si todavía no aplicaste, el link está abajo. Hoy a las 23:59 cierra, y cuando digo que cierra, cierra.
 
-**Texto debajo:** «hace un mes no tenían producto. hoy cierra génesis 👇 [LINK APLICACIÓN]»
+**Texto debajo:** «hace un mes no tenían producto. HOY a las 23:59 cierra génesis 👇 [LINK APLICACIÓN]»

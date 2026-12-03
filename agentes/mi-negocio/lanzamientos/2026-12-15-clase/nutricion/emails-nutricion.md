@@ -1,6 +1,6 @@
-# Emails de nutrición · clase del 15/12 · 16 mails
+# Emails de nutrición · clase del 15/12 · 20 mails
 
-Confirmación, un mail por día del miércoles 9/12 al lunes 14/12 (días 1 a 6) y la escalera de 9 mails del martes 15/12. Versión 1 del 02/12/2026.
+Confirmación, un mail por día del miércoles 9/12 al lunes 14/12 (días 1 a 6), la escalera de 9 mails del martes 15/12 y 4 mails post-clase hasta el cierre del viernes 18/12 a las 23:59. Versión 3 del 03/12/2026.
 
 **Forma:** la de los mails finales de Santi del 17/11. Header y sub header que se leen como una sola frase, «Holaa», párrafos de una o dos líneas, listas cortas, el bloque 📅 con la agenda y la firma «Manu».
 **Contenido:** la narrativa del 15/12 (`../narrativa-y-regalos.md`). Cada mail cuenta la creencia del día y manda al grupo, **a las 19 hs**, donde está el regalo. Calendario, regalos y números en `calendario-y-regalos.md`.
@@ -12,6 +12,8 @@ Confirmación, un mail por día del miércoles 9/12 al lunes 14/12 (días 1 a 6)
 - Los mails dicen la misma hora que el grupo (19 hs). En noviembre decían 13:00 y el grupo publicaba a la noche.
 - Los mismos números en todos los mails: $275M, 40%, 3.943, 7,2%, $50.000, 5% → 45%.
 - Cada mail de los días 1 a 6 (y el de las 15:00 del martes) cierra con una **P.D. con una win del Discord** y su captura, la misma que va ese día en el grupo (`wins-discord.md`). **[PERMISO]** de cada uno antes de mandar.
+- **Cada mail de los días 1 a 6 abre con el gancho de un anuncio de adquisición** (`ads/guiones-ads.md`), el del día en que se rompe esa creencia: el que llegó por ese anuncio lo reconoce. Es el mismo gancho que va a las 12:00 en el grupo.
+- **El post-clase (mails 16 a 19) va de la mano de los 3 anuncios post-clase** (`ads/post-clase-y-vsl.md`): repetición, aplicación y último día. Datos confirmados: repetición hasta el cierre, un solo paso (aplicar, el equipo contacta), regalo 4 (revisión 1 a 1 de tu producto o tu tienda, para todos los que entran), regalo 5 (USD 1.000 para los primeros 10), cierre el viernes 18/12 a las 23:59. Sin precio.
 - Las respuestas al mail son para setting: el escalón (mail 0 y día 1), qué vende y cada cuánto se termina (día 4), su número del simulador (día 4).
 
 **Links:** el grupo es el del 17/11 hasta que se confirme si se recicla (ver `calendario-y-regalos.md`). [AGENDA] es un evento de Google Calendar del martes 15/12 de 18 a 19:30 hs (Argentina). El link completo está al final del archivo.
@@ -38,6 +40,10 @@ Confirmación, un mail por día del miércoles 9/12 al lunes 14/12 (días 1 a 6)
 | 13 | Mar 15 · 18:05 | 🔴 Estamos EN VIVO (todavía llegás) | recién empieza lo bueno |
 | 14 | Mar 15 · 18:15 | ⚠️ Te lo estás perdiendo ⚠️ | ya arrancó la escalera de los 5 escalones |
 | 15 | Mar 15 · 18:30 | Última llamada 🚪 | lo que viene ahora es lo que te importa |
+| 16 | Mié 16 · 10:00 | Te anotaste y no pudiste entrar | tranqui: la dejé grabada (hasta el viernes) |
+| 17 | Jue 17 · 10:00 | Estuviste en la clase y todavía no aplicaste | te hablo a vos |
+| 18 | Vie 18 · 10:00 | 🚨 HOY CIERRA GÉNESIS 🚨 | a las 23:59, y cuando digo que cierra, cierra |
+| 19 | Vie 18 · 21:00 | Quedan 3 horas ⏳ | después se cierra la aplicación y se va la repetición |
 
 ---
 
@@ -76,6 +82,8 @@ Manu
 
 **Header:** El winner no es lo que buscás 👀
 **Sub header:** (y te regalo el mapa de los 5 escalones)
+
+*Te enseñaron a pegar un producto. Nunca te dijeron qué hacés el mes siguiente.*
 
 Holaa, vi que te anotaste a la clase del martes, así que arranco por lo más importante.
 Hasta el martes te voy a mandar un mail por día, y cada uno te deja un regalo en el grupo.
@@ -118,6 +126,8 @@ P.D. Hace un mes, Tiago y Santi no tenían producto. El 18/11 cerraron su primer
 **Header:** 🤡 «Primero testeo y después armo la marca»
 **Sub header:** por qué el producto que elegís ya decide si dura
 
+*Si tu último testeo tuvo buen CTR, buen CPC y cero ventas, no estuviste testeando: estuviste apostando tu plata.*
+
 Holaa. Ayer te prometí contarte el error que comete casi todo el que arranca.
 
 Es este: **primero testea, a ver qué pega, y recién cuando algo pega piensa en la marca.**
@@ -155,6 +165,8 @@ P.D. Andrés, un día de noviembre: 94 pedidos y $1,6M de ganancia. 24,5% de mar
 
 **Header:** No era falta de esfuerzo
 **Sub header:** (+ la calculadora de cuánto ganás de verdad en cada venta)
+
+*Sumá todo lo que gastaste en testeos estos últimos tres meses. Ahora decime qué aprendiste con esa plata.*
 
 **«Tengo miedo de perder mis ahorros.»**
 
@@ -197,6 +209,8 @@ P.D. Nico entró facturando unos $40M por mes. Su traba, textual: «margen de ga
 **Header:** POV: facturaste 60M y te quedó −5% 💀
 **Sub header:** pero abriste este mail (y te regalo la cuenta del mes que viene) 📈
 
+*Tu sueldo tiene una sola cosa que tu ecommerce no tiene: sabés cuánto te entra el mes que viene.*
+
 **«Para vivir de esto tengo que vender más.»**
 
 Un cliente mío facturó **60 millones en un mes. Con −5% de margen.** Vendía un montón y se estaba fundiendo.
@@ -234,6 +248,8 @@ P.D. Mirá siempre la línea de abajo. Julián facturó $50,8M en octubre y le q
 
 **Header:** «En Argentina nadie se suscribe»
 **Sub header:** te muestro mi panel por dentro 👀
+
+*«Manu, el modelo de suscripción solo funciona en Estados Unidos.»*
 
 Holaa. Falta muy poco para la clase.
 
@@ -276,6 +292,8 @@ P.D. José, el que trabaja conmigo en Génesis y el que responde en el canal tod
 
 **Header:** Mañana te muestro TODO 👀
 **Sub header:** y tengo 3 🎁 ⚠️SOLO⚠️ para los que estén en vivo
+
+*Con un winner, el que llega último pierde.*
 
 Holaa. Mañana es la clase.
 
@@ -449,6 +467,97 @@ Nos vemos.
 
 Manu
 
+## Post-clase · Del miércoles 16/12 al viernes 18/12 · 4 mails
+
+Van a toda la lista. El mail 16 es el anuncio de repetición, el 17 el de aplicación y el 18 y el 19 el de último día (`ads/post-clase-y-vsl.md`). Mismos datos que el grupo.
+
+### Mail 16 · Miércoles 16/12 · 10:00
+
+**Header:** Te anotaste y no pudiste entrar
+**Sub header:** tranqui: la dejé grabada (hasta el viernes)
+
+Holaa. Si ayer no pudiste entrar a la clase, tranqui: la dejé grabada.
+
+Ahí te muestro cómo facturo **275 millones por mes con un 40% de margen**, con 3.943 clientes que me compran todos los meses.
+
+La cuenta que más sorprendió:
+
+- La primera venta me deja un 5%.
+- Desde la segunda, un 45%.
+
+Eso es el modelo de suscripción. Y por eso puedo pagar $50.000 por cliente y seguir ganando.
+
+La repetición está **hasta este viernes 18 a las 23:59**. Después la saco.
+
+Mirala ahora 👉 [LINK REPETICIÓN]
+
+Manu
+
+P.D. Si la ves y querés armarlo en tu marca, al final te cuento cómo entrar a Génesis. También cierra el viernes.
+
+### Mail 17 · Jueves 17/12 · 10:00
+
+**Header:** Estuviste en la clase y todavía no aplicaste
+**Sub header:** te hablo a vos
+
+Holaa. Lo que viste el martes no es teoría. Son 275 millones por mes, con 3.943 clientes.
+
+Y no soy solo yo: Tiago y Santi pasaron de no tener producto a $1,8M en un día.
+
+En Génesis lo aplicás **en tu marca, conmigo al lado y con los números de tu tienda.** No te lo armo yo: lo armás vos, paso por paso, y yo me meto en tu tienda con vos.
+
+Los que entran se llevan:
+
+- 🎁 Una revisión 1 a 1 de su producto o su tienda.
+- 🎁 Y los primeros 10, un bonus de USD 1.000.
+
+Se entra en un solo paso: completás la aplicación y mi equipo te contacta.
+
+Aplicá acá 👉 [LINK APLICACIÓN]
+
+Cierra **este viernes 18 a las 23:59.** Cuando digo que cierra, cierra.
+
+Manu
+
+P.D. Si no pudiste entrar el martes, la repetición está hasta el viernes 👉 [LINK REPETICIÓN]
+
+### Mail 18 · Viernes 18/12 · 10:00
+
+**Header:** 🚨 HOY CIERRA GÉNESIS 🚨
+**Sub header:** a las 23:59, y cuando digo que cierra, cierra
+
+Holaa. Hoy viernes 18, a las 23:59, cierra Génesis.
+
+Si estuviste en la clase o viste la repetición, ya sabés lo que hay adentro.
+
+Hoy es el último día para aplicar:
+
+- 🎁 Revisión 1 a 1 de tu tienda para todos los que entran.
+- 🎁 Y los primeros 10 que entran se llevan un bonus de USD 1.000.
+
+¿Por qué cierra de verdad? Porque lo trabajo 1 a 1 con cada marca. Son pocos lugares a propósito.
+
+Si no querés seguir arrancando cada mes de cero, completá la aplicación. Mi equipo te contacta hoy.
+
+Aplicá acá 👉 [LINK APLICACIÓN]
+
+Manu
+
+### Mail 19 · Viernes 18/12 · 21:00
+
+**Header:** Quedan 3 horas ⏳
+**Sub header:** después se cierra la aplicación y se va la repetición
+
+Holaa, corto.
+
+A las 23:59 cierra Génesis. Y con el cierre se va también la repetición.
+
+La landing te la copian en dos días. Tu base de clientes, no.
+
+Si lo querés armar en tu marca, este es el momento 👉 [LINK APLICACIÓN]
+
+Manu
+
 ---
 
 ## Tabla de carga
@@ -471,8 +580,14 @@ Manu
 | 13 | Mar 15/12 | 18:05 | 🔴 Estamos EN VIVO (todavía llegás) | Clase |
 | 14 | Mar 15/12 | 18:15 | ⚠️ Te lo estás perdiendo ⚠️ | Clase |
 | 15 | Mar 15/12 | 18:30 | Última llamada 🚪 | Clase |
+| 16 | Mié 16/12 | 10:00 | Te anotaste y no pudiste entrar | Repetición |
+| 17 | Jue 17/12 | 10:00 | Estuviste en la clase y todavía no aplicaste | Aplicación · Repetición |
+| 18 | Vie 18/12 | 10:00 | 🚨 HOY CIERRA GÉNESIS 🚨 | Aplicación |
+| 19 | Vie 18/12 | 21:00 | Quedan 3 horas ⏳ | Aplicación |
 
 **Para el equipo de setting:** las respuestas son leads calientes. Anotar en el campus: el número de escalón (mail 0), qué vende y cada cuánto se termina (mail 4) y el número del simulador si lo mandan.
+
+**Links post-clase:** [LINK APLICACIÓN] = dominio de la landing + `/aplication` · [LINK REPETICIÓN] = dominio de la landing + `/replay`. La repetición se baja el viernes 18 a las 23:59.
 
 [grupo]: https://chat.whatsapp.com/HBbSIYz620WJgSQp0ZuVDJ
 [agenda]: https://calendar.google.com/calendar/render?action=TEMPLATE&text=Clase%20privada%20en%20vivo%20con%20Manu&dates=20261215T210000Z%2F20261215T223000Z&details=Clase%20privada%20en%20vivo.%20El%20link%20para%20entrar%20llega%20por%20el%20grupo%20de%20WhatsApp%3A%20https%3A%2F%2Fchat.whatsapp.com%2FHBbSIYz620WJgSQp0ZuVDJ&location=Online%20%28link%20en%20el%20grupo%20de%20WhatsApp%29
