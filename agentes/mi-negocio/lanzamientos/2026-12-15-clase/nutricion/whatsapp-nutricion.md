@@ -146,7 +146,7 @@ Beats, en este orden:
 > Un winner te deja un buen mes. No te deja un negocio.
 > ¿Por qué? Porque un winner es una compra. Alguien te compra una vez, se va, y el mes que viene tenés que salir a buscar a otro, pagando lo que es el anuncio de nuevo. Por ende, cada mes arrancás de cero. Y ya está, así todos los meses.
 > Y ahora pensá al revés. ¿Qué pasa si el mismo cliente te vuelve a comprar? Y el mes que viene otra vez, y otra vez, y otra vez. Sin pagar otro anuncio.
-> Para llegar ahí hay un orden. Primero elegís el producto. Después lo validás y lo lanzás. Después escalás estable. Después escalás sin depender de los creativos. Y arriba de todo, clientes que te compran todos los meses. Eso se llama modelo de suscripción.
+> Para llegar ahí hay un orden. Primero elegís el producto. Después lo validás y lo lanzás. Después escalás estable. Después escalás sin depender de los creativos. Y arriba de todo, clientes que te compran todos los meses. Y a eso le aplicamos el modelo de suscripción, para asegurarnos de que ese cliente te vuelva a comprar.
 > Hoy en día tengo 3.943 personas que me compran así, todos los meses. Y la realidad es que casi ninguna marca en Argentina vende de esta forma.
 
 **5. Cierre · SCRIPTED · 60 s**
@@ -163,7 +163,9 @@ Beats, en este orden:
 >
 > te compra una vez, se va, y el mes que viene volvés a pagar el anuncio para buscar a otro. por ende, cada mes arrancás de cero
 >
-> lo que hace que algo dure es que el mismo cliente te vuelva a comprar todos los meses. eso se llama modelo de suscripción. yo tengo 3.943 personas que me compran así
+> lo que hace que algo dure es que el mismo cliente te vuelva a comprar todos los meses
+>
+> y a eso le aplicamos el modelo de suscripción, para asegurarnos de que ese cliente nos vuelva a comprar. yo tengo 3.943 personas que me compran así
 
 ### 19:05 · 🎁 El regalo
 

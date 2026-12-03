@@ -101,7 +101,7 @@ Alguien te compra una vez y se va. El mes que viene tenés que volver a pagar el
 
 Yo estuve ahí: $60M por mes, renovando creativos todos los días y arrancando cada mes en cero.
 
-Lo que hace que algo dure es otra cosa: **que el mismo cliente te vuelva a comprar todos los meses.** Eso se llama modelo de suscripción. Hoy tengo 3.943 personas que me compran así, y casi ninguna marca en Argentina vende de esta forma.
+Lo que hace que algo dure es otra cosa: **que el mismo cliente te vuelva a comprar todos los meses.** Y a eso le aplicamos el modelo de suscripción, para asegurarnos de que ese cliente nos vuelva a comprar. Hoy tengo 3.943 personas que me compran así, y casi ninguna marca en Argentina vende de esta forma.
 
 Pero para llegar ahí hay un orden, y casi todos lo hacen al revés.
 
@@ -485,7 +485,7 @@ La cuenta que más sorprendió:
 - La primera venta me deja un 5%.
 - Desde la segunda, un 45%.
 
-Eso es el modelo de suscripción. Y por eso puedo pagar $50.000 por cliente y seguir ganando.
+Para asegurarnos de que ese cliente vuelva, le aplicamos el modelo de suscripción. Y por eso puedo pagar $50.000 por cliente y seguir ganando.
 
 La repetición está **hasta este viernes 18 a las 23:59**. Después la saco.
 

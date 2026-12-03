@@ -36,7 +36,7 @@ Base de `whatsapp-nutricion.md` y `emails-nutricion.md`. Versión 1 del 02/12/20
 ## Reglas de copy (de la narrativa del 15/12)
 
 - **Abre el deseo y la oportunidad lo responde.** Nunca arrancar con «suscripción».
-- La primera vez que aparece cada día: «clientes que te compran todos los meses: eso se llama **modelo de suscripción**».
+- La primera vez que aparece cada día: «que el mismo cliente te vuelva a comprar todos los meses, y a eso le aplicamos el **modelo de suscripción** para asegurarnos de que vuelva». El modelo de suscripción no es «clientes que compran todos los meses»: es la herramienta que asegura que ese cliente vuelva.
 - Sin jerga en la puerta: MRR, LTV, CAC, churn, retención, recompra.
 - «La clase». Nunca webinar, masterclass, programa ni funnel. Sin precio, sin oferta, sin garantía.
 - A los alumnos, sin nombre (salvo José). Ninguna marca ni producto de un cliente.
