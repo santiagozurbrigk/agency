@@ -1,0 +1,446 @@
+<title>Roadmap de venta 15/12</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Espina vertical de fases: cada fase es una parada con su cuándo, su quién y su regla. */
+:root{
+  --bg:#f3f5f4; --paper:#ffffff; --ink:#121715; --muted:#5b6661; --line:#dde3e0; --soft:#eaf0ed;
+  --accent:#0f7a66; --accent-ink:#ffffff; --accent-soft:#dff2ec;
+  --warn:#a15c00; --warn-soft:#fff1d6;
+  --lite:#2f5bea; --lite-soft:#e5ebff;
+  --os:#c2410c; --os-soft:#ffe9dc;
+  --all:#6d28d9; --all-soft:#efe6ff;
+  --display:"Space Grotesk","Inter",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1312; --paper:#161b19; --ink:#e8eeeb; --muted:#97a39e; --line:#29312e; --soft:#1d2422;
+  --accent:#44b89c; --accent-ink:#06120f; --accent-soft:#143029;
+  --warn:#e2a33d; --warn-soft:#38290f;
+  --lite:#8fa8ff; --lite-soft:#1a2240;
+  --os:#f08a52; --os-soft:#3a2115;
+  --all:#b79aff; --all-soft:#2a1f45;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#0f1312; --paper:#161b19; --ink:#e8eeeb; --muted:#97a39e; --line:#29312e; --soft:#1d2422;
+  --accent:#44b89c; --accent-ink:#06120f; --accent-soft:#143029;
+  --warn:#e2a33d; --warn-soft:#38290f;
+  --lite:#8fa8ff; --lite-soft:#1a2240;
+  --os:#f08a52; --os-soft:#3a2115;
+  --all:#b79aff; --all-soft:#2a1f45;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.55;margin:0;
+     -webkit-font-smoothing:antialiased}
+.wrap{max-width:1000px;margin:0 auto;
+      padding-left:max(16px,env(safe-area-inset-left,0px));
+      padding-right:max(16px,env(safe-area-inset-right,0px));
+      padding-block:0 4rem}
+h1,h2,h3,h4{font-family:var(--display);margin:0;text-wrap:balance;letter-spacing:-.015em}
+p{margin:0}
+.eyebrow{font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+/* portada */
+.hero{margin-top:calc(-1 * env(safe-area-inset-top,0px));
+      padding-top:calc(env(safe-area-inset-top,0px) + 3rem);padding-bottom:2.25rem}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.04;font-weight:700;margin:.5rem 0 .75rem}
+.hero .bajada{color:var(--muted);max-width:60ch;font-size:1.02rem}
+.fijos{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem}
+.chip{display:inline-flex;align-items:center;gap:.4rem;background:var(--paper);border:1px solid var(--line);
+      border-radius:999px;padding:.35rem .8rem;font-size:.82rem;font-weight:500}
+.chip b{font-weight:600}
+.chip.on{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
+.chip.warn{background:var(--warn-soft);border-color:transparent;color:var(--warn)}
+
+/* una linea */
+.linea{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--accent);
+       padding:1.1rem 1.25rem;margin-bottom:2.75rem;font-size:.95rem}
+.linea .eyebrow{margin-bottom:.4rem}
+.linea code{font-family:var(--body);font-weight:600}
+
+/* espina de fases */
+.fases{display:grid;gap:1.1rem;position:relative}
+.fase{background:var(--paper);border:1px solid var(--line);display:grid;
+      grid-template-columns:3.4rem 1fr;align-items:start}
+.marca{border-right:1px solid var(--line);padding:1.15rem .5rem;text-align:center;
+       font-family:var(--display);font-weight:700;font-size:1.05rem;color:var(--accent);
+       background:var(--soft);align-self:stretch;font-variant-numeric:tabular-nums}
+.cuerpo{padding:1.15rem 1.35rem;min-width:0}
+.cab{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:baseline;margin-bottom:.15rem}
+.cab h2{font-size:1.18rem;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:.35rem;margin:.6rem 0 .9rem}
+.tag{font-size:.74rem;font-weight:600;letter-spacing:.02em;padding:.18rem .55rem;border-radius:4px;
+     background:var(--soft);color:var(--muted)}
+.tag.cuando{background:var(--accent-soft);color:var(--accent)}
+.pasos{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.pasos li{display:grid;grid-template-columns:auto 1fr;gap:.6rem;font-size:.93rem}
+.pasos li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--muted);
+                  margin-top:.55rem;opacity:.55}
+.regla{margin-top:.95rem;padding:.7rem .85rem;background:var(--soft);border-left:2px solid var(--accent);
+       font-size:.88rem}
+.regla b{font-family:var(--display);font-weight:600}
+
+/* bifurcacion */
+.ramas{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.7rem;margin-top:.9rem}
+.rama{border:1px solid var(--line);padding:.8rem .9rem;min-width:0}
+.rama h4{font-size:.9rem;margin-bottom:.3rem}
+.rama p{font-size:.86rem;color:var(--muted)}
+.rama.g1{border-top:3px solid var(--accent)}
+.rama.g2{border-top:3px solid var(--lite)}
+.rama.g3{border-top:3px solid var(--warn)}
+
+/* la plata */
+.plata{margin:2.75rem 0;border:1px solid var(--line);background:var(--paper)}
+.plata .top{padding:1.15rem 1.35rem;border-bottom:1px solid var(--line)}
+.plata h2{font-size:1.3rem;font-weight:600;margin-bottom:.35rem}
+.ofertas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.oferta{padding:1.15rem 1.35rem;border-top:1px solid var(--line);min-width:0}
+.oferta:not(:last-child){border-right:1px solid var(--line)}
+.oferta .nombre{font-family:var(--display);font-weight:700;font-size:1.05rem}
+.oferta .precio{font-family:var(--display);font-size:1.6rem;font-weight:700;margin:.2rem 0 .1rem;
+                font-variant-numeric:tabular-nums}
+.oferta .cond{font-size:.85rem;color:var(--muted)}
+.oferta .quien{font-size:.84rem;margin-top:.6rem}
+.os .precio{color:var(--os)} .os .nombre{color:var(--os)}
+.lite .precio{color:var(--lite)} .lite .nombre{color:var(--lite)}
+.sin .precio{color:var(--muted)} .sin .nombre{color:var(--muted)}
+
+/* tabla */
+.tablawrap{overflow-x:auto;border:1px solid var(--line);background:var(--paper);margin-top:.9rem}
+table{border-collapse:collapse;width:100%;font-size:.88rem;min-width:520px}
+th,td{text-align:left;padding:.6rem .8rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--display);font-weight:600;font-size:.78rem;letter-spacing:.03em;
+   text-transform:uppercase;color:var(--muted);background:var(--soft)}
+tr:last-child td{border-bottom:0}
+td.dia{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap;font-weight:600}
+
+/* abierto */
+.abierto{margin-top:2.75rem}
+.abierto h2{font-size:1.45rem;font-weight:700;margin-bottom:.4rem}
+.abierto > p{color:var(--muted);max-width:62ch;margin-bottom:1.1rem}
+.pend{display:grid;gap:.7rem}
+.item{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--warn);
+      padding:.85rem 1.05rem}
+.item.rojo{border-left-color:var(--os)}
+.item h3{font-size:.98rem;font-weight:600;margin-bottom:.25rem}
+.item p{font-size:.89rem;color:var(--muted)}
+.item .donde{font-size:.78rem;color:var(--muted);opacity:.85;margin-top:.4rem;font-weight:500}
+
+.pie{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);
+     font-size:.82rem;color:var(--muted)}
+@media (max-width:560px){
+  .fase{grid-template-columns:1fr}
+  .marca{border-right:0;border-bottom:1px solid var(--line);text-align:left;padding:.6rem 1.35rem}
+  .oferta:not(:last-child){border-right:0}
+}
+</style>
+
+<div class="wrap">
+
+<header class="hero">
+  <span class="eyebrow">Genesis · clase privada del 15 de diciembre</span>
+  <h1>Roadmap de venta</h1>
+  <p class="bajada">Del anuncio al cobro: qué pasa en cada tramo, quién lo hace, qué se dice y
+  dónde se pide la plata. Armado con el brief, la narrativa, el plan de ads y el proceso de ventas.</p>
+  <div class="fijos">
+    <span class="chip on"><b>Martes 15/12 · 18 hs</b> Argentina</span>
+    <span class="chip">Zoom · en vivo, privada y gratis</span>
+    <span class="chip">Mecanismo: <b>Método B.A.S.E.</b></span>
+    <span class="chip warn"><b>Cierra viernes 18/12 · 23:59</b></span>
+    <span class="chip">Sin garantía</span>
+  </div>
+</header>
+
+<div class="linea">
+  <div class="eyebrow">El proceso en una línea</div>
+  Anuncio → landing A o B → registro → thank you y grupo de WhatsApp → llamada del SDR → ¿califica?
+  → <b>sí:</b> agenda la llamada ahí mismo · <b>todavía no:</b> cadencia hasta la clase → nutrición del 1 al 15/12
+  → clase en vivo → tres grupos → llamada de venta con el closer → <b>OS, Lite o la de USD 800</b>,
+  según lo que el closer vea en la llamada.
+</div>
+
+<div class="fases">
+
+  <section class="fase">
+    <div class="marca">00</div>
+    <div class="cuerpo">
+      <div class="cab"><h2>Captación</h2></div>
+      <div class="meta"><span class="tag cuando">Hasta el 15/12</span><span class="tag">Pauta + orgánico</span></div>
+      <ul class="pasos">
+        <li>31 creativos de adquisición y los dos VSL. El hook le habla a su avatar; el cierre es
+            el mismo para todos y manda a la landing de ese avatar.</li>
+        <li><b>Landing A (Lite):</b> A1–A6, B1–B5, M4, Q2 y los que le hablan a todos (M1, M2, M5, Q1).
+            Núcleo: «tu primer millón por día estable con un ecommerce de químicos».</li>
+        <li><b>Landing B (OS):</b> O1–O6, M3 y M6. Núcleo: «escalar tu ecommerce de químicos a $100M por mes».</li>
+        <li>Cada landing corre su test A/B/C: solo cambian headline y subheadline. Métrica principal,
+            el registro; secundarias, asistencia y aplicaciones por versión.</li>
+      </ul>
+      <div class="regla"><b>La regla.</b> Acá no hay oferta, ni precio, ni garantía. Se habla de
+      lo que el lead cree que necesita, con sus palabras, y la oportunidad aparece como respuesta.</div>
+    </div>
+  </section>
+
+  <section class="fase">
+    <div class="marca">01</div>
+    <div class="cuerpo">
+      <div class="cab"><h2>Registro y thank you</h2></div>
+      <div class="meta"><span class="tag cuando">Al instante</span><span class="tag">Automático</span></div>
+      <ul class="pasos">
+        <li>El formulario captura nombre, mail, teléfono, facturación y si vende un producto consumible.
+            Esa respuesta es lo primero que lee el SDR: lo que el lead ya contestó no se le vuelve a preguntar.</li>
+        <li>La thank you page lleva su VSL: botón verde al grupo de WhatsApp. En el grupo está el roadmap
+            para migrar la marca al modelo de suscripción y tres agentes de IA.</li>
+        <li>El VSL ya avisa que alguien del equipo lo va a contactar «para conocer tu situación y tus números».
+            Eso prepara la llamada del SDR y baja la fricción.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="fase">
+    <div class="marca">02</div>
+    <div class="cuerpo">
+      <div class="cab"><h2>Primer contacto del SDR</h2></div>
+      <div class="meta"><span class="tag cuando">Apenas entra el opt-in</span><span class="tag">SDR</span></div>
+      <ul class="pasos">
+        <li>Mensaje por WhatsApp con doble salida: «¿te llamo? o contame por acá». El que no quiere
+            hablar igual entra al proceso.</li>
+        <li>Si no contesta en 5 minutos, se lo llama igual, dos veces seguidas: la primera la ve como
+            un número raro, la segunda como algo que pasa.</li>
+        <li>En la llamada, <b>las dos razones y en este orden</b>: conocer su negocio para mandarle el
+            recurso personalizado, y ver si califica para los lugares que quedan.</li>
+        <li>Si no atiende, arranca la cadencia de llamada, texto y audio turnándose hasta la clase,
+            con el recurso como excusa.</li>
+      </ul>
+      <div class="regla"><b>El orden no se toca.</b> Si la llamada abre por el cupo, es una llamada
+      de venta y se cierra ahí. Y la línea que más rinde: «mandame un audio si querés» — un audio da
+      diez veces más información que un texto.</div>
+      <div class="ramas">
+        <div class="rama g1"><h4>Califica</h4><p>Ruta pre-venta: agenda la llamada de venta
+          en esa misma llamada, con el recurso personalizado entregado.</p></div>
+        <div class="rama g2"><h4>Todavía no califica</h4><p>Ruta a la clase: cadencia y confirmación
+          hasta el 15/12. Después de la clase vuelve a entrar por la fase 05.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="fase">
+    <div class="marca">03</div>
+    <div class="cuerpo">
+      <div class="cab"><h2>Nutrición y reminder</h2></div>
+      <div class="meta"><span class="tag cuando">1 → 15/12</span><span class="tag">Pauta cerrada + WhatsApp + historias</span></div>
+      <ul class="pasos">
+        <li><b>10 anuncios de nutrición</b> solo para los anotados, 2 impactos por día por persona,
+            mínimo 10% del presupuesto de la ventana. Ninguno nombra la fecha ni la hora, así se
+            reusan en el próximo lanzamiento.</li>
+        <li><b>4 anuncios de reminder:</b> sábado 12/12 18:00 → martes 15/12 18:00, campaña aparte,
+            reconocimiento por impresiones, frecuencia 5 a 10, destino la thank you page.</li>
+        <li>Una creencia por día, en el orden en que la tienen:</li>
+      </ul>
+      <div class="tablawrap">
+        <table>
+          <thead><tr><th>Día</th><th>Lo que piensan</th><th>Lo que respondemos</th></tr></thead>
+          <tbody>
+            <tr><td class="dia">1</td><td>«No sé por dónde empezar»</td><td>Hay un orden, y casi todos lo hacen al revés</td></tr>
+            <tr><td class="dia">2</td><td>«Tengo que encontrar un winner»</td><td>Un winner te deja un buen mes, no un negocio</td></tr>
+            <tr><td class="dia">3</td><td>«Primero testeo y después armo la marca»</td><td>Lo que elegís el día 1 decide si dura</td></tr>
+            <tr><td class="dia">4</td><td>«Tengo miedo de perder mis ahorros»</td><td>Tenés razón: así como se enseña, se pierden</td></tr>
+            <tr><td class="dia">5</td><td>«Ya pagué una mentoría y no me sirvió»</td><td>No era falta de esfuerzo</td></tr>
+            <tr><td class="dia">6</td><td>«Para vivir de esto tengo que vender más»</td><td>Tenés que saber cuánto entra el mes que viene</td></tr>
+            <tr><td class="dia">7</td><td>«Si fuera tan bueno, lo haría todo el mundo»</td><td>Afuera ya lo hacen las más grandes; acá ningún mentor te lo muestra</td></tr>
+            <tr><td class="dia">8</td><td>«En Argentina nadie se suscribe»</td><td>El panel: 3.943 personas me compran todos los meses</td></tr>
+            <tr><td class="dia">9</td><td>«Ya voy a tener tiempo de probarlo»</td><td>Con un winner el último pierde; acá el primero se queda con los clientes</td></tr>
+            <tr><td class="dia">10–14</td><td>Recordatorios y regalos</td><td>Cada uno nombra un regalo y repite «lo que nadie te muestra»</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="regla"><b>Le hablás a alguien que ya se anotó.</b> Nunca «anotate» ni «cupos».
+      El único llamado es aparecer. Se dice «la clase», nunca «webinar» ni «masterclass».</div>
+    </div>
+  </section>
+
+  <section class="fase">
+    <div class="marca">04</div>
+    <div class="cuerpo">
+      <div class="cab"><h2>La clase en vivo</h2></div>
+      <div class="meta"><span class="tag cuando">Martes 15/12 · 18 hs</span><span class="tag">Manu</span><span class="tag">Una sola clase para los dos avatares</span></div>
+      <ul class="pasos">
+        <li><b>Min 0–10 · Apertura.</b> Promesa y regalos. «Si arrancás de cero, si ya tiraste testeos
+            o si ya tenés una marca que factura, hoy vas a ver en qué escalón estás.» Se abre el loop:
+            se muestra solo un pedazo del panel (los 3.943 suscriptores).</li>
+        <li><b>Min 10–45 · La escalera.</b> Cuatro escalones, cada uno abre con la frase literal del
+            avatar que está ahí y se rompe. Primer pitch suave al final del tercio.</li>
+        <li><b>Min 45–70 · El escalón 5.</b> Se cierra el loop: clientes que te compran todos los meses
+            — eso se llama modelo de suscripción. La oportunidad, el panel completo, los casos de alumnos,
+            el por qué ahora y el Método B.A.S.E.</li>
+        <li><b>Min 70–90 · La oferta.</b> Un solo CTA para todos: aplicar. Se nombra cada parte por lo
+            que buscan, arrancando por «me meto en tu tienda y decidimos juntos», que es lo que más
+            inclinó la compra el 17/11.</li>
+        <li><b>Objeciones y Q&amp;A,</b> cada una con la palabra que usa el lead. Y entrega de los
+            regalos 1 a 3 a todos los que asistieron.</li>
+      </ul>
+      <div class="regla"><b>Qué programa le toca no se dice en la clase.</b> Se define en la llamada.
+      La clase presenta el acompañamiento para recorrer la escalera desde donde está cada uno.</div>
+    </div>
+  </section>
+
+  <section class="fase">
+    <div class="marca">05</div>
+    <div class="cuerpo">
+      <div class="cab"><h2>Después de la clase: tres grupos</h2></div>
+      <div class="meta"><span class="tag cuando">15/12 a la noche → 18/12</span><span class="tag">SDR</span></div>
+      <div class="ramas">
+        <div class="rama g1"><h4>Grupo 1 · Agendó en la clase</h4>
+          <p>Se filtra: los mejores con Manu, el resto con el closer. Se lo sostiene hasta la llamada.</p></div>
+        <div class="rama g2"><h4>Grupo 2 · Dejó datos o no agendó</h4>
+          <p>Se lo llama y se le resuelve la objeción en esa llamada. Si califica, agenda ahí mismo.</p></div>
+        <div class="rama g3"><h4>Grupo 3 · No asistió</h4>
+          <p>Primero la repetición, antes de pedirle nada. Hay que volver a meterlo en la clase.</p></div>
+      </div>
+      <ul class="pasos" style="margin-top:.9rem">
+        <li><b>3 anuncios post-clase,</b> del 16 al 18/12. AD 1 aplicación para los que estuvieron y no
+            aplicaron; AD 2 repetición para los anotados que no entraron; AD 3 último día, solo el viernes 18.</li>
+        <li>La repetición está disponible hasta el cierre, y se manda por el grupo de WhatsApp y por historias.</li>
+        <li>Un solo formulario para agendar, con el Calendly adentro, en todas las puertas.
+            Nunca el link de Calendly suelto.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="fase">
+    <div class="marca">06</div>
+    <div class="cuerpo">
+      <div class="cab"><h2>La llamada de venta</h2></div>
+      <div class="meta"><span class="tag cuando">Hasta el 18/12 · 23:59</span><span class="tag">Closer</span></div>
+      <ul class="pasos">
+        <li><b>Las 7 fases:</b> conexión → situación → problema → solución → compromiso → consecuencia → presentación.</li>
+        <li>Abre con su situación y su deseo, con sus palabras. El mecanismo se explica a fondo
+            solo si el lead pregunta «¿y cómo?».</li>
+        <li>La auditoría se presenta como «revisamos tu producto juntos», nunca como «te migramos a suscripción».</li>
+        <li><b>El precio:</b> total, silencio, y recién ahí. Las cuotas solo aparecen dentro de la
+            objeción de plata. Lite se nombra después, como otro nivel, nunca como un OS barato.</li>
+      </ul>
+      <div class="regla"><b>Todo se vende por llamada.</b> No hay link de pago directo ni carrito
+      público: el link se manda recién cuando el lead dijo que sí. El precio no se baja nunca, y no
+      se ofrece ni se menciona ninguna garantía.</div>
+    </div>
+  </section>
+
+  <section class="fase">
+    <div class="marca">07</div>
+    <div class="cuerpo">
+      <div class="cab"><h2>Adentro</h2></div>
+      <div class="meta"><span class="tag cuando">Desde la compra</span></div>
+      <ul class="pasos">
+        <li>Regalo 4 para todos los que entran: revisamos tu producto o tu tienda juntos, 1 a 1.
+            Y un bonus de USD 1.000 para los primeros 10.</li>
+        <li>Acá recién se entrega lo que de verdad necesita: el consumible pensado para recompra,
+            la suscripción instalada, los números y la retención.</li>
+        <li>El onboarding es el momento de contarle que lo que pidió — estabilidad, algo que dure,
+            saber cuánto entra — tiene nombre.</li>
+      </ul>
+    </div>
+  </section>
+
+</div>
+
+<div class="plata">
+  <div class="top">
+    <h2>Dónde se pide la plata</h2>
+    <p style="color:var(--muted);font-size:.92rem">En un solo lugar: la llamada con el closer.
+    Ni los anuncios, ni las landings, ni la nutrición, ni la clase dicen un precio. Qué oferta recibe
+    cada uno lo decide el closer según la situación, el capital disponible y el perfil.</p>
+  </div>
+  <div class="ofertas">
+    <div class="oferta os">
+      <div class="nombre">Genesis OS</div>
+      <div class="precio">USD 5.000</div>
+      <div class="cond">4 meses · hecho con vos</div>
+      <p class="quien">Para el que <b>vende hoy y tiene capital</b>. Es el único que se presenta
+      con el pitch completo.</p>
+    </div>
+    <div class="oferta lite">
+      <div class="nombre">Genesis Lite</div>
+      <div class="precio">USD 2.000</div>
+      <div class="cond">3 meses · grupal, con José al lado</div>
+      <p class="quien">No se comunica en ningún lado. Lo ofrece el closer recién después de que
+      el lead no califica para OS o no llega con el capital.</p>
+    </div>
+    <div class="oferta sin">
+      <div class="nombre">La de USD 800</div>
+      <div class="precio">USD 800</div>
+      <div class="cond">Sin nombre</div>
+      <p class="quien">Solo para el que arranca de cero y no puede pagar Lite. Nunca aparece
+      en el marketing.</p>
+    </div>
+  </div>
+</div>
+
+<section class="abierto">
+  <h2>Lo que todavía está abierto</h2>
+  <p>Son los puntos donde el roadmap no cierra solo. Los dos primeros bloquean piezas que ya están
+  grabadas o al aire.</p>
+  <div class="pend">
+
+    <div class="item rojo">
+      <h3>Los regalos 1 y 3 están prometidos en los 31 anuncios y no está confirmado que existan</h3>
+      <p>El agente que filtra productos y el sistema que renueva creativos aparecen con nombre y
+      apellido en el cierre de casi todos los creativos, en la landing y en la nutrición. Si el 15/12
+      no están listos, hay que cambiar el cierre de los 31 — no solo el de la clase.</p>
+      <p class="donde">narrativa-y-regalos.md · «Los regalos», los dos marcados [DECIDIR]</p>
+    </div>
+
+    <div class="item rojo">
+      <h3>El criterio de calificación deja afuera a la mayoría de los que vamos a traer</h3>
+      <p>El criterio vigente es «vende hoy y tiene capital para OS». Pero la clase le habla a los dos
+      avatares, y de las 34 respuestas del formulario, <b>18 arrancan de cero y 6 testearon sin resultado</b>:
+      24 de 34 no califican para OS. Para ellos el embudo termina en Lite, que no se comunica, o en la
+      de USD 800. Conviene decidir antes del 15/12 qué hace el SDR con ese volumen, porque es el grueso.</p>
+      <p class="donde">bases/11-avatar-y-comunicacion.md · brief, «Para quién es la clase»</p>
+    </div>
+
+    <div class="item">
+      <h3>Mails: la narrativa dice que sí, el proceso dice que no</h3>
+      <p>La nutrición del 1 al 15/12 está escrita para «WhatsApp, mails e historias», pero el proceso
+      de ventas dice «sin emails: el contacto es por WhatsApp y por teléfono, y el link de la clase
+      llega por WhatsApp». Hay que elegir uno antes de armar la secuencia.</p>
+      <p class="donde">narrativa-y-regalos.md §3 · proceso-de-ventas-clase-19-10.md, «Las reglas»</p>
+    </div>
+
+    <div class="item">
+      <h3>El «−USD 3.000» de OS sigue vivo en la oferta</h3>
+      <p>El SOP de precio dice explícitamente «se saca el −USD 3.000», pero la oferta de OS todavía
+      lo muestra como «solo para los 10 cupos». Y queda sin responder si el bonus de USD 1.000 para
+      los primeros 10 aplica también a OS o solo a Lite.</p>
+      <p class="donde">bases/12-plan-de-accion-evergreen.md SOP 08 · ventas/oferta-genesis.html</p>
+    </div>
+
+    <div class="item">
+      <h3>No hay proceso de ventas escrito para el 15/12</h3>
+      <p>El único que existe es el del 19/10: sirve como esqueleto, pero sus fechas, su ventana de
+      cierre, su criterio de calificación («químico + 30M por mes», ya reemplazado) y sus formularios
+      son de ese ciclo. El SDR y el closer necesitan la versión con las fechas de este.</p>
+      <p class="donde">ventas/proceso-de-ventas-clase-19-10.md</p>
+    </div>
+
+    <div class="item">
+      <h3>Tres decisiones chicas de la clase</h3>
+      <p>Si se muestra precio en pantalla durante la clase (el 19/10 se decidió que no). Hasta cuándo
+      vale el regalo 4: solo en la clase o 48 horas después. Y aprobar las versiones B y C de cada
+      landing, con cuántos registros por versión antes de cortar el test.</p>
+      <p class="donde">narrativa-y-regalos.md · «Pendientes»</p>
+    </div>
+
+  </div>
+</section>
+
+<footer class="pie">
+  Armado el 4/12/2026 con el brief de la clase, la narrativa y regalos (v5 del 29/11), el plan de ads
+  de nutrición y reminder, el de post-clase y VSL, el proceso de ventas del 19/10, la oferta Genesis
+  y el SOP 08 de precio. Las decisiones de Manu del 29/11 y del 01/12 ya están incorporadas.
+</footer>
+
+</div>
