@@ -3,235 +3,207 @@
  "segmentos": [
   {
    "n": 1,
-   "in": 16.14,
-   "out": 19.3,
-   "texto": "Ya tiré un montón de plata en testeos, pero no pego ni uno."
+   "bloque": 6,
+   "in": 16.02,
+   "out": 19.38,
+   "texto": "Ya tiro un montón de plata en testeos, pero no pego ni uno."
   },
   {
    "n": 2,
-   "in": 25.38,
-   "out": 28.5,
-   "texto": "El problema no es que testeás poco, es que estás testeando."
+   "bloque": 7,
+   "in": 25.62,
+   "out": 28.58,
+   "texto": "El problema no es que tenías poco, es que estás testeando."
   },
   {
    "n": 3,
-   "in": 32.54,
-   "out": 34.58,
-   "texto": "Te enseñaron a buscar un producto winner,"
+   "bloque": 9,
+   "in": 32.34,
+   "out": 34.66,
+   "texto": "Te enseñaron a buscar un producto Wiener."
   },
   {
    "n": 4,
-   "in": 39.26,
-   "out": 41.1,
-   "texto": "algo que explote en meta,"
+   "bloque": 10,
+   "in": 37.34,
+   "out": 41.18,
+   "texto": "Algo que explote en meta."
   },
   {
    "n": 5,
-   "in": 45.3,
-   "out": 48.9,
-   "texto": "y el producto winner si lo pegás te dura un mes, como muchísimo."
+   "bloque": 11,
+   "in": 44.96,
+   "out": 48.98,
+   "texto": "Y el producto Wiener, si lo pegas, te dura un mes, como muchísimo."
   },
   {
    "n": 6,
-   "in": 54.78,
-   "out": 57.74,
-   "texto": "Para el modelo de suscripción buscas otra cosa."
+   "bloque": 13,
+   "in": 58.98,
+   "out": 61.88,
+   "texto": "Para el modelo de suscripción, buscas otra cosa."
   },
   {
    "n": 7,
-   "in": 66.3,
-   "out": 68.06,
-   "texto": "Un producto que se termina y que hay que"
+   "bloque": 14,
+   "in": 65.66,
+   "out": 68.28,
+   "texto": "Un producto se termina y que hay que reponar."
   },
   {
    "n": 8,
-   "in": 74.16,
-   "out": 77.7,
+   "bloque": 15,
+   "in": 73.98,
+   "out": 77.82,
    "texto": "Un producto que se usa todos los días, que te deje margen para la segunda venta."
   },
   {
    "n": 9,
-   "in": 83.82,
-   "out": 86.2,
+   "bloque": 16,
+   "in": 83.6,
+   "out": 86.28,
    "texto": "Y que al cliente de verdad no le guste quedarse sin él."
   },
   {
    "n": 10,
-   "in": 90.7,
-   "out": 93.24,
-   "texto": "Por eso es que yo personalmente trabajo con productos químicos."
+   "bloque": 17,
+   "in": 90.62,
+   "out": 93.32,
+   "texto": "Por eso que yo personalmente trabajo con productos químicos."
   },
   {
    "n": 11,
-   "in": 96.7,
-   "out": 100.12,
-   "texto": "Porque con ese criterio el testeo deja de ser una apuesta,"
+   "bloque": 18,
+   "in": 96.82,
+   "out": 100.2,
+   "texto": "porque con ese criterio el destino deja de ser una apuesta"
   },
   {
    "n": 12,
-   "in": 103.22,
-   "out": 106.7,
-   "texto": "y sabes que mirar antes de poner un solo peso en anuncios."
+   "bloque": 19,
+   "in": 103.08,
+   "out": 106.08,
+   "texto": "Y sabes qué mirar antes de poner un solo peso en anuncios."
   },
   {
    "n": 13,
-   "in": 110.54,
-   "out": 112.8,
-   "texto": "Porque mirá lo que me mandan los alumnos que"
+   "bloque": 22,
+   "in": 114.6,
+   "out": 117.72,
+   "texto": "Porque veo que me mandan los alumnos que aprendieron a elegir así."
   },
   {
    "n": 14,
-   "in": 116.3,
-   "out": 117.64,
-   "texto": "aprendieron a elegir"
+   "bloque": 23,
+   "in": 122.14,
+   "out": 129.78,
+   "texto": "Uno arrancó de cero e hizo 1,7 millones de pesos de facturación en un solo día lanzando su marca con más de un 40% de margen."
   },
   {
    "n": 15,
-   "in": 122.12,
-   "out": 129.7,
-   "texto": "Uno arrancó de cero e hizo 1,7 millones de pesos de facturación en un solo día lanzando su marca con más de un 40 por ciento de margen."
+   "bloque": 28,
+   "in": 138.86,
+   "out": 142.06,
+   "texto": "Otro 9,5 millones con 33% de margen."
   },
   {
    "n": 16,
-   "in": 138.9,
-   "out": 141.98,
-   "texto": "Otro 9,5 millones con 33 por ciento de margen."
-  },
-  {
-   "n": 17,
-   "in": 144.54,
-   "out": 147.8,
+   "bloque": 29,
+   "in": 144.58,
+   "out": 147.88,
    "texto": "Otro 6,4 millones con un 30% de margen."
   },
   {
-   "n": 18,
-   "in": 150.98,
-   "out": 154.64,
+   "n": 17,
+   "bloque": 30,
+   "in": 151.04,
+   "out": 154.72,
    "texto": "Y otro más de 10 millones con más de un 30% de margen."
   },
   {
+   "n": 18,
+   "bloque": 34,
+   "in": 173.84,
+   "out": 178.44,
+   "texto": "es que ninguno dependió de un producto winner, simplemente eligieron bien el producto."
+  },
+  {
    "n": 19,
-   "in": 173.68,
-   "out": 178.36,
-   "texto": "Y es que ninguno dependió de un producto winner, simplemente eligieron bien el producto."
+   "bloque": 37,
+   "in": 188.72,
+   "out": 194.38,
+   "texto": "Y para que no tengas que estar adivinando, en la clase estoy a regalar a la gente que filtra tu producto antes de que salieras al mercado."
   },
   {
    "n": 20,
-   "in": 188.5,
-   "out": 194.3,
-   "texto": "Y para que no tengas que estar adivinando, en la clase te voy a regalar el agente que filtra tu producto antes de que salgas al mercado."
+   "bloque": 38,
+   "in": 200.6,
+   "out": 207.26,
+   "texto": "Simplemente le vas a pasar tu producto y te dice si te sirve, si no te sirve o que otros alternativas tenés para poder salir al mercado."
   },
   {
    "n": 21,
-   "in": 200.92,
-   "out": 207.18,
-   "texto": "Simplemente le vas a pasar tu producto y te dice si te sirve, si no te sirve o que otras alternativas tenés para poder salir al mercado."
-  },
-  {
-   "n": 22,
-   "in": 209.84,
-   "out": 212.88,
-   "texto": "Pero bueno, solamente te lo doy si te veo en la clase. Chau."
+   "bloque": 39,
+   "in": 209.62,
+   "out": 213.26,
+   "texto": "Pero bueno, solamente te lo doy si te veo en la clase. Chao."
   }
  ],
  "planos": [
   {
    "t": 0,
    "plano": "cam",
-   "por": "no hay material para mostrar arriba: la cara sostiene todo y el enfasis lo hacen el zoom y los graficos"
+   "por": "camara todo el tiempo; no muestra nada en pantalla y no da sus numeros, asi que no va panel"
   }
  ],
  "zooms": [
   {
-   "cue": "problema no es",
-   "por": "giro: le da vuelta el diagnostico, no es que testea poco"
+   "cue": "buscas otra cosa",
+   "por": "el giro: deja el winner y pasa al modelo de suscripcion"
   },
   {
-   "cue": "te dura un mes",
-   "por": "veredicto sobre el winner, es el numero que tiene que quedar"
+   "cue": "mirar antes de poner",
+   "por": "veredicto: el criterio es antes de gastar, no despues"
   },
   {
-   "cue": "ninguno dependio",
-   "por": "giro final: lo que cierra la prueba antes de la oferta"
+   "cue": "eligieron bien el producto",
+   "por": "veredicto final, lo que tiene que quedar"
   }
  ],
- "hook": {
-  "texto": "Ya tiré plata en testeos y no pego ni uno"
- },
- "cta": null,
  "graficos": [
   {
-   "tipo": "pasos",
-   "cue": "un producto que se termina",
-   "hasta": "por eso es que yo",
-   "texto": "Qué producto sirve",
-   "items": [
-    {
-     "titulo": "Se termina y hay que reponer",
-     "icono": "caja"
-    },
-    {
-     "titulo": "Se usa todos los días",
-     "icono": "rayo"
-    },
-    {
-     "titulo": "Deja margen para la segunda venta",
-     "icono": "dinero"
-    },
-    {
-     "titulo": "Al cliente no le gusta quedarse sin él",
-     "icono": "persona"
-    }
-   ],
-   "por": "lista: son los cuatro criterios del producto, se pueden VER"
+   "tipo": "rotulo",
+   "t": 42.18,
+   "dur": 5.3,
+   "icono": "dinero",
+   "texto": "1,7 M en un día · 40% de margen",
+   "por": "el primero, el que cuenta con detalle"
   },
   {
    "tipo": "rotulo",
-   "cue": "deja de ser una apuesta",
-   "dur": 2,
-   "icono": "check",
-   "texto": "Dejás de apostar",
-   "por": "veredicto corto, va sobre la camara sin taparla"
+   "t": 48.72,
+   "dur": 2.7,
+   "icono": "dinero",
+   "texto": "9,5 M · 33% de margen",
+   "por": "la enumeracion: cada alumno con su numero"
   },
   {
-   "tipo": "cifra",
-   "t": 38.6,
-   "dur": 6.4,
-   "valores": [
-    "1,7M"
-   ],
-   "etiqueta": "Facturación en un día",
-   "por": "prueba: la cifra justo cuando la dice"
+   "tipo": "rotulo",
+   "t": 51.98,
+   "dur": 2.7,
+   "icono": "dinero",
+   "texto": "6,4 M · 30% de margen",
+   "por": "la enumeracion"
   },
   {
-   "tipo": "cifra",
-   "t": 45.0,
-   "dur": 3.1,
-   "valores": [
-    "9,5M"
-   ],
-   "etiqueta": "Facturación en un día",
-   "por": "prueba: la cifra justo cuando la dice"
-  },
-  {
-   "tipo": "cifra",
-   "t": 48.1,
-   "dur": 3.5,
-   "valores": [
-    "6,4M"
-   ],
-   "etiqueta": "Facturación en un día",
-   "por": "prueba: la cifra justo cuando la dice"
-  },
-  {
-   "tipo": "cifra",
-   "t": 51.6,
-   "dur": 4.0,
-   "valores": [
-    "+10M"
-   ],
-   "etiqueta": "Facturación en un día",
-   "por": "prueba: la cifra justo cuando la dice"
+   "tipo": "rotulo",
+   "t": 55.46,
+   "dur": 3.0,
+   "icono": "dinero",
+   "texto": "+10 M · 30% de margen",
+   "por": "la enumeracion, el ultimo"
   }
- ]
+ ],
+ "hook": null,
+ "cta": null
 }

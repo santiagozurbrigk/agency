@@ -3,56 +3,45 @@
  "segmentos": [
   {
    "n": 1,
-   "in": 1.12,
-   "out": 8.36,
+   "bloque": 1,
+   "in": 1.36,
+   "out": 8.44,
    "texto": "Si estás cansado de que cada winner se te caiga al segundo mes, hay una forma de vender que no se satura y en Argentina casi nadie la usa."
   },
   {
    "n": 2,
-   "in": 10.88,
-   "out": 18.16,
-   "texto": "Porque pasó con el dropshipping, pasó con el producto ganador, algo funciona, entra todo el mundo y ahí es donde sube el CPM y el último pierde."
+   "bloque": 2,
+   "in": 10.8,
+   "out": 18.24,
+   "texto": "Porque pasó con el dropshipping, pasó con el producto ganador, algo funciona entre todo el mundo y ahí es donde sube el CPM y el último pierde."
   },
   {
    "n": 3,
-   "in": 19.36,
-   "out": 30.3,
-   "texto": "Con clientes que te compran todos los meses pasa al revés, cada cliente se suma al anterior y eso es el modelo de suscripción, donde el cliente se suscribe una sola vez y se le cobra solo todos los meses de manera automática."
+   "bloque": 3,
+   "in": 19.3,
+   "out": 30.38,
+   "texto": "Con clientes que te compran todos los meses pasa al revés. Cada cliente se suma al anterior y eso es el modelo de suscripción, donde el cliente se suscribe una sola vez y se le cobra solo todos los meses de manera automática."
   },
   {
    "n": 4,
-   "in": 32.02,
-   "out": 38.4,
-   "texto": "Porque con productos que se terminan como los químicos, el que entra primero se queda con todos los clientes y eso no te lo copia absolutamente nadie."
+   "bloque": 4,
+   "in": 31.8,
+   "out": 38.48,
+   "texto": "Porque con productos que se terminan, como los químicos, el que entra primero se queda con todos los clientes y eso no te lo copia absolutamente nadie."
   },
   {
    "n": 5,
-   "in": 39.98,
-   "out": 44.05,
-   "texto": "Y te lo digo porque yo tengo 3 .943 clientes así, que están suscritos a mi marca."
+   "bloque": 5,
+   "in": 39.86,
+   "out": 43.945,
+   "texto": "Y te lo digo porque yo tengo 3.943 clientes así, que están suscritos a mi marca."
   },
   {
    "n": 6,
-   "in": 56.34,
-   "out": 72.42,
-   "texto": "el martes 15 a las 18 horas en una clase gratis te muestro cómo armar una forma de vender que se acumula para llegar a tu primer millón de pesos por día estable. Así que si asistís te voy a regalar el agente que filtra sus productos antes de salir a testear, la estrategia para tu primer millón de pesos por día y el sistema que arrasnúa tus creativos de manera automática."
-  },
-  {
-   "n": 7,
-   "in": 75.4,
-   "out": 76.94,
-   "texto": "Anotate acá abajo y te veo ahí."
+   "bloque": 8,
+   "in": 55.94,
+   "out": 75.08,
+   "texto": "Por eso, el martes 15 a las 18 horas, en una clase gratis, te muestro cómo armar una forma de vender que se acumula para llegar a tu primer millón de pesos por día estable. Así que, si asistís, te voy a regalar a la gente que filtra tus productos antes de salir a testear, la estrategia para tu primer millón de pesos por día y el sistema que arrasnúa tus creativos de manera automática. Anotate acá abajo que te llega absolutamente todo."
   }
- ],
- "planos": [
-  {
-   "cue": null,
-   "t": 0,
-   "plano": "cam",
-   "por": "arranque"
-  }
- ],
- "zooms": [],
- "hook": null,
- "cta": null
+ ]
 }

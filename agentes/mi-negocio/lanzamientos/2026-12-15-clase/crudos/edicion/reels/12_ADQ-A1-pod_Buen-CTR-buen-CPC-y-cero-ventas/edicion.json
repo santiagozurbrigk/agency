@@ -3,68 +3,66 @@
  "segmentos": [
   {
    "n": 1,
-   "in": 15.3,
-   "out": 21.72,
-   "texto": "Si tu último testigo tuvo buen CTR, buen CPC y cero ventas, no estuviste testeando. Estuviste apostando tu plata."
+   "bloque": 2,
+   "in": 15.56,
+   "out": 21.8,
+   "texto": "Si tu último testigo tuvo buen CTR, buen CPC y cero ventas, no estuviste testeando, estuviste apostando tu plata."
   },
   {
    "n": 2,
-   "in": 22.96,
-   "out": 30.64,
-   "texto": "Porque el anuncio funcionaba y aún así no vendiste. Y si no sabes qué te dice cada número, no es tu culpa. es que nadie te enseñó qué tenés que mirar."
+   "bloque": 3,
+   "in": 22.92,
+   "out": 30.72,
+   "texto": "porque el anuncio funcionaba y aún así no vendiste y si no sabes qué te dice cada número no es tu culpa es que nadie te enseñó que tenés que mirar"
   },
   {
    "n": 3,
-   "in": 32.18,
-   "out": 39.88,
-   "texto": "Porque lo más importante es testear con criterio, porque es saber, antes de prender la campaña, qué estás midiendo y qué número te dice que sigas o que apagues."
+   "bloque": 4,
+   "in": 32.04,
+   "out": 39.96,
+   "texto": "Porque lo más importante es testear con criterio porque es saber antes de prender la campaña qué estás midiendo y qué número te dice que sigas o que apagues."
   },
   {
    "n": 4,
-   "in": 40.9,
-   "out": 48.6,
-   "texto": "Y así es como testé un alumno que arrancó completamente de cero y llegó a facturar 10 .4 millones de pesos en un solo día con un 32 % de margen."
+   "bloque": 5,
+   "in": 40.8,
+   "out": 48.68,
+   "texto": "Y así como testé un alumno que arrancó completamente de cero y llegó a facturar 10,4 millones de pesos en un solo día con un 32% de margen."
   },
   {
    "n": 5,
-   "in": 50.12,
-   "out": 61.82,
-   "texto": "Y el primer filtro está antes del testeo, es cómo lo vas a vender. Si el producto se termina como un químico, armás tu marca con el modelo de suscripción y es el mismo cliente que se suscribe una sola vez y se le cobra todos los meses en automático."
+   "bloque": 6,
+   "in": 50.16,
+   "out": 61.9,
+   "texto": "Y el primer filtro está antes del testeo, es cómo lo vas a vender. Si el producto se termina como un químico, armás tu marca con el modelo de suscripción y ese mismo cliente que se suscribe una sola vez y se le cobra todos los meses en automático."
   },
   {
    "n": 6,
-   "in": 63.08,
-   "out": 66.74,
-   "texto": "Ahí no me deis si alguien compra una sola vez, me deis si te va a comprar todos los meses."
+   "bloque": 7,
+   "in": 62.94,
+   "out": 66.82,
+   "texto": "Ahí no me dices si alguien compra una sola vez, me dices si te va a comprar todos los meses."
   },
   {
    "n": 7,
-   "in": 67.18,
-   "out": 75.06,
-   "texto": "Porque con ese criterio armé mis marcas y hoy en día tengo 3 .943 clientes activos en una sola de mis marcas que me compran todos los meses."
+   "bloque": 8,
+   "in": 66.92,
+   "out": 75.14,
+   "texto": "Porque con ese criterio, armé mis marcas y hoy en día tengo 3.943 clientes activos en una sola de mis marcas que me compran todos los meses."
   },
   {
    "n": 8,
-   "in": 106.28,
-   "out": 119.0,
-   "texto": "Por eso, el martes 15 a las 18 horas, en una clase gratis, te voy a mostrar qué mirar en cada testigo para llegar a tu primer millón de pesos por día, 100 % estable, sin apostar tu plata. Así que, si asistís, te voy a regalar el agente que filtra tus productos antes de testear."
+   "bloque": 10,
+   "in": 106.24,
+   "out": 118.95,
+   "texto": "Por eso, el martes 15 a las 18 horas, en una clase gratis, te voy a mostrar qué mirar en cada testido para llegar a tu primer millón de pesos por día, 100% estable, sin apostar tu plata. Así que, si asistís, te voy a regalar el agente de que filtra tus productos antes de testear."
   },
   {
    "n": 9,
-   "in": 131.92,
-   "out": 140.12,
+   "bloque": 11,
+   "in": 131.96,
+   "out": 140.2,
    "texto": "La estrategia para tu primer millón de pesos por día y el sistema que renueva tus creativos en automático. Anotate acá abajo y te veo ahí."
   }
- ],
- "planos": [
-  {
-   "cue": null,
-   "t": 0,
-   "plano": "cam",
-   "por": "arranque"
-  }
- ],
- "zooms": [],
- "hook": null,
- "cta": null
+ ]
 }

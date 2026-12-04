@@ -3,146 +3,136 @@
  "segmentos": [
   {
    "n": 1,
-   "in": 17.8,
-   "out": 21.2,
+   "bloque": 3,
+   "in": 17.74,
+   "out": 21.34,
    "texto": "En meta los clientes están carísimos, es lo que más escucho."
   },
   {
    "n": 2,
-   "in": 23.94,
-   "out": 26.54,
-   "texto": "Y es verdad, pero solamente si le vendes una sola vez."
+   "bloque": 4,
+   "in": 23.98,
+   "out": 26.62,
+   "texto": "Y es verdad, pero solamente si lo vendes una sola vez."
   },
   {
    "n": 3,
-   "in": 31.44,
-   "out": 36.96,
+   "bloque": 5,
+   "in": 31.6,
+   "out": 37.04,
    "texto": "Mira, Meta es simplemente una subasta, gana el que puede permitirse pagar más para adquirir cada cliente."
   },
   {
    "n": 4,
-   "in": 40.94,
-   "out": 42.92,
-   "texto": "O sea, el que más se vea puede pagar."
+   "bloque": 12,
+   "in": 79.32,
+   "out": 83.8,
+   "texto": "Tu competencia le vende una sola vez, entonces esa venta tiene que pagar el anuncio entero."
   },
   {
    "n": 5,
-   "in": 78.5,
-   "out": 83.42,
-   "texto": "Entonces tu competencia le vende una sola vez. entonces esa venta tiene que pagar el anuncio"
+   "bloque": 15,
+   "in": 94.68,
+   "out": 100.7,
+   "texto": "Si el anuncio sale caro, pierde plata y apaga."
   },
   {
    "n": 6,
-   "in": 95.2,
-   "out": 100.4,
-   "texto": "Si el anuncio le sale caro, pierde plata y"
-  },
-  {
-   "n": 7,
-   "in": 106.54,
-   "out": 112.44,
+   "bloque": 16,
+   "in": 106.64,
+   "out": 112.52,
    "texto": "Con suscripciones, ese mismo cliente te compra una sola vez y el mes que viene y el otro y el otro y el otro."
   },
   {
+   "n": 7,
+   "bloque": 18,
+   "in": 117.64,
+   "out": 121.14,
+   "texto": "Entonces, te puedes permitir pagar mucho más para traer a ese cliente."
+  },
+  {
    "n": 8,
-   "in": 117.86,
-   "out": 121.06,
-   "texto": "entonces te puedes permitir pagar mucho más para traer a ese cliente."
+   "bloque": 22,
+   "in": 134.34,
+   "out": 140.18,
+   "texto": "Yo actualmente pago 50 mil pesos para adquirir cada cliente, es decir pago 50 mil pesos de CPA."
   },
   {
    "n": 9,
-   "in": 134.74,
-   "out": 139.42,
-   "texto": "Yo actualmente pago 50 mil pesos"
+   "bloque": 28,
+   "in": 162.42,
+   "out": 166.22,
+   "texto": "Muchísimo más que la mayoría de las marcas que venden exactamente el mismo producto que yo."
   },
   {
    "n": 10,
-   "in": 146.42,
-   "out": 149.28,
-   "texto": "Muchísimo más que lo que"
+   "bloque": 29,
+   "in": 169.48,
+   "out": 172.1,
+   "texto": "Y aún así tengo un margen del 40%."
   },
   {
    "n": 11,
-   "in": 158.4,
-   "out": 159.58,
-   "texto": "la mayoría de las marcas"
+   "bloque": 30,
+   "in": 180.6,
+   "out": 182.9,
+   "texto": "O sea, cuando a todos les sube el CPA..."
   },
   {
    "n": 12,
-   "in": 164.08,
-   "out": 166.14,
-   "texto": "que venden exactamente mismo producto que yo."
+   "bloque": 31,
+   "in": 182.96,
+   "out": 186.1,
+   "texto": "Ellos apagan y yo simplemente escalo los anuncios."
   },
   {
    "n": 13,
-   "in": 169.56,
-   "out": 172.0,
-   "texto": "Y aun así tengo un margen del 40%."
-  },
-  {
-   "n": 14,
-   "in": 180.68,
-   "out": 182.78,
-   "texto": "sea, cuando a todos les sube el CPA,"
-  },
-  {
-   "n": 15,
-   "in": 183.06,
-   "out": 186.0,
-   "texto": "ellos apagan y yo simplemente escalo los anuncios."
-  },
-  {
-   "n": 16,
-   "in": 191.18,
-   "out": 195.12,
+   "bloque": 34,
+   "in": 191.44,
+   "out": 195.24,
    "texto": "Y justamente ahí es donde me quedo con los clientes que ellos no pueden pagar."
   },
   {
-   "n": 17,
-   "in": 201.26,
-   "out": 203.88,
+   "n": 14,
+   "bloque": 36,
+   "in": 200.86,
+   "out": 203.96,
    "texto": "Y no hace falta ser una marca enorme para pensar así."
   },
   {
-   "n": 18,
-   "in": 207.4,
-   "out": 210.1,
-   "texto": "José, el que trabaja conmigo, hizo 810 pedidos"
+   "n": 15,
+   "bloque": 38,
+   "in": 207.08,
+   "out": 210.18,
+   "texto": "José, el que trabaja conmigo, hizo 810 pedidos."
   },
   {
-   "n": 19,
-   "in": 212.44,
-   "out": 215.2,
-   "texto": "45 millones de pesos en un solo día."
+   "n": 16,
+   "bloque": 39,
+   "in": 212.24,
+   "out": 215.28,
+   "texto": "y 45 millones de pesos en un solo día."
   },
   {
-   "n": 20,
-   "in": 219.98,
-   "out": 223.16,
+   "n": 17,
+   "bloque": 40,
+   "in": 220.08,
+   "out": 223.28,
    "texto": "Se metió en los números en serio y por eso es que pudo escalar tanto."
   },
   {
-   "n": 21,
-   "in": 228.82,
-   "out": 235.34,
-   "texto": "En la clase te voy a mostrar como vos podés hacer para poder pagar cada vez más por cada cliente y justamente mostrandolo con tus números específicamente."
+   "n": 18,
+   "bloque": 41,
+   "in": 228.68,
+   "out": 235.42,
+   "texto": "En la clase te voy a mostrar cómo hacer para poder pagar cada vez más por cada cliente y justamente mostrándolo con tus números específicamente."
   },
   {
-   "n": 22,
-   "in": 238.9,
-   "out": 242.92,
-   "texto": "Pero bueno, como ya estás registrado en la clase, solamente te queda presentarte. Te veo ahí."
+   "n": 19,
+   "bloque": 42,
+   "in": 238.64,
+   "out": 243.2,
+   "texto": "Pero bueno, como ya estás registrado en la clase solamente te queda presentarte. Te veo ahí."
   }
- ],
- "planos": [
-  {
-   "cue": null,
-   "t": 0,
-   "plano": "cam",
-   "por": "arranque"
-  }
- ],
- "zooms": [],
- "hook": null,
- "cta": null
+ ]
 }

@@ -3,56 +3,52 @@
  "segmentos": [
   {
    "n": 1,
-   "in": 1.02,
-   "out": 6.58,
+   "bloque": 1,
+   "in": 1.24,
+   "out": 6.66,
    "texto": "Si dejas de subir creativos dos días y se te caen las ventas, tu marca no depende de tu producto, depende de vos."
   },
   {
    "n": 2,
-   "in": 8.84,
-   "out": 15.92,
+   "bloque": 2,
+   "in": 8.8,
+   "out": 16.0,
    "texto": "Cada semana que pasa metes más creativos, más investigación y cada vez tenés un CPA más caro. El día que paras, la marca para con vos."
   },
   {
    "n": 3,
-   "in": 16.98,
-   "out": 25.56,
-   "texto": "Ahora, mira esto, el cliente que ya te compra todos los meses no necesita un creativo nuevo para volver a pagar porque con modelo de suscripción, tus clientes se suscriben"
+   "bloque": 4,
+   "in": 17.58,
+   "out": 25.64,
+   "texto": "Mirá esto, el cliente que ya te compra todos los meses no necesita un creativo nuevo para volver a pagar, porque con modelo de suscripción tus clientes se suscriben."
   },
   {
    "n": 4,
-   "in": 26.28,
-   "out": 28.48,
-   "texto": "se les cobran automático todos los meses."
+   "bloque": 5,
+   "in": 26.08,
+   "out": 28.56,
+   "texto": "y se les cobran automático todos los meses."
   },
   {
    "n": 5,
-   "in": 31.9,
-   "out": 34.86,
-   "texto": "si yo tenés una base de clientes, ahí están tus primeros suscriptores."
+   "bloque": 7,
+   "in": 31.92,
+   "out": 34.94,
+   "texto": "Y si yo tenés una base de clientes, ahí están tus primeros suscriptores."
   },
   {
    "n": 6,
-   "in": 36.72,
-   "out": 38.98,
+   "bloque": 8,
+   "in": 36.46,
+   "out": 39.06,
    "texto": "No tenés que salir a buscarlos completamente desde cero."
   },
   {
    "n": 7,
-   "in": 39.72,
-   "out": 66.96,
-   "texto": "Así es como yo tengo 3943 clientes y no dependen de que yo saque un anuncio nuevo constantemente. Y por eso el martes 15 a las 18 horas te voy a mostrar en una clase gratis cómo puedes hacer que tu marca venda aunque no subas creativos y cómo puedes escalar a más de 100 millones de pesos por mes. Así que, si asistís, te voy a regalar el sistema que uso en mis marcas para que me renueven los creativos en automático todos los días y así tu marca deja de vender y de que vos saques anuncios nuevos constantemente. Anotate acá abajo y te registrás, así te llega absolutamente todo."
+   "bloque": 9,
+   "in": 39.58,
+   "out": 67.04,
+   "texto": "Así es como yo tengo 3.943 clientes y no dependen de que yo saque un anuncio nuevo constantemente. Y por eso el martes 15 a las 18 horas te voy a mostrar en una clase gratis cómo puedes hacer que tu marca venda aunque no subas creativos y cómo puedes escalar a más de 100 millones de pesos por mes. Así que, si asistís, te voy a regalar el sistema que uso en mis marcas para que me renueve los creativos en automático todos los días y así tu marca deja de vender y de que vos saques anuncios nuevos constantemente. Anotate acá abajo y te registrás, así te llega absolutamente todo."
   }
- ],
- "planos": [
-  {
-   "cue": null,
-   "t": 0,
-   "plano": "cam",
-   "por": "arranque"
-  }
- ],
- "zooms": [],
- "hook": null,
- "cta": null
+ ]
 }

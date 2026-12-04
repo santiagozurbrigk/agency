@@ -3,32 +3,17 @@
  "segmentos": [
   {
    "n": 1,
-   "in": 1.22,
-   "out": 4.86,
-   "texto": "Con 10 % de profit un día que te sube"
+   "bloque": 2,
+   "in": 4.44,
+   "out": 8.02,
+   "texto": "Con 10% de profit, un día que te sube el CPA, te come todo el margen."
   },
   {
    "n": 2,
-   "in": 6.14,
-   "out": 8.4,
-   "texto": "el CPA te come todo el margen."
-  },
-  {
-   "n": 3,
-   "in": 46.96,
-   "out": 110.96,
-   "texto": "Mirá por qué, la primera venta la paste con un CPA que te deja un 5 % de margen. Ahora, la segunda venta, al mismo cliente, sin pagar el CPA, 45%. Y el problema es que en modelo de compra única, el cliente se olvida de vos y esa segunda venta nunca llega. A una marca que trabaja conmigo le pasaba eso, perdía plata con cada venta y nosotros nos metimos en sus números y hoy tiene un 40 % de margen. Esto es gracias al modelo de suscripción con cobro automático todos los meses, donde la segunda, la tercera y la cuarta se cobran absolutamente de manera automática y solas donde entra con todo el margen entero y si ya tenés una base de clientes, ahí están tus primeros suscriptores. Nos tienen que salir a buscarlos completamente de cero y así es como yo trabajo con 3943 suscriptores activos y en Argentina ningún mentor te lo muestra con sus propias marcas. y por eso el martes 15 a las 18 horas te voy a dar una clase gratis cómo cobrar la segunda, la tercera y la cuarta venta sin necesidad de estar pautando y escalar a 100 millones de pesos por mes con altos márgenes. Así que si asistís, te regalo el sistema que uso en mis propias marcas para que dejes de renovar los creativos y puedas renovar creativos en automático todos los días así tu marca deja de depender de que vos saques anuncios constantemente. Anotate acá abajo y te veo hoy."
+   "bloque": 11,
+   "in": 46.88,
+   "out": 111.04,
+   "texto": "Mirá por qué. La primera venta la pagaste con un CPA que te deja un 5% de margen. Ahora, la segunda venta al mismo cliente sin pagar el CPA 45%. El problema es que en un modelo de compra única el cliente se olvida de vos y esa segunda venta nunca llega. A una marca que trabaja conmigo le pasaba eso, perdía plata con cada venta y nosotros nos metimos en sus números y hoy tiene un 40% de margen. Esto es gracias al modelo de suscripción con cobro automático todos los meses donde la segunda, la tercera y la cuarta se cobran absolutamente de manera automática y solas donde entra con todo el margen entero y si ya tienes una base de clientes, ahí están tus primeros suscriptores. No es tener que salir a buscarlos completamente de cero. Y así es como yo trabajo con 3.943 suscriptores activos y en Argentina ningún mentor te lo muestra con sus propias marcas. Y por eso el martes 15 a las 18 horas te voy a dar una clase gratis cómo cobrar la segunda, la tercera y la cuarta venta sin necesidad de estar pautando y escalar a 100 millones de pesos por mes con altos márgenes. Así que si asistís te regalo el sistema que uso en mis propias marcas para que dejes de renovar los creativos y puedas renovar creativos en automático todos los días, así tu marca deja de depender de que vos saques anuncios nuevos constantemente. Anotate acá abajo y te veo hoy."
   }
- ],
- "planos": [
-  {
-   "cue": null,
-   "t": 0,
-   "plano": "cam",
-   "por": "arranque"
-  }
- ],
- "zooms": [],
- "hook": null,
- "cta": null
+ ]
 }

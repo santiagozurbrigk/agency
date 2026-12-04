@@ -3,98 +3,101 @@
  "segmentos": [
   {
    "n": 1,
-   "in": 1.66,
-   "out": 3.96,
+   "bloque": 2,
+   "in": 1.64,
+   "out": 4.04,
    "texto": "Manu, en Argentina nadie se suscribe."
   },
   {
    "n": 2,
-   "in": 7.36,
-   "out": 9.38,
+   "bloque": 4,
+   "in": 6.0,
+   "out": 9.5,
    "texto": "Este es el panel de una de mis marcas."
   },
   {
    "n": 3,
-   "in": 16.28,
-   "out": 22.32,
-   "texto": "3943 personas me compran todos los meses de manera automática donde solamente tengo un 7 ,2 % de bajas mensual."
+   "bloque": 6,
+   "in": 15.0,
+   "out": 22.4,
+   "texto": "3.943 personas me compran todos los meses de manera automática donde solamente tengo un 7,2% de bajas mensual."
   },
   {
    "n": 4,
-   "in": 30.1,
-   "out": 33.86,
-   "texto": "Todo esto en Argentina donde casi nadie lo ofrece bien."
+   "bloque": 8,
+   "in": 29.8,
+   "out": 33.94,
+   "texto": "todo esto en argentina donde casi nadie lo ofrece bien"
   },
   {
    "n": 5,
-   "in": 44.38,
-   "out": 46.72,
+   "bloque": 11,
+   "in": 44.34,
+   "out": 50.62,
    "texto": "Y si nadie lo ofrece, nadie se suscriba."
   },
   {
    "n": 6,
-   "in": 63.54,
-   "out": 67.94,
+   "bloque": 16,
+   "in": 63.64,
+   "out": 68.02,
    "texto": "En el modelo de suscripción, el cliente se suscribe y te deja un débito automático todos los meses."
   },
   {
    "n": 7,
-   "in": 72.89,
-   "out": 76.38,
-   "texto": "Afuera, así congelaron marcas como Athletic Greens, E -M8 o Grunz."
+   "bloque": 17,
+   "in": 72.7,
+   "out": 76.46,
+   "texto": "Afuera así congelaron marcas como Atleti Green, E -M8 o Grunz."
   },
   {
    "n": 8,
-   "in": 81.87,
-   "out": 87.04,
-   "texto": "Y si ya tenés una base de clientes, ahí están tus primeros suscriptores, no tenés que salir a buscarlos de nuevo constantemente."
+   "bloque": 18,
+   "in": 81.76,
+   "out": 87.2,
+   "texto": "Y si ya tienes una base de clientes, ahí están tus primeros suscriptores. No tienes que salir a buscarlos de nuevo constantemente."
   },
   {
    "n": 9,
-   "in": 115.33,
-   "out": 118.86,
+   "bloque": 23,
+   "in": 115.16,
+   "out": 118.94,
    "texto": "Acá en Argentina no hay ningún mentor que te lo muestre con sus propias marcas."
   },
   {
    "n": 10,
-   "in": 123.97,
-   "out": 128.04,
-   "texto": "Por eso el martes 15 a las 18 horas voy a dar una clase gratis 100 % en vivo."
+   "bloque": 25,
+   "in": 123.8,
+   "out": 128.32,
+   "texto": "¿Por eso el martes 15 a las 18 horas pudieron a clase gratis 100% en vivo?"
   },
   {
    "n": 11,
-   "in": 135.17,
-   "out": 141.88,
-   "texto": "Donde te voy a mostrar cómo puedes pasar tu marca del modelo de compra única al modelo de suscripciones para que puedas facturar más de 100 millones de pesos por mes de manera estable."
+   "bloque": 27,
+   "in": 135.36,
+   "out": 142.08,
+   "texto": "donde te voy a mostrar cómo puedes pasar tu marca del modelo de compra única al modelo de suscripciones para que puedas facturar más de 100 millones de pesos por mes de manera estable."
   },
   {
    "n": 12,
-   "in": 145.83,
-   "out": 148.84,
+   "bloque": 29,
+   "in": 145.62,
+   "out": 149.18,
    "texto": "sin necesidad de estar renovando creativos constantemente."
   },
   {
    "n": 13,
-   "in": 152.37,
-   "out": 158.04,
-   "texto": "Porque si asistís, también te iba a regalar todo un sistema de inteligencia artificial que te rendera todos tus creativos para tu marca de manera automática."
+   "bloque": 30,
+   "in": 152.14,
+   "out": 158.3,
+   "texto": "Porque si asistís, también te voy a revelar un sistema de inteligencia artificial que te hará dar a todos tus creativos para tu marca de manera automática."
   },
   {
    "n": 14,
-   "in": 166.07,
-   "out": 169.18,
-   "texto": "Anota tu trabajo, registrarte a la clase y te llega absolutamente todo."
+   "bloque": 32,
+   "in": 164.94,
+   "out": 171.38,
+   "texto": "Anotate abajo, registrarte en la clase y te llega absolutamente todo."
   }
- ],
- "planos": [
-  {
-   "cue": null,
-   "t": 0,
-   "plano": "cam",
-   "por": "arranque"
-  }
- ],
- "zooms": [],
- "hook": null,
- "cta": null
+ ]
 }

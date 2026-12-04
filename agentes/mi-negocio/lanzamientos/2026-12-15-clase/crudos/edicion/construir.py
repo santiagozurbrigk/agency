@@ -47,6 +47,26 @@ def silencio(e, pal, t, antes=0.12, despues=0.60):
         else: k += 1
     return mejor
 
+def juntar_numeros(pal):
+    """Whisper parte los numeros: "9" + ".5", "3" + ".943", "40" + "%".
+    Asi salen en el subtitulo con un espacio en el medio ("Otro 9 .5"). Se pegan."""
+    out = []
+    for w in pal:
+        t = w['t'].strip()
+        if out:
+            prev = out[-1]['t']
+            m = re.match(r'^([.,])(\d+)([^\d]*)$', t)
+            if m and re.search(r'\d$', prev):
+                # tres cifras es separador de miles (3.943); menos, es decimal (9,5)
+                sep = '.' if len(m.group(2)) == 3 else ','
+                out[-1] = {'t': prev + sep + m.group(2) + m.group(3), 's': out[-1]['s'], 'e': w['e']}
+                continue
+            if re.match(r'^%[^\w]*$', t) and re.search(r'\d$', prev):
+                out[-1] = {'t': prev + t, 's': out[-1]['s'], 'e': w['e']}
+                continue
+        out.append({'t': t, 's': w['s'], 'e': w['e']})
+    return out
+
 def norm(t):
     t = unicodedata.normalize('NFD', t.lower())
     t = ''.join(c for c in t if unicodedata.category(c) != 'Mn')
@@ -116,7 +136,7 @@ def construir(base, dec, avisos):
                         avisos.append(f"{base} bloque {n}: sin pausa despues de {r['out_tras']!r} "
                                       f"({largo:.2f}s), corte pegado al borde")
         a = max(0.0, a)
-        dentro = [w for w in pal if a <= (w['s'] + w['e'])/2 <= z]
+        dentro = juntar_numeros([w for w in pal if a <= (w['s'] + w['e'])/2 <= z])
         segs.append({"n": len(segs) + 1, "bloque": n, "in": round(a, 3), "out": round(z, 3),
                      "texto": " ".join(w['t'] for w in dentro)})
         # El motor descarta la palabra que se pasa del borde del tramo, asi que hay que
@@ -138,7 +158,11 @@ if __name__ == '__main__':
         segs, pal = construir(base, dec_all[pref], avisos)
         if segs is None: continue
         carp = REELS + base + '/'
-        json.dump({"toma": "toma.mp4", "segmentos": segs}, open(carp + 'edicion.json', 'w'), ensure_ascii=False, indent=1)
+        # Si ya hay edicion hecha (planos, zooms, graficos), se respeta: rehacer los
+        # tramos no puede borrar el trabajo de edicion.
+        previo = json.load(open(carp + 'edicion.json')) if os.path.exists(carp + 'edicion.json') else {}
+        salida = {**previo, "toma": "toma.mp4", "segmentos": segs}
+        json.dump(salida, open(carp + 'edicion.json', 'w'), ensure_ascii=False, indent=1)
         json.dump({"palabras": pal}, open(carp + 'palabras.json', 'w'), ensure_ascii=False, indent=1)
         dur = sum(s['out'] - s['in'] for s in segs)
         print(f"\n### {base}   {len(segs)} tramos · {dur:.1f}s")

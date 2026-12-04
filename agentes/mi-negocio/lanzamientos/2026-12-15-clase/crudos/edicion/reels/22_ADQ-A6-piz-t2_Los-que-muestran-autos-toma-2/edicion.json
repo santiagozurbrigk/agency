@@ -3,62 +3,52 @@
  "segmentos": [
   {
    "n": 1,
-   "in": 1.18,
-   "out": 4.24,
-   "texto": "Este video les va a caer mal a los"
+   "bloque": 2,
+   "in": 3.82,
+   "out": 7.98,
+   "texto": "Este video les va a caer mal a los que te muestran autos para poder venderte cursos de e -commerce."
   },
   {
    "n": 2,
-   "in": 5.18,
-   "out": 7.9,
-   "texto": "que te muestran autos para poder venderte cursos de e -commerce."
-  },
-  {
-   "n": 3,
-   "in": 9.08,
-   "out": 14.84,
+   "bloque": 3,
+   "in": 9.04,
+   "out": 14.92,
    "texto": "Te muestran el auto, la ropa de lujo, el viaje y la facturación de un día buenísimo. Nunca te muestran el mes siguiente."
   },
   {
-   "n": 4,
-   "in": 16.14,
-   "out": 21.64,
-   "texto": "Porque lo que enseñan detrás del auto es a pegar productos winners, exprimirlos y salir a buscar otro producto."
+   "n": 3,
+   "bloque": 4,
+   "in": 16.06,
+   "out": 21.72,
+   "texto": "Porque lo que enseñan detrás del auto es a pegar productos Winners, exprimirlos y salir a buscar otro producto."
   },
   {
-   "n": 5,
-   "in": 22.74,
-   "out": 25.0,
+   "n": 4,
+   "bloque": 5,
+   "in": 22.68,
+   "out": 25.08,
    "texto": "Y eso no se puede mostrar en un panel de 12 meses."
   },
   {
+   "n": 5,
+   "bloque": 6,
+   "in": 25.64,
+   "out": 42.58,
+   "texto": "Y yo no te voy a mostrar un auto, te voy a mostrar números de todos los meses. 3943 suscriptores son los que tengo actualmente en mi marca, que me compran todos los meses y se suscribieron una sola vez y se les cobra todos los meses de manera automática. Y eso es el modelo de suscripción y es lo que ningún mentor en Argentina te puede mostrar con sus propias marcas."
+  },
+  {
    "n": 6,
-   "in": 25.72,
-   "out": 42.5,
-   "texto": "Y yo no te voy a mostrar un auto, te voy a mostrar números de todos los meses. 3943 suscriptores son los que tengo actualmente mi marca, que me compran todos los meses y se suscribieron una sola vez y se les cobra todos los meses de manera automática. Y eso es el modelo de suscripción, y es lo que ningún mentor en Argentina te puede mostrar con sus propias marcas."
+   "bloque": 8,
+   "in": 47.56,
+   "out": 71.43,
+   "texto": "Y te muestro lo de mis alumnos. Uno que arrancó completamente de cero hizo 6,4 millones de pesos en un solo día con 30% de margen. Y por eso el martes 15 a las 18 horas te abro una clase 100% gratis donde te voy a mostrar el panel de mis marcas mes por mes y cómo armar el tuyo para poder vivir de esto. Así que, si asistís, te voy a regalar a la gente que filtra tus productos antes de testear la estrategia para poder tener tu primer millón de pesos por día y el sistema que arremota tus creativos en automático."
   },
   {
    "n": 7,
-   "in": 47.64,
-   "out": 72.5,
-   "texto": "Y te muestro lo de mis alumnos. Uno que arrancó completamente de cero hizo 6 .4 millones de pesos en un solo día con 30 % de margen. Y por eso el martes 15 a las 18 horas te abren la clase 100 % gratis donde te voy a mostrar el panel de mis marcas mes por mes y cómo armar el tuyo para poder vivir de esto. Así que, si asistís, te voy a regalar a la gente que filtra tus productos antes de testear, la estrategia para poder tener tu primer millón de pesos por día y el sistema que renuncia a tus creativos en automático. Anotate acá abajo"
-  },
-  {
-   "n": 8,
-   "in": 74.4,
-   "out": 76.7,
-   "texto": "y te llega absolutamente todo si te registras."
+   "bloque": 9,
+   "in": 73.64,
+   "out": 76.78,
+   "texto": "Anotate acá abajo y te llega absolutamente todo si te registrás."
   }
- ],
- "planos": [
-  {
-   "cue": null,
-   "t": 0,
-   "plano": "cam",
-   "por": "arranque"
-  }
- ],
- "zooms": [],
- "hook": null,
- "cta": null
+ ]
 }

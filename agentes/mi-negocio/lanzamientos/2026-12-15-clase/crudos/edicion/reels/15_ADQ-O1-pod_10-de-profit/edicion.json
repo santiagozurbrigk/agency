@@ -3,56 +3,59 @@
  "segmentos": [
   {
    "n": 1,
-   "in": 1.14,
-   "out": 7.42,
-   "texto": "Con 10 % de profit, un día que te sube el CPA te come todo el margen, y es lo que les pasa a la mayoría de las marcas que"
+   "bloque": 1,
+   "in": 1.34,
+   "out": 4.91,
+   "texto": "Con 10% de profit, un día que te sube el CPA te come todo el margen,"
   },
   {
    "n": 2,
-   "in": 9.7,
-   "out": 15.54,
-   "texto": "veo. Cada noche abren el last manager para ver cómo le fue el día y rezan para que el CPA no se haya disparado."
+   "bloque": 2,
+   "in": 8.18,
+   "out": 15.66,
+   "texto": "Y es lo que les pasa a la mayoría de las marcas que veo. Cada noche abren el Adidas Manager para ver cómo les fue el día y rezan para que el CPA no se haya disparado."
   },
   {
    "n": 3,
-   "in": 16.8,
-   "out": 20.74,
+   "bloque": 3,
+   "in": 16.68,
+   "out": 20.82,
    "texto": "A una marca que trabaja conmigo le pasaba exactamente eso, perdía plata con cada venta."
   },
   {
    "n": 4,
-   "in": 21.8,
-   "out": 25.46,
-   "texto": "Nosotros nos metimos en sus números y hoy tiene 40 % de margen."
+   "bloque": 4,
+   "in": 21.68,
+   "out": 25.54,
+   "texto": "Nosotros nos metimos en sus números y hoy tiene 40% de margen."
   },
   {
    "n": 5,
-   "in": 26.02,
-   "out": 59.55,
-   "texto": "Y es que el margen falta no está en la primera venta, está en la segunda, en la tercera y en la cuarta. En mi marca la primera venta me deja un 5 % de margen por justamente el CPA. Ahora, la segunda al mismo cliente y sin pagar el CPA me deja un 45 % de margen. Es que en compra única casi nunca llegas a esa segunda venta. Con modelo de suscripción, con cobro automático todos los meses, la segunda, la tercera, la cuarta, quinta, sexta, etc. llegan solas y se instala sin frenar lo que hoy en día ya tenés para poder vender. Y si ya tenés una base de clientes, ahí están tus los primeros suscriptores, no tienes que salir a buscarlos completamente desde cero."
+   "bloque": 5,
+   "in": 25.92,
+   "out": 34.18,
+   "texto": "Y es que el margen que falta no está en la primera venta, está en la segunda, en la tercera y en la cuarta, ¿sí? En mi marca la primera venta me deja un 5% de margen."
   },
   {
    "n": 6,
-   "in": 71.2,
-   "out": 80.3,
-   "texto": "Por eso, el martes 15 a las 18 horas en una clase gratis te muestro dónde está el margen que te falta y cómo escalar a más de 100 millones de pesos por mes justamente con márgenes altísimos."
+   "bloque": 6,
+   "in": 34.28,
+   "out": 59.33,
+   "texto": "por justamente el CPA. Ahora, la segunda al mismo cliente y sin pagar el CPA me deja un 45% de margen. Es que en compra única casi nunca llegas a esa segunda venta. Con el modelo de suscripción, con cobro automático todos los meses, la segunda, la tercera, la cuarta, quinta, sexta, etc. llegan solas y se instala sin frenar lo que hoy en día ya tenés para poder vender. Y si ya tenés una base de clientes, ahí están tus primeros suscriptores. No tenés que salir a buscarlos completamente desde cero."
   },
   {
    "n": 7,
-   "in": 90.86,
-   "out": 101.42,
-   "texto": "Si asististe, te regalo todo el sistema que uso en mis marcas para que me renueve todos los creativos en automático y así tu marca deja de depender de que vos saques anuncios nuevos constantemente. Anotate acá abajo y te veo ahí."
-  }
- ],
- "planos": [
+   "bloque": 9,
+   "in": 71.38,
+   "out": 80.31,
+   "texto": "Por eso, el martes 15 a las 18 horas, en una clase de gratis, te muestro dónde está el margen que te falta y cómo calar a más de 100 millones de pesos por mes, justamente con márgenes altísimos."
+  },
   {
-   "cue": null,
-   "t": 0,
-   "plano": "cam",
-   "por": "arranque"
+   "n": 8,
+   "bloque": 10,
+   "in": 91.06,
+   "out": 101.5,
+   "texto": "Si asistís, te regalo todo el sistema que uso en mis marcas para que me renueve todos los creativos en automático y así tu marca deja de depender de que vos saques anuncios nuevos constantemente. Anotate acá abajo y te veo ahí."
   }
- ],
- "zooms": [],
- "hook": null,
- "cta": null
+ ]
 }
