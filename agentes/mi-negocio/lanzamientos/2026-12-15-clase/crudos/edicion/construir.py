@@ -7,11 +7,45 @@ numero: se busca la frase y se corta en el borde de su ultima palabra, y se avis
 si la pausa en ese punto es demasiado corta para que el empalme no se note.
 """
 import json, os, re, sys, unicodedata, glob
+import numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) + '/v2')
+from audio import leer
 
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 REELS = D + 'reels/'
 PRE, POST = 0.12, 0.20
 PAUSA_MINIMA = 0.16
+PASO = 0.01
+_cache = {}
+
+def envolvente(toma):
+    """energia en dB cada 10 ms, para medir la pausa de verdad"""
+    if toma not in _cache:
+        x = leer(toma)
+        n = int(PASO*16000); m = len(x)//n
+        _cache[toma] = 20*np.log10(np.sqrt((x[:m*n].reshape(m, n).astype(np.float64)**2).mean(1)) + 1e-9)
+    return _cache[toma]
+
+def silencio(e, pal, t, antes=0.12, despues=0.60):
+    """El silencio mas largo alrededor de t. Devuelve (largo, centro) o (0, t).
+
+    Whisper estira el fin de una palabra para tapar una pausa, asi que el borde que da
+    no sirve para decidir si ahi se puede cortar: hay que mirar la energia.
+    """
+    dentro = np.concatenate([e[int(w['s']/PASO):max(int(w['s']/PASO)+1, int(min(w['e'], w['s']+0.6)/PASO))]
+                             for w in pal]) if pal else e
+    umbral = float(np.median(dentro)) - 25
+    a, b = max(0, int((t-antes)/PASO)), min(len(e), int((t+despues)/PASO))
+    mejor, k = (0, t), a
+    bajo = e[a:b] <= umbral
+    while k < b:
+        if bajo[k-a]:
+            j = k
+            while j < b and bajo[j-a]: j += 1
+            if (j-k)*PASO > mejor[0]: mejor = ((j-k)*PASO, (k+j)/2*PASO)
+            k = j
+        else: k += 1
+    return mejor
 
 def norm(t):
     t = unicodedata.normalize('NFD', t.lower())
@@ -23,6 +57,7 @@ def buscar(pal, frase):
     objetivo = norm(frase).replace(' ', '')
     halla = []
     for i in range(len(pal)):
+        if not norm(pal[i]['t']): continue        # el "%" normaliza a vacio y duplicaria la coincidencia
         acum = ''
         for j in range(i, min(i + 14, len(pal))):
             acum += norm(pal[j]['t']).replace(' ', '')
@@ -49,15 +84,23 @@ def construir(base, dec, avisos):
         if n in rec:
             r = rec[n]
             cual = r.get('ocurrencia')
+            e = envolvente(carp + 'toma.mp4')
             if 'in_desde' in r:
                 h = buscar(pal, r['in_desde'])
                 if cual: h = h[cual-1:cual]
                 if len(h) != 1: avisos.append(f"{base} bloque {n}: 'in_desde' {r['in_desde']!r} aparece {len(h)} veces"); return None, None
                 i = h[0][0]
                 a = pal[i]['s'] - PRE
-                if i: 
-                    hueco = pal[i]['s'] - pal[i-1]['e']
-                    if hueco < PAUSA_MINIMA: avisos.append(f"{base} bloque {n}: pausa de solo {hueco:.2f}s antes de {r['in_desde']!r}")
+                if i:
+                    largo, centro = silencio(e, pal, pal[i]['s'], antes=0.60, despues=0.12)
+                    if largo >= PAUSA_MINIMA:
+                        a = min(a, centro + 0.02)
+                    else:
+                        # sin pausa, el corte se pega al borde de la palabra: asi no entra
+                        # un pedazo de la anterior, que es lo que suena como un golpe
+                        a = pal[i]['s']
+                        avisos.append(f"{base} bloque {n}: sin pausa antes de {r['in_desde']!r} "
+                                      f"({largo:.2f}s), corte pegado al borde")
             if 'out_tras' in r:
                 h = buscar(pal, r['out_tras'])
                 if cual: h = h[cual-1:cual]
@@ -65,13 +108,21 @@ def construir(base, dec, avisos):
                 j = h[0][1]
                 z = pal[j]['e'] + POST
                 if j + 1 < len(pal):
-                    hueco = pal[j+1]['s'] - pal[j]['e']
-                    if hueco < PAUSA_MINIMA: avisos.append(f"{base} bloque {n}: pausa de solo {hueco:.2f}s despues de {r['out_tras']!r}")
+                    largo, centro = silencio(e, pal, pal[j]['e'])
+                    if largo >= PAUSA_MINIMA:
+                        z = max(pal[j]['e'] + 0.04, min(z, centro - 0.02))
+                    else:
+                        z = pal[j]['e']
+                        avisos.append(f"{base} bloque {n}: sin pausa despues de {r['out_tras']!r} "
+                                      f"({largo:.2f}s), corte pegado al borde")
         a = max(0.0, a)
-        dentro = [w for w in pal if w['e'] > a and w['s'] < z]
+        dentro = [w for w in pal if a <= (w['s'] + w['e'])/2 <= z]
         segs.append({"n": len(segs) + 1, "bloque": n, "in": round(a, 3), "out": round(z, 3),
                      "texto": " ".join(w['t'] for w in dentro)})
-        pal_out += [{"t": w['t'], "s": w['s'], "e": min(w['e'], z)} for w in dentro]
+        # El motor descarta la palabra que se pasa del borde del tramo, asi que hay que
+        # meterla adentro: si no, ese subtitulo no aparece.
+        pal_out += [{"w": w['t'], "s": round(max(w['s'], a), 3), "e": round(min(w['e'], z), 3)}
+                    for w in dentro]
     return segs, pal_out
 
 if __name__ == '__main__':
