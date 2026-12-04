@@ -1,0 +1,436 @@
+<title>Mapa de venta 15/12</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Lienzo que se arrastra y se acerca: tres bandas de arriba abajo, el recorrido de izquierda a derecha. */
+:root{
+  --bg:#f3f5f4; --paper:#ffffff; --ink:#121715; --muted:#5b6661; --line:#dde3e0; --soft:#eaf0ed;
+  --accent:#0f7a66; --accent-soft:#dff2ec;
+  --lead:#2f5bea; --lead-soft:#e5ebff;
+  --equipo:#c2410c; --equipo-soft:#ffe9dc;
+  --plata:#0f7a66; --plata-soft:#d6f0e8;
+  --abierto:#a15c00; --abierto-soft:#fff1d6;
+  --banda:rgba(18,23,21,.028);
+  --display:"Space Grotesk","Inter",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1312; --paper:#181e1c; --ink:#e8eeeb; --muted:#97a39e; --line:#2b3330; --soft:#1d2422;
+  --accent:#44b89c; --accent-soft:#143029;
+  --lead:#8fa8ff; --lead-soft:#1b2342;
+  --equipo:#f08a52; --equipo-soft:#3a2115;
+  --plata:#44b89c; --plata-soft:#12332b;
+  --abierto:#e2a33d; --abierto-soft:#372810;
+  --banda:rgba(232,238,235,.035);
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#0f1312; --paper:#181e1c; --ink:#e8eeeb; --muted:#97a39e; --line:#2b3330; --soft:#1d2422;
+  --accent:#44b89c; --accent-soft:#143029;
+  --lead:#8fa8ff; --lead-soft:#1b2342;
+  --equipo:#f08a52; --equipo-soft:#3a2115;
+  --plata:#44b89c; --plata-soft:#12332b;
+  --abierto:#e2a33d; --abierto-soft:#372810;
+  --banda:rgba(232,238,235,.035);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);
+     -webkit-font-smoothing:antialiased;overflow:hidden}
+.app{height:100%;display:flex;flex-direction:column;min-height:0}
+
+/* barra */
+.barra{flex:none;border-bottom:1px solid var(--line);background:var(--paper);
+       padding-block:.6rem;display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;
+       padding-left:max(16px,env(safe-area-inset-left,0px));
+       padding-right:max(16px,env(safe-area-inset-right,0px));z-index:3}
+.marca{display:flex;flex-direction:column;line-height:1.15;margin-right:.4rem;min-width:0}
+.marca b{font-family:var(--display);font-weight:700;font-size:1.02rem;letter-spacing:-.01em}
+.marca span{font-size:.72rem;color:var(--muted)}
+.ref{display:flex;flex-wrap:wrap;gap:.3rem}
+.ref i{font-style:normal;font-size:.72rem;font-weight:600;padding:.2rem .5rem;border-radius:999px;
+       display:inline-flex;align-items:center;gap:.33rem;background:var(--soft);color:var(--muted)}
+.ref i::before{content:"";width:9px;height:9px;border-radius:3px;background:currentColor}
+.ref i.lead{background:var(--lead-soft);color:var(--lead)}
+.ref i.equipo{background:var(--equipo-soft);color:var(--equipo)}
+.ref i.plata{background:var(--plata-soft);color:var(--plata)}
+.ref i.abierto{background:var(--abierto-soft);color:var(--abierto)}
+.ctrl{margin-left:auto;display:flex;gap:.35rem;align-items:center;flex-wrap:wrap;min-width:0}
+button{font:inherit;font-size:.78rem;font-weight:600;font-family:var(--display);
+       background:var(--paper);color:var(--ink);border:1px solid var(--line);
+       padding:.34rem .62rem;border-radius:7px;cursor:pointer;line-height:1.2}
+button:hover{background:var(--soft)}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button.ir{background:var(--soft);border-color:transparent;color:var(--muted)}
+button.ir:hover{color:var(--ink)}
+.zoomtxt{font-size:.74rem;color:var(--muted);min-width:3.1rem;text-align:right;
+         font-variant-numeric:tabular-nums}
+
+/* lienzo */
+.stage{flex:1;min-height:0;position:relative;overflow:hidden;touch-action:none;cursor:grab;
+       background:var(--bg)}
+.stage.arrastrando{cursor:grabbing}
+.canvas{position:absolute;top:0;left:0;transform-origin:0 0;will-change:transform}
+
+.banda{position:absolute;border:1px solid var(--line);background:var(--banda);border-radius:10px}
+.banda b{position:absolute;top:-1.65rem;left:0;font-family:var(--display);font-weight:600;
+         font-size:.95rem;color:var(--muted);white-space:nowrap}
+
+.nodo{position:absolute;background:var(--paper);border:1px solid var(--line);border-radius:9px;
+      padding:.62rem .72rem;overflow:hidden;display:flex;flex-direction:column;gap:.2rem}
+.nodo h3{margin:0;font-family:var(--display);font-size:.84rem;font-weight:700;letter-spacing:-.005em}
+.nodo p{margin:0;font-size:.76rem;line-height:1.36;color:var(--muted)}
+.nodo.lead{border-color:var(--lead);background:var(--lead-soft)}
+.nodo.lead h3{color:var(--lead)}
+.nodo.equipo{border-color:var(--equipo);background:var(--equipo-soft)}
+.nodo.equipo h3{color:var(--equipo)}
+.nodo.plata{border-color:var(--plata);background:var(--plata-soft);border-width:2px}
+.nodo.plata h3{color:var(--plata)}
+.nodo.abierto{border-color:var(--abierto);background:var(--abierto-soft)}
+.nodo.abierto h3{color:var(--abierto)}
+.nodo.bloquea{border-width:2px}
+.nodo.chico h3{font-size:.78rem}
+.nodo.chico p{font-size:.72rem}
+.nodo .dato{font-size:.72rem;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+
+.rotulo{position:absolute;font-family:var(--display);font-weight:700;letter-spacing:-.02em}
+.rotulo.titulo{font-size:2.3rem}
+.rotulo.sub{font-family:var(--body);font-weight:400;font-size:.9rem;color:var(--muted);line-height:1.45}
+.rotulo.fijos{font-family:var(--body);font-weight:600;font-size:.8rem;color:var(--equipo)}
+.rotulo.nota{font-family:var(--body);font-weight:400;font-size:.74rem;color:var(--muted);line-height:1.4}
+.rotulo.grande{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--ink)}
+
+.tarjeta{position:absolute;display:flex;align-items:center;gap:.5rem;text-decoration:none;
+         background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:.5rem .7rem;
+         color:var(--ink)}
+.tarjeta:hover{border-color:var(--accent)}
+.tarjeta span{font-size:.76rem;font-weight:600;font-family:var(--display)}
+.tarjeta small{display:block;font-size:.68rem;color:var(--muted);font-weight:400;font-family:var(--body)}
+.tarjeta em{font-style:normal;font-size:1rem}
+
+svg.hilos{position:absolute;top:0;left:0;overflow:visible;pointer-events:none}
+svg.hilos path{fill:none;stroke:var(--muted);stroke-width:1.6;opacity:.75}
+svg.hilos path.punteado{stroke-dasharray:6 5}
+.pista{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;
+       padding-bottom:calc(.6rem + env(safe-area-inset-bottom,0px));pointer-events:none}
+.pista span{background:var(--paper);border:1px solid var(--line);border-radius:999px;
+            padding:.26rem .7rem;font-size:.72rem;color:var(--muted);text-align:center;
+            max-width:calc(100vw - 32px)}
+@media (max-width:620px){
+  .ref{display:none}
+  .marca span{display:none}
+}
+</style>
+
+<div class="app">
+  <header class="barra">
+    <div class="marca"><b>Mapa de venta · Clase 15/12</b><span>Del anuncio al cobro</span></div>
+    <div class="ref">
+      <i class="lead">Lo que ve el lead</i>
+      <i class="equipo">Lo que hace el equipo</i>
+      <i class="plata">Donde se pide la plata</i>
+      <i class="abierto">Falta decidir</i>
+    </div>
+    <div class="ctrl">
+      <button class="ir" data-ir="b1" type="button">Antes</button>
+      <button class="ir" data-ir="b2" type="button">Clase</button>
+      <button class="ir" data-ir="b3" type="button">Después</button>
+      <button class="ir" data-ir="b4" type="button">Plata</button>
+      <button class="ir" data-ir="b5" type="button">Abierto</button>
+      <button id="menos" type="button" aria-label="Alejar">−</button>
+      <span class="zoomtxt" id="zoomtxt">100%</span>
+      <button id="mas" type="button" aria-label="Acercar">+</button>
+      <button id="todo" type="button">Ver todo</button>
+    </div>
+  </header>
+
+  <div class="stage" id="stage">
+    <div class="canvas" id="canvas">
+      <svg class="hilos" id="hilos"></svg>
+    </div>
+    <div class="pista"><span id="pista">Arrastrá para moverte · rueda o pellizco para acercar</span></div>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+
+var BANDAS = [
+  {id:"b1", x:-40,  y:40,   w:1280, h:440, t:"Antes de la clase · del anuncio al registro"},
+  {id:"b2", x:-40,  y:540,  w:1280, h:300, t:"La clase en vivo · martes 15/12, 18 hs"},
+  {id:"b3", x:-40,  y:900,  w:1280, h:420, t:"Después de la clase · hasta el cierre del viernes 18"},
+  {id:"b4", x:-40,  y:1380, w:1280, h:320, t:"Dónde se pide la plata"},
+  {id:"b5", x:-40,  y:1760, w:1280, h:500, t:"Lo que todavía está abierto"}
+];
+
+var NODOS = [
+  {id:"n00", x:0,   y:90,  w:250, h:150, c:"lead", h3:"00 · Captación",
+   p:"31 creativos y 2 VSL. El hook le habla a su avatar; el cierre es el mismo para todos.<br><b>→ Landing A (Lite) o B (OS)</b>, cada una con su test A/B/C.<br>Sin oferta, sin precio."},
+  {id:"n01", x:314, y:90,  w:250, h:150, c:"lead", h3:"01 · Registro y thank you",
+   p:"El formulario captura facturación y si vende un consumible: eso es lo primero que lee el SDR.<br>VSL → botón verde → grupo de WhatsApp."},
+  {id:"n02", x:628, y:90,  w:250, h:150, c:"equipo", h3:"02 · Primer contacto del SDR",
+   p:"WhatsApp con doble salida. Si no contesta en 5 minutos, llamada, dos veces seguidas.<br>Las dos razones, en este orden: el recurso y si califica."},
+  {id:"nSi", x:942, y:90,  w:250, h:70,  c:"equipo", chico:true, h3:"Califica",
+   p:"Vende hoy y tiene capital. Ruta pre-venta: agenda la llamada ahí mismo."},
+  {id:"nNo", x:942, y:190, w:250, h:70,  c:"", chico:true, h3:"Todavía no califica",
+   p:"Cadencia de llamada, texto y audio hasta la clase."},
+  {id:"n03", x:0,   y:330, w:1192, h:110, c:"lead", h3:"03 · Nutrición y reminder · del 1 al 15/12 · corre en paralelo",
+   p:"10 ads de nutrición solo para los anotados (2 impactos por día, mínimo 10% del presupuesto) + 4 de reminder, del sábado 12 a las 18 al martes 15 a las 18.<br>Una creencia por día, en el orden en que la tienen. Nunca «anotate» ni «cupos»: el único llamado es aparecer."},
+
+  {id:"n04", x:0,   y:590, w:250, h:220, c:"lead", h3:"04 · La clase",
+   p:"<span class=\"dato\">Martes 15/12 · 18 hs</span><br>Zoom, en vivo, privada y gratis.<br><br>Una sola clase para los dos avatares: una escalera del que arranca de cero al que ya vende con marca."},
+  {id:"m1", x:314, y:590, w:210, h:100, c:"", chico:true, h3:"min 0–10 · Apertura",
+   p:"Promesa y regalos. Se abre el loop: se muestra solo un pedazo del panel."},
+  {id:"m2", x:538, y:590, w:210, h:100, c:"", chico:true, h3:"min 10–45 · La escalera",
+   p:"Cuatro escalones, cada uno abre con la frase del avatar. Primer pitch suave."},
+  {id:"m3", x:762, y:590, w:210, h:100, c:"", chico:true, h3:"min 45–70 · Escalón 5",
+   p:"Se cierra el loop: la oportunidad, el panel completo y el Método B.A.S.E."},
+  {id:"m4", x:986, y:590, w:210, h:100, c:"", chico:true, h3:"min 70–90 · La oferta",
+   p:"Un solo CTA para todos: aplicar. Después, objeciones y Q&amp;A."},
+  {id:"nReg", x:314, y:710, w:882, h:100, c:"abierto", h3:"Qué programa le toca no se dice en la clase: se define en la llamada",
+   p:"La clase presenta el acompañamiento para recorrer la escalera desde donde está cada uno.<br>Al final, entrega de los regalos 1 a 3 a todos los que asistieron."},
+
+  {id:"n05", x:0,   y:950, w:250, h:200, c:"equipo", h3:"05 · Tres grupos",
+   p:"Del 15/12 a la noche al 18/12.<br><br>3 ads post-clase del 16 al 18. La repetición, disponible hasta el cierre, por el grupo y por historias."},
+  {id:"g1", x:314, y:950,  w:200, h:90, c:"", chico:true, h3:"G1 · Agendó en la clase",
+   p:"Se filtra: los mejores con Manu, el resto con el closer."},
+  {id:"g2", x:314, y:1060, w:200, h:90, c:"", chico:true, h3:"G2 · Dejó datos o no agendó",
+   p:"Se lo llama y se le resuelve la objeción en esa llamada."},
+  {id:"g3", x:314, y:1170, w:200, h:90, c:"", chico:true, h3:"G3 · No asistió",
+   p:"Primero la repetición, antes de pedirle nada."},
+  {id:"n06", x:578, y:950, w:250, h:200, c:"plata", h3:"06 · La llamada de venta",
+   p:"Closer · hasta el 18/12 23:59<br><br>7 fases: conexión → situación → problema → solución → compromiso → consecuencia → presentación.<br><br>Precio: total y silencio. Las cuotas solo dentro de la objeción de plata."},
+  {id:"nFin", x:892, y:950, w:250, h:90, c:"abierto", chico:true, h3:"Cierra el viernes 18/12 · 23:59",
+   p:"Después no se agenda ni se cierra nada de este ciclo."},
+  {id:"n07", x:892, y:1060, w:250, h:200, c:"", chico:true, h3:"07 · Adentro",
+   p:"Regalo 4 para todos los que entran: revisamos tu producto o tu tienda, 1 a 1.<br>Bonus de USD 1.000 para los primeros 10.<br>Acá recién se entrega lo que de verdad necesita."},
+
+  {id:"oOS", x:0,   y:1500, w:380, h:170, c:"plata", h3:"Genesis OS · USD 5.000",
+   p:"<span class=\"dato\">4 meses · hecho con vos</span><br><br>Para el que vende hoy y tiene capital. Es el único que se presenta con el pitch completo."},
+  {id:"oLite", x:404, y:1500, w:380, h:170, c:"", h3:"Genesis Lite · USD 2.000",
+   p:"<span class=\"dato\">3 meses · grupal, con José al lado</span><br><br>No se comunica en ningún lado. Lo ofrece el closer recién después de que el lead no califica para OS o no llega con el capital."},
+  {id:"o800", x:808, y:1500, w:380, h:170, c:"", h3:"La de USD 800 · sin nombre",
+   p:"Solo para el que arranca de cero y no puede pagar Lite. Nunca aparece en el marketing."},
+
+  {id:"q1", x:0,   y:1810, w:586, h:150, c:"abierto", bloquea:true,
+   h3:"Los regalos 1 y 3 están prometidos en los 31 anuncios y no está confirmado que existan",
+   p:"El agente que filtra productos y el sistema que renueva creativos cierran casi todos los creativos, la landing y la nutrición. Si el 15/12 no están, hay que rehacer el cierre de los 31, no solo el de la clase."},
+  {id:"q2", x:610, y:1810, w:586, h:150, c:"abierto", bloquea:true,
+   h3:"El criterio de calificación deja afuera al grueso de lo que va a traer esta clase",
+   p:"El vigente es «vende hoy y tiene capital para OS». De las 34 respuestas del formulario, 18 arrancan de cero y 6 testearon sin resultado: <b>24 de 34 no califican</b>. ¿Qué hace el SDR con ese volumen?"},
+  {id:"q3", x:0,   y:1990, w:380, h:130, c:"abierto", chico:true,
+   h3:"Mails: la narrativa dice que sí, el proceso dice que no",
+   p:"La nutrición está escrita para «WhatsApp, mails e historias»; el proceso de ventas dice «sin emails». Hay que elegir uno."},
+  {id:"q4", x:404, y:1990, w:380, h:130, c:"abierto", chico:true,
+   h3:"El «−USD 3.000» de OS sigue vivo",
+   p:"El SOP 08 dice sacarlo, la oferta lo sigue mostrando. Y falta saber si el bonus de USD 1.000 para los primeros 10 aplica también a OS."},
+  {id:"q5", x:808, y:1990, w:388, h:130, c:"abierto", chico:true,
+   h3:"No hay proceso de ventas escrito para el 15/12",
+   p:"El único es el del 19/10: sirve de esqueleto, pero sus fechas, su ventana y su criterio de calificación son de ese ciclo."},
+  {id:"q6", x:0,   y:2150, w:1196, h:70, c:"", chico:true, h3:"Tres decisiones chicas",
+   p:"Si se muestra precio en pantalla durante la clase (el 19/10 se decidió que no) · hasta cuándo vale el regalo 4, solo en la clase o 48 hs después · aprobar las versiones B y C de cada landing y cuántos registros por versión antes de cortar el test."}
+];
+
+var ROTULOS = [
+  {x:0, y:-250, w:820, cls:"sub",
+   t:"Del anuncio al cobro. La plata se pide en un solo lugar: la llamada con el closer. Ni los anuncios, ni las landings, ni la nutrición, ni la clase dicen un precio."},
+  {x:0, y:-190, w:900, cls:"fijos",
+   t:"Martes 15/12 · 18 hs (Argentina) · Zoom · Método B.A.S.E. · Cierra viernes 18/12 23:59 · Sin garantía"},
+  {x:0, y:1432, w:1150, cls:"grande",
+   t:"Qué oferta recibe cada uno lo decide el closer en la llamada, según la situación, el capital y el perfil."},
+  {x:578, y:1172, w:250, cls:"nota",
+   t:"Acá también entran los de la ruta pre-venta de la fase 02, que agendaron antes de la clase."}
+];
+
+var HILOS = [
+  ["n00","n01","r","l"], ["n01","n02","r","l"], ["n02","nSi","r","l"], ["n02","nNo","r","l"],
+  ["n01","n03","b","t",true], ["nNo","n04","b","t"],
+  ["n04","m1","r","l"], ["m1","m2","r","l"], ["m2","m3","r","l"], ["m3","m4","r","l"],
+  ["n04","n05","b","t"],
+  ["n05","g1","r","l"], ["n05","g2","r","l"], ["n05","g3","r","l"],
+  ["g1","n06","r","l"], ["g2","n06","r","l"], ["g3","n06","r","l"],
+  ["n06","nFin","r","l"], ["nFin","n07","b","t"]
+];
+
+var canvas = document.getElementById("canvas");
+var stage  = document.getElementById("stage");
+var svg    = document.getElementById("hilos");
+var porId  = {};
+
+function el(tag, cls, padre){ var d = document.createElement(tag); if(cls) d.className = cls;
+  (padre || canvas).appendChild(d); return d; }
+function pone(d, n){ d.style.left = n.x + "px"; d.style.top = n.y + "px";
+  if(n.w) d.style.width = n.w + "px"; if(n.h) d.style.height = n.h + "px"; }
+
+BANDAS.forEach(function(b){ var d = el("div","banda"); pone(d,b);
+  var t = document.createElement("b"); t.textContent = b.t; d.appendChild(t); });
+
+NODOS.forEach(function(n){
+  porId[n.id] = n;
+  var cls = "nodo" + (n.c ? " " + n.c : "") + (n.chico ? " chico" : "") + (n.bloquea ? " bloquea" : "");
+  var d = el("div", cls); pone(d, n);
+  var h = document.createElement("h3"); h.textContent = n.h3; d.appendChild(h);
+  var p = document.createElement("p"); p.innerHTML = n.p; d.appendChild(p);
+});
+
+ROTULOS.forEach(function(r){ var d = el("div","rotulo " + r.cls);
+  d.style.left = r.x + "px"; d.style.top = r.y + "px"; d.style.width = r.w + "px";
+  d.textContent = r.t; });
+
+var tarjeta = document.createElement("a");
+tarjeta.className = "tarjeta"; tarjeta.href = "https://claude.ai/artifact/XYsQnUDQpUYgWEGK3KW3WB";
+tarjeta.target = "_blank"; tarjeta.rel = "noopener";
+tarjeta.style.left = "0px"; tarjeta.style.top = "-150px"; tarjeta.style.width = "340px";
+tarjeta.innerHTML = '<em>↗</em><span>Roadmap de venta 15/12<small>El mismo recorrido, en detalle</small></span>';
+canvas.appendChild(tarjeta);
+
+/* los hilos: tramos en ángulo recto entre los lados que se miran */
+function ruta(a, b, la, lb){
+  var ax, ay, bx, by, d;
+  if(la === "r"){ ax = a.x + a.w; ay = a.y + a.h/2; } else { ax = a.x + a.w/2; ay = a.y + a.h; }
+  if(lb === "l"){ bx = b.x; by = b.y + b.h/2; } else { bx = b.x + b.w/2; by = b.y; }
+  if(la === "r" && lb === "l"){
+    if(Math.abs(ay - by) < 2) return "M" + ax + " " + ay + " L" + bx + " " + by;
+    var mx = ax + (bx - ax)/2;
+    d = "M" + ax + " " + ay + " L" + mx + " " + ay + " L" + mx + " " + by + " L" + bx + " " + by;
+  } else {
+    if(Math.abs(ax - bx) < 2) return "M" + ax + " " + ay + " L" + bx + " " + by;
+    var my = ay + (by - ay)/2;
+    d = "M" + ax + " " + ay + " L" + ax + " " + my + " L" + bx + " " + my + " L" + bx + " " + by;
+  }
+  return d;
+}
+var NS = "http://www.w3.org/2000/svg";
+var punta = document.createElementNS(NS, "marker");
+punta.setAttribute("id","punta"); punta.setAttribute("viewBox","0 0 10 10");
+punta.setAttribute("refX","9"); punta.setAttribute("refY","5");
+punta.setAttribute("markerWidth","7"); punta.setAttribute("markerHeight","7");
+punta.setAttribute("orient","auto-start-reverse");
+var pf = document.createElementNS(NS,"path");
+pf.setAttribute("d","M0 1 L9 5 L0 9 z"); pf.setAttribute("fill","currentColor");
+punta.appendChild(pf);
+var defs = document.createElementNS(NS,"defs"); defs.appendChild(punta); svg.appendChild(defs);
+svg.style.color = "var(--muted)";
+HILOS.forEach(function(h){
+  var a = porId[h[0]], b = porId[h[1]];
+  if(!a || !b) return;
+  var p = document.createElementNS(NS,"path");
+  p.setAttribute("d", ruta(a, b, h[2], h[3]));
+  p.setAttribute("marker-end","url(#punta)");
+  if(h[4]) p.setAttribute("class","punteado");
+  svg.appendChild(p);
+});
+
+/* límites del dibujo, para encuadrar */
+var MIN_X = -80, MIN_Y = -290, MAX_X = 1260, MAX_Y = 2300;
+
+var esc = 1, px = 0, py = 0;
+var zoomtxt = document.getElementById("zoomtxt");
+function pinta(){
+  canvas.style.transform = "translate(" + px + "px," + py + "px) scale(" + esc + ")";
+  zoomtxt.textContent = Math.round(esc * 100) + "%";
+}
+function encuadrar(x, y, w, h, tope){
+  var r = stage.getBoundingClientRect();
+  var m = 28;
+  var e = Math.min((r.width - m*2)/w, (r.height - m*2)/h);
+  esc = Math.max(0.12, Math.min(tope || 1.1, e));
+  px = (r.width  - w*esc)/2 - x*esc;
+  py = (r.height - h*esc)/2 - y*esc;
+  pinta();
+}
+function verTodo(){ encuadrar(MIN_X, MIN_Y, MAX_X - MIN_X, MAX_Y - MIN_Y, 1); }
+/* El mapa es mucho mas alto que ancho: encajarlo entero deja todo ilegible, asi que
+   abre al ancho y pegado arriba, que es por donde se empieza a leer. */
+function verAncho(){
+  var r = stage.getBoundingClientRect(), m = 24, ancho = MAX_X - MIN_X;
+  esc = Math.max(0.12, Math.min(1.15, (r.width - m*2)/ancho));
+  px = m - MIN_X*esc; py = m - MIN_Y*esc; pinta();
+}
+function verInicio(){
+  if(stage.getBoundingClientRect().width < 760){
+    var b = BANDAS[0]; encuadrar(b.x - 10, b.y - 44, b.w + 20, b.h + 60, 1.15);
+  } else verAncho();
+}
+
+function zoomEn(cx, cy, factor){
+  var nuevo = Math.max(0.12, Math.min(2.6, esc * factor));
+  var k = nuevo / esc;
+  px = cx - (cx - px) * k;
+  py = cy - (cy - py) * k;
+  esc = nuevo; pinta();
+}
+document.getElementById("mas").onclick = function(){
+  var r = stage.getBoundingClientRect(); zoomEn(r.width/2, r.height/2, 1.25); };
+document.getElementById("menos").onclick = function(){
+  var r = stage.getBoundingClientRect(); zoomEn(r.width/2, r.height/2, 0.8); };
+document.getElementById("todo").onclick = verTodo;
+
+Array.prototype.forEach.call(document.querySelectorAll("[data-ir]"), function(btn){
+  btn.onclick = function(){
+    var b = BANDAS.filter(function(x){ return x.id === btn.getAttribute("data-ir"); })[0];
+    if(b) encuadrar(b.x - 10, b.y - 44, b.w + 20, b.h + 60, 1.1);
+  };
+});
+
+stage.addEventListener("wheel", function(ev){
+  ev.preventDefault();
+  var r = stage.getBoundingClientRect();
+  zoomEn(ev.clientX - r.left, ev.clientY - r.top, ev.deltaY < 0 ? 1.12 : 0.89);
+}, {passive:false});
+
+var punteros = {}, ultimo = null, dist0 = 0, esc0 = 1;
+stage.addEventListener("pointerdown", function(ev){
+  stage.setPointerCapture(ev.pointerId);
+  punteros[ev.pointerId] = {x:ev.clientX, y:ev.clientY};
+  ultimo = {x:ev.clientX, y:ev.clientY};
+  var ids = Object.keys(punteros);
+  if(ids.length === 2){
+    var a = punteros[ids[0]], b = punteros[ids[1]];
+    dist0 = Math.hypot(a.x - b.x, a.y - b.y); esc0 = esc;
+  }
+  stage.classList.add("arrastrando");
+});
+stage.addEventListener("pointermove", function(ev){
+  if(!punteros[ev.pointerId]) return;
+  punteros[ev.pointerId] = {x:ev.clientX, y:ev.clientY};
+  var ids = Object.keys(punteros);
+  if(ids.length === 2){
+    var a = punteros[ids[0]], b = punteros[ids[1]];
+    var d = Math.hypot(a.x - b.x, a.y - b.y);
+    if(dist0 > 0){
+      var r = stage.getBoundingClientRect();
+      var cx = (a.x + b.x)/2 - r.left, cy = (a.y + b.y)/2 - r.top;
+      zoomEn(cx, cy, (esc0 * d / dist0) / esc);
+    }
+    return;
+  }
+  if(ultimo){ px += ev.clientX - ultimo.x; py += ev.clientY - ultimo.y;
+              ultimo = {x:ev.clientX, y:ev.clientY}; pinta(); }
+});
+function suelta(ev){
+  delete punteros[ev.pointerId];
+  if(Object.keys(punteros).length < 2) dist0 = 0;
+  if(Object.keys(punteros).length === 0){ ultimo = null; stage.classList.remove("arrastrando"); }
+}
+stage.addEventListener("pointerup", suelta);
+stage.addEventListener("pointercancel", suelta);
+
+window.addEventListener("keydown", function(ev){
+  var paso = 90;
+  if(ev.key === "ArrowLeft"){ px += paso; pinta(); }
+  else if(ev.key === "ArrowRight"){ px -= paso; pinta(); }
+  else if(ev.key === "ArrowUp"){ py += paso; pinta(); }
+  else if(ev.key === "ArrowDown"){ py -= paso; pinta(); }
+  else if(ev.key === "0"){ verTodo(); }
+  else return;
+  ev.preventDefault();
+});
+
+verInicio();
+})();
+</script>
