@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Llamada en frío 15/12</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* VOICE: guion de trabajo para el setter, directo, sin adornos; se lee con el teléfono en la mano.
+   IDEA: la hoja de llamada impresa que el setter tiene al lado: bloques numerados, lo que se dice en grande, las indicaciones al margen.
+   PICTURE: el recorrido de la llamada (apertura → regalo → preguntas → decisión → agenda o clase) como una pista arriba de todo.
+   COLOUR and TYPE: mismo sistema que los otros artifacts del 15/12 (Inter + Space Grotesk, azul de acción, naranja para indicaciones).
+   LAYOUT: una columna de lectura de 880px, cada bloque una tarjeta, tablas que se apilan en el teléfono. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f7f9,#111318);--card:light-dark(#fff,#1a1d24);--ink:light-dark(#17191f,#eceef2);--mut:light-dark(#5d6472,#9aa2b1);--line:light-dark(#e2e5ea,#2b303a);--acc:light-dark(#3557e0,#7f9bff);--acc-soft:light-dark(#eef1fd,#1c2340);--dir:light-dark(#a3540f,#f0a95b);--dir-soft:light-dark(#fff4e3,#2a2116);--ok:light-dark(#1d8a52,#57d394);--ok-soft:light-dark(#e6f6ee,#16281f);--no:light-dark(#b4232f,#ff8a93);--no-soft:light-dark(#fdecee,#2d171a);--h:"Space Grotesk",Inter,system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+.w{max-width:880px;margin:0 auto;padding:32px max(16px,4vw) 72px}
+h1{font-family:var(--h);font-size:clamp(30px,5vw,44px);line-height:1.05;margin:0 0 10px;text-wrap:balance}
+h2{font-family:var(--h);font-size:24px;line-height:1.15;margin:48px 0 6px;text-wrap:balance}
+h3{font-family:var(--h);font-size:18px;margin:22px 0 6px}
+p{max-width:68ch}
+.sub{color:var(--mut);margin:0 0 6px;font-size:17px}
+.src{color:var(--mut);font-size:14px;margin:0}
+.src a,.lnk{color:var(--acc)}
+nav{display:flex;gap:8px;margin:22px 0 0;overflow-x:auto;padding-bottom:4px}
+nav a{flex:none;color:var(--acc);text-decoration:none;font-weight:600;font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:2;background:var(--bg);padding:10px 0}}
+/* La pista de la llamada */
+.track{margin:26px 0 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 18px 18px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{position:relative;background:var(--acc-soft);border-radius:12px;padding:12px 12px 14px;counter-increment:s}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--acc);color:#fff;font:700 14px var(--h);margin-bottom:6px}
+:root[data-theme=dark] .steps li::before{color:#111318}
+.steps b{display:block;font-family:var(--h);font-size:16px;line-height:1.2}
+.steps span{display:block;font-size:13px;color:var(--mut);margin-top:3px}
+.steps li:not(:last-child)::after{content:"";position:absolute;right:-9px;top:24px;border:6px solid transparent;border-left-color:var(--acc)}
+.outs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:10px}
+.out{border-radius:12px;padding:12px 14px;font-size:14px}
+.out b{display:block;font-family:var(--h);font-size:16px}
+.out.y{background:var(--ok-soft);color:var(--ok)}.out.n{background:var(--dir-soft);color:var(--dir)}
+.out small{display:block;color:var(--ink);opacity:.8;font-size:13px;margin-top:2px}
+.time{margin:12px 0 0;font-size:14px;color:var(--mut)}
+@media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.steps li::after{display:none}.outs{grid-template-columns:minmax(0,1fr)}}
+/* Reglas */
+.rules{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.rules li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.rules b{display:block;font-family:var(--h);font-size:16px}
+/* Bloques */
+.blk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 20px 20px;margin-top:14px}
+.say{position:relative;margin:14px 0 0;padding:14px 16px 14px 18px;border-left:4px solid var(--acc);background:var(--acc-soft);border-radius:0 10px 10px 0;font-size:17px;line-height:1.5}
+.say p{margin:0 0 8px;max-width:none}.say p:last-of-type{margin:0}
+.say .copy{float:right;margin:-4px -6px 6px 10px}
+.dir{margin:10px 0 0;font-size:14px;color:var(--dir);background:var(--dir-soft);border-radius:8px;padding:6px 10px;max-width:none}
+.copy{font:600 13px Inter,system-ui,sans-serif;color:var(--acc);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-height:32px;cursor:pointer}
+.copy:focus-visible,nav a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+ol.q{margin:12px 0 0;padding-left:24px}ol.q li{margin:8px 0;font-size:17px}
+ol.q li small{display:block;font-size:14px;color:var(--mut)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:8px}
+.col{border:1px solid var(--line);border-radius:12px;padding:4px 16px 14px}
+.col h3{margin-top:14px}
+@media(max-width:680px){.split{grid-template-columns:minmax(0,1fr)}}
+/* Tablas */
+.tbl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden;margin-top:12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600;background:var(--bg)}
+tr:last-child td{border-bottom:0}
+.tag{display:inline-block;font-weight:600;font-size:13px;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.tag.y{background:var(--ok-soft);color:var(--ok)}.tag.c{background:var(--dir-soft);color:var(--dir)}.tag.n{background:var(--no-soft);color:var(--no)}
+.hrs{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0;padding:0;list-style:none;font-size:15px}
+.hrs li{white-space:nowrap}.hrs b{font-variant-numeric:tabular-nums}
+.pend{margin:10px 0 0;padding-left:20px}.pend li{margin:6px 0;max-width:68ch}
+footer{margin-top:48px;color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack tr:last-child{border-bottom:0}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:calc(14px + 7.5em);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;color:var(--mut);font-size:13px}.stack td:empty{display:none}.blk{padding:4px 14px 16px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="w">
+
+<h1>Guion de llamada en frío · clase del martes 15</h1>
+<p class="sub">Para el setter que llama a los registrados de la clase de Manu del 15/12. Es corta: apertura, regalo, 4 a 6 preguntas y decisión. No hay más que hacer en la llamada.</p>
+<p class="src">Estructura y reglas del Loom «<a href="https://www.loom.com/share/55cd6159a33f4df4bf07420f61571695">Guion de llamada en frío, estructura y narrativa</a>» (14/11). Contenido de la clase: <code>narrativa-y-regalos.md</code> v5 y la thank you del 15/12.</p>
+
+<nav class="scroll" aria-label="Secciones">
+<a href="#reglas">Reglas</a><a href="#b1">1 · Apertura</a><a href="#b2">2 · El regalo</a><a href="#b3">3 · Preguntas</a><a href="#b4">4 · Decisión</a><a href="#b4a">4A · Agendar</a><a href="#b5">5 · A la clase</a><a href="#despues">Después</a><a href="#post">Post clase</a><a href="#pendientes">Pendientes</a>
+</nav>
+
+<section class="track" aria-label="Recorrido de la llamada">
+<ol class="steps">
+<li><b>Apertura</b><span>Nombre, del equipo de Manu, «te registraste a la clase del martes 15»</span></li>
+<li><b>El regalo</b><span>La razón para que te escuche y conteste con sinceridad</span></li>
+<li><b>Preguntas</b><span>Qué hace o qué vende, cómo le va, objetivo y urgencia</span></li>
+<li><b>Decisión</b><span>Califica y tiene urgencia, o no</span></li>
+</ol>
+<div class="outs">
+<div class="out y"><b>4A · Agendás la sesión</b><small>Hoy o mañana, con él en línea hasta ver la agenda confirmada</small></div>
+<div class="out n"><b>5 · Lo mandás a la clase</b><small>Grupo de WhatsApp, horario y los 3 regalos en vivo</small></div>
+</div>
+<p class="time">De 5 a 6 minutos. Diez como máximo.</p>
+</section>
+
+<h2 id="reglas">Reglas antes de marcar</h2>
+<ul class="rules">
+<li><b>Nunca digas «webinar» ni «masterclass». Es «la clase».</b>El que no sabe qué es un webinar lo busca en Google y le sale «un seminario en vivo donde al final te venden».</li>
+<li><b>Primero el valor.</b>La persona no te conoce y lo último que quiere es escucharte. Si arrancás con «te llamo para ver si te podemos ayudar», te corta: se anotó a una clase, no a que la ayuden. Arrancás con el regalo: si te responde, recibe algo.</li>
+<li><b>Después del regalo, aunque te equivoques, no pasa nada.</b>Ya le diste una razón para quedarse.</li>
+<li><b>Nunca pidas disculpas.</b>Si te trabás, seguí. Bancátela.</li>
+<li><b>Nunca preguntes «cuánto tenés para la mentoría».</b>El presupuesto se pregunta camuflado: para el producto, el primer stock y la pauta. Solo si no queda claro con lo que hace.</li>
+<li><b>Vos no vendés.</b>No das precio ni nombrás Genesis Lite, Genesis OS ni ningún programa. Si te pregunta el precio: «Depende de tu caso, por eso lo ven en la sesión con tus números».</li>
+<li><b>No expliques el método.</b>Ni suscripción, ni LTV, ni recompra. Hablás con sus palabras: «saber qué producto testear», «algo que dure», «escalar sin renovar creativos todas las semanas». El cómo lo cuenta Manu en la clase.</li>
+</ul>
+
+<h2 id="b1">Bloque 1 · Apertura</h2>
+<div class="blk">
+<div class="say"><p>Hola, ¿hablo con [nombre]?</p></div>
+<p class="dir">Esperás el sí.</p>
+<div class="say"><button class="copy" type="button">Copiar</button><p>Mirá, hablás con [tu nombre], del equipo de Manu Dominguez. Te llamo súper rápido porque vi que te registraste a la clase de ecommerce del martes 15, ¿puede ser?</p></div>
+<p class="dir">Siempre la misma apertura, mecanizada. Nada de «hola, ¿cómo andás?» de entrada: para él sos un desconocido y todavía no tiene por qué escucharte.</p>
+</div>
+
+<h2 id="b2">Bloque 2 · El regalo (la razón para escucharte)</h2>
+<div class="blk">
+<div class="say"><button class="copy" type="button">Copiar</button><p>Ah, ok, perfecto. Mirá, no te robo mucho tiempo. Como viste en la página, con Manu estamos dando regalos súper especiales a un grupo chico de los que se anotaron a la clase, y justamente quedaste seleccionado para que te los entreguemos.</p><p>Para eso solo te hago dos o tres preguntas súper rápidas, así sé exactamente cuál de los regalos te va a servir más. ¿Dale?</p></div>
+<p class="dir">Es el bloque más importante. Hace dos cosas: que vea valor en la llamada, y que baje la guardia antes de las preguntas que pueden sonar invasivas (a qué te dedicás, cuánto facturás, cuánto tenés para arrancar), porque cada respuesta le consigue un regalo armado para él. Va enseguida después de presentarte.</p>
+</div>
+
+<h2 id="b3">Bloque 3 · Las preguntas</h2>
+<div class="blk">
+<p style="margin-top:16px">Siempre arrancás con la misma:</p>
+<div class="say"><p>Solo para entender cómo venís: ¿hoy ya vendés con tu tienda, o estás por arrancar?</p></div>
+<p>Según lo que conteste, seguís por una columna u otra, en este orden:</p>
+<div class="split">
+<div class="col">
+<h3>Está por arrancar</h3>
+<ol class="q" start="2">
+<li>¿Y a qué te dedicás hoy en día?<small>Califica de forma indirecta: con la profesión la gente es mucho más honesta que con «cuánto podés invertir».</small></li>
+<li>¿Y cómo te va con eso?<small>Solo si con la profesión no te queda claro.</small></li>
+<li>¿Y qué fue lo que te llamó la atención del ecommerce?</li>
+<li>¿Hay algún objetivo puntual que tengas en mente, o es solamente poder arrancar?</li>
+</ol>
+</div>
+<div class="col">
+<h3>Ya vende</h3>
+<ol class="q" start="2">
+<li>¿Qué vendés? ¿Y por dónde: tienda propia, Mercado Libre?</li>
+<li>¿Y cómo te viene yendo?<small>Si no larga un número, va la pregunta de inversión camuflada (abajo).</small></li>
+<li>¿Qué es lo que más te está trabando hoy?<small>Suele ser: los creativos, el CPA, que no le queda margen o que nada le dura.</small></li>
+<li>¿Hay algún objetivo puntual que tengas en mente con la marca?</li>
+</ol>
+</div>
+</div>
+<h3>La última, siempre: la urgencia</h3>
+<div class="say"><p>Ok, solo para entender: ¿es algo que querés empezar ya, o primero querés ver información antes de arrancar?</p></div>
+<p class="dir">Si tiene un objetivo («dejar el laburo», «algo que dure», «llegar al millón por día») podés profundizar un poco: «¿Y qué pasó que te hizo darte cuenta de que así no?». Sin pasarte de tiempo.</p>
+<p class="dir">Si no sabe qué es un ecommerce o una tienda online («¿qué es Shopify?», «no tengo idea de esto»), cortás ahí y vas al Bloque 5.</p>
+
+<h3>La pregunta de plata (solo si no queda claro)</h3>
+<p>Si dice «soy contador, tengo mi estudio, me va bien», no preguntes: ya sabés que califica. Si ya vende y te dijo que pone USD 150 por día en Meta, tampoco.</p>
+<p>Solo se pregunta cuando no sabés si tiene con qué: estudiante, empleado que «más o menos», «depende del mes», alguien que vende pero no dice cuánto. Siempre camuflada:</p>
+<div class="split">
+<div class="col">
+<h3>Está por arrancar</h3>
+<div class="say"><p>Ok, y solo para entender, ¿hoy tenés algún presupuesto para arrancar? Me refiero a lo que sería el producto, el primer stock y la pauta, ¿o estás arrancando completamente de cero?</p></div>
+<p class="dir">Si dice que tiene algo:</p>
+<div class="say"><p>Ok, y para saber cuál de los regalos se adapta más a vos, porque tenemos regalos distintos según desde dónde arranca cada uno, ¿cuánto sería más o menos lo que tenés hoy?</p></div>
+<div class="say"><p>¿Y eso lo tenés en pesos o en dólares? ¿Efectivo, transferencia, tarjeta o cripto?</p></div>
+</div>
+<div class="col">
+<h3>Ya vende</h3>
+<div class="say"><p>Y para saber cuál de los regalos te sirve más, porque no es lo mismo una marca que pone 30 dólares por día que una que pone 300: ¿más o menos cuánto estás invirtiendo por día en Meta?</p></div>
+<p class="dir">Si no pauta en Meta: «¿Y más o menos cuánto facturás por mes?».</p>
+</div>
+</div>
+</div>
+
+<h2 id="b4">Bloque 4 · La decisión</h2>
+<p><b>Califica</b> = ya vende e invierte USD 100 por día o más en Meta (el criterio del 17/11), o arranca y su profesión o su presupuesto dejan claro que tiene con qué entrar y arrancar. Qué programa le toca lo define el closer, no vos.</p>
+<div class="tbl"><table class="stack">
+<thead><tr><th>Califica</th><th>Urgencia («quiero empezar ya»)</th><th>Qué hacés</th></tr></thead>
+<tbody>
+<tr><td><span class="tag y">Sí</span></td><td><span class="tag y">Sí</span></td><td>Agendás la sesión (Bloque 4A)</td></tr>
+<tr><td><span class="tag c">A medias</span></td><td><span class="tag y">Mucha</span></td><td>Agendás la sesión (Bloque 4A). De un lead a medias con mucha urgencia también sale una venta.</td></tr>
+<tr><td><span class="tag y">Sí</span></td><td><span class="tag n">No</span> («quiero ver información»)</td><td>Lo mandás a la clase (Bloque 5). La clase hace que entienda el problema y que Manu es la mejor solución.</td></tr>
+<tr><td><span class="tag n">No</span></td><td>Sí o no</td><td>Lo mandás a la clase (Bloque 5) y lo marcás descalificado</td></tr>
+</tbody></table></div>
+<p>¿Por qué lo marcás? Para que no aparezca en la base del post clase y nadie pierda tiempo llamándolo.</p>
+
+<h2 id="b4a">Bloque 4A · Agendar</h2>
+<div class="blk">
+<div class="say"><button class="copy" type="button">Copiar</button><p>Ok, perfecto. Mirá, de todos los regalos que tengo, hay uno que siento que va más con vos. Con el equipo de Manu estamos regalando sesiones donde revisamos tu caso con uno de los expertos, [tu producto / tu tienda], y te damos un plan de acción listo para ejecutar, para que llegues a la clase del martes con máxima claridad.</p><p>Es una reu de 30 a 40 minutos, completamente para vos. Te pregunto: ¿qué te queda más fácil, hoy o mañana?</p></div>
+<p class="dir">Hoy o mañana, nunca «mañana o pasado»: hay que agendarlo en caliente.</p>
+<p>Cuando elige:</p>
+<div class="say"><button class="copy" type="button">Copiar</button><p>Dale, de una. Te paso el link por WhatsApp. No me cortes: tratá de completarlo ahora, toma literalmente veinte segundos. El calendario solo está habilitado mientras estoy en llamada con vos. Cuando termines me avisás, así le aviso al equipo y confirmamos que no pierdas tu lugar. Acá te espero.</p></div>
+<p class="dir">Te quedás en línea hasta ver la agenda confirmada. El que dice «después lo completo», en la mayoría de los casos no agenda.</p>
+<p>Y antes de cortar:</p>
+<div class="say"><p>Igual el martes 15 a las 18 no te pierdas la clase, así llegás a la sesión con todo el panorama. Te paso también el grupo de WhatsApp, que el link para entrar llega solo por ahí.</p></div>
+</div>
+
+<h2 id="b5">Bloque 5 · Mandarlo a la clase</h2>
+<div class="blk">
+<div class="say"><button class="copy" type="button">Copiar</button><p>Ok, perfecto. Entonces te paso por WhatsApp el grupo de la clase: ahí Manu te deja de regalo el roadmap, y por ahí llega el link para entrar, 15 minutos antes. Y acordate que los 3 regalos de la clase son solo para los que estén en vivo. Nos vemos el martes a las 18, ¡dale, chau!</p></div>
+<p>Le mandás por WhatsApp el link del grupo (el mismo de la thank you) y le recordás el horario si no lo tiene:</p>
+<ul class="hrs" aria-label="Horario por país">
+<li>Argentina, Uruguay, Chile <b>18:00</b></li><li>Colombia, Perú <b>16:00</b></li><li>México <b>15:00</b></li><li>España <b>22:00</b></li>
+</ul>
+<div class="say" style="margin-top:14px"><button class="copy" type="button">Copiar</button><p>Te dejo el grupo de la clase: [link del grupo]. Ahí está el roadmap que te comenté y el link para entrar llega por ahí, 15 minutos antes. Martes 15/12 a las 18 hs (Argentina): 16 hs en Colombia y Perú, 15 hs en México, 22 hs en España. Los 3 regalos son para los que estén en vivo: el agente que filtra tu producto antes de testear, la estrategia para tu primer millón por día y el sistema que renueva tus creativos.</p></div>
+</div>
+
+<h2 id="despues">Después de cada llamada</h2>
+<p>En GHL: <span class="tag y">agendado</span> <span class="tag c">a la clase</span> o <span class="tag n">descalificado</span>, más una línea con qué hace o qué vende, cuánto invierte o tiene para arrancar (si salió) y la urgencia, con sus palabras.</p>
+
+<h2 id="post">Si llamás después de la clase</h2>
+<p>El guion sirve igual antes y después de la clase. Cambian dos cosas:</p>
+<ul class="pend">
+<li><b>Apertura:</b> «vi que te registraste a la clase de ecommerce del martes, ¿pudiste verla?». Si la vio, el regalo es la sesión y vas directo a las preguntas.</li>
+<li><b>Bloque 5:</b> en vez del grupo, le mandás la repetición (dominio + <code>/replay</code>), que está arriba hasta el viernes 18/12 a las 23:59.</li>
+</ul>
+
+<h2 id="pendientes">Pendientes antes de arrancar a llamar</h2>
+<ol class="pend">
+<li>Confirmar el link del grupo de WhatsApp nuevo (en <code>LINKS.md</code> figura como pendiente de cargar en la thank you).</li>
+<li>Confirmar con Manu el piso para el que arranca de cero: cuánto tiene que tener para entrar y arrancar (Lite está en USD 2.000, más producto, stock y pauta).</li>
+<li>Decidir si al que va a la clase se le manda solo el roadmap del grupo o también un recurso para el que arranca de cero, como el «regalo-2» y el «checklist» del guion original.</li>
+</ol>
+
+<footer>Clase privada 15/12 · Manu Dominguez · Génesis. Guion para uso interno del equipo de setters.</footer>
+</div>
+<script>
+{
+  for (const b of document.querySelectorAll('.copy')) {
+    b.addEventListener('click', async () => {
+      const box = b.closest('.say');
+      const text = [...box.querySelectorAll('p')].map(p => p.textContent.trim()).join('\n\n');
+      try { await navigator.clipboard.writeText(text); b.textContent = 'Copiado'; }
+      catch (e) { b.textContent = 'No se pudo copiar'; }
+      setTimeout(() => { b.textContent = 'Copiar'; }, 1600);
+    });
+  }
+}
+</script>
+</body>
+</html>
