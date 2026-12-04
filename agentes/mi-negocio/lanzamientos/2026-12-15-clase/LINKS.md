@@ -13,6 +13,7 @@
 | Nutrición y reminder | https://claude.ai/artifact/T8wt1qwCjH9VUNSJuxjHVu | `ads/nutricion-reminder.html` |
 | Post-clase y VSL | https://claude.ai/artifact/MTMWJmUufnv3nx13EfFrzH | `ads/post-clase-y-vsl.html` |
 | **Roadmap de venta (del anuncio al cobro)** | https://claude.ai/artifact/XYsQnUDQpUYgWEGK3KW3WB | `roadmap-de-venta.html` |
+| **Mapa de venta (el mismo roadmap como tablero)** | https://claude.ai/artifact/CmTdkrGeMU1aaw9XQEqJa9 | tablero, vive en claude.ai |
 | Tablero semana 1 del orgánico (7 al 13/12) | https://claude.ai/artifact/81pCMqNfx2bXVCeEDYwFQC | `../../evergreen/tablero-semana-1.html` |
 | Plan del orgánico evergreen | https://claude.ai/artifact/XDnR8iBJgWKqo17w5ij6yj | `../../evergreen/plan-contenido-organico.md` |
 
