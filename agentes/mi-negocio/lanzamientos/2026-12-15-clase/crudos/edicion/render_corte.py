@@ -64,12 +64,16 @@ if __name__ == '__main__':
         carp = REELS + base + '/'
         ed = json.load(open(carp + 'edicion.json'))
         salidas = [(carp + base + '-corte.mp4', ed['segmentos'])]
-        if base[:2] == '01':
-            bruto = json.load(open(carp + 'edicion-bruto.json'))['segmentos']
-            cuerpo = [s for s in ed['segmentos'] if s['in'] > 30]
-            ap = {n: [s for s in bruto if s['n'] == n][0] for n in (2, 3)}
-            salidas = [(carp + base + '-corte-lite.mp4', [ap[2]] + cuerpo),
-                       (carp + base + '-corte-os.mp4',   [ap[3]] + cuerpo)]
+        # Un creativo con dos aperturas distintas sale dos veces: la misma pieza
+        # con un arranque y con el otro, nunca los dos arranques juntos.
+        aperturas = json.load(open(D + 'decisiones-bloques.json')).get(base[:2], {}).get('aperturas')
+        if aperturas:
+            cuerpo = [s for s in ed['segmentos'] if s.get('bloque') not in aperturas]
+            salidas = []
+            for i, b in enumerate(aperturas, 1):
+                ap = [s for s in ed['segmentos'] if s.get('bloque') == b]
+                salidas.append((f'{carp}{base}-corte-apertura{i}.mp4',
+                                [dict(s, n=k+1) for k, s in enumerate(ap + cuerpo)]))
         for sal, segs in salidas:
             if os.path.exists(sal) and os.path.getsize(sal) > 1e5: continue
             esp = sum(s['out']-s['in'] for s in segs)

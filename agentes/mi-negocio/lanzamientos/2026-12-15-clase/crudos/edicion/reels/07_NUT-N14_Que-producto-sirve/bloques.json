@@ -1,0 +1,236 @@
+[
+ {
+  "n": 1,
+  "in": 0.0,
+  "out": 1.0,
+  "texto": ""
+ },
+ {
+  "n": 2,
+  "in": 1.36,
+  "out": 4.32,
+  "texto": "Ya tiro un montón de plata en testeos."
+ },
+ {
+  "n": 3,
+  "in": 5.42,
+  "out": 8.66,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 4,
+  "in": 9.1,
+  "out": 9.78,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 5,
+  "in": 10.24,
+  "out": 11.16,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 6,
+  "in": 16.14,
+  "out": 19.18,
+  "texto": "Ya tiro un montón de plata en testeos, pero no pego ni uno."
+ },
+ {
+  "n": 7,
+  "in": 25.74,
+  "out": 28.38,
+  "texto": "El problema no es que tenías poco, es que estás testeando."
+ },
+ {
+  "n": 8,
+  "in": 30.62,
+  "out": 31.06,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 9,
+  "in": 32.46,
+  "out": 34.46,
+  "texto": "Te enseñaron a buscar un producto Wiener."
+ },
+ {
+  "n": 10,
+  "in": 37.46,
+  "out": 40.98,
+  "texto": "Algo que explote en meta."
+ },
+ {
+  "n": 11,
+  "in": 45.08,
+  "out": 48.78,
+  "texto": "Y el producto Wiener, si lo pegas, te dura un mes, como muchísimo."
+ },
+ {
+  "n": 12,
+  "in": 54.54,
+  "out": 57.02,
+  "texto": "Para el modelo de suscripción buscas otra cosa."
+ },
+ {
+  "n": 13,
+  "in": 59.1,
+  "out": 61.68,
+  "texto": "Para el modelo de suscripción, buscas otra cosa."
+ },
+ {
+  "n": 14,
+  "in": 65.78,
+  "out": 68.08,
+  "texto": "Un producto se termina y que hay que reponar."
+ },
+ {
+  "n": 15,
+  "in": 74.1,
+  "out": 77.62,
+  "texto": "Un producto que se usa todos los días, que te deje margen para la segunda venta."
+ },
+ {
+  "n": 16,
+  "in": 83.72,
+  "out": 86.08,
+  "texto": "Y que al cliente de verdad no le guste quedarse sin él."
+ },
+ {
+  "n": 17,
+  "in": 90.74,
+  "out": 93.12,
+  "texto": "Por eso que yo personalmente trabajo con productos químicos."
+ },
+ {
+  "n": 18,
+  "in": 96.94,
+  "out": 100.0,
+  "texto": "porque con ese criterio el destino deja de ser una apuesta"
+ },
+ {
+  "n": 19,
+  "in": 103.2,
+  "out": 105.88,
+  "texto": "Y sabes qué mirar antes de poner un solo peso en anuncios."
+ },
+ {
+  "n": 20,
+  "in": 109.66,
+  "out": 112.68,
+  "texto": "porque miro que me mandan los alumnos que me..."
+ },
+ {
+  "n": 21,
+  "in": 114.02,
+  "out": 114.34,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 22,
+  "in": 114.72,
+  "out": 117.52,
+  "texto": "Porque veo que me mandan los alumnos que aprendieron a elegir así."
+ },
+ {
+  "n": 23,
+  "in": 122.26,
+  "out": 129.58,
+  "texto": "Uno arrancó de cero e hizo 1.7 millones de pesos de facturación en un solo día lanzando su marca con más de un 40% de margen."
+ },
+ {
+  "n": 24,
+  "in": 131.08,
+  "out": 131.82,
+  "texto": "Me quedo el símbolo."
+ },
+ {
+  "n": 25,
+  "in": 134.78,
+  "out": 135.32,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 26,
+  "in": 135.72,
+  "out": 136.06,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 27,
+  "in": 137.22,
+  "out": 138.56,
+  "texto": "Otro 9.5 mil..."
+ },
+ {
+  "n": 28,
+  "in": 138.98,
+  "out": 141.86,
+  "texto": "Otro 9.5 millones con 33% de margen."
+ },
+ {
+  "n": 29,
+  "in": 144.7,
+  "out": 147.68,
+  "texto": "Otro 6.4 millones con un 30% de margen."
+ },
+ {
+  "n": 30,
+  "in": 151.16,
+  "out": 154.52,
+  "texto": "Y otro más de 10 millones con más de un 30% de margen."
+ },
+ {
+  "n": 31,
+  "in": 168.16,
+  "out": 170.96,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 32,
+  "in": 171.62,
+  "out": 171.94,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 33,
+  "in": 172.7,
+  "out": 173.26,
+  "texto": ""
+ },
+ {
+  "n": 34,
+  "in": 173.96,
+  "out": 178.24,
+  "texto": "es que ninguno dependió de un producto winner, simplemente eligieron bien el producto."
+ },
+ {
+  "n": 35,
+  "in": 183.04,
+  "out": 186.76,
+  "texto": "Y para que no tengas que estar adivinando, en la clase te voy a arreglar el producto que filtra"
+ },
+ {
+  "n": 36,
+  "in": 187.14,
+  "out": 187.78,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 37,
+  "in": 188.84,
+  "out": 194.18,
+  "texto": "Y para que no tengas que estar adivinando, en la clase estoy a regalar a la gente que filtra tu producto antes de que salieras al mercado."
+ },
+ {
+  "n": 38,
+  "in": 200.72,
+  "out": 207.06,
+  "texto": "Simplemente le vas a pasar tu producto y te dice si te sirve, si no te sirve o que otros alternativas tenés para poder salir al mercado."
+ },
+ {
+  "n": 39,
+  "in": 209.74,
+  "out": 213.06,
+  "texto": "Pero bueno, solamente te lo doy si te veo en la clase. Chao."
+ }
+]

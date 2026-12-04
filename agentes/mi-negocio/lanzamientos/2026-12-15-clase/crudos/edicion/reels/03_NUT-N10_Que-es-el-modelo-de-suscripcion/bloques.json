@@ -1,0 +1,368 @@
+[
+ {
+  "n": 1,
+  "in": 1.74,
+  "out": 6.9,
+  "texto": "Hey, te anotaste la clase, te voy a explicar rápido que es el modelo de suscripción porque es de lo que vamos a hablar constantemente."
+ },
+ {
+  "n": 2,
+  "in": 7.46,
+  "out": 9.5,
+  "texto": "Editaros desde la clase."
+ },
+ {
+  "n": 3,
+  "in": 10.72,
+  "out": 15.64,
+  "texto": "¡Hey! ¿Te anotaste la clase? Tengo que explicar rápido que es el modelo de suscripción porque es de lo que vamos a estar hablando."
+ },
+ {
+  "n": 4,
+  "in": 18.18,
+  "out": 18.58,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 5,
+  "in": 24.4,
+  "out": 24.9,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 6,
+  "in": 25.34,
+  "out": 25.7,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 7,
+  "in": 26.84,
+  "out": 31.96,
+  "texto": "Hoy prácticamente todos los e-commerce venden así, vos pones plata en anuncios, te meten..."
+ },
+ {
+  "n": 8,
+  "in": 35.36,
+  "out": 55.32,
+  "texto": "Hoy casi todos los e-commerce venden así. Vos pones plata en un anuncio, un cliente te compra una sola vez y una vez que quieres que ese cliente te vuelva a comprar tenés que volver... Hoy casi todos los e-commerce venden exactamente así. Vos pones plata en un anuncio, ese cliente te vuelve a..."
+ },
+ {
+  "n": 9,
+  "in": 55.7,
+  "out": 57.46,
+  "texto": "Gracias por ver el video."
+ },
+ {
+  "n": 10,
+  "in": 58.16,
+  "out": 62.84,
+  "texto": "Hoy casi todos los e-commerce venden así, vos ponés plata en un anuncio, ese mismo cliente te compra una vez."
+ },
+ {
+  "n": 11,
+  "in": 63.92,
+  "out": 65.04,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 12,
+  "in": 71.24,
+  "out": 77.18,
+  "texto": "Y para por hacer que ese cliente te vuelva a comprar, tenes que volver a pagar anuncios, y cada mes empezas completamente desde cero."
+ },
+ {
+  "n": 13,
+  "in": 84.32,
+  "out": 89.1,
+  "texto": "En el modelo de suscripción, un cliente se le cobra una sola vez y se le cobra todos los meses de manera automática."
+ },
+ {
+  "n": 14,
+  "in": 91.14,
+  "out": 96.08,
+  "texto": "En el modelo de suscripción, un cliente se suscribe una sola vez y se le cobra todos los meses de manera automática."
+ },
+ {
+  "n": 15,
+  "in": 105.34,
+  "out": 105.98,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 16,
+  "in": 106.66,
+  "out": 118.54,
+  "texto": "No le tenés que volver a vender pagando otro anuncio y que vaya al check out y compre. Simplemente se le hace un débito automático donde le llega el producto a la puerta otra vez y no tenés que..."
+ },
+ {
+  "n": 17,
+  "in": 119.04,
+  "out": 120.16,
+  "texto": ""
+ },
+ {
+  "n": 18,
+  "in": 120.7,
+  "out": 121.42,
+  "texto": ""
+ },
+ {
+  "n": 19,
+  "in": 121.94,
+  "out": 122.26,
+  "texto": ""
+ },
+ {
+  "n": 20,
+  "in": 123.02,
+  "out": 125.16,
+  "texto": ""
+ },
+ {
+  "n": 21,
+  "in": 125.86,
+  "out": 126.9,
+  "texto": ""
+ },
+ {
+  "n": 22,
+  "in": 127.38,
+  "out": 129.08,
+  "texto": "¡Gracias por ver!"
+ },
+ {
+  "n": 23,
+  "in": 130.08,
+  "out": 130.8,
+  "texto": ""
+ },
+ {
+  "n": 24,
+  "in": 143.14,
+  "out": 143.58,
+  "texto": ""
+ },
+ {
+  "n": 25,
+  "in": 144.12,
+  "out": 145.18,
+  "texto": ""
+ },
+ {
+  "n": 26,
+  "in": 149.88,
+  "out": 154.3,
+  "texto": "No hace falta que le vuelvas a vender sino que cada cliente te compra una sola vez y ya está"
+ },
+ {
+  "n": 27,
+  "in": 154.82,
+  "out": 155.36,
+  "texto": ""
+ },
+ {
+  "n": 28,
+  "in": 156.96,
+  "out": 158.38,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 29,
+  "in": 160.82,
+  "out": 168.68,
+  "texto": "A ese cliente no le vuelves a vender, sino que se le compra automáticamente todos los meses y le llega a la puerta de tu casa."
+ },
+ {
+  "n": 30,
+  "in": 169.42,
+  "out": 174.32,
+  "texto": "No le vuelves a venderles ya el producto a la puerta de su casa todos los meses con un débito automático."
+ },
+ {
+  "n": 31,
+  "in": 176.2,
+  "out": 176.52,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 32,
+  "in": 177.14,
+  "out": 178.12,
+  "texto": ""
+ },
+ {
+  "n": 33,
+  "in": 178.78,
+  "out": 179.76,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 34,
+  "in": 181.38,
+  "out": 182.04,
+  "texto": ""
+ },
+ {
+  "n": 35,
+  "in": 184.26,
+  "out": 186.14,
+  "texto": "¿Y para qué producto sirve esto? Simple."
+ },
+ {
+  "n": 36,
+  "in": 187.94,
+  "out": 188.64,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 37,
+  "in": 189.38,
+  "out": 197.16,
+  "texto": "¿Y para qué tipo de producto sirve esto? Simple, para los que se terminan y se vuelven a reponer, como un suplemento, un producto de cosmética, en general, un producto químico."
+ },
+ {
+  "n": 38,
+  "in": 206.16,
+  "out": 214.1,
+  "texto": "donde simplemente el cliente lo iba a volver a comprar igual, pero vos con el modelo de suscripción no volvies a pagar anuncios para adquirir a ese cliente constantemente para que te genera una venta."
+ },
+ {
+  "n": 39,
+  "in": 216.0,
+  "out": 216.6,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 40,
+  "in": 219.32,
+  "out": 220.06,
+  "texto": "Ahí bajamos un poco."
+ },
+ {
+  "n": 41,
+  "in": 223.9,
+  "out": 224.74,
+  "texto": "Perfecto."
+ },
+ {
+  "n": 42,
+  "in": 231.82,
+  "out": 237.16,
+  "texto": "Y este es el tema, si tu cliente no se suscribe y te compra una sola vez, quizás la próxima vez le compra la competencia."
+ },
+ {
+  "n": 43,
+  "in": 237.76,
+  "out": 238.46,
+  "texto": ""
+ },
+ {
+  "n": 44,
+  "in": 241.2,
+  "out": 241.58,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 45,
+  "in": 249.44,
+  "out": 257.7,
+  "texto": "Y te digo porque este modelo de suscripciones lo uso en mis marcas y hoy en día en una de mis marcas tengo 4000 suscriptores activos con una tasa de cancelaciones del 7,2."
+ },
+ {
+  "n": 46,
+  "in": 258.88,
+  "out": 259.28,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 47,
+  "in": 263.32,
+  "out": 267.5,
+  "texto": "Eso facturar más de 275 millones de pesos por mes de ingresos recurrentes."
+ },
+ {
+  "n": 48,
+  "in": 270.04,
+  "out": 277.44,
+  "texto": "Es decir, son 275 millones de pesos que me entran todos los meses de manera automática sin necesidad de pagar CPA con más de un 40% de margen."
+ },
+ {
+  "n": 49,
+  "in": 278.36,
+  "out": 280.0,
+  "texto": "¡Gracias por ver el vídeo!"
+ },
+ {
+  "n": 50,
+  "in": 280.6,
+  "out": 284.92,
+  "texto": "Y lo mejor de todo es que voy a seguir facturando si Meta me baja la cuenta, si..."
+ },
+ {
+  "n": 51,
+  "in": 285.34,
+  "out": 286.18,
+  "texto": "Cada mes tengo que ver."
+ },
+ {
+  "n": 52,
+  "in": 286.88,
+  "out": 296.76,
+  "texto": "Y lo mejor de todo es que no tengo que volver a empezar de cero todos los meses y si Meta me lleva a bajar la cuenta sigo facturando esa cantidad de plata con ese margen gracias a tener suscriptores que ya están en mi marca."
+ },
+ {
+  "n": 53,
+  "in": 300.28,
+  "out": 301.5,
+  "texto": ""
+ },
+ {
+  "n": 54,
+  "in": 303.2,
+  "out": 306.76,
+  "texto": "En la clase te voy a mostrar cómo se arma paso a paso con el método base."
+ },
+ {
+  "n": 55,
+  "in": 312.3,
+  "out": 316.32,
+  "texto": "Y si venís te regalo a la gente que filtra tus productos antes salía a correrlos en el mercado"
+ },
+ {
+  "n": 56,
+  "in": 319.1,
+  "out": 321.06,
+  "texto": "La estrategia para que puedas hacer tu..."
+ },
+ {
+  "n": 57,
+  "in": 321.88,
+  "out": 325.28,
+  "texto": "¿La estrategia para que puedas hacer tu primer millón de pesos por día de manera estable?"
+ },
+ {
+  "n": 58,
+  "in": 329.28,
+  "out": 334.42,
+  "texto": "y el sistema de inteligencia artificial que uso mi marca para que me renueve todos los días creativos en automático."
+ },
+ {
+  "n": 59,
+  "in": 337.96,
+  "out": 341.18,
+  "texto": "Ya tenés tu lugar, solamente te tenés que presentar a la clase."
+ },
+ {
+  "n": 60,
+  "in": 344.04,
+  "out": 346.24,
+  "texto": "Ya tenés tu lugar, solamente tenés que presentarte la clase."
+ },
+ {
+  "n": 61,
+  "in": 347.18,
+  "out": 348.28,
+  "texto": "Perfecto."
+ }
+]

@@ -6,14 +6,32 @@ Esto es lo que hay que repetir en cada creativo. El estilo del usuario manda y e
 ## La cadena completa
 
 ```
-detector.py       bloques de voz reales + transcripción de cada uno  -> bloques.json
-(decidir)         qué bloque queda de cada frase                     -> edicion.json
-palabras por bloque  transcribir cada tramo elegido con su contexto  -> palabras.json
-render_corte.py   el corte limpio, para escucharlo                   -> <base>-corte.mp4
-(editar)          planos, zooms, gráficos, hook                      -> edicion.json
-render.mjs        el reel                                            -> reel-editado.mp4
-componer.sh       la captura flotante, los efectos y el 1.1x         -> <base>-editado.mp4
+detector.py    bloques de voz reales + transcripción de cada uno  -> bloques.json
+palabrear.py   cada bloque otra vez, con tiempo por palabra       -> palabras-bloques.json
+analizar.py    marca tomas abortadas, ruido y bloques de dirección
+dump.py        el texto de los bloques, para decidir leyendo
+(decidir)      qué bloque queda de cada frase        -> decisiones-bloques.json
+construir.py   aplica las decisiones                 -> edicion.json + palabras.json
+render_corte.py  el corte limpio, para escucharlo    -> <base>-corte.mp4
+(editar)       planos, zooms, gráficos, hook         -> edicion.json
+render.mjs     el reel                               -> reel-editado.mp4
+componer.sh    la captura flotante, los efectos y el 1.1x -> <base>-editado.mp4
 ```
+
+`decisiones-bloques.json` lleva una entrada por creativo, con el número del creativo como clave:
+
+```json
+"23": {"quitar": [2,3,4,5,6,7,8,9,10,12,13,14],
+       "recortar": {"11": {"out_tras": "en picada"}}}
+```
+
+`quitar` es la lista de bloques que se van; en los creativos largos conviene al revés, `quedan`
+con los que se quedan. `recortar` corta **dentro** de un bloque, anclado en el texto y no en un
+número: `out_tras` termina el tramo después de esa frase, `in_desde` lo arranca ahí, y
+`ocurrencia` elige cuál de las apariciones si la frase está repetida. `construir.py` avisa si la
+pausa en el punto de corte es menor a 0,16 s, que es donde el empalme se empieza a notar.
+`aperturas` lista los bloques que son arranques alternativos: el creativo sale una vez por cada
+uno, con el mismo cuerpo.
 
 ## 1. Los cortes: nunca confiar en la transcripción corrida
 
@@ -27,8 +45,22 @@ Había tres intentos y el corte se quedó con pedazos de los tres.
 
 **Qué hacer:** `detector.py` parte el audio en bloques de voz por energía y transcribe cada bloque
 por separado, con su propio contexto. Ahí se ve limpio cuántos intentos hay de cada frase. Se
-queda **el último completo** de cada una. Los bloques cortos cuya transcripción es «¡Gracias por
-ver el vídeo!» o vacía son respiraciones y ruido: se descartan.
+queda **el último completo** de cada una.
+
+Hay tres clases de bloque que no son guion y hay que sacar siempre:
+
+- **Ruido y respiraciones.** La transcripción sale vacía o inventada: «¡Gracias por ver el vídeo!»,
+  «¡Suscríbete!», «¡Puaz!».
+- **Bloques de dirección.** Manu le habla al que graba, no a cámara: «volvemos ahí un poco»,
+  «bajamos un poco», «un poco más», «lo vemos ahí», «¿podemos hacer un poco?», «perfecto», «listo».
+  Son los más peligrosos porque son voz de verdad y el corte anterior los dejaba adentro.
+- **Tomas abortadas.** Arrancan igual que un bloque posterior y se cortan solas: «Este video les va
+  a quedar mar… alo…». No alcanza comparar con el bloque siguiente: en el crudo 26 la toma buena
+  estaba ocho bloques más adelante, y en el medio había cuatro intentos y tres ruidos.
+
+Un detalle que aparece seguido: la **cola** del último bloque repite el arranque del siguiente,
+porque arrancó la frase, se cortó y la rehizo. Ahí no se descarta el bloque, se le recorta la cola
+con `out_tras`. Si en el punto de corte no hay pausa, se usa la toma completa anterior.
 
 Después de elegir los bloques, **rehacer `palabras.json` transcribiendo cada tramo elegido** con
 0,25 s de contexto a cada lado, y aceptar la palabra si arranca cerca del borde (pegándola al

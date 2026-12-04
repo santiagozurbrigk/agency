@@ -3,62 +3,52 @@
  "segmentos": [
   {
    "n": 1,
-   "in": 1.38,
-   "out": 7.94,
-   "texto": "Sumá todo lo que gastaste en testeos en estos últimos tres meses. Ahora, decime qué aprendiste con toda esa plata."
+   "bloque": 1,
+   "in": 1.34,
+   "out": 8.02,
+   "texto": "Sumá todo lo que gastaste en testeos en estos últimos tres meses. Ahora, díseme qué aprendiste con toda esa plata."
   },
   {
    "n": 2,
-   "in": 9.22,
-   "out": 15.22,
-   "texto": "Si la respuesta es que no aprendiste absolutamente nada, no es porque seas malo. Es que porque te enseñaron a testear sin criterio."
+   "bloque": 2,
+   "in": 9.14,
+   "out": 15.3,
+   "texto": "Si la respuesta es que no aprendiste absolutamente nada, no es porque seas malo, es que porque te enseñaron a testear sin criterio."
   },
   {
    "n": 3,
-   "in": 16.6,
-   "out": 28.46,
-   "texto": "Te dijeron que había que tirar productos hasta pegar un producto ganador. Y así es como cada testeo fue una apuesta y si no pegaba volvías a pagar y pasabas al siguiente producto. Y es que la realidad es que el winner no existe."
+   "bloque": 3,
+   "in": 16.58,
+   "out": 28.56,
+   "texto": "Te dijeron que había que tirar productos hasta pegar un producto ganador, y así es como cada testeo fue una apuesta y si no pegaba volvías a pagar y pasabas al siguiente producto. Y es que la realidad es que el winner no existe."
   },
   {
    "n": 4,
-   "in": 29.36,
-   "out": 34.92,
-   "texto": "Lo que existe de verdad es un producto elegido con criterio y una forma de medir que funciona y de que no funciona."
+   "bloque": 4,
+   "in": 29.6,
+   "out": 35.0,
+   "texto": "Lo que existe de verdad es un producto elegido con criterio y una forma de medir qué funciona y de qué no funciona."
   },
   {
    "n": 5,
-   "in": 36.28,
-   "out": 58.18,
-   "texto": "Así es como un alumno arrancó completamente desde cero sin pegar ningún winner e hizo 1 .7 millones de pesos en un solo día con 43 % de margen. Y es que el primer criterio no es el producto, es cómo lo vendes. Con un químico que se termina, armas tu marca con un modelo de suscripción y el cliente se suscribe una sola vez y se le cobra todos los meses de manera automática. Ahí no buscas una venta que pegue, buscas un cliente que te compre todos los meses."
+   "bloque": 5,
+   "in": 36.12,
+   "out": 58.26,
+   "texto": "Así es como un alumno arrancó completamente desde cero sin pegar ningún winner e hizo 1 .7 millones de pesos en un solo día con 43 % de margen. Y es que el primer criterio no es el producto, es cómo lo vendés. Con un químico que se termina, armás tu marca con un modelo de suscripción y el cliente se suscribe una sola vez y se le cobra todos los meses de manera automática. Ahí no buscas una venta que pegue, buscas un cliente que te compre todos los meses."
   },
   {
    "n": 6,
-   "in": 60.06,
-   "out": 66.36,
-   "texto": "Con ese criterio es que tengo 3943 suscriptores activos en una sola marca que me compran todos los meses mes a mes."
+   "bloque": 6,
+   "in": 59.96,
+   "out": 66.44,
+   "texto": "Con ese criterio es que tengo 3 .943 suscriptores activos en una sola marca que me compran todos los meses, mes a mes."
   },
   {
    "n": 7,
-   "in": 67.84,
-   "out": 84.55,
-   "texto": "Y por eso el martes 15 a las 18 horas te dieron a clase gratis donde te voy a mostrar por qué el Winner no existe y cómo testear con criterio para tu primer millón de pesos por día estable. Si asistís te voy a regalar el agente que filtra tus productos antes de testear, la estrategia para tu primer millón de pesos por día y el sistema que realiza tus creativos en automático,"
-  },
-  {
-   "n": 8,
-   "in": 89.98,
-   "out": 91.78,
-   "texto": "Así que anotate acá abajo y te veo"
+   "bloque": 7,
+   "in": 67.76,
+   "out": 87.56,
+   "texto": "Y por eso, de martes 15 a las 18 horas, te dieron una clase gratis donde te voy a mostrar por qué el Winner no existe y cómo testear con criterio para tu primer millón de pesos por día estable. Si asistís, te voy a regalar el agente que filtra tus productos antes de testear, la estrategia para tu primer millón de pesos por día y el sistema que renova tus creativos en automático. Así que, si te anotaste acá abajo, te llega. Anotate ahí."
   }
- ],
- "planos": [
-  {
-   "cue": null,
-   "t": 0,
-   "plano": "cam",
-   "por": "arranque"
-  }
- ],
- "zooms": [],
- "hook": null,
- "cta": null
+ ]
 }
