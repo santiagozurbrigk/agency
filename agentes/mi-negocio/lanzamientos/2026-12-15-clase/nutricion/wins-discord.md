@@ -18,7 +18,7 @@ Las wins del Discord de Genesis OS (artifact «Casos de éxito del Discord Genes
 | 2 · Jue 10 | «Si testeo suficientes productos, en algún momento uno pega» | **Andrés:** 94 pedidos y 24,5% de margen en un día, «sin meli y siendo RI» | 20:30 | P.D. del mail 2 | V2 |
 | 3 · Vie 11 | «Si vendo mucho, estoy ganando» | **Nico:** «margen bajo y otros días pérdida» → salió del break even → 30% de margen | 20:30 | P.D. del mail 3 | V3 |
 | 4 · Sáb 12 | «Para vivir de esto tengo que vender más» | **Julián y Lionel:** lo que les quedó en el mes ($11,7M y $34,2M) | 20:30 | P.D. del mail 4 | V4 |
-| 5 · Dom 13 | «Si fuera tan bueno, lo haría todo el mundo» | **José:** noviembre en $1.000M (el que responde en el canal todos los días) | (lunes 12:30, con el video de Operaciones) | P.D. del mail 5 | V5 |
+| 5 · Dom 13 | «Si fuera tan bueno, lo haría todo el mundo» | **José (cliente):** noviembre en $1.000M | (lunes 12:30, con el video de Operaciones) | P.D. del mail 5 | V5 |
 | 6 · Lun 14 | «Ya voy a tener tiempo de probarlo» | **El muro de noviembre:** Alan, Santi (cyber), Santi y Santi | 18:05, después del grupo abierto | P.D. del mail 6 | V6 |
 | 7 · Mar 15 | — | **Carlos:** ganancia +140% en un día | — | P.D. del mail 8 (15:00) | — |
 | Cierre | — | **Tiago y Santi, la última captura** | Vie 18/12 12:30 | — | V7 |
@@ -58,7 +58,7 @@ Las wins del Discord de Genesis OS (artifact «Casos de éxito del Discord Genes
 
 - **1–30/11:** 17.092 órdenes · $1.000,3M. Captura `w0317_0.jpg`.
 - **1/11:** 810 órdenes · $45M (ya se usa el lunes 12:30). Captura `w0106_0.jpg`.
-- **Qué prueba:** el que te responde en el canal todos los días opera esto. No es un mentor que vende un curso de lo que hizo hace años.
+- **Qué prueba:** un cliente nuestro opera esto hoy. No es teoría de hace años.
 
 ### W6 · El muro de noviembre
 
@@ -136,17 +136,17 @@ Cada win se puede mandar como texto + capturas (está armado en `whatsapp-nutric
 
 **Texto debajo:** «julián: 50,8 millones en octubre, le quedaron 11,7. lionel: 161 millones, le quedaron 34,2. mirá siempre la línea de abajo»
 
-### V5 · José · «El que te responde en el canal» (lunes 12:30, junto con el video de Operaciones)
+### V5 · José · «Un cliente, este mes» (lunes 12:30, junto con el video de Operaciones)
 
-**Qué se ve:** la captura de noviembre (17.092 órdenes, $1.000,3M). Si se graba con José al lado, mejor.
+**Qué se ve:** la captura de noviembre (17.092 órdenes, $1.000,3M). Si José acepta aparecer, mejor.
 
-> Ayer te dije que ningún mentor en Argentina te puede mostrar su panel. Te muestro otro.
-> Este es José, el que trabaja conmigo en Génesis y el que les responde en el canal todos los días.
+> Ayer te dije que ningún mentor en Argentina te puede mostrar su panel. Te muestro el de un cliente.
+> Este es José, cliente nuestro.
 > Noviembre: 17 mil pedidos. Mil millones de pesos en un mes.
 > Y te lo muestro por una sola razón: cuando te decimos algo en la clase, no es teoría de hace cinco años. Es lo que hacemos hoy, todos los días.
 > Así que nada, abajo te dejo el video de Operaciones, que es cómo se organiza todo esto por dentro. Te veo el martes.
 
-**Texto debajo:** «josé, el que responde en el canal todos los días, cerró noviembre en mil millones. lo que te mostramos no es teoría»
+**Texto debajo:** «josé, cliente nuestro, cerró noviembre en mil millones. lo que te mostramos no es teoría»
 
 ### V6 · El muro de noviembre · «¿Esto me sirve a mí?» (día 6, 18:05)
 

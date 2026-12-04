@@ -119,8 +119,8 @@ Todos los videos y audios de Manu para el grupo de WhatsApp, día por día: de q
 
 ### 12:30 · V5 · José · 60–90 s · opcional
 
-- **De qué es:** José, el que responde en el canal todos los días, cerró noviembre en $1.000M. Lo que te mostramos no es teoría. Acompaña al video de Operaciones (ese ya está grabado).
-- **Qué se ve:** la captura de noviembre. Si José puede aparecer al lado, mejor.
+- **De qué es:** José, cliente nuestro, cerró noviembre en $1.000M. Lo que te mostramos no es teoría. Acompaña al video de Operaciones (ese ya está grabado).
+- **Qué se ve:** la captura de noviembre. Si José acepta aparecer, mejor.
 - **Guion:** `wins-discord.md` → V5.
 
 ### 17:00 a 18:00 · Respuestas del grupo abierto · en vivo · obligatorio

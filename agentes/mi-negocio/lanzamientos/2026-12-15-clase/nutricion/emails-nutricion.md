@@ -280,7 +280,7 @@ Mañana te paso lo que tenés que tener listo para la clase.
 
 Manu
 
-P.D. José, el que trabaja conmigo en Génesis y el que responde en el canal todos los días, cerró noviembre con 17.092 pedidos: $1.000M en un mes. Lo que te mostramos no es teoría de hace cinco años. Es lo que hacemos hoy.
+P.D. José, cliente nuestro, cerró noviembre con 17.092 pedidos: $1.000M en un mes. Lo que te mostramos no es teoría de hace cinco años. Es lo que hacemos hoy.
 
 [CAPTURA: José · 1–30/11 · $1.000,3M (w0317_0)]
 

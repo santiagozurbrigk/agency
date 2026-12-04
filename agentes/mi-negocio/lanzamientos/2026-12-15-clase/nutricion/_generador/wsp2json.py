@@ -125,7 +125,7 @@ for d in days:
         rs=d.pop('rs'); fx,rc=d['msgs'][:rs],d['msgs'][rs:]
         d['msgs']=[{'k':'trigger','text':'Solo si se recicla el grupo del 17/11 (van una vez, antes de la bienvenida)'}]+rc+[{'k':'trigger','text':'Mensaje fijado (solo este se fija)'},fx[0],{'k':'trigger','text':'Enseguida, uno abajo del otro'}]+fx[1:]
     if d['key']=='d6':
-        idx=next(j for j,m in enumerate(d['msgs']) if m.get('t')=='19:00')
+        idx=next(j for j,m in enumerate(d['msgs']) if m.get('t') in ('18:05','19:00'))
         ins=[{'k':'img','text':'Captura del aviso de las 13:00','t':'16:45'},
              {'k':'text','text':'genteee en 15 abrimos el grupo, preparen las preguntas','t':'16:45'},
              {'k':'sep','text':'17:00 a 18:00 · Grupo abierto: todos pueden escribir. Manu responde cada pregunta citándola, con una nota de video'},

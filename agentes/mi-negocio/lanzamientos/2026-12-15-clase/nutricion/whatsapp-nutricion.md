@@ -731,19 +731,25 @@ Beats, con la pantalla:
 
 🖼️ Captura w0106_0.jpg · José · 1/11 · 810 órdenes · $45,0M
 
-> pov: josé un día de cyber 🐐
+> pov: josé, cliente nuestro, un día de cyber 🐐
+>
+> 810 pedidos. 45 millones
 
 🖼️ Captura w0317_0.jpg · José · 1–30/11 · 17.092 órdenes · $1.000,3M
 
-> y así cerró noviembre. mil millones en un mes
+> y así cerró noviembre
 >
-> josé es el que les responde en el canal todos los días. lo que te mostramos no es teoría
+> mil millones en un mes
+
+> lo que te mostramos no es teoría. son los números de un cliente, de este mes
 
 **Si Manu lo manda en video:** idea V5 en `wins-discord.md`.
 
-> es la información que no te cuenta nadie que hace ecom. la forma real de escalar a +$100M por mes, la misma estructura que usa josé
+> es lo que no te cuenta nadie que hace ecom
 >
-> 🎁 cómo se organiza por dentro una marca de $100M por mes
+> cómo se organiza por dentro una marca de +$100M por mes
+
+> 🎁 el video de operaciones
 >
 > 👉 https://applygenesis.com/data
 
@@ -752,8 +758,12 @@ Beats, con la pantalla:
 > 🚨 AVISO 🚨
 >
 > hoy a las 17hs abro el grupo para que pregunten todo lo que quieran antes de la clase
+
+> una pregunta cada uno
 >
-> una pregunta cada uno, con qué vendés (o qué querés vender) y cuánto facturás. yo voy respondiendo con notas de video
+> con qué vendés (o qué querés vender) y cuánto facturás
+
+> yo voy respondiendo con notas de video
 >
 > si les gusta la idea reaccionen este mensaje 🫡
 
@@ -770,24 +780,30 @@ Beats, con la pantalla:
 
 **Si Manu lo manda en video:** idea V6 en `wins-discord.md`.
 
-> para los que preguntaron «esto me sirve a mí?»
->
-> esto es lo que me mandaron al canal de wins en noviembre 👇
+> para los que preguntaron «esto me sirve a mí?» 👇
+
+> esto es lo que me mandaron al canal de wins en noviembre
 
 🖼️ Captura w0382_0.jpg · Alan · $1,5M · 24 órdenes · 16,95%
 
-> alan: «no salía de las 8/10 ventas antes de ingresar». ese día, 24
+> alan: «no salía de las 8/10 ventas antes de ingresar»
+>
+> ese día, 24
 
 🖼️ Captura w0381_0.jpg · Santi · cyber 2–4/11 · $8,6M · ganancia $2,1M · 24,4%
 
-> santi: «así cerramos el cyber por acá». 2,1 millones de ganancia en 3 días
+> santi: «así cerramos el cyber por acá»
+>
+> 2,1 millones de ganancia en 3 días
 
 🖼️ Captura w1202_0.jpg · Santi y Santi · 26/11 · $4,9M · ganancia $1,0M · 20,8%
 
 > y santi y santi: un millón de ganancia en un día
 
-> ninguno tiene una cuenta mágica. tienen un orden y miran los números todos los días
+> ninguno tiene una cuenta mágica
 >
+> tienen un orden y miran los números todos los días
+
 > mañana a las 18 te muestro ese orden 🫡
 
 ### 19:00 · 📝 Por qué ahora + resumen de la semana
@@ -797,28 +813,40 @@ Beats, con la pantalla:
 > una más antes de mañana
 >
 > «ya voy a tener tiempo de probarlo»
+
+> con un winner, el que llega último pierde
 >
-> con un winner, el que llega último pierde. llegás cuando ya hay 7 marcas vendiendo lo mismo y el CPA por las nubes
+> llegás cuando ya hay 7 marcas vendiendo lo mismo y el CPA por las nubes
+
+> con clientes que te compran todos los meses es al revés
 >
-> con clientes que te compran todos los meses es al revés. el primero se queda con ellos. y esa base no te la copia nadie
->
-> en Argentina casi nadie vende así todavía. hoy estás a tiempo
->
-> y si vas a arrancar en 2027 con tus ahorros, no lo hagas testeando a ciegas
+> el primero se queda con ellos. y esa base no te la copia nadie
 
 🖼️ Slide p032 · Mismo CPA, mínimo 3 veces más ventas: si tu competencia gasta 50 por cliente y vos podés gastar 75, ganaste
 
-> para los que se sumaron recién, la semana en una cuenta 👇
+> en Argentina casi nadie vende así todavía
 >
-> un winner te deja un buen mes, no un negocio
-> el producto que elegís el día 1 ya decide si dura
-> con un cliente, la primera venta me deja 5%. desde la segunda, 45%
-> por eso puedo pagar $50.000 por cliente y seguir con 40% de margen
-> y por eso el 1 de cada mes ya sé cuánto me entra
+> hoy estás a tiempo
+
+> y si vas a arrancar en 2027 con tus ahorros, no lo hagas testeando a ciegas
+
+### 19:05 · 📝 La semana en un resumen (para los que se sumaron recién)
+
+> para los que se sumaron recién, la semana en 5 líneas 👇
+
+> 1 · un winner te deja un buen mes, no un negocio
 >
-> los regalos de la semana siguen arriba, en el grupo ☝🏻
+> 2 · testear sin criterio te deja en cero
+>
+> 3 · facturar no es ganar
+
+> 4 · con un cliente, la primera venta me deja 5%. desde la segunda, 45%
+>
+> 5 · por eso puedo pagar $50.000 por cliente y seguir con 40% de margen
 
 🖼️ Slide p040 · Tres razones: no dependés de Meta, facturación previsible y mayor margen
+
+> los regalos de la semana siguen arriba, en el grupo ☝🏻
 
 ### 21:30 · 📝 «En fin, mañana es la clase» (promesas con imagen + segmentación + agenda)
 
@@ -827,10 +855,12 @@ Beats, con la pantalla:
 > en fin
 >
 > mañana es la clase
->
-> mañana vamos a ver
 
-> ✅ la escalera de los 5 escalones, desde tu primer producto hasta los $100M por mes. y en cuál estás vos
+> mañana vamos a ver 👇
+
+> ✅ la escalera de los 5 escalones, desde tu primer producto hasta los $100M por mes
+>
+> y en cuál estás vos
 
 🖼️ La diapositiva de la escalera.
 
@@ -838,25 +868,34 @@ Beats, con la pantalla:
 
 🖼️ Slide p031 · El panel de suscriptores (3.943 · 7,2%)
 
-> ✅ el Método B.A.S.E.: cómo se arma en tu marca, sin frenar lo que hoy vendés
+> ✅ el Método B.A.S.E.
+>
+> cómo se arma en tu marca, sin frenar lo que hoy vendés
 
 🖼️ Slide p052 · El Método B.A.S.E. en zoom out («un poquito de zoom out 👀»)
 
-> 🎁✅ el agente que filtra tu producto antes de testear, la estrategia para tu primer millón por día estable con 30% de margen y el sistema de agentes que me renueva los creativos todos los días
+> y 3 regalos 🎁 solo para los que estén en vivo 👇
+
+> ✅ el agente que filtra tu producto antes de testear
 >
-> solo para los que estén en vivo
+> ✅ la estrategia para tu primer millón por día estable con 30% de margen
+>
+> ✅ el sistema de agentes que me renueva los creativos todos los días
 
 🖼️ La página de los 3 regalos en el iPad.
 
 > es para vos si estás arrancando y querés llegar a tu primer millón por día estable, sin perder plata en testeos
->
-> y si ya vendés con marca y estás estancado, sumate que también es para vos: te muestro cómo escalarla a $100M por mes sin depender de renovar creativos
 
-> para mañana tené:
+> y si ya vendés con marca y estás estancado, también es para vos
+>
+> te muestro cómo escalarla a $100M por mes sin depender de renovar creativos
+
+> para mañana tené 👇
+>
 > 📝 algo para anotar, porque va a haber MUCHA data
 > 💻 la compu, no el celu
 > 📊 lo que te dio el simulador (si no lo pediste, mandame «SIMULADOR» por privado)
->
+
 > 📅 martes 15/12 · 🇦🇷 18:00
 >
 > agendala 👉 [LINK CALENDARIO]
