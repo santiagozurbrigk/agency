@@ -1,0 +1,32 @@
+{
+ "velocidad": 1.1,
+ "golpe": true,
+ "capturas": [
+  {
+   "img": "comp/testimonios/1.7M-43.6.png",
+   "in": 37.0,
+   "out": 42.9,
+   "y": 4,
+   "whoosh": true
+  },
+  {
+   "img": "comp/testimonios/9.5M-33.png",
+   "in": 43.35,
+   "out": 45.9,
+   "y": 4
+  },
+  {
+   "img": "comp/testimonios/6.4M-30.5.png",
+   "in": 46.4,
+   "out": 49.05,
+   "y": 4
+  },
+  {
+   "img": "comp/testimonios/10.4M-32.5.png",
+   "in": 49.7,
+   "out": 52.5,
+   "y": 4,
+   "whoosh": true
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "velocidad": 1.1,
+ "golpe": true,
+ "capturas": [
+  {
+   "img": "comp/panel-flotante.png",
+   "in": 27.83,
+   "out": 43.24,
+   "y": 4,
+   "whoosh": true
+  }
+ ]
+}

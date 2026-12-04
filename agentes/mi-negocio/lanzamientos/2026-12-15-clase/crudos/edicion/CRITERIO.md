@@ -84,7 +84,46 @@ Lo que sí sirve son tres controles distintos:
 la frase una sola vez donde el audio la dice dos. Cuando los dos controles no coinciden, manda la
 energía del audio, no ninguna de las dos transcripciones.
 
-## 2. Los subtítulos
+## 2. Los subtítulos: contra el guion, pero sin pisar lo que dice
+
+Whisper escribe mal las marcas y los términos del nicho: «Wiener», «SSPA», «Bruins»,
+«la gente que filtra», «te voy a arreglar», «el destino deja de ser una apuesta».
+Los guiones escritos (`ads/guiones-ads.md`, `nutricion-reminder.md`, `post-clase-y-vsl.md`)
+dicen lo que tenía que decir, así que alinear las dos secuencias encuentra los errores.
+
+**Pero el guion no se aplica solo.** Está escrito en voseo y Manu tutea la mitad del
+tiempo: pisar «tienes» con «tenés», o «puedes» con «podés», hace justo lo que hay que
+evitar, que el subtítulo no diga lo que se escucha. De 150 candidatos que da el alineado,
+sirven 74 y el resto es voseo o improvisación.
+
+Entonces el alineado **encuentra**, y una lista curada en `corregir.py` **aplica**: marcas,
+términos del nicho y palabras que no existen en castellano. Lo demás queda como se oye.
+
+`guiones.py` lee los tres archivos de guion, que vienen en dos formatos: los ads de
+adquisición encierran lo hablado en «comillas» y los de nutrición y VSL lo ponen en
+líneas que arrancan con «>».
+
+## 3. Los testimonios y el panel
+
+Los guiones ya dicen dónde va cada captura: `[CAPTURA: dashboard de alumno · $5,9M ·
+30,8% de margen]` antes de la frase que acompaña. Las capturas están en
+`testimonios/alumnos/`, y el README de esa carpeta dice cuál es cuál y cuáles hay que
+recortar antes de usar.
+
+`flotante.py` convierte una captura en tarjeta flotante (esquinas redondeadas, sombra,
+36 px de margen a cada lado). El ancho sale de medir dónde arranca la cabeza: la tarjeta
+tiene que terminar unos 50 px antes. En el encuadre sentado, 560 px entran bien.
+
+`componer.py` lee `composicion.json` de cada reel y pega todo en una pasada: las capturas
+con su fade, el golpe de zoom en cada corte, los whooshes y la velocidad.
+
+## 4. El golpe entre cortes
+
+Un zoom de 5,5% que se va en 0,17 s, clavado en cada empalme. No se puede hacer una
+disolvencia sobre el render ya aplanado, pero el golpe sí, y es lo que da el pulso sin
+que se note como efecto. Va con `zoompan`, con la rampa escrita como expresión.
+
+## 5. Los subtítulos (viejo)
 
 El motor descarta la palabra cuyo `e` se pasa del `out` del tramo, así que hay que recortarle el
 final al borde. Y hay que corregir a mano las marcas y los números: IM8, Grüns, Athletic Greens,

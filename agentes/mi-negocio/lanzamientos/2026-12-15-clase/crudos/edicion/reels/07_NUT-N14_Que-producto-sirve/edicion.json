@@ -170,40 +170,7 @@
    "por": "veredicto final, lo que tiene que quedar"
   }
  ],
- "graficos": [
-  {
-   "tipo": "rotulo",
-   "t": 37.0,
-   "dur": 5.9,
-   "icono": "dinero",
-   "texto": "1,7 M en un día · 40% de margen",
-   "por": "el primero, el que cuenta con detalle"
-  },
-  {
-   "tipo": "rotulo",
-   "t": 43.35,
-   "dur": 2.55,
-   "icono": "dinero",
-   "texto": "9,5 M · 33% de margen",
-   "por": "la enumeracion: cada alumno con su numero"
-  },
-  {
-   "tipo": "rotulo",
-   "t": 46.4,
-   "dur": 2.65,
-   "icono": "dinero",
-   "texto": "6,4 M · 30% de margen",
-   "por": "la enumeracion"
-  },
-  {
-   "tipo": "rotulo",
-   "t": 49.7,
-   "dur": 2.8,
-   "icono": "dinero",
-   "texto": "+10 M · 30% de margen",
-   "por": "la enumeracion, el ultimo"
-  }
- ],
+ "graficos": [],
  "hook": null,
  "cta": null
 }
