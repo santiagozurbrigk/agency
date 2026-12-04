@@ -13,7 +13,7 @@ CARP="$(cd "$1" && pwd)"; P_IN="$2"; P_OUT="$3"; Y="${4:-4}"; VEL="${5:-1.1}"
 BASE="$(basename "$CARP")"
 cd "$CARP"
 [ -f reel-editado.mp4 ] || { echo "falta reel-editado.mp4 en $CARP"; exit 1; }
-FPS=$(ffprobe -v error -select_streams v:0 -show_entries stream=r_frame_rate -of csv=p=0 reel-editado.mp4)
+FPS=$(ffprobe -v error -select_streams v:0 -show_entries stream=r_frame_rate -of default=nw=1:nk=1 reel-editado.mp4 | tr -d "\r," )
 ANCHO=$(ffprobe -v error -select_streams v:0 -show_entries stream=width -of csv=p=0 reel-editado.mp4)
 
 PASO=reel-editado.mp4

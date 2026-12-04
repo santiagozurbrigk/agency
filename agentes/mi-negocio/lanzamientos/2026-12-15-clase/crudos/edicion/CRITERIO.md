@@ -66,8 +66,23 @@ Después de elegir los bloques, **rehacer `palabras.json` transcribiendo cada tr
 0,25 s de contexto a cada lado, y aceptar la palabra si arranca cerca del borde (pegándola al
 borde). Si no, se pierde la primera palabra de varios tramos.
 
-Al terminar, **escuchar el corte entero** transcribiendo el `<base>-corte.mp4`. Es la única forma
-de confirmar que no quedaron repeticiones ni frases cortadas.
+Al terminar, **escuchar el corte entero** transcribiendo el `<base>-corte.mp4`. Pero compararlo
+buscando frases exactas no sirve: el guion repite sus propias frases a propósito («un millón de
+pesos por día» va en el cuerpo y en el CTA) y las dos transcripciones escriben distinto lo mismo.
+De 32 cortes, ese control dio 150 avisos y casi todos eran ruido.
+
+Lo que sí sirve son tres controles distintos:
+
+- **Frases de dirección**, por texto exacto. Es confiable y es el que más importa: dio cero en los 32.
+- **`comparar.py`**, que alinea las dos secuencias de palabras en vez de buscar coincidencias.
+  Debajo del 93% de coincidencia hay algo roto; arriba, la diferencia es cómo lo escribe Whisper.
+- **`empalmes.py`**, que compara la cola de cada tramo con la cabeza del siguiente. Es el único
+  que ve la toma repetida pegada: arrancó la frase, se cortó, y la volvió a empezar. De 319
+  empalmes encontró uno (crudo 13), y el crudo 27 tenía el mismo caso sin repetir las palabras.
+
+**Ojo con la transcripción de corrido como juez.** Colapsa las repeticiones: en el crudo 13 decía
+la frase una sola vez donde el audio la dice dos. Cuando los dos controles no coinciden, manda la
+energía del audio, no ninguna de las dos transcripciones.
 
 ## 2. Los subtítulos
 
@@ -81,6 +96,11 @@ final al borde. Y hay que corregir a mano las marcas y los números: IM8, Grüns
 - **Si Manu está mostrando algo en pantalla, nada encima.** Los regalos los abre en la tablet.
 - **Cuando nombra su marca y da sus números, va su panel flotando sobre la cabeza**, nunca
   partiendo la pantalla. Medir en qué fila arranca la cabeza y dejarle aire.
+  **No entra en todos.** Medido en los 31: entra entero (760 px) en los 8 sentados, donde la
+  cabeza arranca en y≈430-470; entra achicado a 640-720 px en 7; y en 11 no entra, porque de pie
+  frente al pizarrón la cabeza arranca en y≈195-270 y arriba solo caben 330-590 px, que es
+  ilegible. En esos va al costado, sobre el fondo, y nunca sobre el pizarrón si está usándolo.
+  `panelar.py` propone la ventana y `cabezas.json` tiene la medición de cada uno.
 
 ## 4. Los zooms
 

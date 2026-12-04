@@ -107,6 +107,9 @@
   "recortar": {
    "1": {
     "out_tras": "de margen"
+   },
+   "11": {
+    "out_tras": "el cliente se suscribe"
    }
   }
  },
@@ -200,6 +203,9 @@
   "recortar": {
    "9": {
     "out_tras": "estable"
+   },
+   "7": {
+    "out_tras": "que se termina"
    }
   }
  },
