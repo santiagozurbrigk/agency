@@ -4,64 +4,71 @@
   {
    "n": 1,
    "bloque": 5,
-   "in": 21.4,
-   "out": 24.42,
+   "in": 21.47,
+   "out": 24.25,
    "texto": "Tu sueldo tiene una sola cosa que tu e -commerce no tiene."
   },
   {
    "n": 2,
    "bloque": 6,
-   "in": 24.8,
-   "out": 27.16,
+   "in": 24.87,
+   "out": 26.98,
    "texto": "Y es que, ¿sabes cuánto te entra el mes que viene?"
   },
   {
    "n": 3,
    "bloque": 7,
-   "in": 29.32,
-   "out": 31.38,
+   "in": 29.39,
+   "out": 31.19,
    "texto": "Por eso es que da miedo largar el laburo."
   },
   {
    "n": 4,
    "bloque": 8,
-   "in": 32.58,
-   "out": 36.74,
+   "in": 32.65,
+   "out": 36.59,
    "texto": "En el e -commerce, como te lo enseñaron, cada mes arranca completamente desde cero."
   },
   {
    "n": 5,
    "bloque": 9,
-   "in": 38.74,
-   "out": 41.8,
+   "in": 38.81,
+   "out": 41.63,
    "texto": "Pero se puede saber, si tus clientes te compraran todos los meses..."
   },
   {
    "n": 6,
    "bloque": 10,
-   "in": 41.84,
-   "out": 45.1,
+   "in": 41.91,
+   "out": 44.91,
    "texto": "El mes arranca con un piso. Ya sabes cuántos te van a comprar."
   },
   {
    "n": 7,
    "bloque": 11,
-   "in": 45.58,
-   "out": 64.26,
-   "texto": "Y así es como un alumno que arrancó completamente de cero, ya hace días, de 16,2 millones de pesos. Gracias a que con productos que se terminan, como los productos químicos, eso se arma, y eso se llama modelo de suscripción. Funciona así. Tu cliente se suscribe una sola vez a tu tienda y se le cobra todos los meses de manera automática, y el producto le llega a su casa sin que tenga que volver a comprarlo."
+   "in": 45.65,
+   "out": 57.19,
+   "texto": "Y así es como un alumno que arrancó completamente de cero, ya hace días, de 16,2 millones de pesos. Gracias a que con productos que se terminan, como los productos químicos, eso se arma, y eso se llama modelo de suscripción. Funciona así."
   },
   {
    "n": 8,
-   "bloque": 12,
-   "in": 65.54,
-   "out": 74.28,
-   "texto": "Yo arranco cada mes con 3.943 clientes que me compran de manera automática y son 275 millones de pesos. Casi nadie en Argentina trabaja así todavía."
+   "bloque": 11,
+   "in": 57.51,
+   "out": 64.12,
+   "texto": "Tu cliente se suscribe una sola vez a tu tienda y se le cobra todos los meses de manera automática, y el producto le llega a su casa sin que tenga que volver a comprarlo."
   },
   {
    "n": 9,
+   "bloque": 12,
+   "in": 65.6,
+   "out": 74.14,
+   "texto": "Yo arranco cada mes con 3.943 clientes que me compran de manera automática y son 275 millones de pesos. Casi nadie en Argentina trabaja así todavía."
+  },
+  {
+   "n": 10,
    "bloque": 13,
-   "in": 75.08,
-   "out": 94.54,
+   "in": 75.15,
+   "out": 94.38,
    "texto": "Y por eso es que el martes 15 a las 18 horas en una clase gratis te voy a mostrar cómo arrancar cada mes con un piso de clientes y cambiar tu sueldo por tu e -commerce. Si asistís, te voy a arreglar el agente que filtra tus productos antes de testear, la estrategia para tu primer millón de pesos por día y el sistema que renueva tus creativos de manera automática. Anotate acá abajo y registrarte así te llega absolutamente todo."
   }
  ]

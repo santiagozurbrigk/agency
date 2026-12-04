@@ -4,148 +4,148 @@
   {
    "n": 1,
    "bloque": 6,
-   "in": 16.02,
-   "out": 19.38,
+   "in": 16.27,
+   "out": 19.22,
    "texto": "Ya tiro un montón de plata en testeos, pero no pego ni uno."
   },
   {
    "n": 2,
    "bloque": 7,
-   "in": 25.62,
-   "out": 28.58,
+   "in": 25.69,
+   "out": 28.45,
    "texto": "El problema no es que tenías poco, es que estás testeando."
   },
   {
    "n": 3,
    "bloque": 9,
-   "in": 32.34,
-   "out": 34.66,
+   "in": 32.41,
+   "out": 34.15,
    "texto": "Te enseñaron a buscar un producto Wiener."
   },
   {
    "n": 4,
    "bloque": 10,
-   "in": 37.34,
-   "out": 41.18,
+   "in": 38.75,
+   "out": 41.02,
    "texto": "Algo que explote en meta."
   },
   {
    "n": 5,
    "bloque": 11,
-   "in": 44.96,
-   "out": 48.98,
+   "in": 45.03,
+   "out": 48.83,
    "texto": "Y el producto Wiener, si lo pegas, te dura un mes, como muchísimo."
   },
   {
    "n": 6,
    "bloque": 13,
-   "in": 58.98,
-   "out": 61.88,
+   "in": 59.05,
+   "out": 61.73,
    "texto": "Para el modelo de suscripción, buscas otra cosa."
   },
   {
    "n": 7,
    "bloque": 14,
-   "in": 65.66,
-   "out": 68.28,
+   "in": 66.1,
+   "out": 68.14,
    "texto": "Un producto se termina y que hay que reponar."
   },
   {
    "n": 8,
    "bloque": 15,
-   "in": 73.98,
-   "out": 77.82,
+   "in": 74.04,
+   "out": 77.67,
    "texto": "Un producto que se usa todos los días, que te deje margen para la segunda venta."
   },
   {
    "n": 9,
    "bloque": 16,
-   "in": 83.6,
-   "out": 86.28,
+   "in": 83.67,
+   "out": 86.12,
    "texto": "Y que al cliente de verdad no le guste quedarse sin él."
   },
   {
    "n": 10,
    "bloque": 17,
-   "in": 90.62,
-   "out": 93.32,
+   "in": 90.68,
+   "out": 93.19,
    "texto": "Por eso que yo personalmente trabajo con productos químicos."
   },
   {
    "n": 11,
    "bloque": 18,
-   "in": 96.82,
-   "out": 100.2,
+   "in": 96.89,
+   "out": 100.01,
    "texto": "porque con ese criterio el destino deja de ser una apuesta"
   },
   {
    "n": 12,
    "bloque": 19,
-   "in": 103.08,
-   "out": 106.08,
+   "in": 103.15,
+   "out": 105.91,
    "texto": "Y sabes qué mirar antes de poner un solo peso en anuncios."
   },
   {
    "n": 13,
    "bloque": 22,
-   "in": 114.6,
-   "out": 117.72,
+   "in": 114.67,
+   "out": 117.58,
    "texto": "Porque veo que me mandan los alumnos que aprendieron a elegir así."
   },
   {
    "n": 14,
    "bloque": 23,
-   "in": 122.14,
-   "out": 129.78,
+   "in": 122.21,
+   "out": 129.64,
    "texto": "Uno arrancó de cero e hizo 1,7 millones de pesos de facturación en un solo día lanzando su marca con más de un 40% de margen."
   },
   {
    "n": 15,
    "bloque": 28,
-   "in": 138.86,
-   "out": 142.06,
+   "in": 138.92,
+   "out": 141.91,
    "texto": "Otro 9,5 millones con 33% de margen."
   },
   {
    "n": 16,
    "bloque": 29,
-   "in": 144.58,
-   "out": 147.88,
+   "in": 144.64,
+   "out": 147.75,
    "texto": "Otro 6,4 millones con un 30% de margen."
   },
   {
    "n": 17,
    "bloque": 30,
-   "in": 151.04,
-   "out": 154.72,
+   "in": 151.11,
+   "out": 154.56,
    "texto": "Y otro más de 10 millones con más de un 30% de margen."
   },
   {
    "n": 18,
    "bloque": 34,
-   "in": 173.84,
-   "out": 178.44,
+   "in": 173.91,
+   "out": 178.24,
    "texto": "es que ninguno dependió de un producto winner, simplemente eligieron bien el producto."
   },
   {
    "n": 19,
    "bloque": 37,
-   "in": 188.72,
-   "out": 194.38,
+   "in": 188.78,
+   "out": 194.23,
    "texto": "Y para que no tengas que estar adivinando, en la clase estoy a regalar a la gente que filtra tu producto antes de que salieras al mercado."
   },
   {
    "n": 20,
    "bloque": 38,
-   "in": 200.6,
-   "out": 207.26,
+   "in": 200.67,
+   "out": 207.11,
    "texto": "Simplemente le vas a pasar tu producto y te dice si te sirve, si no te sirve o que otros alternativas tenés para poder salir al mercado."
   },
   {
    "n": 21,
    "bloque": 39,
-   "in": 209.62,
-   "out": 213.26,
+   "in": 209.69,
+   "out": 212.82,
    "texto": "Pero bueno, solamente te lo doy si te veo en la clase. Chao."
   }
  ],
@@ -173,32 +173,32 @@
  "graficos": [
   {
    "tipo": "rotulo",
-   "t": 42.18,
-   "dur": 5.3,
+   "t": 37.0,
+   "dur": 5.9,
    "icono": "dinero",
    "texto": "1,7 M en un día · 40% de margen",
    "por": "el primero, el que cuenta con detalle"
   },
   {
    "tipo": "rotulo",
-   "t": 48.72,
-   "dur": 2.7,
+   "t": 43.35,
+   "dur": 2.55,
    "icono": "dinero",
    "texto": "9,5 M · 33% de margen",
    "por": "la enumeracion: cada alumno con su numero"
   },
   {
    "tipo": "rotulo",
-   "t": 51.98,
-   "dur": 2.7,
+   "t": 46.4,
+   "dur": 2.65,
    "icono": "dinero",
    "texto": "6,4 M · 30% de margen",
    "por": "la enumeracion"
   },
   {
    "tipo": "rotulo",
-   "t": 55.46,
-   "dur": 3.0,
+   "t": 49.7,
+   "dur": 2.8,
    "icono": "dinero",
    "texto": "+10 M · 30% de margen",
    "por": "la enumeracion, el ultimo"

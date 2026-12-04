@@ -112,7 +112,26 @@ cada zoom**: si en ese momento está parado o inclinado, el zoom le saca la cabe
 Las tarjetas de cifra con varios valores se reparten en partes iguales y **se desincronizan** de lo
 que dice. Una tarjeta por número, clavada al segundo en que lo dice. Si está el panel, no van.
 
-## 6. El final y la velocidad
+## 6. El pulso: el corte cae en cuanto cierra la palabra
+
+El bloque de energía es generoso de más: su borde está donde baja el ruido de sala, no donde
+Manu deja de hablar. Entre las dos cosas hay medio segundo en cada punta, y en la cabeza eso
+es Manu mirando el teleprompter antes de arrancar. Medido en el crudo 07: **10,5 s de aire
+muerto sobre 79, el 13% del video**. En los 31, **118 s**.
+
+El borde de palabra de Whisper tampoco sirve, porque estira el final para tapar la pausa. El
+que manda es el audio: la voz se da por apagada 22 dB debajo de su propia mediana, sostenido
+80 ms. Desde ahí, 60 ms de cabeza y 80 ms de cola, y nada más.
+
+Una pausa de más de 0,45 s adentro de un tramo lo parte en dos y el hueco se va. Las de 0,2 a
+0,35 s son respiraciones: cortarlas suena roto, no rápido.
+
+Un tramo sin ninguna palabra se descarta.
+
+**Ojo con los gráficos clavados por tiempo.** Sus `t` son del reloj del reel, así que cuando
+los tramos se mueven hay que recalcularlos con `relojear.py`. Los zooms con `cue` no se tocan.
+
+## 7. El final y la velocidad
 
 El video termina décimas después de la última palabra, no dos segundos. Y va a **1.1x**, acelerando
 imagen y audio en una sola pasada con el tono corregido.

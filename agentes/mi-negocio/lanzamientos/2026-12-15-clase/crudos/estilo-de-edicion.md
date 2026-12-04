@@ -156,6 +156,24 @@ Qué es cada cosa:
 - Inter Tight, blancos hueso con borde negro, la palabra que se está diciendo en naranja Genesis.
 - Se apagan mientras hay una placa a pantalla completa (pasos, título).
 
+## El pulso
+
+**El corte cae en cuanto cierra la palabra.** Ni bien termina de hablar, corta: lo quiero lo
+más frenético posible. Nada de esperar a que baje el ruido de sala.
+
+Esto no se mide con el bloque de energía, que es generoso de más y deja medio segundo de aire
+en cada punta, ni con el borde de palabra de Whisper, que estira el final para tapar la pausa.
+Se mide buscando dónde se apaga la voz de verdad: 22 dB por debajo de la mediana de la voz,
+sostenido 80 ms. Desde ahí, 60 ms de cabeza para no comerse la consonante y 80 ms de cola.
+
+**Si en el tramo Manu no habla, no va.** Y si queda mirando al costado al teleprompter antes
+de arrancar, eso se corta: el tramo empieza en la primera palabra, no donde subió el ruido.
+
+Una pausa de más de 0,45 s adentro de un tramo se corta en dos y queda un salto. Las de 0,2
+a 0,35 s son respiraciones y se dejan: cortarlas suena roto, no rápido.
+
+En el crudo 07 esto eran 10,5 s de aire muerto sobre 79, el 13% del video. En los 31, 118 s.
+
 ## La velocidad
 
 - **El reel va a 1.1x.** Se acelera al final, imagen y audio en una sola pasada, con el tono

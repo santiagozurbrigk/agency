@@ -4,43 +4,50 @@
   {
    "n": 1,
    "bloque": 1,
-   "in": 1.08,
-   "out": 5.56,
+   "in": 1.15,
+   "out": 5.42,
    "texto": "Te enseñaron a pegar un producto, pero nunca te dijeron qué haces el mes siguiente."
   },
   {
    "n": 2,
    "bloque": 2,
-   "in": 7.42,
-   "out": 17.1,
+   "in": 7.48,
+   "out": 16.94,
    "texto": "Mes 1, ve hasta un producto, vendes y estás feliz. Pero ahora, el mes 2, tres tiendas salen a vender exactamente el mismo producto que vos, más barato, y ahí es donde tus ventas se caen."
   },
   {
    "n": 3,
    "bloque": 5,
-   "in": 33.64,
-   "out": 40.18,
+   "in": 33.7,
+   "out": 40.02,
    "texto": "Y ahí es donde volvés a empezar de cero, buscando otro producto porque nadie te enseñó a quedarte con los clientes que ya conseguiste."
   },
   {
    "n": 4,
    "bloque": 7,
-   "in": 45.8,
-   "out": 73.18,
-   "texto": "Así como un alumno que dejó de buscar productos que peguen, llegó a facturar 9,5 millones de pesos en un solo día con 33% de margen. Porque la plata está en el mes siguiente. Y así como en mi marca, la primera venta me deja un 5% de margen, pero la segunda venta me deja un 45%. Y así porque con un químico que se termina y hay que reponer, esa segunda venta te puede llegar solo a todos los meses si aplicas el modelo de suscripción. Es donde el cliente se suscribe una sola vez y se le cobra solo cada mes. Y casi nadie en Argentina lo está haciendo."
+   "in": 45.87,
+   "out": 67.26,
+   "texto": "Así como un alumno que dejó de buscar productos que peguen, llegó a facturar 9,5 millones de pesos en un solo día con 33% de margen. Porque la plata está en el mes siguiente. Y así como en mi marca, la primera venta me deja un 5% de margen, pero la segunda venta me deja un 45%. Y así porque con un químico que se termina y hay que reponer, esa segunda venta te puede llegar solo a todos los meses si aplicas el modelo de suscripción."
   },
   {
    "n": 5,
-   "bloque": 8,
-   "in": 73.94,
-   "out": 77.8,
-   "texto": "Y por eso el martes 15 a las 18 horas te voy a mostrar una clase gratis."
+   "bloque": 7,
+   "in": 67.83,
+   "out": 73.01,
+   "texto": "Es donde el cliente se suscribe una sola vez y se le cobra solo cada mes. Y casi nadie en Argentina lo está haciendo."
   },
   {
    "n": 6,
+   "bloque": 8,
+   "in": 74.01,
+   "out": 77.64,
+   "texto": "Y por eso el martes 15 a las 18 horas te voy a mostrar una clase gratis."
+  },
+  {
+   "n": 7,
    "bloque": 9,
-   "in": 80.08,
-   "out": 95.64,
+   "in": 80.15,
+   "out": 95.5,
    "texto": "Cómo quedarte con tus clientes y venderles todos los meses para que tu facturación deje de caerse. Si asistís, te voy a regalar el agente que filtra tus productos antes de testear, la estrategia para tu primer millón de pesos por día, y el sistema que renova todos tus creativos de manera automática. Anotate acá abajo que te va a llegar absolutamente todo."
   }
  ]

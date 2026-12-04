@@ -13,7 +13,12 @@ from audio import leer
 
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 REELS = D + 'reels/'
-PRE, POST = 0.12, 0.20
+# El corte cae donde se apaga la voz, no donde baja el ruido de sala: el bloque de
+# energia es generoso de mas y deja a Manu mirando el teleprompter antes de hablar.
+CABEZA, COLA = 0.06, 0.08     # lo justo para no comerse la consonante
+PRE, POST = 0.30, 0.40        # ventana holgada para elegir que palabras entran al tramo
+HUECO = 0.45                  # pausa adentro de un bloque que se corta en dos
+VOZ = 22                      # dB por debajo de la mediana de la voz: ahi ya no habla
 PAUSA_MINIMA = 0.16
 PASO = 0.01
 _cache = {}
@@ -25,6 +30,42 @@ def envolvente(toma):
         n = int(PASO*16000); m = len(x)//n
         _cache[toma] = 20*np.log10(np.sqrt((x[:m*n].reshape(m, n).astype(np.float64)**2).mean(1)) + 1e-9)
     return _cache[toma]
+
+def umbral_voz(e, pal):
+    dentro = np.concatenate([e[int(w['s']/PASO):max(int(w['s']/PASO)+1, int(min(w['e'], w['s']+0.6)/PASO))]
+                             for w in pal]) if pal else e
+    return float(np.median(dentro)) - VOZ
+
+def borde_voz(e, umbral, t, hacia, limite=2.5):
+    """Desde t, hasta donde arranca (hacia=-1) o se apaga (hacia=+1) la voz.
+
+    Whisper estira el final de una palabra para tapar la pausa, asi que su borde no
+    sirve para esto. Hace falta que el silencio dure 80 ms para darlo por bueno.
+    """
+    i = int(t/PASO); n = len(e); quieto = 0
+    while 0 <= i < n and abs(i*PASO - t) <= limite:
+        if e[i] <= umbral:
+            quieto += 1
+            if quieto*PASO >= 0.08: return max(0.0, (i - hacia*8)*PASO)
+        else:
+            quieto = 0
+        i += hacia
+    return t
+
+def huecos(e, umbral, a, z, minimo):
+    """Pausas de mas de `minimo` adentro de [a, z], como (desde, hasta)."""
+    i, j = int(a/PASO), min(len(e), int(z/PASO))
+    bajo = e[i:j] <= umbral
+    out, k = [], 0
+    while k < len(bajo):
+        if bajo[k]:
+            m = k
+            while m < len(bajo) and bajo[m]: m += 1
+            if (m-k)*PASO >= minimo and k > 4 and m < len(bajo)-4:
+                out.append((a + k*PASO, a + m*PASO))
+            k = m
+        else: k += 1
+    return out
 
 def silencio(e, pal, t, antes=0.12, despues=0.60):
     """El silencio mas largo alrededor de t. Devuelve (largo, centro) o (0, t).
@@ -136,13 +177,33 @@ def construir(base, dec, avisos):
                         avisos.append(f"{base} bloque {n}: sin pausa despues de {r['out_tras']!r} "
                                       f"({largo:.2f}s), corte pegado al borde")
         a = max(0.0, a)
-        dentro = juntar_numeros([w for w in pal if a <= (w['s'] + w['e'])/2 <= z])
-        segs.append({"n": len(segs) + 1, "bloque": n, "in": round(a, 3), "out": round(z, 3),
-                     "texto": " ".join(w['t'] for w in dentro)})
-        # El motor descarta la palabra que se pasa del borde del tramo, asi que hay que
-        # meterla adentro: si no, ese subtitulo no aparece.
-        pal_out += [{"w": w['t'], "s": round(max(w['s'], a), 3), "e": round(min(w['e'], z), 3)}
-                    for w in dentro]
+        palabras = [w for w in pal if a <= (w['s'] + w['e'])/2 <= z]
+        if not palabras:
+            avisos.append(f"{base} bloque {n}: no quedo ninguna palabra, se descarta")
+            continue
+        ev = envolvente(carp + 'toma.mp4')
+        um = umbral_voz(ev, pal)
+        # Una pausa larga adentro del bloque parte el tramo en dos: el hueco se va y
+        # queda un salto, que es justo lo que da el pulso.
+        cortes = huecos(ev, um, palabras[0]['s'], palabras[-1]['e'], HUECO)
+        piezas, resto = [], palabras
+        for h0, h1 in cortes:
+            izq = [w for w in resto if (w['s'] + w['e'])/2 < h0]
+            resto = [w for w in resto if (w['s'] + w['e'])/2 > h1]
+            if izq: piezas.append(izq)
+        if resto: piezas.append(resto)
+        for pieza in piezas:
+            ini = max(0.0, borde_voz(ev, um, pieza[0]['s'], -1) - CABEZA)
+            fin = borde_voz(ev, um, pieza[-1]['s'], +1) + COLA
+            if fin <= ini + 0.15: continue
+            dentro = juntar_numeros([w for w in pieza if w['e'] > ini and w['s'] < fin])
+            if not dentro: continue
+            segs.append({"n": len(segs) + 1, "bloque": n, "in": round(ini, 3), "out": round(fin, 3),
+                         "texto": " ".join(w['t'] for w in dentro)})
+            # El motor descarta la palabra que se pasa del borde del tramo, asi que hay
+            # que meterla adentro: si no, ese subtitulo no aparece.
+            pal_out += [{"w": w['t'], "s": round(max(w['s'], ini), 3), "e": round(min(w['e'], fin), 3)}
+                        for w in dentro]
     return segs, pal_out
 
 if __name__ == '__main__':
