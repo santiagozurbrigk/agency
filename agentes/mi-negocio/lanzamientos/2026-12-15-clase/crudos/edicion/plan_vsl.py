@@ -28,22 +28,25 @@ def normal(p):
     return re.sub(r'[^a-z0-9%]', '', ''.join(c for c in p if unicodedata.category(c) != 'Mn'))
 
 
-def palabras_del_corte(carpeta):
-    """Las palabras de la toma, pasadas a la linea de tiempo del video cortado."""
-    ed = json.load(open(carpeta + 'edicion.json'))
-    pal = json.load(open(carpeta + 'palabras.json'))['palabras']
-    segs, t = [], 0.0
-    for s in ed['segmentos']:
-        segs.append((s['in'], s['out'], t))
-        t += s['out'] - s['in']
-    salida = []
-    for w in pal:
-        for i, o, base in segs:
-            if i - 0.02 <= w['s'] <= o + 0.05:
-                salida.append({'w': w['w'], 's': round(base + (w['s'] - i), 3)})
-                break
-    salida.sort(key=lambda x: x['s'])
-    return salida, t
+def palabras_del_corte(carpeta, video):
+    """Las palabras con los tiempos del video cortado que vamos a usar.
+
+    NO se reconstruyen desde edicion.json. Ese archivo tiene las dos aperturas de
+    la VSL (los tramos 1 y 2 son la misma frase dicha dos veces) y cada corte usa
+    una sola: edicion.json suma 259,0 s y el corte de la apertura 1 dura 253,6 s.
+    Reconstruir desde ahi corre todo 5,4 s desde el segundo 5 en adelante, y las
+    animaciones quedan desfasadas un mundo.
+
+    Asi que se lee la transcripcion del corte real, hecha sobre ese mismo archivo.
+    """
+    base = os.path.splitext(os.path.basename(video))[0]
+    for cand in (carpeta + base + '-palabras.json', os.path.dirname(carpeta.rstrip('/')) + '/' + base + '-palabras.json'):
+        if os.path.exists(cand):
+            pal = json.load(open(cand))['palabras']
+            return [{'w': w['w'], 's': w['s']} for w in pal], pal[-1]['s'] if pal else 0.0
+    raise SystemExit(
+        f'Falta la transcripcion del corte: {base}-palabras.json\n'
+        f'Sacala del video cortado, no de edicion.json.')
 
 
 class Lector:
@@ -75,7 +78,7 @@ class Lector:
 
 
 def construir(carpeta, video):
-    pal, dur_total = palabras_del_corte(carpeta)
+    pal, dur_total = palabras_del_corte(carpeta, video)
     L = Lector(pal)
     esc = []
 
