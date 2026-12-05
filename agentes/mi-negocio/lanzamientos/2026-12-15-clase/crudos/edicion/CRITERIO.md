@@ -166,6 +166,32 @@ Tres cosas que hacen fallar el filtro, y no dan un error que se entienda:
 `zoompan` quiere `fps=30`, no la fracción `30/1`; un coeficiente negativo da `+-0.025`
 y hay que envolverlo en paréntesis; y `eq` no conoce `in_time`, usa `t`.
 
+## 4b. El piso del tramo
+
+Con el hueco en 0,22 s, los de pizarra se parten mucho mas que el 07: ahi Manu habla con
+mas micro-pausas. Sin piso quedaban planos de diez cuadros con media frase suelta («a
+mes.», «Así», «existe.»). **Si partir deja un pedazo de menos de 0,8 s, no se parte**, y
+esa pausa se queda. Cuesta cerca de un segundo por creativo y evita el tartamudeo.
+
+Con el piso, los 22 quedan en 2,7 a 3,2 s de tramo promedio, que es la misma densidad
+del 07 aprobado (2,98 s).
+
+## 4c. Dónde va cada captura
+
+Los dashboards de alumno (1,47 de ratio) y los roadmaps de regalo (1,56) son altos: a un
+ancho legible no entran sobre la cabeza en el encuadre de pie. La regla, medida sobre el
+cuadro en el momento en que aparece:
+
+- **Cabeza en y≥430** (sentado): flota arriba, ancho = (cabeza − 80) × ratio, tope 700 px.
+- **Cabeza más arriba** (de pie, pizarra): va **debajo de la cara**, 880 px de ancho en
+  y=620. Ahí no tapa la cara ni llega al subtítulo, que arranca en y≈1270.
+
+Probado sobre el crudo 11, sentado: arriba de la cabeza se lee bien, debajo de la cara le
+tapa la cara entera.
+
+Los regalos van con el **roadmap completo** del artifact, no con la tarjeta chica, y cada
+uno con el regalo que esta nombrando: `regalos.py` busca en que segundo dice cada uno.
+
 ## 5. Los regalos
 
 Van **solo donde Manu no los muestra en pantalla**. Mirando un cuadro de cada creativo

@@ -4,72 +4,173 @@
   {
    "n": 1,
    "bloque": 1,
-   "in": 1.41,
-   "out": 7.87,
-   "texto": "Sumá todo lo que gastaste en testeos en estos últimos tres meses. Ahora, díseme qué aprendiste con toda esa plata."
+   "in": 1.455,
+   "out": 5.06,
+   "texto": "Sumá todo lo que gastaste en testeos en estos últimos tres meses."
   },
   {
    "n": 2,
-   "bloque": 2,
-   "in": 9.21,
-   "out": 15.15,
-   "texto": "Si la respuesta es que no aprendiste absolutamente nada, no es porque seas malo, es que porque te enseñaron a testear sin criterio."
+   "bloque": 1,
+   "in": 5.86,
+   "out": 7.81,
+   "texto": "Ahora, díseme qué aprendiste con toda esa plata."
   },
   {
    "n": 3,
-   "bloque": 3,
-   "in": 16.65,
-   "out": 28.39,
-   "texto": "Te dijeron que había que tirar productos hasta pegar un producto ganador, y así es como cada testeo fue una apuesta y si no pegaba volvías a pagar y pasabas al siguiente producto. Y es que la realidad es que el winner no existe."
+   "bloque": 2,
+   "in": 9.255,
+   "out": 13.97,
+   "texto": "Si la respuesta es que no aprendiste absolutamente nada, no es porque seas malo, es que porque te enseñaron a testear"
   },
   {
    "n": 4,
-   "bloque": 4,
-   "in": 29.67,
-   "out": 34.85,
-   "texto": "Lo que existe de verdad es un producto elegido con criterio y una forma de medir qué funciona y de qué no funciona."
+   "bloque": 2,
+   "in": 14.205,
+   "out": 15.09,
+   "texto": "sin criterio."
   },
   {
    "n": 5,
-   "bloque": 5,
-   "in": 36.19,
-   "out": 43.52,
-   "texto": "Así es como un alumno arrancó completamente desde cero sin pegar ningún winner e hizo 1,7 millones de pesos en un solo día con 43% de margen."
+   "bloque": 3,
+   "in": 16.695,
+   "out": 19.94,
+   "texto": "Te dijeron que había que tirar productos hasta pegar un producto ganador,"
   },
   {
    "n": 6,
-   "bloque": 5,
-   "in": 43.92,
-   "out": 46.56,
-   "texto": "Y es que el primer criterio no es el producto, es cómo lo vendés."
+   "bloque": 3,
+   "in": 20.245,
+   "out": 28.33,
+   "texto": "y así es como cada testeo fue una apuesta y si no pegaba volvías a pagar y pasabas al siguiente producto. Y es que la realidad es que el winner no existe."
   },
   {
    "n": 7,
-   "bloque": 5,
-   "in": 46.88,
-   "out": 53.98,
-   "texto": "Con un químico que se termina, armás tu marca con un modelo de suscripción y el cliente se suscribe una sola vez y se le cobra todos los meses de manera automática."
+   "bloque": 4,
+   "in": 29.715,
+   "out": 34.79,
+   "texto": "Lo que existe de verdad es un producto elegido con criterio y una forma de medir qué funciona y de qué no funciona."
   },
   {
    "n": 8,
    "bloque": 5,
-   "in": 54.33,
-   "out": 58.05,
-   "texto": "Ahí no buscas una venta que pegue, buscas un cliente que te compre todos los meses."
+   "in": 36.235,
+   "out": 43.46,
+   "texto": "Así es como un alumno arrancó completamente desde cero sin pegar ningún winner e hizo 1,7 millones de pesos en un solo día con 43% de margen."
   },
   {
    "n": 9,
-   "bloque": 6,
-   "in": 60.03,
-   "out": 66.28,
-   "texto": "Con ese criterio es que tengo 3.943 suscriptores activos en una sola marca que me compran todos los meses, mes a mes."
+   "bloque": 5,
+   "in": 43.965,
+   "out": 46.5,
+   "texto": "Y es que el primer criterio no es el producto, es cómo lo vendés."
   },
   {
    "n": 10,
+   "bloque": 5,
+   "in": 46.925,
+   "out": 49.75,
+   "texto": "Con un químico que se termina, armás tu marca con un modelo de suscripción"
+  },
+  {
+   "n": 11,
+   "bloque": 5,
+   "in": 50.015,
+   "out": 53.92,
+   "texto": "el cliente se suscribe una sola vez y se le cobra todos los meses de manera automática."
+  },
+  {
+   "n": 12,
+   "bloque": 5,
+   "in": 54.375,
+   "out": 56.79,
+   "texto": "Ahí no buscas una venta que pegue, buscas un cliente que te compre"
+  },
+  {
+   "n": 13,
+   "bloque": 5,
+   "in": 57.53,
+   "out": 57.99,
+   "texto": "los meses."
+  },
+  {
+   "n": 14,
+   "bloque": 6,
+   "in": 60.075,
+   "out": 66.22,
+   "texto": "Con ese criterio es que tengo 3.943 suscriptores activos en una sola marca que me compran todos los meses, mes a mes."
+  },
+  {
+   "n": 15,
    "bloque": 7,
-   "in": 67.82,
-   "out": 87.36,
-   "texto": "Y por eso, de martes 15 a las 18 horas, te dieron una clase gratis donde te voy a mostrar por qué el Winner no existe y cómo testear con criterio para tu primer millón de pesos por día estable. Si asistís, te voy a regalar el agente que filtra tus productos antes de testear, la estrategia para tu primer millón de pesos por día y el sistema que renova tus creativos en automático. Así que, si te anotaste acá abajo, te llega. Anotate ahí."
+   "in": 67.865,
+   "out": 71.41,
+   "texto": "Y por eso, de martes 15 a las 18 horas, te dieron una clase gratis donde te voy a mostrar"
+  },
+  {
+   "n": 16,
+   "bloque": 7,
+   "in": 71.585,
+   "out": 72.54,
+   "texto": "por qué el Winner no existe"
+  },
+  {
+   "n": 17,
+   "bloque": 7,
+   "in": 73.045,
+   "out": 75.95,
+   "texto": "cómo testear con criterio para tu primer millón de pesos por día estable."
+  },
+  {
+   "n": 18,
+   "bloque": 7,
+   "in": 76.335,
+   "out": 79.69,
+   "texto": "Si asistís, te voy a regalar el agente que filtra tus productos antes de testear,"
+  },
+  {
+   "n": 19,
+   "bloque": 7,
+   "in": 80.095,
+   "out": 82.12,
+   "texto": "la estrategia para tu primer millón de pesos por día"
+  },
+  {
+   "n": 20,
+   "bloque": 7,
+   "in": 82.385,
+   "out": 84.56,
+   "texto": "el sistema que renova tus creativos en automático."
+  },
+  {
+   "n": 21,
+   "bloque": 7,
+   "in": 84.765,
+   "out": 87.3,
+   "texto": "Así que, si te anotaste acá abajo, te llega. Anotate ahí."
   }
- ]
+ ],
+ "planos": [
+  {
+   "t": 0,
+   "plano": "cam",
+   "por": "camara todo el tiempo; las capturas van flotando, sin partir la pantalla"
+  }
+ ],
+ "zooms": [
+  {
+   "cue": "aprendiste con toda esa plata",
+   "por": "la pregunta del hook"
+  },
+  {
+   "cue": "Lo que existe de verdad",
+   "por": "el giro"
+  },
+  {
+   "cue": "primer criterio no es",
+   "por": "veredicto"
+  }
+ ],
+ "graficos": [],
+ "hook": null,
+ "cta": null
 }

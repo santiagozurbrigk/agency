@@ -4,72 +4,145 @@
   {
    "n": 1,
    "bloque": 5,
-   "in": 21.47,
-   "out": 24.25,
+   "in": 21.515,
+   "out": 24.19,
    "texto": "Tu sueldo tiene una sola cosa que tu e -commerce no tiene."
   },
   {
    "n": 2,
    "bloque": 6,
-   "in": 24.87,
-   "out": 26.98,
+   "in": 24.915,
+   "out": 26.92,
    "texto": "Y es que, ¿sabes cuánto te entra el mes que viene?"
   },
   {
    "n": 3,
    "bloque": 7,
-   "in": 29.39,
-   "out": 31.19,
+   "in": 29.435,
+   "out": 31.13,
    "texto": "Por eso es que da miedo largar el laburo."
   },
   {
    "n": 4,
    "bloque": 8,
-   "in": 32.65,
-   "out": 36.59,
+   "in": 32.695,
+   "out": 36.53,
    "texto": "En el e -commerce, como te lo enseñaron, cada mes arranca completamente desde cero."
   },
   {
    "n": 5,
    "bloque": 9,
-   "in": 38.81,
-   "out": 41.63,
-   "texto": "Pero se puede saber, si tus clientes te compraran todos los meses..."
+   "in": 38.855,
+   "out": 39.69,
+   "texto": "Pero se puede saber,"
   },
   {
    "n": 6,
-   "bloque": 10,
-   "in": 41.91,
-   "out": 44.91,
-   "texto": "El mes arranca con un piso. Ya sabes cuántos te van a comprar."
+   "bloque": 9,
+   "in": 39.905,
+   "out": 41.57,
+   "texto": "si tus clientes te compraran todos los meses..."
   },
   {
    "n": 7,
-   "bloque": 11,
-   "in": 45.65,
-   "out": 57.19,
-   "texto": "Y así es como un alumno que arrancó completamente de cero, ya hace días, de 16,2 millones de pesos. Gracias a que con productos que se terminan, como los productos químicos, eso se arma, y eso se llama modelo de suscripción. Funciona así."
+   "bloque": 10,
+   "in": 41.955,
+   "out": 44.85,
+   "texto": "El mes arranca con un piso. Ya sabes cuántos te van a comprar."
   },
   {
    "n": 8,
    "bloque": 11,
-   "in": 57.51,
-   "out": 64.12,
-   "texto": "Tu cliente se suscribe una sola vez a tu tienda y se le cobra todos los meses de manera automática, y el producto le llega a su casa sin que tenga que volver a comprarlo."
+   "in": 45.695,
+   "out": 50.17,
+   "texto": "Y así es como un alumno que arrancó completamente de cero, ya hace días, de 16,2 millones de pesos."
   },
   {
    "n": 9,
-   "bloque": 12,
-   "in": 65.6,
-   "out": 74.14,
-   "texto": "Yo arranco cada mes con 3.943 clientes que me compran de manera automática y son 275 millones de pesos. Casi nadie en Argentina trabaja así todavía."
+   "bloque": 11,
+   "in": 50.705,
+   "out": 56.33,
+   "texto": "Gracias a que con productos que se terminan, como los productos químicos, eso se arma, y eso se llama modelo de suscripción."
   },
   {
    "n": 10,
+   "bloque": 11,
+   "in": 56.655,
+   "out": 61.44,
+   "texto": "Funciona así. Tu cliente se suscribe una sola vez a tu tienda y se le cobra todos los meses de manera automática,"
+  },
+  {
+   "n": 11,
+   "bloque": 11,
+   "in": 61.695,
+   "out": 64.06,
+   "texto": "y el producto le llega a su casa sin que tenga que volver a comprarlo."
+  },
+  {
+   "n": 12,
+   "bloque": 12,
+   "in": 65.645,
+   "out": 71.83,
+   "texto": "Yo arranco cada mes con 3.943 clientes que me compran de manera automática y son 275 millones de pesos."
+  },
+  {
+   "n": 13,
+   "bloque": 12,
+   "in": 72.115,
+   "out": 74.08,
+   "texto": "Casi nadie en Argentina trabaja así todavía."
+  },
+  {
+   "n": 14,
    "bloque": 13,
-   "in": 75.15,
-   "out": 94.38,
-   "texto": "Y por eso es que el martes 15 a las 18 horas en una clase gratis te voy a mostrar cómo arrancar cada mes con un piso de clientes y cambiar tu sueldo por tu e -commerce. Si asistís, te voy a arreglar el agente que filtra tus productos antes de testear, la estrategia para tu primer millón de pesos por día y el sistema que renueva tus creativos de manera automática. Anotate acá abajo y registrarte así te llega absolutamente todo."
+   "in": 75.195,
+   "out": 82.66,
+   "texto": "Y por eso es que el martes 15 a las 18 horas en una clase gratis te voy a mostrar cómo arrancar cada mes con un piso de clientes y cambiar tu sueldo por tu e -commerce."
+  },
+  {
+   "n": 15,
+   "bloque": 13,
+   "in": 83.015,
+   "out": 86.16,
+   "texto": "Si asistís, te voy a arreglar el agente que filtra tus productos antes de testear,"
+  },
+  {
+   "n": 16,
+   "bloque": 13,
+   "in": 86.415,
+   "out": 88.44,
+   "texto": "la estrategia para tu primer millón de pesos por día"
+  },
+  {
+   "n": 17,
+   "bloque": 13,
+   "in": 88.635,
+   "out": 94.32,
+   "texto": "el sistema que renueva tus creativos de manera automática. Anotate acá abajo y registrarte así te llega absolutamente todo."
   }
- ]
+ ],
+ "planos": [
+  {
+   "t": 0,
+   "plano": "cam",
+   "por": "camara todo el tiempo; las capturas van flotando, sin partir la pantalla"
+  }
+ ],
+ "zooms": [
+  {
+   "cue": "da miedo largar el laburo",
+   "por": "el dolor"
+  },
+  {
+   "cue": "arranca con un piso",
+   "por": "el giro"
+  },
+  {
+   "cue": "Casi nadie en Argentina trabaja así",
+   "por": "por que ahora"
+  }
+ ],
+ "graficos": [],
+ "hook": null,
+ "cta": null
 }

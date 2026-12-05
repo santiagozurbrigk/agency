@@ -4,51 +4,145 @@
   {
    "n": 1,
    "bloque": 1,
-   "in": 1.65,
-   "out": 6.14,
+   "in": 1.695,
+   "out": 6.08,
    "texto": "Este video le va a quedar mal a los que te muestran autos para poder venderte y sus cursos de e -commerce."
   },
   {
    "n": 2,
    "bloque": 3,
-   "in": 12.1,
-   "out": 19.18,
-   "texto": "Te muestran el auto, la ropa de marca, el viaje y toda una facturación buenísima pero de un solo día. Nunca te muestran el mes siguiente."
+   "in": 12.145,
+   "out": 17.33,
+   "texto": "Te muestran el auto, la ropa de marca, el viaje y toda una facturación buenísima pero de un solo día."
   },
   {
    "n": 3,
-   "bloque": 4,
-   "in": 19.58,
-   "out": 28.31,
-   "texto": "porque lo que enseñan detrás del auto es para pegar un producto una sola vez, exprimirlo y salir a buscar otro producto que sea Winner y eso no se puede mostrar en un panel de 12 meses."
+   "bloque": 3,
+   "in": 17.685,
+   "out": 19.12,
+   "texto": "Nunca te muestran el mes siguiente."
   },
   {
    "n": 4,
-   "bloque": 5,
-   "in": 29.35,
-   "out": 39.27,
-   "texto": "Yo no te voy a mostrar un auto, te voy a mostrar números de todos los meses. Tengo más de 3.943 clientes que me compran todos los meses de manera automática gracias a que se suscribieron una sola vez y se le cobra cada mes."
+   "bloque": 4,
+   "in": 19.625,
+   "out": 23.05,
+   "texto": "porque lo que enseñan detrás del auto es para pegar un producto una sola"
   },
   {
    "n": 5,
-   "bloque": 5,
-   "in": 39.72,
-   "out": 44.54,
-   "texto": "Por eso es que tengo el modelo de suscripción y es lo que ningún mentor en Argentina te puede mostrar con sus propias marcas."
+   "bloque": 4,
+   "in": 23.275,
+   "out": 26.08,
+   "texto": "exprimirlo y salir a buscar otro producto que sea Winner"
   },
   {
    "n": 6,
-   "bloque": 7,
-   "in": 49.14,
-   "out": 62.88,
-   "texto": "Y te muestro las de mis alumnos. Uno que arrancó desde cero hizo 6,4 millones de pesos en un solo día con un 30% de margen. Y en martes 15 a las 18 horas, en una clase gratis, te voy a mostrar el panel de mis marcas mes por mes y cómo armar el tuyo para vivir de esto. Así"
+   "bloque": 4,
+   "in": 26.405,
+   "out": 28.25,
+   "texto": "eso no se puede mostrar en un panel de 12 meses."
   },
   {
    "n": 7,
+   "bloque": 5,
+   "in": 29.395,
+   "out": 32.2,
+   "texto": "Yo no te voy a mostrar un auto, te voy a mostrar números de todos los meses."
+  },
+  {
+   "n": 8,
+   "bloque": 5,
+   "in": 32.565,
+   "out": 38.03,
+   "texto": "Tengo más de 3.943 clientes que me compran todos los meses de manera automática gracias a que se suscribieron una sola vez"
+  },
+  {
+   "n": 9,
+   "bloque": 5,
+   "in": 38.265,
+   "out": 39.21,
+   "texto": "se le cobra cada mes."
+  },
+  {
+   "n": 10,
+   "bloque": 5,
+   "in": 39.765,
+   "out": 43.29,
+   "texto": "Por eso es que tengo el modelo de suscripción y es lo que ningún mentor en Argentina te puede mostrar"
+  },
+  {
+   "n": 11,
+   "bloque": 5,
+   "in": 43.385,
+   "out": 44.48,
+   "texto": "con sus propias marcas."
+  },
+  {
+   "n": 12,
    "bloque": 7,
-   "in": 63.23,
-   "out": 72.68,
-   "texto": "si asistís, te voy a regalar a gente que filtre tus productos antes de testear, la estrategia para tu primer millón de pesos por día y el sistema que reanuda tus creativos en automático. Anotate acá abajo y te veo ahí."
+   "in": 49.185,
+   "out": 59.41,
+   "texto": "Y te muestro las de mis alumnos. Uno que arrancó desde cero hizo 6,4 millones de pesos en un solo día con un 30% de margen. Y en martes 15 a las 18 horas, en una clase gratis, te voy a mostrar el panel de mis"
+  },
+  {
+   "n": 13,
+   "bloque": 7,
+   "in": 59.625,
+   "out": 61.94,
+   "texto": "mes por mes y cómo armar el tuyo para vivir de"
+  },
+  {
+   "n": 14,
+   "bloque": 7,
+   "in": 62.435,
+   "out": 66.37,
+   "texto": "Así que, si asistís, te voy a regalar a gente que filtre tus productos antes de testear,"
+  },
+  {
+   "n": 15,
+   "bloque": 7,
+   "in": 66.595,
+   "out": 70.09,
+   "texto": "la estrategia para tu primer millón de pesos por día y el sistema que reanuda tus creativos"
+  },
+  {
+   "n": 16,
+   "bloque": 7,
+   "in": 70.185,
+   "out": 70.99,
+   "texto": "en automático."
+  },
+  {
+   "n": 17,
+   "bloque": 7,
+   "in": 71.235,
+   "out": 72.62,
+   "texto": "Anotate acá abajo y te veo ahí."
   }
- ]
+ ],
+ "planos": [
+  {
+   "t": 0,
+   "plano": "cam",
+   "por": "camara todo el tiempo; las capturas van flotando, sin partir la pantalla"
+  }
+ ],
+ "zooms": [
+  {
+   "cue": "Nunca te muestran",
+   "por": "veredicto del hook"
+  },
+  {
+   "cue": "mostrar números de todos los meses",
+   "por": "el giro"
+  },
+  {
+   "cue": "ningún mentor en Argentina",
+   "por": "veredicto final"
+  }
+ ],
+ "graficos": [],
+ "hook": null,
+ "cta": null
 }

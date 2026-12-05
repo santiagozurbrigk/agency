@@ -4,37 +4,159 @@
   {
    "n": 1,
    "bloque": 1,
-   "in": 1.23,
-   "out": 4.34,
-   "texto": "Mentor, testé el nicho de químicos, que es el mejor de todos."
+   "in": 1.97,
+   "out": 4.28,
+   "texto": "testé el nicho de químicos, que es el mejor de todos."
   },
   {
    "n": 2,
    "bloque": 3,
-   "in": 11.37,
-   "out": 22.1,
-   "texto": "Vos no pegás ni un testeo en el nicho de químicos, y es que el nicho está bien, el problema es cómo te enseñaron a testearlo. Lo testeas como cualquier producto, tres días y si no explotó lo apagás y pruebas otro químico otra vez."
+   "in": 11.415,
+   "out": 16.62,
+   "texto": "Vos no pegás ni un testeo en el nicho de químicos, y es que el nicho está bien, el problema es cómo te enseñaron a testearlo."
   },
   {
    "n": 3,
-   "bloque": 4,
-   "in": 23.14,
-   "out": 29.06,
-   "texto": "Pero un químico no se gana en la primera venta, se gana en la segunda, en la tercera y en la cuarta cuando el cliente te vuelve a comprar."
+   "bloque": 3,
+   "in": 16.835,
+   "out": 18.19,
+   "texto": "Lo testeas como cualquier producto,"
   },
   {
    "n": 4,
-   "bloque": 5,
-   "in": 31.21,
-   "out": 47.69,
-   "texto": "En mi marca, la primera venta me deja un 5% de margen por el CPA. Ahora, la segunda, no pago el CPA y me deja un 45%. Es cuando armas tu marca con el modelo de suscripción. Ese cliente te compra una sola vez y se le evita solo todos los meses. Así es como se le saca provecho al nicho de verdad."
+   "bloque": 3,
+   "in": 18.505,
+   "out": 22.04,
+   "texto": "tres días y si no explotó lo apagás y pruebas otro químico otra vez."
   },
   {
    "n": 5,
+   "bloque": 4,
+   "in": 23.185,
+   "out": 29.0,
+   "texto": "Pero un químico no se gana en la primera venta, se gana en la segunda, en la tercera y en la cuarta cuando el cliente te vuelve a comprar."
+  },
+  {
+   "n": 6,
+   "bloque": 5,
+   "in": 31.255,
+   "out": 34.56,
+   "texto": "En mi marca, la primera venta me deja un 5% de margen"
+  },
+  {
+   "n": 7,
+   "bloque": 5,
+   "in": 34.855,
+   "out": 39.16,
+   "texto": "por el CPA. Ahora, la segunda, no pago el CPA y me deja un 45%."
+  },
+  {
+   "n": 8,
+   "bloque": 5,
+   "in": 39.355,
+   "out": 43.36,
+   "texto": "Es cuando armas tu marca con el modelo de suscripción. Ese cliente te compra una sola vez"
+  },
+  {
+   "n": 9,
+   "bloque": 5,
+   "in": 43.585,
+   "out": 45.51,
+   "texto": "se le evita solo todos los meses."
+  },
+  {
+   "n": 10,
+   "bloque": 5,
+   "in": 45.775,
+   "out": 47.63,
+   "texto": "Así es como se le saca provecho al nicho de verdad."
+  },
+  {
+   "n": 11,
    "bloque": 6,
-   "in": 48.83,
-   "out": 76.09,
-   "texto": "Hoy en día tengo 3943 clientes que me compran todos los meses de manera automática gracias a este modelo de suscripciones y por eso el martes 15 a las 18 horas en una clase gratis te voy a mostrar cómo testear químicos para ganar en la segunda venta y llegar a tu primer millón de pesos por día 100% estable. Así que si asistís te voy a regalar todo el agente que filtra tus productos antes de testear, la estrategia para tu primer millón de pesos por día y el sistema que renueva tus creativos en automático. Así que anotate acá abajo y te llega absolutamente todo."
+   "in": 48.875,
+   "out": 53.33,
+   "texto": "Hoy en día tengo 3943 clientes que me compran todos los meses de manera automática"
+  },
+  {
+   "n": 12,
+   "bloque": 6,
+   "in": 53.445,
+   "out": 57.48,
+   "texto": "gracias a este modelo de suscripciones y por eso el martes 15 a las 18 horas"
+  },
+  {
+   "n": 13,
+   "bloque": 6,
+   "in": 57.745,
+   "out": 59.98,
+   "texto": "una clase gratis te voy a mostrar cómo testear químicos"
+  },
+  {
+   "n": 14,
+   "bloque": 6,
+   "in": 60.235,
+   "out": 63.12,
+   "texto": "ganar en la segunda venta y llegar a tu primer millón de pesos por"
+  },
+  {
+   "n": 15,
+   "bloque": 6,
+   "in": 63.435,
+   "out": 64.84,
+   "texto": "100% estable. Así"
+  },
+  {
+   "n": 16,
+   "bloque": 6,
+   "in": 65.115,
+   "out": 68.58,
+   "texto": "si asistís te voy a regalar todo el agente que filtra tus productos antes de testear,"
+  },
+  {
+   "n": 17,
+   "bloque": 6,
+   "in": 68.895,
+   "out": 71.0,
+   "texto": "la estrategia para tu primer millón de pesos por día"
+  },
+  {
+   "n": 18,
+   "bloque": 6,
+   "in": 71.265,
+   "out": 73.76,
+   "texto": "el sistema que renueva tus creativos en automático. Así"
+  },
+  {
+   "n": 19,
+   "bloque": 6,
+   "in": 73.995,
+   "out": 76.03,
+   "texto": "anotate acá abajo y te llega absolutamente todo."
   }
- ]
+ ],
+ "planos": [
+  {
+   "t": 0,
+   "plano": "cam",
+   "por": "camara todo el tiempo; las capturas van flotando, sin partir la pantalla"
+  }
+ ],
+ "zooms": [
+  {
+   "cue": "problema es cómo te enseñaron",
+   "por": "veredicto del hook"
+  },
+  {
+   "cue": "se gana en la segunda",
+   "por": "el giro"
+  },
+  {
+   "cue": "provecho al nicho de verdad",
+   "por": "veredicto final"
+  }
+ ],
+ "graficos": [],
+ "hook": null,
+ "cta": null
 }

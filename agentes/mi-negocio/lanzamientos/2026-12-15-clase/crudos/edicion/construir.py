@@ -20,10 +20,11 @@ REELS = D + 'reels/'
 # energia es generoso de mas y deja a Manu mirando el teleprompter antes de hablar.
 # Se pueden mover por variable de entorno, para probar cuanto aguanta antes de comerse
 # una consonante: CABEZA=0.03 COLA=0.035 HUECO=0.28 python3 construir.py 07
-CABEZA = float(os.environ.get('CABEZA', 0.03))   # lo justo para no comerse la consonante
-COLA   = float(os.environ.get('COLA',   0.035))
+CABEZA = float(os.environ.get('CABEZA', 0.015))   # lo justo para no comerse la consonante
+COLA   = float(os.environ.get('COLA',   0.02))
 PRE, POST = 0.30, 0.40        # ventana holgada para elegir que palabras entran al tramo
-HUECO  = float(os.environ.get('HUECO',  0.28))   # pausa adentro de un bloque que se parte
+HUECO  = float(os.environ.get('HUECO',  0.22))   # pausa adentro de un bloque que se parte
+MIN_PIEZA = float(os.environ.get('MIN_PIEZA', 0.80))  # no partir si deja un pedazo mas corto
 VOZ = 22                      # dB por debajo de la mediana de la voz: ahi ya no habla
 PAUSA_MINIMA = 0.16
 PASO = 0.01
@@ -195,8 +196,14 @@ def construir(base, dec, avisos):
         piezas, resto = [], palabras
         for h0, h1 in cortes:
             izq = [w for w in resto if (w['s'] + w['e'])/2 < h0]
-            resto = [w for w in resto if (w['s'] + w['e'])/2 > h1]
-            if izq: piezas.append(izq)
+            der = [w for w in resto if (w['s'] + w['e'])/2 > h1]
+            # Partir ahi dejaria un pedazo de menos de MIN_PIEZA: queda un plano de diez
+            # cuadros con media frase suelta. Mejor dejar la pausa y no partir.
+            if (izq and izq[-1]['e'] - izq[0]['s'] < MIN_PIEZA) or \
+               (der and der[-1]['e'] - der[0]['s'] < MIN_PIEZA and der is not resto):
+                continue
+            if izq and der:
+                resto = der; piezas.append(izq)
         if resto: piezas.append(resto)
         for pieza in piezas:
             ini = max(0.0, borde_voz(ev, um, pieza[0]['s'], -1) - CABEZA)

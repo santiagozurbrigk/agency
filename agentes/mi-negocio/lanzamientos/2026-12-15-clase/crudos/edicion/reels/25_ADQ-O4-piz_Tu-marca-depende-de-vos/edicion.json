@@ -4,51 +4,124 @@
   {
    "n": 1,
    "bloque": 1,
-   "in": 1.31,
-   "out": 6.45,
+   "in": 1.355,
+   "out": 6.39,
    "texto": "Si dejas de subir creativos dos días y se te caen las ventas, tu marca no depende de tu producto, depende de vos."
   },
   {
    "n": 2,
    "bloque": 2,
-   "in": 8.86,
-   "out": 15.84,
-   "texto": "Cada semana que pasa metes más creativos, más investigación y cada vez tenés un CPA más caro. El día que paras, la marca para con vos."
+   "in": 8.905,
+   "out": 13.85,
+   "texto": "Cada semana que pasa metes más creativos, más investigación y cada vez tenés un CPA más caro."
   },
   {
    "n": 3,
-   "bloque": 4,
-   "in": 17.64,
-   "out": 25.33,
-   "texto": "Mirá esto, el cliente que ya te compra todos los meses no necesita un creativo nuevo para volver a pagar, porque con modelo de suscripción tus clientes se suscriben."
+   "bloque": 2,
+   "in": 14.165,
+   "out": 15.78,
+   "texto": "El día que paras, la marca para con vos."
   },
   {
    "n": 4,
-   "bloque": 5,
-   "in": 26.15,
-   "out": 28.41,
-   "texto": "y se les cobran automático todos los meses."
+   "bloque": 4,
+   "in": 17.685,
+   "out": 22.75,
+   "texto": "Mirá esto, el cliente que ya te compra todos los meses no necesita un creativo nuevo para volver a pagar,"
   },
   {
    "n": 5,
-   "bloque": 7,
-   "in": 31.99,
-   "out": 34.71,
-   "texto": "Y si yo tenés una base de clientes, ahí están tus primeros suscriptores."
+   "bloque": 4,
+   "in": 23.035,
+   "out": 25.27,
+   "texto": "porque con modelo de suscripción tus clientes se suscriben."
   },
   {
    "n": 6,
-   "bloque": 8,
-   "in": 36.52,
-   "out": 38.87,
-   "texto": "No tenés que salir a buscarlos completamente desde cero."
+   "bloque": 5,
+   "in": 26.195,
+   "out": 28.35,
+   "texto": "y se les cobran automático todos los meses."
   },
   {
    "n": 7,
+   "bloque": 7,
+   "in": 32.035,
+   "out": 34.65,
+   "texto": "Y si yo tenés una base de clientes, ahí están tus primeros suscriptores."
+  },
+  {
+   "n": 8,
+   "bloque": 8,
+   "in": 36.565,
+   "out": 38.81,
+   "texto": "No tenés que salir a buscarlos completamente desde cero."
+  },
+  {
+   "n": 9,
    "bloque": 9,
-   "in": 39.65,
-   "out": 66.88,
-   "texto": "Así es como yo tengo 3.943 clientes y no dependen de que yo saque un anuncio nuevo constantemente. Y por eso el martes 15 a las 18 horas te voy a mostrar en una clase gratis cómo puedes hacer que tu marca venda aunque no subas creativos y cómo puedes escalar a más de 100 millones de pesos por mes. Así que, si asistís, te voy a regalar el sistema que uso en mis marcas para que me renueve los creativos en automático todos los días y así tu marca deja de vender y de que vos saques anuncios nuevos constantemente. Anotate acá abajo y te registrás, así te llega absolutamente todo."
+   "in": 39.695,
+   "out": 53.81,
+   "texto": "Así es como yo tengo 3.943 clientes y no dependen de que yo saque un anuncio nuevo constantemente. Y por eso el martes 15 a las 18 horas te voy a mostrar en una clase gratis cómo puedes hacer que tu marca venda aunque no subas creativos y cómo puedes escalar a más de 100 millones de pesos por mes."
+  },
+  {
+   "n": 10,
+   "bloque": 9,
+   "in": 54.205,
+   "out": 58.11,
+   "texto": "Así que, si asistís, te voy a regalar el sistema que uso en mis marcas para que me renueve los creativos"
+  },
+  {
+   "n": 11,
+   "bloque": 9,
+   "in": 58.285,
+   "out": 59.02,
+   "texto": "en automático"
+  },
+  {
+   "n": 12,
+   "bloque": 9,
+   "in": 59.265,
+   "out": 62.64,
+   "texto": "todos los días y así tu marca deja de vender y de que vos saques anuncios"
+  },
+  {
+   "n": 13,
+   "bloque": 9,
+   "in": 62.915,
+   "out": 64.82,
+   "texto": "nuevos constantemente. Anotate acá abajo"
+  },
+  {
+   "n": 14,
+   "bloque": 9,
+   "in": 65.015,
+   "out": 66.82,
+   "texto": "te registrás, así te llega absolutamente todo."
   }
- ]
+ ],
+ "planos": [
+  {
+   "t": 0,
+   "plano": "cam",
+   "por": "camara todo el tiempo; las capturas van flotando, sin partir la pantalla"
+  }
+ ],
+ "zooms": [
+  {
+   "cue": "marca para con vos",
+   "por": "veredicto del dolor"
+  },
+  {
+   "cue": "no necesita un creativo nuevo",
+   "por": "el giro"
+  },
+  {
+   "cue": "no dependen de que yo saque",
+   "por": "la prueba"
+  }
+ ],
+ "graficos": [],
+ "hook": null,
+ "cta": null
 }

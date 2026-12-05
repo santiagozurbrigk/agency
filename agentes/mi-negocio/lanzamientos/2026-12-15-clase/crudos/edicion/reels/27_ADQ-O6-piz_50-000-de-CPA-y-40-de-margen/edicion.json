@@ -4,58 +4,180 @@
   {
    "n": 1,
    "bloque": 1,
-   "in": 1.45,
-   "out": 6.24,
+   "in": 1.495,
+   "out": 6.18,
    "texto": "Tengo 50.000 pesos de CPA y aún así gano con 40% de margen."
   },
   {
    "n": 2,
    "bloque": 2,
-   "in": 8.43,
-   "out": 15.46,
+   "in": 8.475,
+   "out": 15.4,
    "texto": "Si vos tuvieras SSPA seguramente apagas la campaña porque vendiéndole una sola vez a cada cliente no hay forma de que los números te cierren."
   },
   {
    "n": 3,
    "bloque": 3,
-   "in": 15.87,
-   "out": 19.72,
-   "texto": "Y a mí me cierra porque cada cliente no me compra una sola vez, me compra todos los meses."
+   "in": 15.915,
+   "out": 18.32,
+   "texto": "Y a mí me cierra porque cada cliente no me compra una sola vez,"
   },
   {
    "n": 4,
-   "bloque": 4,
-   "in": 21.63,
-   "out": 24.31,
-   "texto": "Y lo que me cuesta conseguirlo lo recupero con las compras que vienen después."
+   "bloque": 3,
+   "in": 18.565,
+   "out": 19.66,
+   "texto": "me compra todos los meses."
   },
   {
    "n": 5,
-   "bloque": 5,
-   "in": 25.19,
-   "out": 27.79,
-   "texto": "sin volver a apagar pauta constantemente."
+   "bloque": 4,
+   "in": 21.675,
+   "out": 24.25,
+   "texto": "Y lo que me cuesta conseguirlo lo recupero con las compras que vienen después."
   },
   {
    "n": 6,
-   "bloque": 11,
-   "in": 50.79,
-   "out": 64.89,
-   "texto": "El CPA va a seguir subiendo para todos. Gana el que puede bancarse un CPA más alto y para eso tu cliente tiene que volver a comprarte. Y un alumno que trabaja así tiene 32% de margen en días de más de 10 millones de pesos. Con modelo de suscripción, el cliente se suscribe"
+   "bloque": 5,
+   "in": 25.235,
+   "out": 27.73,
+   "texto": "sin volver a apagar pauta constantemente."
   },
   {
    "n": 7,
-   "bloque": 12,
-   "in": 65.64,
-   "out": 91.89,
-   "texto": "y se le cobran automático todos los meses. Y si ya tienes una base de clientes, ahí están tus primeros suscriptores. No tienes que salir a buscarlos completamente desde cero. Y así como facturo 275 millones de pesos por mes, solamente de suscripciones con más de un 40% de margen y 3.943 clientes que me compran todos los meses. El martes 15 a las 18 horas, en una clase gratis, te voy a mostrar cómo sostengo 50.000 pesos de CPA con un 40% de margen y cómo vos puedes escalar a más de 100 millones de pesos por mes. Así"
+   "bloque": 11,
+   "in": 50.835,
+   "out": 52.44,
+   "texto": "El CPA va a seguir subiendo para todos."
   },
   {
    "n": 8,
+   "bloque": 11,
+   "in": 52.785,
+   "out": 56.75,
+   "texto": "Gana el que puede bancarse un CPA más alto y para eso tu cliente tiene que volver a comprarte."
+  },
+  {
+   "n": 9,
+   "bloque": 11,
+   "in": 57.075,
+   "out": 59.31,
+   "texto": "Y un alumno que trabaja así tiene 32% de margen"
+  },
+  {
+   "n": 10,
+   "bloque": 11,
+   "in": 59.445,
+   "out": 61.45,
+   "texto": "en días de más de 10 millones de pesos."
+  },
+  {
+   "n": 11,
+   "bloque": 11,
+   "in": 61.845,
+   "out": 62.67,
+   "texto": "Con modelo de suscripción,"
+  },
+  {
+   "n": 12,
+   "bloque": 11,
+   "in": 62.915,
+   "out": 64.83,
+   "texto": "el cliente se suscribe"
+  },
+  {
+   "n": 13,
    "bloque": 12,
-   "in": 92.74,
-   "out": 104.6,
-   "texto": "si asistís, te voy a arreglar todo el sistema que uso en mis marcas para que me renueve los creativos en automático todos los días, así tu marca deja de depender de que vos saques anuncios nuevos constantemente. Anotate acá abajo y te mando absolutamente todo para que te puedas registrar."
+   "in": 65.685,
+   "out": 70.68,
+   "texto": "y se le cobran automático todos los meses. Y si ya tienes una base de clientes, ahí están tus primeros suscriptores."
+  },
+  {
+   "n": 14,
+   "bloque": 12,
+   "in": 70.955,
+   "out": 73.01,
+   "texto": "No tienes que salir a buscarlos completamente desde"
+  },
+  {
+   "n": 15,
+   "bloque": 12,
+   "in": 73.315,
+   "out": 75.73,
+   "texto": "Y así como facturo 275 millones de pesos por mes,"
+  },
+  {
+   "n": 16,
+   "bloque": 12,
+   "in": 76.035,
+   "out": 79.08,
+   "texto": "solamente de suscripciones con más de un 40% de margen"
+  },
+  {
+   "n": 17,
+   "bloque": 12,
+   "in": 79.365,
+   "out": 80.68,
+   "texto": "3.943"
+  },
+  {
+   "n": 18,
+   "bloque": 12,
+   "in": 80.805,
+   "out": 91.83,
+   "texto": "clientes que me compran todos los meses. El martes 15 a las 18 horas, en una clase gratis, te voy a mostrar cómo sostengo 50.000 pesos de CPA con un 40% de margen y cómo vos puedes escalar a más de 100 millones de pesos por mes. Así"
+  },
+  {
+   "n": 19,
+   "bloque": 12,
+   "in": 92.785,
+   "out": 97.46,
+   "texto": "si asistís, te voy a arreglar todo el sistema que uso en mis marcas para que me renueve los creativos en automático todos los días,"
+  },
+  {
+   "n": 20,
+   "bloque": 12,
+   "in": 97.695,
+   "out": 100.41,
+   "texto": "así tu marca deja de depender de que vos saques anuncios"
+  },
+  {
+   "n": 21,
+   "bloque": 12,
+   "in": 100.655,
+   "out": 101.51,
+   "texto": "nuevos constantemente."
+  },
+  {
+   "n": 22,
+   "bloque": 12,
+   "in": 101.835,
+   "out": 104.54,
+   "texto": "Anotate acá abajo y te mando absolutamente todo para que te puedas registrar."
   }
- ]
+ ],
+ "planos": [
+  {
+   "t": 0,
+   "plano": "cam",
+   "por": "camara todo el tiempo; las capturas van flotando, sin partir la pantalla"
+  }
+ ],
+ "zooms": [
+  {
+   "cue": "me compra todos los meses",
+   "por": "el giro"
+  },
+  {
+   "cue": "Gana el que puede bancarse",
+   "por": "veredicto"
+  },
+  {
+   "cue": "más de un 40% de margen",
+   "por": "la prueba"
+  }
+ ],
+ "graficos": [],
+ "hook": null,
+ "cta": null
 }

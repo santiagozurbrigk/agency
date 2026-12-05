@@ -8,6 +8,7 @@ import json, os, sys, glob
 D = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, D)
 import construir as C
+import corregir
 
 base = [b for b in sorted(os.listdir(D + '/reels')) if b.startswith(sys.argv[1])][0]
 carp = D + '/reels/' + base + '/'
@@ -42,7 +43,9 @@ for s in ed['segmentos']:
                     for w in quedan]
 
 ed['segmentos'] = segs
+pal_out, cambios = corregir.corregir(pal_out)
 json.dump(ed, open(carp + 'edicion.json', 'w'), ensure_ascii=False, indent=1)
 json.dump({"palabras": pal_out}, open(carp + 'palabras.json', 'w'), ensure_ascii=False, indent=1)
 ahora = sum(s['out'] - s['in'] for s in segs)
-print(f"{base}\n  {antes:.1f}s -> {ahora:.1f}s  (se van {antes-ahora:.1f}s) · {len(segs)} tramos")
+print(f"{base}\n  {antes:.1f}s -> {ahora:.1f}s  (se van {antes-ahora:.1f}s) · {len(segs)} tramos"
+      f" · {len(cambios)} correcciones")

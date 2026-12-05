@@ -4,30 +4,166 @@
   {
    "n": 1,
    "bloque": 2,
-   "in": 4.5,
-   "out": 7.87,
+   "in": 4.545,
+   "out": 7.81,
    "texto": "Con 10% de profit, un día que te sube el CPA, te come todo el margen."
   },
   {
    "n": 2,
    "bloque": 11,
-   "in": 46.95,
-   "out": 91.13,
-   "texto": "Mirá por qué. La primera venta la pagaste con un CPA que te deja un 5% de margen. Ahora, la segunda venta al mismo cliente sin pagar el CPA 45%. El problema es que en un modelo de compra única el cliente se olvida de vos y esa segunda venta nunca llega. A una marca que trabaja conmigo le pasaba eso, perdía plata con cada venta y nosotros nos metimos en sus números y hoy tiene un 40% de margen. Esto es gracias al modelo de suscripción con cobro automático todos los meses donde la segunda, la tercera y la cuarta se cobran absolutamente de manera automática y solas donde entra con todo el margen entero y si ya tienes una base de clientes, ahí están tus primeros suscriptores. No es tener que salir a buscarlos completamente de cero. Y así es como yo trabajo con 3.943 suscriptores activos y en Argentina ningún mentor te lo muestra con sus propias marcas. Y por eso el martes 15 a las 18 horas te voy a dar una clase"
+   "in": 46.995,
+   "out": 54.17,
+   "texto": "Mirá por qué. La primera venta la pagaste con un CPA que te deja un 5% de margen. Ahora, la segunda venta al mismo cliente sin pagar el CPA 45%."
   },
   {
    "n": 3,
    "bloque": 11,
-   "in": 91.6,
-   "out": 96.53,
-   "texto": "cobrar la segunda, la tercera y la cuarta venta sin necesidad de estar pautando y escalar a 100 millones de pesos por mes"
+   "in": 54.365,
+   "out": 56.9,
+   "texto": "El problema es que en un modelo de compra única el cliente se olvida de vos"
   },
   {
    "n": 4,
    "bloque": 11,
-   "in": 96.86,
-   "out": 110.87,
-   "texto": "altos márgenes. Así que si asistís te regalo el sistema que uso en mis propias marcas para que dejes de renovar los creativos y puedas renovar creativos en automático todos los días, así tu marca deja de depender de que vos saques anuncios nuevos constantemente. Anotate acá abajo y te veo hoy."
+   "in": 57.115,
+   "out": 63.49,
+   "texto": "esa segunda venta nunca llega. A una marca que trabaja conmigo le pasaba eso, perdía plata con cada venta y nosotros nos metimos en sus números"
+  },
+  {
+   "n": 5,
+   "bloque": 11,
+   "in": 63.735,
+   "out": 65.29,
+   "texto": "hoy tiene un 40% de"
+  },
+  {
+   "n": 6,
+   "bloque": 11,
+   "in": 65.625,
+   "out": 69.1,
+   "texto": "Esto es gracias al modelo de suscripción con cobro automático todos los meses"
+  },
+  {
+   "n": 7,
+   "bloque": 11,
+   "in": 69.345,
+   "out": 70.82,
+   "texto": "la segunda, la tercera"
+  },
+  {
+   "n": 8,
+   "bloque": 11,
+   "in": 71.105,
+   "out": 73.54,
+   "texto": "la cuarta se cobran absolutamente de manera automática"
+  },
+  {
+   "n": 9,
+   "bloque": 11,
+   "in": 73.885,
+   "out": 78.37,
+   "texto": "y solas donde entra con todo el margen entero y si ya tienes una base de clientes, ahí están tus primeros suscriptores."
+  },
+  {
+   "n": 10,
+   "bloque": 11,
+   "in": 78.675,
+   "out": 80.38,
+   "texto": "No es tener que salir a buscarlos completamente de"
+  },
+  {
+   "n": 11,
+   "bloque": 11,
+   "in": 80.675,
+   "out": 83.68,
+   "texto": "Y así es como yo trabajo con 3.943 suscriptores activos"
+  },
+  {
+   "n": 12,
+   "bloque": 11,
+   "in": 84.095,
+   "out": 89.59,
+   "texto": "en Argentina ningún mentor te lo muestra con sus propias marcas. Y por eso el martes 15 a las 18"
+  },
+  {
+   "n": 13,
+   "bloque": 11,
+   "in": 89.935,
+   "out": 96.47,
+   "texto": "voy a dar una clase gratis cómo cobrar la segunda, la tercera y la cuarta venta sin necesidad de estar pautando y escalar a 100 millones de pesos por mes"
+  },
+  {
+   "n": 14,
+   "bloque": 11,
+   "in": 97.54,
+   "out": 98.84,
+   "texto": "altos márgenes. Así que si asistís"
+  },
+  {
+   "n": 15,
+   "bloque": 11,
+   "in": 99.155,
+   "out": 101.31,
+   "texto": "regalo el sistema que uso en mis propias marcas para que dejes"
+  },
+  {
+   "n": 16,
+   "bloque": 11,
+   "in": 101.465,
+   "out": 102.51,
+   "texto": "de renovar los creativos"
+  },
+  {
+   "n": 17,
+   "bloque": 11,
+   "in": 102.705,
+   "out": 105.04,
+   "texto": "y puedas renovar creativos en automático todos los"
+  },
+  {
+   "n": 18,
+   "bloque": 11,
+   "in": 105.405,
+   "out": 108.0,
+   "texto": "así tu marca deja de depender de que vos saques anuncios"
+  },
+  {
+   "n": 19,
+   "bloque": 11,
+   "in": 108.265,
+   "out": 109.05,
+   "texto": "constantemente."
+  },
+  {
+   "n": 20,
+   "bloque": 11,
+   "in": 109.405,
+   "out": 110.81,
+   "texto": "Anotate acá abajo y te veo hoy."
   }
- ]
+ ],
+ "planos": [
+  {
+   "t": 0,
+   "plano": "cam",
+   "por": "camara todo el tiempo; las capturas van flotando, sin partir la pantalla"
+  }
+ ],
+ "zooms": [
+  {
+   "cue": "cliente se olvida de vos",
+   "por": "veredicto del dolor"
+  },
+  {
+   "cue": "margen entero",
+   "por": "el giro"
+  },
+  {
+   "cue": "ningún mentor te lo muestra",
+   "por": "veredicto final"
+  }
+ ],
+ "graficos": [],
+ "hook": null,
+ "cta": null
 }

@@ -4,44 +4,124 @@
   {
    "n": 1,
    "bloque": 1,
-   "in": 1.43,
-   "out": 8.29,
+   "in": 1.475,
+   "out": 8.23,
    "texto": "Si estás cansado de que cada winner se te caiga al segundo mes, hay una forma de vender que no se satura y en Argentina casi nadie la usa."
   },
   {
    "n": 2,
    "bloque": 2,
-   "in": 10.86,
-   "out": 18.1,
-   "texto": "Porque pasó con el dropshipping, pasó con el producto ganador, algo funciona entre todo el mundo y ahí es donde sube el CPM y el último pierde."
+   "in": 11.43,
+   "out": 13.69,
+   "texto": "pasó con el dropshipping, pasó con el producto ganador,"
   },
   {
    "n": 3,
-   "bloque": 3,
-   "in": 19.37,
-   "out": 30.24,
-   "texto": "Con clientes que te compran todos los meses pasa al revés. Cada cliente se suma al anterior y eso es el modelo de suscripción, donde el cliente se suscribe una sola vez y se le cobra solo todos los meses de manera automática."
+   "bloque": 2,
+   "in": 13.905,
+   "out": 18.04,
+   "texto": "algo funciona entre todo el mundo y ahí es donde sube el CPM y el último pierde."
   },
   {
    "n": 4,
-   "bloque": 4,
-   "in": 31.87,
-   "out": 38.33,
-   "texto": "Porque con productos que se terminan, como los químicos, el que entra primero se queda con todos los clientes y eso no te lo copia absolutamente nadie."
+   "bloque": 3,
+   "in": 19.415,
+   "out": 21.14,
+   "texto": "Con clientes que te compran todos los meses"
   },
   {
    "n": 5,
-   "bloque": 5,
-   "in": 39.92,
-   "out": 43.87,
-   "texto": "Y te lo digo porque yo tengo 3.943 clientes así, que están suscritos a mi marca."
+   "bloque": 3,
+   "in": 19.415,
+   "out": 22.21,
+   "texto": "pasa al"
   },
   {
    "n": 6,
+   "bloque": 3,
+   "in": 22.495,
+   "out": 25.0,
+   "texto": "Cada cliente se suma al anterior y eso es el modelo de suscripción,"
+  },
+  {
+   "n": 7,
+   "bloque": 3,
+   "in": 25.255,
+   "out": 26.74,
+   "texto": "donde el cliente se suscribe una sola vez"
+  },
+  {
+   "n": 8,
+   "bloque": 3,
+   "in": 27.045,
+   "out": 30.18,
+   "texto": "se le cobra solo todos los meses de manera automática."
+  },
+  {
+   "n": 9,
+   "bloque": 4,
+   "in": 31.915,
+   "out": 38.27,
+   "texto": "Porque con productos que se terminan, como los químicos, el que entra primero se queda con todos los clientes y eso no te lo copia absolutamente nadie."
+  },
+  {
+   "n": 10,
+   "bloque": 5,
+   "in": 39.965,
+   "out": 43.81,
+   "texto": "Y te lo digo porque yo tengo 3.943 clientes así, que están suscritos a mi marca."
+  },
+  {
+   "n": 11,
    "bloque": 8,
-   "in": 56.01,
-   "out": 74.93,
-   "texto": "Por eso, el martes 15 a las 18 horas, en una clase gratis, te muestro cómo armar una forma de vender que se acumula para llegar a tu primer millón de pesos por día estable. Así que, si asistís, te voy a regalar a la gente que filtra tus productos antes de salir a testear, la estrategia para tu primer millón de pesos por día y el sistema que arrasnúa tus creativos de manera automática. Anotate acá abajo que te llega absolutamente todo."
+   "in": 56.055,
+   "out": 62.81,
+   "texto": "Por eso, el martes 15 a las 18 horas, en una clase gratis, te muestro cómo armar una forma de vender que se acumula para llegar a tu primer millón de pesos por día estable."
+  },
+  {
+   "n": 12,
+   "bloque": 8,
+   "in": 63.495,
+   "out": 67.08,
+   "texto": "Así que, si asistís, te voy a regalar a la gente que filtra tus productos antes de salir a testear,"
+  },
+  {
+   "n": 13,
+   "bloque": 8,
+   "in": 67.405,
+   "out": 73.29,
+   "texto": "la estrategia para tu primer millón de pesos por día y el sistema que arrasnúa tus creativos de manera automática. Anotate acá abajo"
+  },
+  {
+   "n": 14,
+   "bloque": 8,
+   "in": 73.595,
+   "out": 74.87,
+   "texto": "te llega absolutamente todo."
   }
- ]
+ ],
+ "planos": [
+  {
+   "t": 0,
+   "plano": "cam",
+   "por": "camara todo el tiempo; las capturas van flotando, sin partir la pantalla"
+  }
+ ],
+ "zooms": [
+  {
+   "cue": "último pierde",
+   "por": "veredicto del dolor"
+  },
+  {
+   "cue": "Cada cliente se suma al anterior",
+   "por": "el giro"
+  },
+  {
+   "cue": "entra primero se queda",
+   "por": "por que ahora"
+  }
+ ],
+ "graficos": [],
+ "hook": null,
+ "cta": null
 }

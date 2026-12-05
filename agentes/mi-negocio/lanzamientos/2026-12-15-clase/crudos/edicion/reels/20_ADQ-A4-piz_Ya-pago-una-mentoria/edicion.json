@@ -4,51 +4,173 @@
   {
    "n": 1,
    "bloque": 4,
-   "in": 13.45,
-   "out": 18.75,
+   "in": 13.495,
+   "out": 18.69,
    "texto": "Si ya pagaste una mentoria y seguís sin vender, el esfuerzo lo pusiste vos, pero lo que te enseñaron fue a tener suerte."
   },
   {
    "n": 2,
    "bloque": 5,
-   "in": 19.21,
-   "out": 22.08,
+   "in": 19.54,
+   "out": 22.02,
    "texto": "Te dijeron que era cuestión de testear hasta pegar un producto Winner."
   },
   {
    "n": 3,
    "bloque": 6,
-   "in": 24.7,
-   "out": 33.05,
-   "texto": "Hiciste todo lo que te pidieron y no lo pegaste. Y seguramente pensaste que el problema eras vos, pero no. Te enseñaron un método que depende 100% de la suerte."
+   "in": 25.28,
+   "out": 27.2,
+   "texto": "todo lo que te pidieron y no lo pegaste."
   },
   {
    "n": 4,
-   "bloque": 7,
-   "in": 33.98,
-   "out": 40.53,
-   "texto": "Un método que funciona no depende de un producto ganador. Te dice qué producto elegir, por qué y qué números mirar antes de salir a testear."
+   "bloque": 6,
+   "in": 27.405,
+   "out": 29.28,
+   "texto": "Y seguramente pensaste que el problema eras vos,"
   },
   {
    "n": 5,
-   "bloque": 8,
-   "in": 41.85,
-   "out": 44.66,
-   "texto": "Con este método, un alumno que arrancó completamente desde cero..."
+   "bloque": 6,
+   "in": 29.595,
+   "out": 32.99,
+   "texto": "pero no. Te enseñaron un método que depende 100% de la suerte."
   },
   {
    "n": 6,
-   "bloque": 9,
-   "in": 45.75,
-   "out": 60.73,
-   "texto": "facturó 6,6 millones de pesos en un solo día y el mío no arranca buscando un producto que pegue, arranca por cómo lo vas a vender. Justamente con el modelo de suscripción el cliente se suscribe una sola vez y se le cobra todos los meses en automático sin necesidad de que esté comprando en el checkout."
+   "bloque": 7,
+   "in": 34.025,
+   "out": 36.28,
+   "texto": "Un método que funciona no depende de un producto ganador."
   },
   {
    "n": 7,
+   "bloque": 7,
+   "in": 36.515,
+   "out": 37.63,
+   "texto": "Te dice qué producto elegir,"
+  },
+  {
+   "n": 8,
+   "bloque": 7,
+   "in": 37.935,
+   "out": 40.47,
+   "texto": "por qué y qué números mirar antes de salir a testear."
+  },
+  {
+   "n": 9,
+   "bloque": 8,
+   "in": 41.895,
+   "out": 44.6,
+   "texto": "Con este método, un alumno que arrancó completamente desde cero..."
+  },
+  {
+   "n": 10,
+   "bloque": 9,
+   "in": 45.795,
+   "out": 50.7,
+   "texto": "facturó 6,6 millones de pesos en un solo día y el mío no arranca buscando un producto que"
+  },
+  {
+   "n": 11,
+   "bloque": 9,
+   "in": 50.945,
+   "out": 52.5,
+   "texto": "arranca por cómo lo vas a vender."
+  },
+  {
+   "n": 12,
+   "bloque": 9,
+   "in": 52.755,
+   "out": 54.21,
+   "texto": "Justamente con el modelo de suscripción"
+  },
+  {
+   "n": 13,
+   "bloque": 9,
+   "in": 54.265,
+   "out": 58.47,
+   "texto": "el cliente se suscribe una sola vez y se le cobra todos los meses en automático"
+  },
+  {
+   "n": 14,
+   "bloque": 9,
+   "in": 58.895,
+   "out": 60.67,
+   "texto": "sin necesidad de que esté comprando en el checkout."
+  },
+  {
+   "n": 15,
    "bloque": 12,
-   "in": 74.34,
-   "out": 103.7,
-   "texto": "Y no te pido que me creas, te voy a mostrar mis números en los cuales 3.943 suscriptores activos son los que me compraron gracias al modelo de suscripción. Y por eso el martes 15 a las 18 horas te darán una clase gratis donde te voy a mostrar todo el método que no depende de un producto Winner y para que por fin vivas de tu e -commerce, así que si asistís te voy a regalar, primero la gente que filtra tus productos antes de testear, segundo la estrategia para tu primer millón de pesos por día y tercero el sistema que renueva tus creativos de manera automática. Anotate acá abajo que te llega absolutamente todo, así te registrás."
+   "in": 74.385,
+   "out": 79.63,
+   "texto": "Y no te pido que me creas, te voy a mostrar mis números en los cuales 3.943 suscriptores activos son los que me"
+  },
+  {
+   "n": 16,
+   "bloque": 12,
+   "in": 79.915,
+   "out": 81.29,
+   "texto": "gracias al modelo de suscripción."
+  },
+  {
+   "n": 17,
+   "bloque": 12,
+   "in": 81.845,
+   "out": 89.47,
+   "texto": "Y por eso el martes 15 a las 18 horas te darán una clase gratis donde te voy a mostrar todo el método que no depende de un producto Winner y para que por fin vivas de tu e -commerce,"
+  },
+  {
+   "n": 18,
+   "bloque": 12,
+   "in": 89.695,
+   "out": 93.83,
+   "texto": "así que si asistís te voy a regalar, primero la gente que filtra tus productos antes de testear,"
+  },
+  {
+   "n": 19,
+   "bloque": 12,
+   "in": 94.145,
+   "out": 97.12,
+   "texto": "segundo la estrategia para tu primer millón de pesos por día"
+  },
+  {
+   "n": 20,
+   "bloque": 12,
+   "in": 97.425,
+   "out": 100.57,
+   "texto": "tercero el sistema que renueva tus creativos de manera automática."
+  },
+  {
+   "n": 21,
+   "bloque": 12,
+   "in": 100.875,
+   "out": 103.64,
+   "texto": "Anotate acá abajo que te llega absolutamente todo, así te registrás."
   }
- ]
+ ],
+ "planos": [
+  {
+   "t": 0,
+   "plano": "cam",
+   "por": "camara todo el tiempo; las capturas van flotando, sin partir la pantalla"
+  }
+ ],
+ "zooms": [
+  {
+   "cue": "pensaste que el problema eras vos",
+   "por": "veredicto del dolor"
+  },
+  {
+   "cue": "método que funciona no depende",
+   "por": "el giro"
+  },
+  {
+   "cue": "pido que me creas",
+   "por": "la prueba"
+  }
+ ],
+ "graficos": [],
+ "hook": null,
+ "cta": null
 }
