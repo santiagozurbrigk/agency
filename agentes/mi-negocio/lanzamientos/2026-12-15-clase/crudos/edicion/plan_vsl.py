@@ -172,7 +172,7 @@ def construir(carpeta, video):
     # 47% cámara, alternando cada 7,6 s; en su primer tramo, 64/36 cada 5,5 s.
     # El hook va a cámara.
     # ------------------------------------------------------------------------
-    camara('medio', hasta='suscripción')                      # EL HOOK
+    camara('abierto', hasta='suscripción')                    # EL HOOK
     tarjetas('oscuro', None, saltar=19, retrasos=[0, 5, 12], items=[
         {'icono': 'producto',  'titulo': 'Sin depender', 'bajada': 'de un winner'},
         {'icono': 'creativos', 'titulo': 'Sin renovar',  'bajada': 'creativos todos los días'},
@@ -183,11 +183,11 @@ def construir(carpeta, video):
         ('gigante', 'sin romper nada'),
         ('chico',   'de lo que hoy en día ya tenés corriendo.'),
     ])
-    camara('cerrado', saltar=15)                              # se presenta, 275 millones
+    camara('abierto', saltar=15)                              # se presenta, 275 millones
     cifra('oscuro', antes='con un', numero='40%', salta=2, despues='de margen,')
     cifra('oscuro', antes='con', numero='3.943', salta=1,
           despues='clientes que me compran todos los meses de manera automática en Argentina.')
-    camara('medio', saltar=16)                                # las marcas de Estados Unidos
+    camara('abierto', saltar=16)                                # las marcas de Estados Unidos
     texto('claro', [
         ('chico',   'En los siguientes'),
         ('gigante', '60 segundos'),
@@ -197,7 +197,7 @@ def construir(carpeta, video):
         {'icono': 'suscripcion', 'titulo': 'Arrancás', 'bajada': 'de cero'},
         {'icono': 'dinero',      'titulo': 'Facturás', 'bajada': '50 millones al mes'},
     ])
-    camara('cerrado', saltar=22)
+    camara('abierto', saltar=22)
     texto('oscuro', [
         ('chico',   'La mayoría piensa que para escalar'),
         ('gigante', 'necesitas encontrar un winner nuevo'),
