@@ -26,7 +26,7 @@
 | Nutrición (N10 a N14) | https://docs.google.com/document/d/1zpP4XukkGlIVoB6R2Gp4tiv3e0guunnGzFVVXD5YlDQ |
 | Reminder (2 videos) | https://docs.google.com/document/d/10sb2SFzGcmrI_5aq0TlX2o9vPyNOVOrGvtEbz_Raeuc |
 | Post-clase (3 anuncios) | https://docs.google.com/document/d/1UifCjH66PLCpVWLQcBCFD9wwqmMVSpXwg6FQHCSHxxY |
-| Guion de llamada en frío (solo la llamada, para setters) | https://docs.google.com/document/d/1lk5Y81Em_Q1M_L4Pms4AkfYrLa1hc9Y1eJ7e7s9xYVs (v2; la v1 era 1y3unu__zkGq4DZiwkXYS6ftXwhc3_ReWUYsr8nAO8Hc) |
+| Guion de llamada en frío (solo la llamada, para setters) | https://docs.google.com/document/d/18IlZQWhtjxKW0tWPixz5SNN88kQzaOCrFkN_5vUjGzY (v3; las anteriores, v1 y v2, quedan viejas) |
 | VSL de registro | https://docs.google.com/document/d/19dGK4RoIO101-b0LVDVQ8hCxqVew17c3RShqGSj0K8I |
 | VSL de la thank you | https://docs.google.com/document/d/1j-wX6dinb9LuoBiwwW0-3mcApHZj12FrPX91nF0pNf0 |
 | (Viejo: los dos VSL juntos, reemplazado por los dos de arriba) | https://docs.google.com/document/d/1YzfeOhJ4eqnG7uxCj_Aultk5fygJigDhKLWO1r_az3I |
