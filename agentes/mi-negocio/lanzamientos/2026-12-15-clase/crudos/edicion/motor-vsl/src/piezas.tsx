@@ -1,0 +1,282 @@
+import React from 'react';
+import {interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
+import {Fondo, NARANJA, NARANJA_SUAVE, TIPO} from './fondo';
+import {Icono} from './escenas';
+
+/** Entrada corta y sin rebote. Todo lo que aparece usa esta misma curva. */
+export const asoma = (f: number, fps: number, retraso = 0) =>
+  spring({frame: f - retraso, fps, config: {damping: 200, stiffness: 190, mass: 0.5}});
+
+export const tinta = (fondo: Fondo | 'sobre') =>
+  fondo === 'claro' ? '#15110f' : '#ffffff';
+export const tintaSuave = (fondo: Fondo | 'sobre') =>
+  fondo === 'claro' ? '#938a84' : 'rgba(255,255,255,.66)';
+// Encima de Manu el acento NO puede ser naranja: el fondo del set ya es naranja
+// y no se lee. Ahí va blanco, como hace la referencia.
+export const acento = (fondo: Fondo | 'sobre') =>
+  fondo === 'sobre' ? '#ffffff' : fondo === 'claro' ? NARANJA : NARANJA_SUAVE;
+
+export type Titular = {antes?: string; clave: string; despues?: string; bajada?: string};
+
+/** El titular: tres a seis palabras, la clave en mayúsculas y en naranja.
+ *  No es la oración de Manu: es la idea condensada, como hace la referencia. */
+export const Titulo: React.FC<{
+  t: Titular;
+  fondo: Fondo | 'sobre';
+  tam?: number;
+  alinear?: 'center' | 'left';
+}> = ({t, fondo, tam = 56, alinear = 'center'}) => (
+  <div style={{fontFamily: TIPO, textAlign: alinear, maxWidth: 1000}}>
+    {t.antes ? (
+      <div style={{fontSize: Math.max(16, tam * 0.42), fontWeight: 500, color: tintaSuave(fondo), marginBottom: 6}}>
+        {t.antes}
+      </div>
+    ) : null}
+    <div
+      style={{
+        fontSize: tam,
+        fontWeight: 800,
+        letterSpacing: '-0.02em',
+        lineHeight: 1.05,
+        color: acento(fondo),
+        textTransform: 'uppercase',
+      }}
+    >
+      {t.clave}
+    </div>
+    {t.despues ? (
+      <div style={{fontSize: tam * 0.46, fontWeight: 700, color: tinta(fondo), marginTop: 4}}>
+        {t.despues}
+      </div>
+    ) : null}
+    {t.bajada ? (
+      <div style={{fontSize: Math.max(16, tam * 0.33), fontWeight: 500, color: tintaSuave(fondo), marginTop: 10}}>
+        {t.bajada}
+      </div>
+    ) : null}
+  </div>
+);
+
+/** Tarjeta blanca con ícono y número, como las que la referencia va apilando
+ *  sobre la persona. */
+export const TarjetaNum: React.FC<{
+  n?: number;
+  icono: string;
+  titulo: string;
+  bajada?: string;
+  ap: number;
+  chica?: boolean;
+}> = ({n, icono, titulo, bajada, ap, chica}) => {
+  const w = chica ? 158 : 190;
+  return (
+    <div
+      style={{
+        position: 'relative',
+        opacity: ap,
+        transform: `translateY(${interpolate(ap, [0, 1], [14, 0])}px) scale(${interpolate(ap, [0, 1], [0.94, 1])})`,
+      }}
+    >
+      {n ? (
+        <div
+          style={{
+            position: 'absolute',
+            left: -10,
+            top: -10,
+            width: 26,
+            height: 26,
+            borderRadius: 13,
+            background: NARANJA,
+            color: '#fff',
+            fontFamily: TIPO,
+            fontSize: 14,
+            fontWeight: 700,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            zIndex: 2,
+            boxShadow: '0 3px 10px rgba(0,0,0,.25)',
+          }}
+        >
+          {n}
+        </div>
+      ) : null}
+      <div
+        style={{
+          width: w,
+          borderRadius: 16,
+          background: '#fff',
+          boxShadow: '0 16px 40px rgba(70,30,10,.28)',
+          padding: '18px 14px 14px',
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          gap: 8,
+        }}
+      >
+        <Icono nombre={icono} color={NARANJA} tam={chica ? 40 : 48} />
+        <div
+          style={{
+            fontFamily: TIPO,
+            fontSize: chica ? 15 : 17,
+            fontWeight: 800,
+            letterSpacing: '0.01em',
+            color: '#15110f',
+            textAlign: 'center',
+            textTransform: 'uppercase',
+            lineHeight: 1.15,
+          }}
+        >
+          {titulo}
+        </div>
+        {bajada ? (
+          <div style={{fontFamily: TIPO, fontSize: 12, fontWeight: 500, color: '#9a928c', textAlign: 'center'}}>
+            {bajada}
+          </div>
+        ) : null}
+      </div>
+    </div>
+  );
+};
+
+/** Tarjeta de cifra, la que se va acumulando mientras Manu habla. */
+export const TarjetaCifra: React.FC<{cifra: string; bajada?: string; ap: number}> = ({
+  cifra,
+  bajada,
+  ap,
+}) => (
+  <div
+    style={{
+      opacity: ap,
+      transform: `translateX(${interpolate(ap, [0, 1], [18, 0])}px)`,
+      background: 'rgba(255,255,255,.96)',
+      borderRadius: 14,
+      padding: '12px 20px',
+      boxShadow: '0 14px 36px rgba(70,30,10,.26)',
+      fontFamily: TIPO,
+      textAlign: 'right',
+    }}
+  >
+    <div style={{fontSize: 34, fontWeight: 800, letterSpacing: '-0.03em', color: '#15110f'}}>{cifra}</div>
+    {bajada ? <div style={{fontSize: 14, fontWeight: 500, color: '#9a928c'}}>{bajada}</div> : null}
+  </div>
+);
+
+/** Línea de checklist con tilde naranja, se van marcando una por una. */
+export const Checklist: React.FC<{items: {texto: string; ap: number}[]}> = ({items}) => (
+  <div style={{display: 'flex', flexDirection: 'column', gap: 16}}>
+    {items.map((it, i) => (
+      <div key={i} style={{display: 'flex', alignItems: 'flex-start', gap: 12, opacity: it.ap > 0 ? 1 : 0.35}}>
+        <svg width="22" height="22" viewBox="0 0 24 24" style={{marginTop: 2, flexShrink: 0}}>
+          <circle cx="12" cy="12" r="10" fill="none" stroke={NARANJA} strokeWidth="1.6"
+                  strokeDasharray={63} strokeDashoffset={63 * (1 - it.ap)} />
+          <path d="M7.5 12.4l3 3 6-6.4" fill="none" stroke={NARANJA} strokeWidth="2"
+                strokeLinecap="round" strokeLinejoin="round"
+                strokeDasharray={16} strokeDashoffset={16 * (1 - it.ap)} />
+        </svg>
+        <div style={{fontFamily: TIPO, fontSize: 19, fontWeight: 500, color: '#fff', lineHeight: 1.25}}>
+          {it.texto}
+        </div>
+      </div>
+    ))}
+  </div>
+);
+
+/** Anillo de progreso, el de «88%» de la referencia. */
+export const Anillo: React.FC<{valor: string; ap: number; tam?: number; fondo?: Fondo}> = ({valor, ap, tam = 190, fondo = 'oscuro'}) => {
+  const r = tam / 2 - 10;
+  const c = 2 * Math.PI * r;
+  return (
+    <div style={{position: 'relative', width: tam, height: tam}}>
+      <svg width={tam} height={tam} style={{transform: 'rotate(-90deg)'}}>
+        <circle cx={tam / 2} cy={tam / 2} r={r} fill="none"
+                stroke={fondo === 'claro' ? 'rgba(21,17,15,.10)' : 'rgba(255,255,255,.12)'} strokeWidth="5" />
+        <circle cx={tam / 2} cy={tam / 2} r={r} fill="none" stroke={NARANJA} strokeWidth="5"
+                strokeLinecap="round" strokeDasharray={c} strokeDashoffset={c * (1 - ap)} />
+      </svg>
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          fontFamily: TIPO,
+          fontSize: tam * 0.26,
+          fontWeight: 800,
+          letterSpacing: '-0.03em',
+          color: tinta(fondo),
+        }}
+      >
+        {valor}
+      </div>
+    </div>
+  );
+};
+
+/** Abanico de creativos: miniaturas que se van sumando, como «cada vez tenés
+ *  que inventarte más CREATIVOS» de la referencia. */
+export const Abanico: React.FC<{n: number; ap: number}> = ({n, ap}) => (
+  <div style={{display: 'flex', alignItems: 'center', justifyContent: 'center', height: 150}}>
+    {Array.from({length: n}).map((_, i) => {
+      const vis = Math.max(0, Math.min(1, ap * n - i));
+      const giro = (i - (n - 1) / 2) * 9;
+      return (
+        <div
+          key={i}
+          style={{
+            width: 74,
+            height: 104,
+            marginLeft: i ? -16 : 0,
+            borderRadius: 10,
+            background: '#fff',
+            boxShadow: '0 10px 26px rgba(70,30,10,.22)',
+            transform: `rotate(${giro}deg) translateY(${interpolate(vis, [0, 1], [20, 0])}px)`,
+            opacity: vis,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+          }}
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24">
+            <path d="M9 7.5l8 4.5-8 4.5z" fill={NARANJA} />
+          </svg>
+        </div>
+      );
+    })}
+  </div>
+);
+
+/** Tira de semana que se llena día por día. */
+export const Semana: React.FC<{ap: number}> = ({ap}) => {
+  const dias = ['L', 'M', 'M', 'J', 'V', 'S', 'D'];
+  return (
+    <div style={{display: 'flex', gap: 10}}>
+      {dias.map((d, i) => {
+        const vis = Math.max(0, Math.min(1, ap * dias.length - i));
+        return (
+          <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6}}>
+            <div style={{fontFamily: TIPO, fontSize: 13, fontWeight: 600, color: '#9a928c'}}>{d}</div>
+            <div
+              style={{
+                width: 44,
+                height: 44,
+                borderRadius: 11,
+                background: vis > 0.5 ? NARANJA : '#fff',
+                boxShadow: '0 8px 20px rgba(70,30,10,.16)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                opacity: interpolate(vis, [0, 0.4], [0.25, 1], {extrapolateRight: 'clamp'}),
+                transform: `scale(${interpolate(vis, [0, 1], [0.82, 1])})`,
+              }}
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24">
+                <path d="M9 7.5l8 4.5-8 4.5z" fill={vis > 0.5 ? '#fff' : NARANJA} />
+              </svg>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};

@@ -119,90 +119,109 @@ def construir(carpeta, video):
     L = Lector(pal)
     crudas = []     # (escena, índice de su primera palabra)
 
-    def texto(fondo, lineas, icono=None):
-        ini = L.i
-        ls = [L.linea(t, x) for t, x in lineas]
-        e = {'tipo': 'texto', 'fondo': fondo, 'lineas': [l for l in ls if l]}
-        if icono:
-            e['icono'] = icono
-        crudas.append((e, ini))
+    def cuando(ini, en):
+        """El segundo en que Manu dice la palabra número `en` de esta escena."""
+        return round(pal[min(ini + en, len(pal) - 1)]['s'], 3)
 
-    def cifra(fondo, antes, numero, salta, despues, simbolo=None):
+    def camara(saltar=None, hasta=None):
         ini = L.i
-        a = L.linea('chico', antes) if antes else None
-        L.saltar(salta)
-        d = L.linea('chico', despues) if despues else None
-        e = {'tipo': 'cifra', 'fondo': fondo, 'cifra': numero}
-        if simbolo:
-            e['simbolo'] = simbolo
-        if a:
-            e['antes'] = a
-        if d:
-            e['despues'] = d
-        crudas.append((e, ini))
+        L.saltar_hasta(hasta) if hasta else L.saltar(saltar)
+        crudas.append(({'tipo': 'camara'}, ini))
 
-    def tarjetas(fondo, titulo, items, saltar, retrasos):
-        """retrasos: a cuántas palabras del arranque se nombra cada tarjeta, para
-        que entre cuando la dice sea cual sea la apertura."""
+    def sobre(zona, elementos, saltar):
+        """Gráficos ENCIMA de Manu. Cada elemento lleva `en`: a cuántas palabras
+        del arranque de la escena se lo nombra."""
         ini = L.i
-        t = L.linea('chico', titulo) if titulo else None
-        base = L.i
-        for it, salto in zip(items, retrasos):
-            if base + salto < len(pal):
-                it['desde'] = pal[base + salto]['s']
+        for el in elementos:
+            el['desde'] = cuando(ini, el.pop('en'))
+            if el['clase'] == 'check':
+                for it in el['items']:
+                    it['desde'] = cuando(ini, it.pop('en'))
         L.saltar(saltar)
-        e = {'tipo': 'tarjetas', 'fondo': fondo, 'items': items}
-        if t:
-            e['titulo'] = t
-        crudas.append((e, ini))
+        crudas.append(({'tipo': 'sobre', 'zona': zona, 'elementos': elementos}, ini))
 
-    def camara(plano, saltar=None, hasta=None):
+    def pleno(fondo, saltar, titular=None, dibujo=None, elementos=None, tam=None):
         ini = L.i
-        if hasta:
-            L.saltar_hasta(hasta)
-        else:
-            L.saltar(saltar)
-        e = {'tipo': 'camara'}
-        if PLANOS[plano]:
-            e['recorte'] = PLANOS[plano]
+        for el in (elementos or []):
+            el['desde'] = cuando(ini, el.pop('en'))
+        e = {'tipo': 'pleno', 'fondo': fondo}
+        if titular:
+            e['titular'] = titular
+        if tam:
+            e['tam'] = tam
+        if dibujo:
+            e['dibujo'] = dibujo
+        if elementos:
+            e['elementos'] = elementos
+        L.saltar(saltar)
         crudas.append((e, ini))
 
     # ------------------------------------------------------------------------
-    # El guión. Reparto medido sobre la referencia (hook4, 312 s): 53% gráfico y
-    # 47% cámara, alternando cada 7,6 s; en su primer tramo, 64/36 cada 5,5 s.
-    # El hook va a cámara.
+    # El guión.
+    #
+    # Lo que se lee en pantalla NO es la oración de Manu palabra por palabra:
+    # es la idea condensada en tres a seis palabras, con la clave en mayúsculas
+    # y en naranja, igual que la referencia. Y los gráficos no solo cortan a
+    # pantalla completa: la mayor parte del tiempo van ENCIMA de él, en la mitad
+    # vacía del cuadro.
+    #
+    # Reparto: Manu en pantalla el 54% del tiempo (solo o con gráficos encima),
+    # pantalla completa de gráfico el 46%. La referencia va 47/53.
     # ------------------------------------------------------------------------
-    camara('abierto', hasta='suscripción')                    # EL HOOK
-    tarjetas('oscuro', None, saltar=19, retrasos=[0, 5, 12], items=[
-        {'icono': 'producto',  'titulo': 'Sin depender', 'bajada': 'de un winner'},
-        {'icono': 'creativos', 'titulo': 'Sin renovar',  'bajada': 'creativos todos los días'},
-        {'icono': 'testeo',    'titulo': 'Sin testear',  'bajada': 'a ciegas'},
+    camara(hasta='suscripción')                                    # EL HOOK, él solo
+
+    # Los tres «sin», como tarjetas numeradas que se apilan sobre él
+    sobre('abajo', saltar=19, elementos=[
+        {'clase': 'tarjeta', 'en': 0,  'n': 1, 'icono': 'producto',
+         'titulo': 'Sin winner', 'bajada': 'ni uno nuevo'},
+        {'clase': 'tarjeta', 'en': 5,  'n': 2, 'icono': 'creativos',
+         'titulo': 'Sin creativos', 'bajada': 'todos los días'},
+        {'clase': 'tarjeta', 'en': 12, 'n': 3, 'icono': 'testeo',
+         'titulo': 'Sin testear', 'bajada': 'a ciegas'},
     ])
-    texto('oscuro', [
-        ('chico',   'Y lo más importante,'),
-        ('gigante', 'sin romper nada'),
-        ('chico',   'de lo que hoy en día ya tenés corriendo.'),
+
+    pleno('oscuro', saltar=16, titular={
+        'antes': 'y lo más importante', 'clave': 'sin romper nada',
+        'bajada': 'de lo que ya tenés corriendo'})
+
+    # Se presenta y las cifras se van acumulando a su derecha
+    sobre('derecha', saltar=35, elementos=[
+        {'clase': 'cifra', 'en': 6,  'cifra': '$275.000.000', 'bajada': 'por mes'},
+        {'clase': 'cifra', 'en': 17, 'cifra': '40%',          'bajada': 'de margen'},
+        {'clase': 'cifra', 'en': 22, 'cifra': '3.943',        'bajada': 'clientes'},
     ])
-    camara('abierto', saltar=15)                              # se presenta, 275 millones
-    cifra('oscuro', antes='con un', numero='40%', salta=2, despues='de margen,')
-    cifra('oscuro', antes='con', numero='3.943', salta=1,
-          despues='clientes que me compran todos los meses de manera automática en Argentina.')
-    camara('abierto', saltar=16)                                # las marcas de Estados Unidos
-    texto('claro', [
-        ('chico',   'En los siguientes'),
-        ('gigante', '60 segundos'),
-        ('chico',   'te voy a mostrar como puedes replicarlo para vos en tu marca'),
-    ], icono='reloj')
-    tarjetas('claro', 'sin importar', saltar=13, retrasos=[2, 7], items=[
-        {'icono': 'suscripcion', 'titulo': 'Arrancás', 'bajada': 'de cero'},
-        {'icono': 'dinero',      'titulo': 'Facturás', 'bajada': '50 millones al mes'},
+
+    # Corta a pleno y las mismas tres cifras se reagrupan en fila
+    pleno('oscuro', saltar=16, tam=46,
+          titular={'antes': 'lo mismo que hacen', 'clave': 'las marcas más grandes',
+                   'despues': 'de Estados Unidos'},
+          elementos=[
+              {'clase': 'cifra', 'en': 0, 'cifra': '$275.000.000', 'bajada': 'por mes'},
+              {'clase': 'cifra', 'en': 0, 'cifra': '40%',          'bajada': 'de margen'},
+              {'clase': 'cifra', 'en': 0, 'cifra': '3.943',        'bajada': 'clientes'},
+          ])
+
+    pleno('claro', saltar=17, titular={'antes': 'en los siguientes', 'clave': '60 segundos',
+                                       'bajada': 'te muestro cómo replicarlo'},
+          dibujo={'clase': 'anillo', 'valor': '60'})
+
+    pleno('claro', saltar=15, titular={'antes': 'sin importar', 'clave': 'dónde estés hoy'},
+          tam=46, elementos=[
+              {'clase': 'tarjeta', 'en': 4, 'icono': 'suscripcion', 'titulo': 'De cero',
+               'bajada': 'todavía sin vender', 'chica': True},
+              {'clase': 'tarjeta', 'en': 8, 'icono': 'dinero', 'titulo': '50 millones',
+               'bajada': 'al mes', 'chica': True},
+          ])
+
+    # El titular aparece sobre él, sin cortar
+    sobre('derecha', saltar=22, elementos=[
+        {'clase': 'titular', 'en': 10,
+         't': {'clave': 'la diferencia', 'bajada': 'entre uno que escala y uno que no'}},
     ])
-    camara('abierto', saltar=22)
-    texto('oscuro', [
-        ('chico',   'La mayoría piensa que para escalar'),
-        ('gigante', 'necesitas encontrar un winner nuevo'),
-        ('chico',   'todo el tiempo o mismo sacar creativos nuevos todas las semanas.'),
-    ])
+
+    pleno('oscuro', saltar=22, titular={'antes': 'la mayoría cree que hay que sacar',
+                                        'clave': 'creativos nuevos', 'despues': 'todas las semanas'},
+          dibujo={'clase': 'semana'})
 
     # ------------------------------------------------------------------------
     # Los tiempos salen de las palabras, no se escriben a mano.
@@ -231,14 +250,23 @@ if __name__ == '__main__':
     json.dump(plan, open(destino, 'w'), ensure_ascii=False, indent=1)
     avatar = {'apertura1': 'Genesis Lite', 'apertura2': 'Genesis OS'}.get(variante, '?')
     print(f'{variante} · {avatar} · {len(plan["escenas"])} escenas · {plan["duracion"]}s  ->  {destino}')
-    graf = cam = 0.0
+    manu = pantalla = 0.0
     for e in plan['escenas']:
         d = e['hasta'] - e['desde']
-        cam, graf = (cam + d, graf) if e['tipo'] == 'camara' else (cam, graf + d)
-        print(f'  {e["desde"]:>6.2f}-{e["hasta"]:>6.2f}  {d:>5.2f}s  {e["tipo"]}'
-              + (f'  «{e.get("cifra")}»' if e['tipo'] == 'cifra' else ''))
-    print(f'  gráfico {graf:.1f}s ({100*graf/(graf+cam):.0f}%) · '
-          f'cámara {cam:.1f}s ({100*cam/(graf+cam):.0f}%)')
+        # en las escenas «sobre» Manu también está, con el gráfico encima
+        if e['tipo'] == 'pleno':
+            pantalla += d
+        else:
+            manu += d
+        extra = ''
+        if e['tipo'] == 'pleno' and e.get('titular'):
+            extra = '  «' + e['titular'].get('clave', '') + '»'
+        elif e['tipo'] == 'sobre':
+            extra = '  ' + str(len(e['elementos'])) + ' encima'
+        print(f'  {e["desde"]:>6.2f}-{e["hasta"]:>6.2f}  {d:>5.2f}s  {e["tipo"]:<7}{extra}')
+    tot = manu + pantalla
+    print(f'  Manu en pantalla {manu:.1f}s ({100*manu/tot:.0f}%) · '
+          f'gráfico pleno {pantalla:.1f}s ({100*pantalla/tot:.0f}%)')
     if avisos:
         print('\nAvisos (el texto escrito no coincide con lo que dice):')
         for a in avisos:
