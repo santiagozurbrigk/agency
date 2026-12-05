@@ -118,68 +118,65 @@ def construir(carpeta, video):
             e['recorte'] = PLANOS[plano]
         esc.append(e)
 
-    # El reparto entre gráfico y cámara sale de medir la referencia (hook4, 312 s):
-    # 53% gráfico y 47% cámara en total, alternando cada 7,6 s, con bloques de
-    # mediana 6,8 s el gráfico y 8,0 s la cámara. En su primer tramo, que es el que
-    # corresponde comparar con esta apertura, va 64/36. Acá queda 69/31.
+    # Reparto medido sobre la referencia (hook4, 312 s): 53% gráfico y 47% cámara,
+    # alternando cada 7,6 s. En su primer tramo va 64/36. Acá queda 63/37 en ocho
+    # bloques, alternando cada 5,5 s.
     #
-    # Y cada escena arranca ~0,3 s ANTES de su primera palabra: así termina de
-    # entrar justo cuando Manu empieza a decirla, en vez de llegar tarde.
+    # El hook va a cámara: la promesa de apertura la dice Manu en pantalla, y los
+    # gráficos arrancan recién en los tres «sin».
+    #
+    # Cada escena empieza ~0,3 s antes de su primera palabra, así termina de entrar
+    # justo cuando la dice.
 
-    # --- gráfico 0,00-10,56 · la promesa ------------------------------------
-    texto(0.00, 4.98, 'claro', [
-        ('chico',   'Llega a tu'),
-        ('gigante', 'primer millón por día'),
-        ('chico',   'estable con eCommerce de Químicos,'),
-        ('grande',  'solamente aplicando el modelo de suscripción.'),
+    # --- cámara 0,00-5,24 · EL HOOK ----------------------------------------
+    camara(0.00, 5.24, 'medio', saltar=20)
+
+    # --- gráfico 5,24-13,30 -------------------------------------------------
+    tarjetas(5.24, 9.94, 'oscuro', titulo=None, saltar=19, items=[
+        {'icono': 'producto',  'titulo': 'Sin depender', 'bajada': 'de un winner',             'desde': 5.54},
+        {'icono': 'creativos', 'titulo': 'Sin renovar',  'bajada': 'creativos todos los días', 'desde': 6.76},
+        {'icono': 'testeo',    'titulo': 'Sin testear',  'bajada': 'a ciegas',                 'desde': 8.50},
     ])
-    cifra(4.98, 10.56, 'claro',
-          antes='Escalar Tu ecommerce de Químicos a', simbolo='$', numero='100.000.000',
-          salta=4, despues='por mes, solamente aplicando el modelo de suscripción.')
-
-    # --- cámara 10,56-15,26 · los tres «sin» --------------------------------
-    camara(10.56, 15.26, 'medio', saltar=19)
-
-    # --- gráfico 15,26-18,75 ------------------------------------------------
-    texto(15.26, 18.75, 'oscuro', [
+    texto(9.94, 13.30, 'oscuro', [
         ('chico',   'Y lo más importante,'),
         ('gigante', 'sin romper nada'),
         ('chico',   'de lo que hoy en día ya tenés corriendo.'),
     ])
 
-    # --- cámara 18,75-22,94 · se presenta y dice los 275 millones -----------
-    camara(18.75, 22.94, 'cerrado', saltar=17)
+    # --- cámara 13,30-17,16 · se presenta y dice los 275 millones -----------
+    camara(13.30, 17.16, 'cerrado', saltar=15)
 
-    # --- gráfico 22,94-29,60 · las dos cifras que quedan --------------------
-    cifra(22.94, 24.57, 'oscuro', antes=None, simbolo=None, numero='40%',
-          salta=1, despues='de margen.')
-    cifra(24.57, 29.60, 'oscuro', antes='con', simbolo=None, numero='3.943',
+    # --- gráfico 17,16-23,88 · las dos cifras que quedan --------------------
+    cifra(17.16, 19.24, 'oscuro', antes='con un', simbolo=None, numero='40%',
+          salta=2, despues='de margen,')
+    cifra(19.24, 23.88, 'oscuro', antes='con', simbolo=None, numero='3.943',
           salta=1, despues='clientes que me compran todos los meses de manera automática en Argentina.')
 
-    # --- cámara 29,60-32,65 · las marcas de Estados Unidos ------------------
-    camara(29.60, 32.65, 'medio', saltar=16)
+    # --- cámara 23,88-27,12 · las marcas de Estados Unidos ------------------
+    camara(23.88, 27.12, 'medio', saltar=16)
 
-    # --- gráfico 32,65-39,46 ------------------------------------------------
-    texto(32.65, 36.18, 'claro', [
+    # --- gráfico 27,12-34,24 ------------------------------------------------
+    texto(27.12, 30.74, 'claro', [
         ('chico',   'En los siguientes'),
         ('gigante', '60 segundos'),
-        ('chico',   'te voy a mostrar cómo puedes replicarlo para vos en tu marca.'),
+        ('chico',   'te voy a mostrar como puedes replicarlo para vos en tu marca'),
     ], icono='reloj')
-    tarjetas(36.18, 39.46, 'claro', titulo='sin importar,', saltar=12, items=[
-        {'icono': 'suscripcion', 'titulo': 'Arrancás',  'bajada': 'de cero',             'desde': 37.17},
-        {'icono': 'dinero',      'titulo': 'Facturás',  'bajada': '50 millones al mes', 'desde': 38.01},
+    tarjetas(30.74, 34.24, 'claro', titulo='sin importar', saltar=13, items=[
+        {'icono': 'suscripcion', 'titulo': 'Arrancás', 'bajada': 'de cero',            'desde': 32.00},
+        {'icono': 'dinero',      'titulo': 'Facturás', 'bajada': '50 millones al mes', 'desde': 32.62},
     ])
 
-    # --- cámara 39,46-41,04 -------------------------------------------------
-    camara(39.46, 41.04, 'cerrado', saltar=10)
+    # --- cámara 34,24-38,10 -------------------------------------------------
+    camara(34.24, 38.10, 'cerrado', saltar=22)
 
-    # --- gráfico 41,04-43,40 ------------------------------------------------
-    texto(41.04, 43.40, 'oscuro', [
-        ('gigante', 'la diferencia'),
-        ('chico',   'entre un e-commerce que escala y uno que no.'),
+    # --- gráfico 38,10-44,40 ------------------------------------------------
+    texto(38.10, 44.40, 'oscuro', [
+        ('chico',   'La mayoría piensa que para escalar'),
+        ('gigante', 'necesitas encontrar un winner nuevo'),
+        ('chico',   'todo el tiempo o mismo sacar creativos nuevos todas las semanas.'),
     ])
 
-    plan = {'video': video, 'duracion': 43.40, 'desde': 0, 'anchoToma': 1920, 'escenas': esc}
+    plan = {'video': video, 'duracion': 44.40, 'desde': 0, 'anchoToma': 1920, 'escenas': esc}
     return plan, L.avisos
 
 
