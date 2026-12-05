@@ -14,8 +14,9 @@ import plan_adq, panelar, regalos, flotante, cabeza
 
 ANTES, SOMBRA, AIRE, MARGEN = 0.15, 36, 40, 4
 ANCHO_TOPE, ANCHO_BAJO = 700, 940
-ANCHO_MINIMO = 480    # mas chica que esto no se lee
-ALTO_CARA = 210       # lo que baja la cara desde donde arranca la cabeza, de pie
+ANCHO_MINIMO = 455    # mas chica que esto no se lee
+RATIO_REF = 1.47      # el dashboard de testimonio, la tarjeta mas alta que usamos
+BAJO_MENTON = 25      # cuanto despega la tarjeta del menton cuando va abajo
 TOPE_SUBTITULO = 1250 # el subtitulo arranca cerca de 1270
 RAIZ_REGALOS = '/tmp/claude-0/-home-user-agency/820c4602-69d9-56db-a8ae-b79c2d679f09/scratchpad/regalos/'
 
@@ -30,31 +31,42 @@ def corte_de(base):
 
 # la medicion ya esta hecha y guardada: una sola por creativo, la tipica
 _medidas = json.load(open(D + 'cabezas-adq.json')) if os.path.exists(D + 'cabezas-adq.json') else {}
+_mentones = json.load(open(D + 'mentones-adq.json')) if os.path.exists(D + 'mentones-adq.json') else {}
 _fondos = {}
 
 def cabeza_en(corte, t):
-    """En que fila arranca la cabeza, sacando el fondo del set.
+    """Donde arranca la cabeza y donde termina el menton, medido a mano.
 
-    Comparar contra el borde de arriba del cuadro fallaba donde el fondo no es liso:
-    en el set de podcast daba y=224 cuando la cabeza arranca en 468, y la captura
-    terminaba tapandole la boca.
+    Los dos detectores automaticos que probe fallan en este material. El de resta
+    de fondo porque Manu casi no se mueve: la mediana temporal lo incluye a el y la
+    resta da cero sobre su cuerpo (en el 18 daba 610 con la cabeza en 215). El de
+    color de piel porque el sweater beige y la mesa de madera pasan el test. Asi que
+    la medida esta tomada con regla sobre los momentos reales de cada captura, la mas
+    conservadora de cada creativo: la cabeza mas alta y el menton mas bajo.
     """
     pref = os.path.basename(os.path.dirname(corte))[:2]
-    if pref in _medidas: return _medidas[pref], 1080, 1920
+    if pref in _medidas:
+        return _medidas[pref], _mentones.get(pref, _medidas[pref] + 240), 1080, 1920
     if corte not in _fondos: _fondos[corte] = cabeza.tipica(corte)
-    return _fondos[corte]
+    cab, W, H = _fondos[corte]
+    return cab, cab + 240, W, H
 
-def colocar(origen, destino, cab, W):
-    """elige ancho y fila segun donde este la cabeza, y deja la tarjeta lista"""
+def colocar(origen, destino, cab, menton, W, arriba_todas):
+    """elige ancho y fila segun donde este la cabeza, y deja la tarjeta lista
+
+    La decision arriba/abajo se toma una sola vez por creativo (arriba_todas), no
+    captura por captura: si no, en un mismo video el panel (ancho y bajo) flotaba
+    sobre la cabeza y los dashboards iban debajo de la cara, y se notaba.
+    """
     im = Image.open(origen); ratio = im.width / im.height
     arriba = int((cab - AIRE - SOMBRA - MARGEN) * ratio) if cab else 0
-    if arriba >= ANCHO_MINIMO:
+    if arriba_todas:
         # flotando sobre la cabeza, que es lo aprobado
         ancho, y = min(ANCHO_TOPE, arriba), MARGEN
     else:
         # de pie la cabeza arranca muy arriba y no entra nada legible encima, asi que
-        # va debajo de la cara, donde no la tapa ni llega al subtitulo
-        y = cab + ALTO_CARA
+        # va debajo del menton, donde no le tapa la cara ni llega al subtitulo
+        y = menton + BAJO_MENTON
         alto = TOPE_SUBTITULO - y - SOMBRA*2
         ancho = min(ANCHO_BAJO, int(alto * ratio))
     ancho = max(360, min(ancho, W - 80))
@@ -89,15 +101,27 @@ def armar(base):
     corte = corte_de(base)
     caps, notas = [], []
 
+    pedidas = []   # primero se anotan todas, recien despues se colocan
+
     def agregar(origen, t0, etiqueta, whoosh=False):
-        cab, W, H = cabeza_en(corte, t0 + 0.5)
-        destino = carp + 'caps/' + etiqueta + '.png'
-        y = colocar(origen, destino, cab, W)
-        c = {"img": destino, "in": round(max(0, t0 - ANTES), 3),
-             "out": hasta_fin(bordes, t0), "y": y}
+        pedidas.append((origen, t0, etiqueta, whoosh))
+        c = {"img": carp + 'caps/' + etiqueta + '.png',
+             "in": round(max(0, t0 - ANTES), 3), "out": hasta_fin(bordes, t0), "y": 0}
         if whoosh: c["whoosh"] = True
         caps.append(c)
-        notas.append(f"{etiqueta}: cabeza y={cab} -> {'arriba' if y == MARGEN else 'bajo la cara'}")
+
+    def colocar_todas():
+        if not pedidas: return
+        cab, menton, W, H = cabeza_en(corte, pedidas[0][1] + 0.5)
+        # Arriba o abajo lo decide el encuadre del creativo, con la tarjeta mas alta
+        # que usamos (el dashboard de testimonio), no las que a este le hayan tocado:
+        # si no, el 28, que no lleva dashboard, quedaba arriba y chico mientras todos
+        # sus hermanos de pizarra iban abajo.
+        arriba = int((cab - AIRE - SOMBRA - MARGEN) * RATIO_REF) >= ANCHO_MINIMO
+        for (origen, t0, etiqueta, _), c in zip(pedidas, caps):
+            c['y'] = colocar(origen, c['img'], cab, menton, W, arriba)
+            notas.append(f"{etiqueta}: cabeza y={cab} menton y={menton} -> "
+                         f"{'arriba' if arriba else 'bajo la cara'} (y={c['y']})")
 
     # 1. testimonios de alumnos, anclados a la cifra como la dice
     for cifra in plan_adq.TESTIMONIOS.get(pref, []):
@@ -124,6 +148,7 @@ def armar(base):
         for n, (a, b) in sorted(m.items()):
             agregar(RAIZ_REGALOS + f'regalo-{n}.png', a, f'regalo-{n}')
 
+    colocar_todas()
     caps.sort(key=lambda c: c['in'])
     for x, y2 in zip(caps, caps[1:]):
         if x['out'] > y2['in'] - 0.05: x['out'] = round(y2['in'] - 0.05, 3)

@@ -176,41 +176,66 @@ esa pausa se queda. Cuesta cerca de un segundo por creativo y evita el tartamude
 Con el piso, los 22 quedan en 2,7 a 3,2 s de tramo promedio, que es la misma densidad
 del 07 aprobado (2,98 s).
 
-## 4c. Dónde va cada captura · medir la cabeza con el fondo sacado
+## 4c. Dónde va cada captura · la cabeza se mide a mano
 
-**Medir contra el borde de arriba del cuadro solo sirve con fondo liso.** En el set de
-podcast hay estantes y plantas: el detector devolvía y=224 cuando la cabeza arranca en
-468, la regla lo tomaba por un plano de pie y mandaba la captura abajo, justo sobre la
-boca. Se ve en el crudo 13 y el 14 de la primera tanda.
+**Ningún detector automático sirve en este material.** Probé los tres y los tres fallan:
 
-El tono de piel tampoco sirve: la pared naranja del set pasa el test y da la cara
-ocupando el cuadro entero.
+- **Contra el borde de arriba del cuadro:** solo anda con fondo liso. En el set de
+  podcast hay estantes y plantas y daba y=224 con la cabeza en 468.
+- **Por tono de piel:** el sweater beige y la mesa de madera pasan el test. En el 18
+  devolvió una mancha de y=0 a y=1188, o sea medio cuadro.
+- **Por resta de fondo (la mediana temporal):** esta parecía la buena y es la peor,
+  porque la premisa es falsa. Da por sentado que Manu se mueve y el set no, pero Manu
+  casi no se mueve: la mediana de los cuadros **lo incluye a él**, así que la resta da
+  cero sobre su cuerpo y el detector agarra cualquier otra cosa. En el 18 devolvía y=610
+  con la cabeza en y=215; en el 20, y=624; en el 31, y=620. Encima miraba solo la franja
+  central del cuadro, y en los de pizarra Manu está corrido a un lado: medía el pizarrón.
 
-**Lo que funciona: sacar el fondo.** El set no se mueve y Manu sí, así que la mediana de
-una docena de cuadros es el fondo, y lo que se despega de esa mediana es él
-(`cabeza.py`). Y la medición va **una sola vez por creativo, como mediana de diez
-momentos**: en un cuadro suelto una mano levantada queda más arriba que la cabeza y el
-detector la toma a ella. De paso la tarjeta queda a la misma altura en todo el video, que
-se ve mejor que si saltara de una captura a otra.
+Con esas medidas mal, el 18, el 19, el 20, el 26, el 28, el 30 y el 31 salieron con la
+captura flotando sobre la cabeza y **tapándole la cara entera**.
 
-Medido así, los 22 de adquisición dan la cabeza entre y=258 y y=624, no entre 195 y 490
-como decía el método viejo. Está en `cabezas-adq.json`.
+**Lo que se usa: la medida a ojo, con regla sobre el cuadro.** Para cada creativo, un
+cuadro en el primer momento de captura y otro en el último, con una grilla de líneas cada
+50 px encima, y de ahí se leen dos números: dónde arranca el pelo y dónde termina el
+mentón. Se guarda lo más conservador de los dos momentos — la cabeza más alta y el mentón
+más bajo. Están en `cabezas-adq.json` y `mentones-adq.json`.
+
+Medido así, los 22 de adquisición dan la cabeza entre y=215 y y=540. Los quince de
+pizarra están todos entre 215 y 380; los de podcast y notebook, entre 395 y 540.
+
+Si aparece un creativo nuevo, hay que medirlo igual: no hay atajo automático.
 
 ## 4d. La regla de ubicación
 
 Los dashboards de alumno (1,47 de ratio) y los roadmaps de regalo (1,56) son altos: a un
-ancho legible no entran sobre la cabeza en el encuadre de pie. La regla, medida sobre el
-cuadro en el momento en que aparece:
+ancho legible no entran sobre la cabeza en el encuadre de pie.
 
-- **Cabeza en y≥430** (sentado): flota arriba, ancho = (cabeza − 80) × ratio, tope 700 px.
-- **Cabeza más arriba** (de pie, pizarra): va **debajo de la cara**, 880 px de ancho en
-  y=620. Ahí no tapa la cara ni llega al subtítulo, que arranca en y≈1270.
+- **Si (cabeza − 80) × 1,47 ≥ 455 px**, flota arriba: `y=4`, ancho = (cabeza − 80) × ratio
+  con tope de 700 px. Son el 10 al 16.
+- **Si no**, va **debajo del mentón**: `y = mentón + 25`, y el ancho sale del alto que
+  queda hasta el subtítulo (que arranca en y≈1270), con tope de 940 px. Son el 17 al 31.
 
-Probado sobre el crudo 11, sentado: arriba de la cabeza se lee bien, debajo de la cara le
-tapa la cara entera.
+Dos cosas que importan y no son obvias:
 
-Los regalos van con el **roadmap completo** del artifact, no con la tarjeta chica, y cada
-uno con el regalo que esta nombrando: `regalos.py` busca en que segundo dice cada uno.
+1. **La decisión se toma una sola vez por creativo, no por captura.** Si se toma captura
+   por captura, en un mismo video el panel (ancho y bajo) flota arriba y los dashboards
+   van abajo, y se nota. Pasaba en el 24, el 25 y el 26.
+2. **Se decide con una tarjeta de referencia fija (1,47), no con las que al creativo le
+   tocaron.** El 28 no lleva dashboard de testimonio, así que la más alta que tenía era un
+   roadmap (1,56), cruzaba el umbral por poco y quedaba arriba y chico mientras sus catorce
+   hermanos de pizarra iban abajo.
+
+## 4e. El centrado de la tarjeta
+
+`flotante.py` deja 36 px de sombra **a cada lado** del PNG, simétricos. Entonces centrar
+el PNG ya centra la tarjeta: `x = (ancho_cuadro − ancho_png) // 2`, y nada más.
+`componer.py` le sumaba 36 de más y todas las tarjetas quedaban corridas a la derecha —
+en las anchas, 106 px de margen a la izquierda contra 34 a la derecha.
+
+**Para verificar esto no alcanza con mirar el reel renderizado:** `reel-editado.mp4` es la
+salida de Remotion, sin composición y sin el 1,1x. El video a mirar es
+`<nombre>-editado.mp4`, y los tiempos de `composicion.json` están en la línea de tiempo
+previa a la velocidad, así que el momento a buscar es `((in+out)/2) / 1,1`.
 
 ## 5. Los regalos
 
@@ -220,10 +245,12 @@ cámara, y los dos VSL la notebook. En el **03 el iPad está dado vuelta**, y el
 11 y los quince de pizarra no tienen ningún dispositivo: esos llevan la tarjeta.
 
 Y **cada tarjeta va con el regalo que está nombrando**, nunca otro. `regalos.py` busca
-en qué segundo dice cada uno. Las tarjetas salen de `ads/regalos-ipad.html`, de la vista
-«Los 3»: son los `.fr`, de 978×169, anchas y bajas. A 620 px de ancho miden 108 px de
-alto y terminan en y=148, así que entran incluso en el encuadre más exigente, el del
-crudo 22, donde la cabeza arranca en y=195.
+en qué segundo dice cada uno.
+
+Va el **roadmap completo** de cada regalo, el del artifact, no la tarjeta chica con el
+título solo: el usuario lo pidió así el 05/12. Son de ratio 1,56, altas, y por eso en los
+de pizarra entran solo debajo del mentón (ver 4d). La tarjeta chica de
+`ads/regalos-ipad.html` («Los 3», los `.fr` de 978×169) quedó descartada.
 
 ## 5. Los subtítulos (viejo)
 

@@ -66,7 +66,9 @@ def componer(carp):
             fade = round(min(FADE, max(0.12, (dur - 0.8)/2)), 3)
             entradas += ['-loop', '1', '-t', f'{dur}', '-i', img]
             ancho = info(img)[0]
-            x = (W - ancho)//2 + 36
+            # el PNG ya trae 36 px de sombra a cada lado: centrarlo centra la
+            # tarjeta. El +36 que habia aca la corria 36 px a la derecha.
+            x = (W - ancho)//2
             filtros.append(
                 f"[{i}:v]format=rgba,fade=t=in:st=0:d={fade}:alpha=1,"
                 f"fade=t=out:st={round(dur-fade,3)}:d={fade}:alpha=1,"
