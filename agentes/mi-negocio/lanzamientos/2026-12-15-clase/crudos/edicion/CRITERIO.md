@@ -117,11 +117,39 @@ tiene que terminar unos 50 px antes. En el encuadre sentado, 560 px entran bien.
 `componer.py` lee `composicion.json` de cada reel y pega todo en una pasada: las capturas
 con su fade, el golpe de zoom en cada corte, los whooshes y la velocidad.
 
-## 4. El golpe entre cortes
+## 4. Las transiciones: cinco, que se turnan
 
-Un zoom de 5,5% que se va en 0,17 s, clavado en cada empalme. No se puede hacer una
-disolvencia sobre el render ya aplanado, pero el golpe sí, y es lo que da el pulso sin
-que se note como efecto. Va con `zoompan`, con la rampa escrita como expresión.
+Sobre un render ya aplanado no se puede hacer una disolvencia, porque los cuadros ya
+están cortados. Lo que sí se puede es mover el encuadre, y eso alcanza. Cinco
+animaciones que rotan corte a corte, todas de 0,17 s:
+
+| | Qué hace |
+|---|---|
+| **golpe** | acerca un 5,5% y vuelve · va en uno de cada dos cortes |
+| **barrido izq / der** | acerca 7,5% y corre el cuadro 2,5% para el costado |
+| **caída** | acerca 7% y baja el cuadro un 2,2% |
+| **destello** | sube el brillo 0,075 (unos 15 niveles) y vuelve en cuatro cuadros |
+
+El acercamiento siempre tiene que ser mayor que el corrimiento, o asoma el borde negro.
+Todo va en una sola pasada de `zoompan`, con las rampas sumadas en las expresiones de
+`z`, `x` e `y`; el destello va aparte en `eq`.
+
+Tres cosas que hacen fallar el filtro, y no dan un error que se entienda:
+`zoompan` quiere `fps=30`, no la fracción `30/1`; un coeficiente negativo da `+-0.025`
+y hay que envolverlo en paréntesis; y `eq` no conoce `in_time`, usa `t`.
+
+## 5. Los regalos
+
+Van **solo donde Manu no los muestra en pantalla**. Mirando un cuadro de cada creativo
+en el momento en que los nombra: el 10, 12, 13, 14 y 15 tienen el iPad con la captura a
+cámara, y los dos VSL la notebook. En el **03 el iPad está dado vuelta**, y el 07, 08,
+11 y los quince de pizarra no tienen ningún dispositivo: esos llevan la tarjeta.
+
+Y **cada tarjeta va con el regalo que está nombrando**, nunca otro. `regalos.py` busca
+en qué segundo dice cada uno. Las tarjetas salen de `ads/regalos-ipad.html`, de la vista
+«Los 3»: son los `.fr`, de 978×169, anchas y bajas. A 620 px de ancho miden 108 px de
+alto y terminan en y=148, así que entran incluso en el encuadre más exigente, el del
+crudo 22, donde la cabeza arranca en y=195.
 
 ## 5. Los subtítulos (viejo)
 

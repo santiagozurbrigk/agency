@@ -11,11 +11,25 @@ import json, os, subprocess, sys, tempfile, shutil
 from fractions import Fraction
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 
-FADE, GOLPE_DUR, GOLPE_FUERZA = 0.35, 0.17, 0.055
+FADE, GOLPE_DUR = 0.35, 0.17
+
+# Cinco animaciones que se turnan corte a corte, para que no sea siempre la misma.
+# amp = cuanto acerca · dx/dy = cuanto corre, en partes del ancho/alto · luz = destello.
+# El acercamiento tiene que ser mayor que el corrimiento, si no asoma el borde negro.
+ANIMACIONES = [
+    ('golpe',        dict(amp=0.055, dx=0,      dy=0,     luz=0)),
+    ('barrido izq',  dict(amp=0.075, dx=-0.025, dy=0,     luz=0)),
+    ('golpe',        dict(amp=0.055, dx=0,      dy=0,     luz=0)),
+    ('barrido der',  dict(amp=0.075, dx=0.025,  dy=0,     luz=0)),
+    ('golpe',        dict(amp=0.055, dx=0,      dy=0,     luz=0)),
+    ('caida',        dict(amp=0.070, dx=0,      dy=0.022, luz=0)),
+    ('golpe',        dict(amp=0.055, dx=0,      dy=0,     luz=0)),
+    ('destello',     dict(amp=0.030, dx=0,      dy=0,     luz=0.075)),
+]
 
 def correr(cmd):
     r = subprocess.run(cmd, capture_output=True)
-    if r.returncode: raise RuntimeError(' '.join(cmd[:6]) + '\n' + r.stderr.decode('utf8','replace')[-700:])
+    if r.returncode: raise RuntimeError(' '.join(cmd[:6]) + '\n' + r.stderr.decode('utf8','replace')[-1600:])
     return r
 
 def info(f):
@@ -61,12 +75,30 @@ def componer(carp):
             etiqueta = f'v{i}'
         if cfg.get('golpe'):
             cortes = cortes_de(carp)
-            z = '+'.join(f"between(in_time,{c},{round(c+GOLPE_DUR,3)})*(1-(in_time-{c})/{GOLPE_DUR})"
-                         for c in cortes) or '0'
-            filtros.append(
-                f"[{etiqueta}]zoompan=z='1+{GOLPE_FUERZA}*({z})':d=1:"
-                f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={fps_txt}[vz]")
+            rampa = lambda c: (f"between(in_time,{c},{round(c+GOLPE_DUR,3)})"
+                               f"*(1-(in_time-{c})/{GOLPE_DUR})")
+            usadas, az, ax, ay, al = [], [], [], [], []
+            for k, c in enumerate(cortes):
+                nombre, v = ANIMACIONES[k % len(ANIMACIONES)]
+                usadas.append(nombre); r = rampa(c)
+                az.append(f"{v['amp']}*{r}")
+                # entre parentesis: un coeficiente negativo da "+-0.025", que ffmpeg rechaza
+                if v['dx']: ax.append(f"({v['dx']}*iw*{r})")
+                if v['dy']: ay.append(f"({v['dy']}*ih*{r})")
+                if v['luz']: al.append(f"{v['luz']}*{r.replace('in_time', 't')}")
+            z = '+'.join(az) or '0'
+            x = 'iw/2-(iw/zoom/2)' + (('+' + '+'.join(ax)) if ax else '')
+            y = 'ih/2-(ih/zoom/2)' + (('+' + '+'.join(ay)) if ay else '')
+            # zoompan quiere un numero, no la fraccion "30/1"
+            fps_num = f"{fps:g}"
+            filtros.append(f"[{etiqueta}]zoompan=z='1+({z})':d=1:x='{x}':y='{y}':"
+                           f"s={W}x{H}:fps={fps_num}[vz]")
             etiqueta = 'vz'
+            if al:
+                filtros.append(f"[{etiqueta}]eq=brightness='{'+'.join(al)}':eval=frame[vl]")
+                etiqueta = 'vl'
+            from collections import Counter
+            cfg['_animaciones'] = ', '.join(f"{n}x{k}" for k, n in Counter(usadas).items())
         if filtros:
             sal = f'{tmp}/video.mp4'
             correr(['ffmpeg','-v','error','-y','-i',fuente] + entradas +
@@ -113,7 +145,7 @@ def componer(carp):
         dur = subprocess.run(['ffprobe','-v','error','-show_entries','format=duration',
                               '-of','default=nw=1:nk=1', salida], capture_output=True, text=True).stdout.strip()
         print(f"LISTO {salida}  ({float(dur):.2f}s · {fps_txt} · {len(caps)} capturas"
-              f"{' · golpe en ' + str(len(cortes_de(carp))) + ' cortes' if cfg.get('golpe') else ''})")
+              f"{' · ' + cfg.get('_animaciones','') if cfg.get('golpe') else ''})")
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
