@@ -207,16 +207,17 @@ function drawEdges() {
   const B = {}; S.nodes.forEach(n => { B[n.id] = box(n.id); });
   const E = S.edges.map((e, i) => ({ e, i })).filter(o => B[o.e.from] && B[o.e.to]);
   E.forEach(o => { const a = B[o.e.from], b = B[o.e.to]; o.down = b.y >= a.y + a.h - 2; });
-  // puertos: varias flechas que salen o entran por el mismo lado se reparten a lo ancho
-  const port = (list, key, other) => {
-    const g = {};
-    list.forEach(o => { (g[o.e[key]] = g[o.e[key]] || []).push(o); });
-    for (const id in g) {
-      const arr = g[id].sort((p, q) => (B[p.e[other]].x + B[p.e[other]].w / 2) - (B[q.e[other]].x + B[q.e[other]].w / 2)), bx = B[id];
-      arr.forEach((o, k) => { o[key + 'X'] = Math.round(bx.x + bx.w * (k + 1) / (arr.length + 1)); });
-    }
-  };
-  const D = E.filter(o => o.down); port(D, 'from', 'to'); port(D, 'to', 'from');
+  // puertos: la flecha que sigue derecho sale y entra por el centro; las que doblan salen por el borde
+  // del lado hacia donde van y entran más adentro, así nunca comparten la misma línea
+  const D = E.filter(o => o.down), cx = id => B[id].x + B[id].w / 2, cnt = {};
+  D.forEach(o => { cnt['o' + o.e.from] = (cnt['o' + o.e.from] || 0) + 1; cnt['i' + o.e.to] = (cnt['i' + o.e.to] || 0) + 1; });
+  D.forEach(o => {
+    const a = B[o.e.from], b = B[o.e.to], dx = cx(o.e.to) - cx(o.e.from), straight = Math.abs(dx) < 30;
+    const fo = straight || cnt['o' + o.e.from] === 1 ? 0.5 : (dx > 0 ? 0.85 : 0.15);
+    const fi = straight || cnt['i' + o.e.to] === 1 ? 0.5 : (dx > 0 ? 0.3 : 0.7);
+    o.fromX = Math.round(a.x + a.w * fo); o.toX = Math.round(b.x + b.w * fi);
+    if (straight) o.toX = o.fromX;
+  });
   // carriles: las flechas que doblan en el mismo hueco van a alturas distintas
   const lanes = {};
   D.forEach(o => { if (o.fromX !== o.toX) (lanes[B[o.e.to].y] = lanes[B[o.e.to].y] || []).push(o); });
