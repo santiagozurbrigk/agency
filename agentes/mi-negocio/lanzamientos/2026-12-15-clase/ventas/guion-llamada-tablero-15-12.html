@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guion de llamada 15/12</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style id="css">
+/* VOICE: guion de trabajo del setter, para leer con el teléfono en la mano y corregir en el momento.
+   IDEA: un tablero de Miro: fondo punteado, tarjetas y flechas que bajan según lo que responde el lead.
+   PICTURE: el propio flujo de la llamada, de la apertura a la etiqueta en GHL, con las ramas por respuesta.
+   COLOUR and TYPE: tarjetas blancas con barra azul (lo que se dice en azul, indicaciones en naranja, decisiones en naranja claro, notas amarillas); Space Grotesk + Inter.
+   LAYOUT: tablero infinito con arrastre y zoom; barra arriba con Editar, Copiar y Guardar; zoom abajo a la derecha. */
+:root{color-scheme:light dark;--board:light-dark(#f1f1ee,#15171b);--dot:light-dark(#d3d2cc,#2c3036);--card:light-dark(#fff,#1d2026);--ink:light-dark(#17191f,#eceef2);--mut:light-dark(#5d6472,#9aa2b1);--line:light-dark(#e1e2e6,#30343c);--acc:light-dark(#3557e0,#8aa2ff);--say:light-dark(#eef1fd,#1f2745);--dir:light-dark(#a3540f,#f0a95b);--dirbg:light-dark(#fff4e3,#2b2216);--dec:light-dark(#fff3ea,#2e2219);--decl:light-dark(#f2b48c,#7c4a26);--note:light-dark(#fff6c9,#2e2912);--notel:light-dark(#e3c24a,#8a7420);--ok:light-dark(#1d8a52,#57d394);--edge:light-dark(#9aa0ab,#6b7280);--sh:light-dark(rgba(20,22,28,.08),rgba(0,0,0,.4));--h:"Space Grotesk",Inter,system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--board);color:var(--ink);font:15px/1.5 Inter,system-ui,-apple-system,sans-serif;overflow:hidden}
+#vp{position:fixed;inset:0;overflow:hidden;touch-action:none;cursor:grab;background-image:radial-gradient(var(--dot) 1.2px,transparent 1.3px);background-size:22px 22px}
+#vp.drag{cursor:grabbing}
+#world{position:absolute;left:0;top:0;transform-origin:0 0}
+body:not(.edit) #world{user-select:none;-webkit-user-select:none}
+#edges{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+.n{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 2px 10px var(--sh);padding:14px 16px 16px}
+.n::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:5px;border-radius:14px 14px 0 0;background:var(--acc)}
+.n .hd{font:600 12.5px Inter,system-ui,sans-serif;color:var(--acc);min-height:1em}
+.n .tt{font:700 19px/1.2 var(--h);margin:2px 0 4px;text-wrap:balance}
+.n.start{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.n.start::before{display:none}.n.start .hd,.n.start .it.text .tx{color:inherit;opacity:.8}
+.n.dec{background:var(--dec);border-color:var(--decl)}.n.dec::before{background:var(--dir)}.n.dec .hd{color:var(--dir)}
+.n.note{background:var(--note);border-color:var(--notel);border-radius:4px;box-shadow:0 6px 16px var(--sh)}.n.note::before{display:none}.n.note .hd{color:var(--dir)}
+.n.end{border-color:var(--ok)}.n.end::before{background:var(--ok)}.n.end .hd{color:var(--ok)}
+.it{position:relative;margin-top:8px}
+.tx{display:block;outline:none;white-space:pre-wrap;overflow-wrap:anywhere}
+.it.say .tx{background:var(--say);border-left:3px solid var(--acc);border-radius:0 8px 8px 0;padding:8px 10px;font-size:16px}
+.it.dir .tx{color:var(--dir);background:var(--dirbg);border-radius:6px;padding:4px 8px;font-size:13.5px}
+.it.q .row{display:grid;grid-template-columns:24px minmax(0,1fr);gap:6px;align-items:start}
+.it.q .num{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--acc);color:var(--card);font:700 12px var(--h);margin-top:2px}
+.it.q .tx{font-size:16px}
+.n.note .it.text .tx,.n.dec .it.text .tx{font-size:14.5px}
+.el{position:absolute;transform:translate(-50%,-50%);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 11px;font:600 12.5px/1.35 Inter,system-ui,sans-serif;color:var(--ink);max-width:230px;text-align:center;box-shadow:0 1px 4px var(--sh);outline:none;white-space:pre-wrap}
+.tools{display:none}
+body.edit .tools{display:flex;gap:4px;justify-content:flex-end;margin-top:3px}
+body.edit [data-ed]{cursor:text;border-radius:6px}
+body.edit [data-ed]:hover{box-shadow:0 0 0 1px var(--acc)}
+body.edit [data-ed]:focus{box-shadow:0 0 0 2px var(--acc)}
+body.edit [data-ed]:empty::before{content:"Escribí acá";color:var(--mut)}
+.tools button,.tools select,.addl{font:500 12px Inter,system-ui,sans-serif;color:var(--mut);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:2px 8px;cursor:pointer;min-height:28px}
+.addl{display:none;margin-top:10px;width:100%;border-style:dashed}
+body.edit .addl{display:block}
+.bar{position:fixed;left:12px;top:12px;right:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;pointer-events:none;z-index:5}
+.panel{pointer-events:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 2px 12px var(--sh);display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 8px 6px 14px;min-height:50px}
+.panel b{font:700 16px/1.2 var(--h);display:block}.panel small{display:block;color:var(--mut);font-size:12px}
+.btn{font:600 14px Inter,system-ui,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:9px;padding:0 13px;min-height:38px;cursor:pointer}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:var(--card)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn:focus-visible,.tools :focus-visible,.zoom button:focus-visible,.addl:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.status{font-size:13px;color:var(--mut);padding:0 4px;max-width:340px}
+.ebar{display:none}body.edit .ebar,body.dirty .ebar{display:flex}
+.zoom{position:fixed;right:12px;bottom:12px;display:grid;gap:6px;z-index:5}
+.zoom button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer;box-shadow:0 2px 8px var(--sh)}
+.zoom span{font:600 11px Inter,system-ui,sans-serif;text-align:center;color:var(--mut)}
+.hint{position:fixed;left:12px;bottom:12px;z-index:5;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12.5px;color:var(--mut);max-width:calc(100% - 90px)}
+.toast{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:6;background:var(--ink);color:var(--card);border-radius:12px;padding:10px 12px 10px 16px;display:none;gap:10px;align-items:center;flex-wrap:wrap;max-width:calc(100% - 100px);box-shadow:0 6px 24px var(--sh)}
+.toast.on{display:flex}.toast .btn{min-height:34px}
+@media(max-width:600px){.panel small,.hint{display:none}.status{max-width:200px}}
+</style>
+</head>
+<body>
+<div id="ui">
+<div id="vp" aria-label="Tablero del guion. Arrastrá para moverte; Ctrl más rueda o pellizcar para hacer zoom."><div id="world"><svg id="edges"></svg></div></div>
+<div class="bar">
+<div class="panel"><span><b>Guion de llamada en frío · martes 15</b><small>Clase de Manu Dominguez · para setters</small></span><button class="btn" id="bEdit" type="button">Editar</button><button class="btn" id="bCopy" type="button">Copiar guion</button></div>
+<div class="panel ebar"><button class="btn pri" id="bSave" type="button" disabled>Guardar cambios</button><button class="btn" id="bDiscard" type="button" disabled>Descartar</button><span class="status" id="st">Hacé clic en cualquier texto para cambiarlo.</span></div>
+</div>
+<div class="zoom"><button type="button" id="zIn" aria-label="Acercar">+</button><button type="button" id="zOut" aria-label="Alejar">−</button><button type="button" id="zFit" aria-label="Ver todo el ancho">⤢</button><span id="pct">100%</span></div>
+<div class="hint">Arrastrá para moverte · Ctrl + rueda o pellizcá para el zoom</div>
+<div class="toast" id="toast"><span id="tMsg"></span><button class="btn" id="tYes" type="button">Recuperar</button><button class="btn" id="tNo" type="button">Descartar</button></div>
+</div>
+<script type="application/json" id="data">{"nodes":[
+{"id":"start","type":"start","row":0,"x":760,"head":"Llamada en frío","title":"Clase del martes 15","items":[{"k":"text","t":"De 5 a 6 minutos, diez como máximo. Apertura, regalo, preguntas y decisión. No hay más que hacer en la llamada."}]},
+{"id":"reglas","type":"note","row":1,"float":true,"x":0,"w":340,"head":"Antes de marcar","title":"Reglas","items":[{"k":"text","t":"Nunca llames sin haberle escrito antes por WhatsApp: llamar a un número que nunca te escribió hace que te marquen como spam y te baneen la cuenta."},{"k":"text","t":"Nunca digas «webinar» ni «masterclass». Es «la clase»."},{"k":"text","t":"Primero el valor. La persona no te conoce y lo último que quiere es escucharte. Arrancás con el regalo: si te responde, recibe algo armado para él."},{"k":"text","t":"Después del regalo, aunque te equivoques, no pasa nada. Nunca pidas disculpas: si te trabás, seguí. Bancátela."},{"k":"text","t":"Lo que ya contestó no se pregunta: se confirma. Si invierte algo en Meta, ya está pautando: da a entender que tiene una marca. Igual lo confirmás."},{"k":"text","t":"Nunca preguntes «cuánto tenés para la mentoría». La plata se pregunta camuflada y solo si no queda clara."},{"k":"text","t":"Vos no vendés. No das precio ni nombrás Genesis Lite, Genesis OS ni ningún programa. Si pregunta el precio: «Depende de tu caso, por eso lo ven en la sesión con tus números»."},{"k":"text","t":"No expliques el método. Hablás con sus palabras; el cómo lo cuenta Manu en la clase."}]},
+{"id":"b1","row":1,"x":760,"head":"Bloque 1","title":"Apertura","items":[{"k":"say","t":"Hola [nombre], ¿cómo estás?"},{"k":"dir","t":"Esperás el sí."},{"k":"say","t":"Te habla [tu nombre], del equipo de Manu Dominguez. Vi que te anotaste a la clase en vivo del martes 15."},{"k":"dir","t":"Siempre la misma apertura. Apenas nombrás la clase, seguís con el regalo sin hacer pausa: es lo que le da una razón para no cortarte."}]},
+{"id":"b2","row":2,"x":760,"head":"Bloque 2","title":"El regalo (la razón para escucharte)","items":[{"k":"say","t":"Te llamo súper rápido, no te robo mucho tiempo. Como te adelanté por WhatsApp, con Manu estamos dando regalos a un grupo chico de los que se anotaron a la clase, y justamente quedaste seleccionado para que te los entreguemos."},{"k":"say","t":"Para eso solo te hago dos o tres preguntas súper rápidas, así sé exactamente cuál te va a servir más. ¿Dale?"},{"k":"dir","t":"Va pegado a la apertura, sin esperar respuesta. Es el bloque más importante: hace que vea valor en la llamada y baja la guardia antes de las preguntas, porque cada respuesta le consigue un regalo armado para él."}]},
+{"id":"b3","row":3,"x":760,"head":"Bloque 3","title":"Confirmás lo que puso en el formulario","items":[{"k":"say","t":"Buenísimo. Solo para entender cómo venís: pusiste que hoy invertís [lo que puso] en Meta por día. ¿Sigue así?"}]},
+{"id":"d4","type":"dec","row":4,"x":760,"head":"Decisión","title":"¿Qué puso en el formulario?","items":[{"k":"text","t":"Si puso cualquier monto en Meta, ya está pautando, y eso da a entender que tiene una marca vendiendo. No le preguntes si está por arrancar: confirmalo."}]},
+{"id":"meta","row":5,"x":380,"head":"Invierte en Meta","title":"Confirmás que tiene marca","items":[{"k":"say","t":"¿Y eso lo invertís en tu propia marca?"},{"k":"dir","t":"No: pauta para un cliente, trabaja en una agencia o la marca es de otro."}]},
+{"id":"cero","row":5,"x":1140,"head":"Puso «0, todavía no tengo marca»","title":"Confirmás que sigue sin marca","items":[{"k":"say","t":"Pusiste que todavía no tenés marca. ¿Sigue así, o ya arrancaste con algo?"}]},
+{"id":"arranca","row":6,"x":380,"head":"Bloque 3 · A","title":"Está por arrancar","items":[{"k":"q","t":"¿Y a qué te dedicás hoy en día?"},{"k":"q","t":"¿Y cómo te va con eso?"},{"k":"q","t":"¿Y qué fue lo que te llamó la atención del ecommerce?"},{"k":"q","t":"¿Hay algún objetivo puntual que tengas en mente, o es solamente poder arrancar?"},{"k":"dir","t":"La 2 solo si con la profesión no te queda claro. Con la profesión la gente es más honesta que con «cuánto podés invertir»."}]},
+{"id":"marca","row":6,"x":1140,"head":"Bloque 3 · B","title":"Ya tiene marca","items":[{"k":"q","t":"¿Qué vendés? ¿Y por dónde: tienda propia, Mercado Libre?"},{"k":"q","t":"¿Y cada cuánto se le termina el producto a tu cliente?"},{"k":"q","t":"¿Y cuánto vienen facturando por mes, más o menos?"},{"k":"q","t":"¿Qué es lo que más te está trabando hoy?"},{"k":"dir","t":"Que tiene marca ya lo sabés porque pauta: acá confirmás qué vende y si es un consumible químico. Cada cuánto se le termina el producto es el dato que no te podés ir sin tener."}]},
+{"id":"noecom","type":"note","row":6,"float":true,"x":0,"w":340,"head":"Corte","title":"Si no sabe qué es un ecommerce","items":[{"k":"text","t":"«¿Qué es Shopify?», «no tengo idea de esto»: cortás ahí y vas al Bloque 5, mandarlo a la clase."}]},
+{"id":"d7","type":"dec","row":7,"x":760,"head":"Decisión","title":"¿Queda claro si tiene con qué?","items":[{"k":"text","t":"Claro: «soy contador, tengo mi estudio, me va bien», o tiene marca e invierte 100 dólares por día o más en Meta."},{"k":"text","t":"No claro: estudiante, empleado que «más o menos», «depende del mes», o tiene marca y no larga números."}]},
+{"id":"plata","row":8,"x":1140,"head":"Solo si no queda claro","title":"La pregunta de plata, camuflada","items":[{"k":"dir","t":"Si está por arrancar:"},{"k":"say","t":"Ok, y solo para entender, ¿hoy tenés algún presupuesto para arrancar? Me refiero a lo que sería el producto, el primer stock y la pauta, ¿o estás arrancando completamente de cero?"},{"k":"dir","t":"Si dice que tiene algo:"},{"k":"say","t":"Ok, y para saber cuál de los regalos se adapta más a vos, porque tenemos regalos distintos según desde dónde arranca cada uno, ¿cuánto sería más o menos lo que tenés hoy? ¿En pesos o en dólares?"},{"k":"dir","t":"Si tiene marca y no larga números:"},{"k":"say","t":"Y para saber cuál de los regalos te sirve más, porque no es lo mismo una marca que factura 5 palos que una que factura 50: ¿más o menos cuánto están facturando por mes?"}]},
+{"id":"urg","row":9,"x":760,"head":"Bloque 3 · La última, siempre","title":"La urgencia","items":[{"k":"say","t":"Ok, solo para entender: ¿es algo que querés resolver ya, o primero querés ver información antes de arrancar?"},{"k":"dir","t":"Si dice «ya», le preguntás «¿por qué ahora?» y lo anotás textual para el closer."}]},
+{"id":"d10","type":"dec","row":10,"x":760,"head":"Bloque 4 · Decisión","title":"¿Califica y tiene urgencia?","items":[{"k":"text","t":"Califica si tiene marca con un consumible químico e invierte 100 dólares por día o más en Meta, o si arranca y su profesión o su presupuesto dejan claro que tiene con qué entrar y arrancar."}]},
+{"id":"ag1","row":11,"x":380,"head":"Bloque 4A","title":"Agendar la sesión","items":[{"k":"say","t":"Ok, perfecto. Mirá, de todos los regalos que tengo, hay uno que siento que va más con vos. Con el equipo de Manu estamos regalando sesiones donde revisamos tu caso con uno de los expertos, [tu producto / tu tienda], y te damos un plan de acción listo para ejecutar, para que llegues a la clase del martes con máxima claridad."},{"k":"say","t":"Es una reu de 30 a 40 minutos, completamente para vos. Te pregunto: ¿qué te queda más fácil, hoy o mañana?"},{"k":"dir","t":"Hoy o mañana, nunca «mañana o pasado»: hay que agendarlo en caliente."}]},
+{"id":"cl1","row":11,"x":1140,"head":"Bloque 5","title":"Mandarlo a la clase","items":[{"k":"say","t":"Ok, perfecto. Entonces te paso por WhatsApp el grupo de la clase: ahí Manu te deja de regalo el roadmap, y por ahí llega el link para entrar, 15 minutos antes. Y acordate que los 3 regalos de la clase son solo para los que estén en vivo. ¿Te cuento como confirmado para el martes a las 18? Tirame un ok."},{"k":"dir","t":"El ok explícito es lo que sube la asistencia."}]},
+{"id":"ag2","row":12,"x":380,"head":"Bloque 4A · Cuando elige","title":"Agenda sin cortar","items":[{"k":"say","t":"Dale, de una. Te paso el link por WhatsApp: elegís el horario y respondés unas preguntas cortitas. No me cortes: tratá de completarlo ahora, toma literalmente dos minutos. El calendario solo está habilitado mientras estoy en llamada con vos. Cuando termines me avisás, así le aviso al equipo y confirmamos que no pierdas tu lugar. Acá te espero."},{"k":"dir","t":"Te quedás en línea hasta ver la agenda confirmada. El que dice «después lo completo», en la mayoría de los casos no agenda."},{"k":"dir","t":"Antes de cortar:"},{"k":"say","t":"Quedás para el [día] a las [hora]. Tirame un ok así te reservo el lugar. Y el martes 15 a las 18 no te pierdas la clase, así llegás a la sesión con todo el panorama. Te paso también el grupo de WhatsApp, que el link para entrar llega solo por ahí."}]},
+{"id":"cl2","row":12,"x":1140,"head":"Bloque 5 · Por WhatsApp","title":"Grupo y horario","items":[{"k":"text","t":"Le mandás el link del grupo de WhatsApp y le recordás el horario si no lo tiene:"},{"k":"text","t":"Argentina, Uruguay y Chile 18:00 · Colombia y Perú 16:00 · México 15:00 · España 22:00"},{"k":"dir","t":"Si no tiene con qué ni intención de invertir, lo marcás descalificado: así no aparece en la base del post clase y nadie pierde tiempo llamándolo."}]},
+{"id":"ghl","type":"end","row":13,"x":760,"head":"Después de cada llamada","title":"Etiqueta en GHL","items":[{"k":"text","t":"Agendado, a la clase o descalificado, más una línea con qué hace o qué vende, cuánto invierte o tiene para arrancar (si salió), su dolor y la urgencia, con sus palabras."}]}
+],
+"edges":[
+{"from":"start","to":"b1"},{"from":"b1","to":"b2"},{"from":"b2","to":"b3"},{"from":"b3","to":"d4"},
+{"from":"d4","to":"meta","label":"Invierte en Meta"},{"from":"d4","to":"cero","label":"«0, todavía no tengo marca»"},
+{"from":"meta","to":"marca","label":"Sí, es mi marca","at":0.2},{"from":"meta","to":"arranca","label":"No"},
+{"from":"cero","to":"arranca","label":"Sigue sin marca","at":0.33},{"from":"cero","to":"marca","label":"Ya arrancó"},
+{"from":"arranca","to":"noecom"},
+{"from":"arranca","to":"d7"},{"from":"marca","to":"d7"},
+{"from":"d7","to":"urg","label":"Queda claro"},{"from":"d7","to":"plata","label":"No queda claro"},{"from":"plata","to":"urg"},
+{"from":"urg","to":"d10"},
+{"from":"d10","to":"ag1","label":"Califica y tiene urgencia, o a medias con mucha urgencia"},
+{"from":"d10","to":"cl1","label":"Califica sin urgencia, o no califica"},
+{"from":"ag1","to":"ag2"},{"from":"cl1","to":"cl2"},{"from":"ag2","to":"ghl"},{"from":"cl2","to":"ghl"}
+]}</script>
+<script id="app">
+{
+const $ = s => document.querySelector(s);
+const UI0 = $('#ui').outerHTML;
+const CSS = $('#css').textContent;
+const APP = $('#app').textContent;
+const TITLE = document.title;
+const FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">';
+const SAVED_JSON = $('#data').textContent;
+const SAVED = JSON.parse(SAVED_JSON);
+const KEY = 'guion-llamada-1512-borrador';
+const KINDS = { say: 'Lo que dice', dir: 'Indicación', q: 'Pregunta', text: 'Texto' };
+const GAP = 110, TOP = 40, W0 = 360;
+const world = $('#world'), vp = $('#vp'), svg = $('#edges');
+const t0 = document.createElement('div'); t0.contentEditable = 'plaintext-only';
+const PLAIN = t0.contentEditable === 'plaintext-only' ? 'plaintext-only' : 'true';
+let S = JSON.parse(SAVED_JSON), dirty = false, editing = false, boardW = 1500, boardH = 3000;
+const V = { x: 0, y: 0, s: 1 };
+const artP = (window.claude && typeof window.claude.use === 'function') ? window.claude.use('artifact').catch(() => null) : Promise.resolve(null);
+
+const mk = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const node = id => S.nodes.find(n => n.id === id);
+const status = m => { $('#st').textContent = m; };
+
+function render() {
+  world.querySelectorAll('.n,.el').forEach(e => e.remove());
+  for (const n of S.nodes) {
+    const d = mk('section', 'n ' + (n.type || 'block'));
+    d.dataset.id = n.id; d.style.left = n.x + 'px'; d.style.width = (n.w || W0) + 'px';
+    const hd = mk('div', 'hd', n.head || ''); hd.dataset.ed = 'head';
+    const tt = mk('div', 'tt', n.title || ''); tt.dataset.ed = 'title';
+    d.append(hd, tt);
+    let qn = 0;
+    n.items.forEach((it, i) => {
+      const w = mk('div', 'it ' + it.k);
+      const tx = mk('span', 'tx', it.t); tx.dataset.ed = 'item'; tx.dataset.i = i;
+      if (it.k === 'q') { const r = mk('div', 'row'); r.append(mk('span', 'num', String(++qn)), tx); w.append(r); } else w.append(tx);
+      const tools = mk('div', 'tools');
+      const sel = mk('select'); sel.setAttribute('aria-label', 'Tipo de línea'); sel.dataset.i = i;
+      for (const k in KINDS) { const o = mk('option', null, KINDS[k]); o.value = k; if (k === it.k) o.selected = true; sel.append(o); }
+      const add = mk('button', null, '+ Línea'); add.type = 'button'; add.dataset.act = 'add'; add.dataset.i = i; add.setAttribute('aria-label', 'Agregar una línea abajo');
+      const del = mk('button', null, 'Borrar'); del.type = 'button'; del.dataset.act = 'del'; del.dataset.i = i;
+      tools.append(sel, add, del); w.append(tools); d.append(w);
+    });
+    const addl = mk('button', 'addl', '+ Agregar línea al final'); addl.type = 'button'; addl.dataset.act = 'end'; d.append(addl);
+    world.append(d);
+  }
+  S.edges.forEach((e, i) => { if (e.label == null) return; const l = mk('div', 'el', e.label); l.dataset.ed = 'label'; l.dataset.e = i; world.append(l); });
+  setEditable(editing);
+  layout();
+}
+
+function setEditable(on) {
+  document.querySelectorAll('[data-ed]').forEach(e => { if (on) e.setAttribute('contenteditable', PLAIN); else e.removeAttribute('contenteditable'); });
+}
+
+const box = id => { const e = world.querySelector('.n[data-id="' + id + '"]'); return { x: e.offsetLeft, y: e.offsetTop, w: e.offsetWidth, h: e.offsetHeight }; };
+
+function layout() {
+  const rows = new Map(), rowTop = {};
+  for (const n of S.nodes) if (!n.float) { if (!rows.has(n.row)) rows.set(n.row, []); rows.get(n.row).push(n); }
+  let y = TOP;
+  for (const r of [...rows.keys()].sort((a, b) => a - b)) {
+    rowTop[r] = y; let h = 0;
+    for (const n of rows.get(r)) { const e = world.querySelector('.n[data-id="' + n.id + '"]'); e.style.top = y + 'px'; h = Math.max(h, e.offsetHeight); }
+    y += h + GAP;
+  }
+  let W = 0, H = 0;
+  for (const n of S.nodes) {
+    const e = world.querySelector('.n[data-id="' + n.id + '"]');
+    if (n.float) e.style.top = (rowTop[n.row] != null ? rowTop[n.row] : TOP) + 'px';
+    W = Math.max(W, e.offsetLeft + e.offsetWidth); H = Math.max(H, e.offsetTop + e.offsetHeight);
+  }
+  boardW = W + 40; boardH = H + 60;
+  world.style.width = boardW + 'px'; world.style.height = boardH + 'px';
+  drawEdges();
+}
+
+function bez(p, t) { const u = 1 - t; return [0, 1].map(k => u*u*u*p[0][k] + 3*u*u*t*p[1][k] + 3*u*t*t*p[2][k] + t*t*t*p[3][k]); }
+
+function drawEdges() {
+  svg.setAttribute('width', boardW); svg.setAttribute('height', boardH);
+  let html = '<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--edge)"/></marker></defs>';
+  S.edges.forEach((e, i) => {
+    if (!node(e.from) || !node(e.to)) return;
+    const a = box(e.from), b = box(e.to); let p;
+    if (b.y >= a.y + a.h - 2) {
+      const sx = a.x + a.w / 2, sy = a.y + a.h, tx = b.x + b.w / 2, ty = b.y - 2, k = Math.max(40, (ty - sy) / 2);
+      p = [[sx, sy], [sx, sy + k], [tx, ty - k], [tx, ty]];
+    } else if (b.x + b.w <= a.x) {
+      const sy = a.y + 40, ty = b.y + 40, k = Math.max(30, (a.x - b.x - b.w) / 2);
+      p = [[a.x, sy], [a.x - k, sy], [b.x + b.w + k, ty], [b.x + b.w + 2, ty]];
+    } else {
+      const sy = a.y + 40, ty = b.y + 40, k = Math.max(30, (b.x - a.x - a.w) / 2);
+      p = [[a.x + a.w, sy], [a.x + a.w + k, sy], [b.x - k, ty], [b.x - 2, ty]];
+    }
+    html += '<path d="M' + p[0] + 'C' + p[1] + ' ' + p[2] + ' ' + p[3] + '" fill="none" style="stroke:var(--edge)" stroke-width="2" marker-end="url(#ah)"/>';
+    const l = world.querySelector('.el[data-e="' + i + '"]');
+    if (l) { const m = bez(p, e.at || 0.5); l.style.left = m[0] + 'px'; l.style.top = m[1] + 'px'; }
+  });
+  svg.innerHTML = html;
+}
+
+/* ---------- vista: arrastre y zoom ---------- */
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+function apply() { world.style.transform = 'translate(' + V.x + 'px,' + V.y + 'px) scale(' + V.s + ')'; $('#pct').textContent = Math.round(V.s * 100) + '%'; }
+function zoomAt(f, cx, cy) { const s = clamp(V.s * f, 0.15, 2); V.x = cx - (cx - V.x) * s / V.s; V.y = cy - (cy - V.y) * s / V.s; V.s = s; apply(); }
+function fitWidth() { V.s = clamp((innerWidth - 40) / boardW, 0.15, 1); V.x = (innerWidth - boardW * V.s) / 2; V.y = 84; apply(); }
+function startView() {
+  if (innerWidth < 760) { V.s = clamp((innerWidth - 24) / (W0 + 20), 0.3, 1); V.x = (innerWidth - W0 * V.s) / 2 - 760 * V.s; V.y = 120; apply(); }
+  else fitWidth();
+}
+const P = new Map();
+vp.addEventListener('pointerdown', e => {
+  if (e.target.closest('[contenteditable],button,select')) return;
+  vp.setPointerCapture(e.pointerId); P.set(e.pointerId, { x: e.clientX, y: e.clientY }); vp.classList.add('drag');
+});
+vp.addEventListener('pointermove', e => {
+  if (!P.has(e.pointerId)) return;
+  const prev = P.get(e.pointerId), cur = { x: e.clientX, y: e.clientY };
+  if (P.size === 1) { V.x += cur.x - prev.x; V.y += cur.y - prev.y; apply(); }
+  else if (P.size === 2) {
+    const other = [...P.entries()].find(([k]) => k !== e.pointerId)[1];
+    const d0 = Math.hypot(prev.x - other.x, prev.y - other.y), d1 = Math.hypot(cur.x - other.x, cur.y - other.y);
+    if (d0 > 0) zoomAt(d1 / d0, (cur.x + other.x) / 2, (cur.y + other.y) / 2);
+  }
+  P.set(e.pointerId, cur);
+});
+const up = e => { P.delete(e.pointerId); if (!P.size) vp.classList.remove('drag'); };
+vp.addEventListener('pointerup', up); vp.addEventListener('pointercancel', up);
+vp.addEventListener('wheel', e => {
+  e.preventDefault();
+  if (e.ctrlKey || e.metaKey) zoomAt(Math.exp(-e.deltaY * 0.01), e.clientX, e.clientY);
+  else { V.x -= e.deltaX; V.y -= e.deltaY; apply(); }
+}, { passive: false });
+$('#zIn').addEventListener('click', () => zoomAt(1.2, innerWidth / 2, innerHeight / 2));
+$('#zOut').addEventListener('click', () => zoomAt(1 / 1.2, innerWidth / 2, innerHeight / 2));
+$('#zFit').addEventListener('click', fitWidth);
+document.addEventListener('keydown', e => {
+  if (e.target.closest && e.target.closest('[contenteditable],select,input')) return;
+  if (e.key === '+' || e.key === '=') zoomAt(1.2, innerWidth / 2, innerHeight / 2);
+  else if (e.key === '-') zoomAt(1 / 1.2, innerWidth / 2, innerHeight / 2);
+  else if (e.key === '0') fitWidth();
+  else if (e.key.startsWith('Arrow')) { const d = 80; if (e.key === 'ArrowUp') V.y += d; if (e.key === 'ArrowDown') V.y -= d; if (e.key === 'ArrowLeft') V.x += d; if (e.key === 'ArrowRight') V.x -= d; apply(); }
+});
+
+/* ---------- edición ---------- */
+let raf = 0;
+const relayout = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(layout); };
+function markDirty() {
+  dirty = true; document.body.classList.add('dirty'); $('#bSave').disabled = false; $('#bDiscard').disabled = false;
+  status('Cambios sin guardar.');
+  try { localStorage.setItem(KEY, JSON.stringify({ base: SAVED_JSON.length, state: S })); } catch (_) {}
+}
+const readText = el => el.innerText.replace(/\n$/, '');
+world.addEventListener('input', e => {
+  const el = e.target.closest('[data-ed]'); if (!el) return;
+  const kind = el.dataset.ed, v = readText(el);
+  if (kind === 'label') S.edges[+el.dataset.e].label = v;
+  else { const n = node(el.closest('.n').dataset.id); if (kind === 'head') n.head = v; else if (kind === 'title') n.title = v; else n.items[+el.dataset.i].t = v; }
+  markDirty(); relayout();
+});
+world.addEventListener('paste', e => {
+  if (PLAIN === 'plaintext-only' || !e.target.closest('[data-ed]')) return;
+  e.preventDefault(); document.execCommand('insertText', false, (e.clipboardData || window.clipboardData).getData('text/plain'));
+});
+function focusItem(id, i) { const t = world.querySelector('.n[data-id="' + id + '"] .tx[data-i="' + i + '"]'); if (t) t.focus(); }
+world.addEventListener('click', e => {
+  const b = e.target.closest('button[data-act]'); if (!b) return;
+  const id = b.closest('.n').dataset.id, n = node(id), i = +b.dataset.i;
+  if (b.dataset.act === 'add') { n.items.splice(i + 1, 0, { k: n.items[i].k, t: '' }); markDirty(); render(); focusItem(id, i + 1); }
+  else if (b.dataset.act === 'del') { n.items.splice(i, 1); markDirty(); render(); }
+  else if (b.dataset.act === 'end') { n.items.push({ k: 'text', t: '' }); markDirty(); render(); focusItem(id, n.items.length - 1); }
+});
+world.addEventListener('change', e => {
+  const s = e.target.closest('select'); if (!s) return;
+  const id = s.closest('.n').dataset.id; node(id).items[+s.dataset.i].k = s.value; markDirty(); render();
+});
+$('#bEdit').addEventListener('click', () => {
+  editing = !editing; document.body.classList.toggle('edit', editing); setEditable(editing);
+  $('#bEdit').textContent = editing ? 'Terminar edición' : 'Editar';
+  if (editing && !dirty) status('Hacé clic en cualquier texto para cambiarlo. Guardar lo cambia para todos.');
+});
+$('#bDiscard').addEventListener('click', () => {
+  S = JSON.parse(SAVED_JSON); dirty = false; document.body.classList.remove('dirty');
+  $('#bSave').disabled = true; $('#bDiscard').disabled = true;
+  try { localStorage.removeItem(KEY); } catch (_) {}
+  render(); status('Volviste a la última versión guardada.');
+});
+function buildDoc() {
+  const json = JSON.stringify(S).replace(/</g, '\\u003c');
+  return '<!DOCTYPE html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>' + TITLE.replace(/</g, '&lt;') + '</title>\n' + FONTS + '\n<style id="css">' + CSS + '</style>\n</head>\n<body>\n' + UI0 + '\n<script type="application/json" id="data">' + json + '<\/script>\n<script id="app">' + APP + '<\/script>\n</body>\n</html>\n';
+}
+$('#bSave').addEventListener('click', async () => {
+  $('#bSave').disabled = true; status('Guardando…');
+  const art = await artP;
+  if (!art) { $('#bSave').disabled = false; status('Desde esta vista no se puede guardar. Abrí el guion en claude.ai. Tus cambios quedan en este navegador.'); return; }
+  try { await art.publish(buildDoc()); status('Guardado. Se recarga con la versión nueva.'); }
+  catch (err) {
+    const c = String((err && (err.code || err.message)) || err);
+    $('#bSave').disabled = false;
+    if (/conflict/.test(c)) status('Alguien guardó otra versión al mismo tiempo; se recarga con la suya. Tus cambios quedan en este navegador.');
+    else if (/not_granted|not_writer/.test(c)) status('No tenés permiso para guardar. Pedile acceso de edición a quien te lo compartió.');
+    else status('No se pudo guardar. Probá de nuevo.');
+  }
+});
+
+/* ---------- copiar el guion como texto ---------- */
+$('#bCopy').addEventListener('click', async () => {
+  const out = S.nodes.map(n => {
+    let q = 0;
+    const lines = n.items.map(it => it.k === 'say' ? '«' + it.t + '»' : it.k === 'dir' ? '(' + it.t + ')' : it.k === 'q' ? (++q) + '. ' + it.t : it.t);
+    return [(n.head ? n.head + ' · ' : '') + n.title].concat(lines).join('\n');
+  }).join('\n\n');
+  try { await navigator.clipboard.writeText(out); $('#bCopy').textContent = 'Copiado'; }
+  catch (_) { $('#bCopy').textContent = 'No se pudo copiar'; }
+  setTimeout(() => { $('#bCopy').textContent = 'Copiar guion'; }, 1600);
+});
+
+/* ---------- borrador sin guardar ---------- */
+try {
+  const d = JSON.parse(localStorage.getItem(KEY) || 'null');
+  if (d && d.state && JSON.stringify(d.state) !== SAVED_JSON && JSON.stringify(d.state) !== JSON.stringify(SAVED)) {
+    $('#tMsg').textContent = 'Tenés cambios sin guardar de tu última edición en este navegador.';
+    $('#toast').classList.add('on');
+    $('#tYes').addEventListener('click', () => { S = d.state; $('#toast').classList.remove('on'); render(); markDirty(); if (!editing) $('#bEdit').click(); });
+    $('#tNo').addEventListener('click', () => { localStorage.removeItem(KEY); $('#toast').classList.remove('on'); });
+  } else if (d) localStorage.removeItem(KEY);
+} catch (_) {}
+
+render();
+startView();
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { layout(); });
+addEventListener('resize', () => apply());
+}
+</script>
+</body>
+</html>

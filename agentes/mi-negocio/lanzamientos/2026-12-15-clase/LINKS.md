@@ -13,6 +13,7 @@
 | Nutrición y reminder | https://claude.ai/artifact/T8wt1qwCjH9VUNSJuxjHVu | `ads/nutricion-reminder.html` |
 | Post-clase y VSL | https://claude.ai/artifact/MTMWJmUufnv3nx13EfFrzH | `ads/post-clase-y-vsl.html` |
 | Guion de llamada en frío (setters) | https://claude.ai/artifact/Bp8wvEUu8BigT1wi71BrGh | `ventas/guion-llamada-en-frio-15-12.html` |
+| Guion de llamada en tablero (con modo edición) | https://claude.ai/artifact/PPBtWvgQENEi6gBEMWCSUE | `ventas/guion-llamada-tablero-15-12.html` |
 | Historias de IG (04/12 al 19/12) | — | `historias/historias-15-12.md` |
 | Tablero semana 1 del orgánico (7 al 13/12) | https://claude.ai/artifact/81pCMqNfx2bXVCeEDYwFQC | `../../evergreen/tablero-semana-1.html` |
 | Plan del orgánico evergreen | https://claude.ai/artifact/XDnR8iBJgWKqo17w5ij6yj | `../../evergreen/plan-contenido-organico.md` |
