@@ -78,7 +78,8 @@ export const EscenaCifra: React.FC<{
 }> = ({fondo, antes, simbolo, cifra, despues, t, dur}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const pop = spring({frame: f - 6, fps, config: {damping: 14, mass: 0.6}});
+  // Resorte corto y sin rebote: la cifra tiene que estar puesta cuando la dice.
+  const pop = spring({frame: f - 1, fps, config: {damping: 200, stiffness: 190, mass: 0.5}});
   const claro = fondo === 'claro';
   return (
     <AbsoluteFill>
@@ -156,8 +157,8 @@ export const EscenaTarjetas: React.FC<{
           {items.map((it, i) => {
             // Cada tarjeta entra cuando la nombra, no todas juntas al arrancar.
             const cuadro =
-              it.desde !== undefined ? (t - it.desde) * fps + 4 : f - 2 - i * 7;
-            const ap = spring({frame: cuadro, fps, config: {damping: 15, mass: 0.7}});
+              it.desde !== undefined ? (t - it.desde) * fps + 2 : f - 1 - i * 5;
+            const ap = spring({frame: cuadro, fps, config: {damping: 200, stiffness: 190, mass: 0.5}});
             return (
               <div
                 key={i}
@@ -167,7 +168,7 @@ export const EscenaTarjetas: React.FC<{
                   alignItems: 'center',
                   gap: 12,
                   opacity: ap,
-                  transform: `translateY(${interpolate(ap, [0, 1], [16, 0])}px)`,
+                  transform: `translateY(${interpolate(ap, [0, 1], [9, 0])}px)`,
                 }}
               >
                 <div

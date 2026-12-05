@@ -67,10 +67,17 @@ export const FondoEscena: React.FC<{fondo: Fondo; semilla?: number}> = ({fondo, 
   );
 };
 
+/** Entrada y salida de una escena.
+ *
+ *  Corta: 12 cuadros de fundido mas el deslizamiento hacian que el texto llegara
+ *  casi medio segundo despues de que Manu arrancara la frase, y se notaba. La
+ *  escena ademas empieza unos 0,3 s antes de la primera palabra, asi que para
+ *  cuando habla ya esta puesta.
+ */
 export const entrada = (f: number, dur: number, retraso = 0) => {
   const t = f - retraso;
-  const sube = interpolate(t, [0, 12], [18, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-  const op = interpolate(t, [0, 10], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-  const sale = interpolate(f, [dur - 8, dur], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const sube = interpolate(t, [0, 5], [8, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const op = interpolate(t, [0, 4], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const sale = interpolate(f, [dur - 5, dur], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return {transform: `translateY(${sube}px)`, opacity: Math.min(op, sale)};
 };
