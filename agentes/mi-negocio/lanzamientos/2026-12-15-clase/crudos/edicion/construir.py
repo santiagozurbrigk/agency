@@ -6,7 +6,10 @@ la volvio a decir un bloque posterior. El recorte se ancla en el texto, no en un
 numero: se busca la frase y se corta en el borde de su ultima palabra, y se avisa
 si la pausa en ese punto es demasiado corta para que el empalme no se note.
 """
-import json, os, re, sys, unicodedata, glob
+import os
+import json, re, sys, unicodedata, glob
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import corregir
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) + '/v2')
 from audio import leer
@@ -15,9 +18,12 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 REELS = D + 'reels/'
 # El corte cae donde se apaga la voz, no donde baja el ruido de sala: el bloque de
 # energia es generoso de mas y deja a Manu mirando el teleprompter antes de hablar.
-CABEZA, COLA = 0.06, 0.08     # lo justo para no comerse la consonante
+# Se pueden mover por variable de entorno, para probar cuanto aguanta antes de comerse
+# una consonante: CABEZA=0.03 COLA=0.035 HUECO=0.28 python3 construir.py 07
+CABEZA = float(os.environ.get('CABEZA', 0.03))   # lo justo para no comerse la consonante
+COLA   = float(os.environ.get('COLA',   0.035))
 PRE, POST = 0.30, 0.40        # ventana holgada para elegir que palabras entran al tramo
-HUECO = 0.45                  # pausa adentro de un bloque que se corta en dos
+HUECO  = float(os.environ.get('HUECO',  0.28))   # pausa adentro de un bloque que se parte
 VOZ = 22                      # dB por debajo de la mediana de la voz: ahi ya no habla
 PAUSA_MINIMA = 0.16
 PASO = 0.01
@@ -195,6 +201,20 @@ def construir(base, dec, avisos):
         for pieza in piezas:
             ini = max(0.0, borde_voz(ev, um, pieza[0]['s'], -1) - CABEZA)
             fin = borde_voz(ev, um, pieza[-1]['s'], +1) + COLA
+            # Antes de la primera palabra suele haber una respiracion o un chasquido de
+            # boca que pasa el umbral, y Whisper le pone ahi el inicio. Si entre ese
+            # ruido y la voz hay un silencio, el tramo arranca despues del silencio.
+            # Si el silencio arranca ANTES de que termine la primera palabra, es que lo
+            # que suena al principio no es la palabra: es ruido, y Whisper le puso ahi
+            # el inicio. En una pausa de verdad entre dos palabras, el silencio arranca
+            # despues de que la primera termino.
+            previos = [h for h in huecos(ev, um, ini, min(ini + 0.9, fin - 0.2), 0.10)
+                       if h[0] < pieza[0]['e']]
+            if previos: ini = max(ini, previos[-1][1] - CABEZA)
+            # lo mismo al final, con un ruido despues de la ultima palabra
+            posteriores = [h for h in huecos(ev, um, max(ini, fin - 0.9), fin, 0.10)
+                           if h[1] > pieza[-1]['s']]
+            if posteriores: fin = min(fin, posteriores[0][0] + COLA)
             if fin <= ini + 0.15: continue
             dentro = juntar_numeros([w for w in pieza if w['e'] > ini and w['s'] < fin])
             if not dentro: continue
@@ -224,9 +244,13 @@ if __name__ == '__main__':
         previo = json.load(open(carp + 'edicion.json')) if os.path.exists(carp + 'edicion.json') else {}
         salida = {**previo, "toma": "toma.mp4", "segmentos": segs}
         json.dump(salida, open(carp + 'edicion.json', 'w'), ensure_ascii=False, indent=1)
+        # Las correcciones van siempre al final del armado: si no, rehacer los tramos
+        # regenera palabras.json desde cero y se pierden.
+        pal, cambios = corregir.corregir(pal)
         json.dump({"palabras": pal}, open(carp + 'palabras.json', 'w'), ensure_ascii=False, indent=1)
         dur = sum(s['out'] - s['in'] for s in segs)
-        print(f"\n### {base}   {len(segs)} tramos · {dur:.1f}s")
+        print(f"\n### {base}   {len(segs)} tramos · {dur:.1f}s"
+              + (f" · {len(cambios)} correcciones de subtitulo" if cambios else ""))
         for s in segs:
             print(f"  {s['n']:>2} (b{s['bloque']:>3}) {s['in']:>7.2f}-{s['out']:>7.2f}  {s['texto']}")
     if avisos:

@@ -117,6 +117,34 @@ tiene que terminar unos 50 px antes. En el encuadre sentado, 560 px entran bien.
 `componer.py` lee `composicion.json` de cada reel y pega todo en una pasada: las capturas
 con su fade, el golpe de zoom en cada corte, los whooshes y la velocidad.
 
+## 3b. El corte, al máximo (criterio del 07, 05/12)
+
+Cabeza 0,015 s y cola 0,02 s: el borde de la voz medido por energía y nada más. Pausa
+interna que parte el tramo, 0,22 s. Son variables de entorno, para poder probar:
+`CABEZA=0.015 COLA=0.02 HUECO=0.22 python3 construir.py 07`.
+
+El 07 queda en 68,5 s con **0,9 s de silencio en total** sobre 23 tramos, 0,035 s por
+empalme, y ningún tramo con más de 0,06 s de aire. Verificado: 96,7% de coincidencia
+con las 275 palabras intactas, así que apretar tanto no se come ninguna.
+
+**El ruido de boca antes de la palabra.** Quedaba un tramo con 0,34 s de aire: a los
+59,12 había un chasquido a −19 dB y la palabra arrancaba a los 59,88, con 0,20 s de
+silencio en el medio. Whisper le había puesto el inicio de la palabra al ruido. La
+regla que los separa: **si el silencio arranca antes de que termine la primera palabra,
+lo que suena al principio no es la palabra, es ruido**, y el tramo empieza después del
+silencio. En una pausa de verdad entre dos palabras, el silencio arranca después de que
+la primera terminó. Lo mismo al final del tramo.
+
+**Las correcciones van atadas al armado.** `construir.py` regenera `palabras.json` desde
+cero, así que cada vez que se aprietan los cortes se perdían las 74 correcciones de
+subtítulo y el reel volvía a decir «Wiener» y «la gente que filtra». Ahora `corregir.py`
+se aplica al final de `construir.py`, siempre.
+
+**Las ventanas de las capturas se calculan solas.** Sus `t` son del reloj del reel y se
+mueven con cada cambio de tramos. `armar_composicion.py` las ancla a lo que dice: la
+captura entra cuando empieza la frase y se va con el tramo, y ninguna se pisa con la
+siguiente.
+
 ## 4. Las transiciones: cinco, que se turnan
 
 Sobre un render ya aplanado no se puede hacer una disolvencia, porque los cuadros ya
