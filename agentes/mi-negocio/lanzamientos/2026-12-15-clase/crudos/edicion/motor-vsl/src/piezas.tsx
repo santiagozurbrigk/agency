@@ -3,9 +3,30 @@ import {interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Fondo, NARANJA, NARANJA_SUAVE, TIPO} from './fondo';
 import {Icono} from './escenas';
 
-/** Entrada corta y sin rebote. Todo lo que aparece usa esta misma curva. */
+/** Entrada con un rebote corto: lo que aparece tiene que golpear, no asomarse. */
 export const asoma = (f: number, fps: number, retraso = 0) =>
-  spring({frame: f - retraso, fps, config: {damping: 200, stiffness: 190, mass: 0.5}});
+  spring({frame: f - retraso, fps, config: {damping: 13, mass: 0.5, stiffness: 170}});
+
+/** Lo mismo pero por segundos absolutos del cortado. */
+export const entra = (t: number, desde: number, fps: number) =>
+  spring({frame: (t - desde) * fps, fps, config: {damping: 13, mass: 0.5, stiffness: 170}});
+
+/** Avance lineal para los dibujos que tienen que durar segundos: el anillo que
+ *  se llena, la semana que se completa, el número que cuenta. */
+export const avance = (t: number, desde: number, dur: number) =>
+  Math.max(0, Math.min(1, (t - desde) / Math.max(0.01, dur)));
+
+/** El número cuenta desde cero hasta su valor, respetando los separadores. */
+export const Contador: React.FC<{valor: string; p: number}> = ({valor, p}) => {
+  const m = valor.match(/[\d.,]+/);
+  if (!m || p >= 1) return <>{valor}</>;
+  const crudo = m[0];
+  const sep = crudo.includes('.') ? '.' : crudo.includes(',') ? ',' : '';
+  const n = parseInt(crudo.replace(/[.,]/g, ''), 10);
+  let txt = String(Math.round(n * p));
+  if (sep) txt = txt.replace(/\B(?=(\d{3})+(?!\d))/g, sep);
+  return <>{valor.slice(0, m.index) + txt + valor.slice((m.index ?? 0) + crudo.length)}</>;
+};
 
 export const tinta = (fondo: Fondo | 'sobre') =>
   fondo === 'claro' ? '#15110f' : '#ffffff';
@@ -16,7 +37,11 @@ export const tintaSuave = (fondo: Fondo | 'sobre') =>
 export const acento = (fondo: Fondo | 'sobre') =>
   fondo === 'sobre' ? '#ffffff' : fondo === 'claro' ? NARANJA : NARANJA_SUAVE;
 
-export type Titular = {antes?: string; clave: string; despues?: string; bajada?: string};
+export type Titular = {
+  antes?: string; clave: string; despues?: string; bajada?: string;
+  /** segundo del cortado en que entra cada parte; si falta, entran escalonadas */
+  tAntes?: number; tClave?: number; tDespues?: number; tBajada?: number;
+};
 
 /** El titular: tres a seis palabras, la clave en mayúsculas y en naranja.
  *  No es la oración de Manu: es la idea condensada, como hace la referencia. */
@@ -25,10 +50,24 @@ export const Titulo: React.FC<{
   fondo: Fondo | 'sobre';
   tam?: number;
   alinear?: 'center' | 'left';
-}> = ({t, fondo, tam = 56, alinear = 'center'}) => (
+  /** segundo actual del cortado, para encender cada parte a su tiempo */
+  ahora?: number;
+  fps?: number;
+}> = ({t, fondo, tam = 56, alinear = 'center', ahora, fps = 30}) => {
+  const paso = (momento?: number, orden = 0) => {
+    if (ahora === undefined) return 1;
+    const d = momento ?? (t.tClave ?? 0) + orden * 0.16;
+    return entra(ahora, d, fps);
+  };
+  const vestir = (a: number, dy: number) => ({
+    opacity: Math.min(1, a),
+    transform: `translateY(${(1 - Math.min(1, a)) * dy}px)`,
+  });
+  return (
   <div style={{fontFamily: TIPO, textAlign: alinear, maxWidth: 1000}}>
     {t.antes ? (
-      <div style={{fontSize: Math.max(16, tam * 0.42), fontWeight: 500, color: tintaSuave(fondo), marginBottom: 6}}>
+      <div style={{fontSize: Math.max(16, tam * 0.42), fontWeight: 500, color: tintaSuave(fondo),
+                   marginBottom: 6, ...vestir(paso(t.tAntes, -1), 12)}}>
         {t.antes}
       </div>
     ) : null}
@@ -40,22 +79,26 @@ export const Titulo: React.FC<{
         lineHeight: 1.05,
         color: acento(fondo),
         textTransform: 'uppercase',
+        ...vestir(paso(t.tClave, 0), 18),
       }}
     >
       {t.clave}
     </div>
     {t.despues ? (
-      <div style={{fontSize: tam * 0.46, fontWeight: 700, color: tinta(fondo), marginTop: 4}}>
+      <div style={{fontSize: tam * 0.46, fontWeight: 700, color: tinta(fondo), marginTop: 4,
+                   ...vestir(paso(t.tDespues, 1), 12)}}>
         {t.despues}
       </div>
     ) : null}
     {t.bajada ? (
-      <div style={{fontSize: Math.max(16, tam * 0.33), fontWeight: 500, color: tintaSuave(fondo), marginTop: 10}}>
+      <div style={{fontSize: Math.max(16, tam * 0.33), fontWeight: 500, color: tintaSuave(fondo),
+                   marginTop: 10, ...vestir(paso(t.tBajada, 2), 10)}}>
         {t.bajada}
       </div>
     ) : null}
   </div>
-);
+  );
+};
 
 /** Tarjeta blanca con ícono y número, como las que la referencia va apilando
  *  sobre la persona. */
@@ -139,10 +182,11 @@ export const TarjetaNum: React.FC<{
 };
 
 /** Tarjeta de cifra, la que se va acumulando mientras Manu habla. */
-export const TarjetaCifra: React.FC<{cifra: string; bajada?: string; ap: number}> = ({
+export const TarjetaCifra: React.FC<{cifra: string; bajada?: string; ap: number; cuenta?: number}> = ({
   cifra,
   bajada,
   ap,
+  cuenta,
 }) => (
   <div
     style={{
@@ -156,7 +200,9 @@ export const TarjetaCifra: React.FC<{cifra: string; bajada?: string; ap: number}
       textAlign: 'right',
     }}
   >
-    <div style={{fontSize: 34, fontWeight: 800, letterSpacing: '-0.03em', color: '#15110f'}}>{cifra}</div>
+    <div style={{fontSize: 34, fontWeight: 800, letterSpacing: '-0.03em', color: '#15110f'}}>
+      <Contador valor={cifra} p={cuenta ?? 1} />
+    </div>
     {bajada ? <div style={{fontSize: 14, fontWeight: 500, color: '#9a928c'}}>{bajada}</div> : null}
   </div>
 );
@@ -207,7 +253,7 @@ export const Anillo: React.FC<{valor: string; ap: number; tam?: number; fondo?: 
           color: tinta(fondo),
         }}
       >
-        {valor}
+        <Contador valor={valor} p={ap} />
       </div>
     </div>
   );

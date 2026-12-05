@@ -140,13 +140,23 @@ def construir(carpeta, video):
         L.saltar(saltar)
         crudas.append(({'tipo': 'sobre', 'zona': zona, 'elementos': elementos}, ini))
 
-    def pleno(fondo, saltar, titular=None, dibujo=None, elementos=None, tam=None):
+    def pleno(fondo, saltar, titular=None, en_titular=None, dibujo=None, elementos=None, tam=None):
+        """en_titular: a cuántas palabras del arranque entra cada parte del titular,
+        en el orden antes / clave / despues / bajada. Un None saltea esa parte.
+        Sin esto el titular entraba entero en el primer cuarto de segundo y la
+        escena quedaba quieta el resto."""
         ini = L.i
         for el in (elementos or []):
             el['desde'] = cuando(ini, el.pop('en'))
         e = {'tipo': 'pleno', 'fondo': fondo}
         if titular:
+            if en_titular:
+                for clave, en in zip(('tAntes', 'tClave', 'tDespues', 'tBajada'), en_titular):
+                    if en is not None:
+                        titular[clave] = cuando(ini, en)
             e['titular'] = titular
+        if dibujo and 'en' in dibujo:
+            dibujo['desde'] = cuando(ini, dibujo.pop('en'))
         if tam:
             e['tam'] = tam
         if dibujo:
@@ -180,7 +190,7 @@ def construir(carpeta, video):
          'titulo': 'Sin testear', 'bajada': 'a ciegas'},
     ])
 
-    pleno('oscuro', saltar=16, titular={
+    pleno('oscuro', saltar=16, en_titular=[0, 4, None, 7], titular={
         'antes': 'y lo más importante', 'clave': 'sin romper nada',
         'bajada': 'de lo que ya tenés corriendo'})
 
@@ -192,20 +202,22 @@ def construir(carpeta, video):
     ])
 
     # Corta a pleno y las mismas tres cifras se reagrupan en fila
-    pleno('oscuro', saltar=16, tam=46,
+    pleno('oscuro', saltar=16, tam=46, en_titular=[0, 9, 13],
           titular={'antes': 'lo mismo que hacen', 'clave': 'las marcas más grandes',
                    'despues': 'de Estados Unidos'},
           elementos=[
-              {'clase': 'cifra', 'en': 0, 'cifra': '$275.000.000', 'bajada': 'por mes'},
-              {'clase': 'cifra', 'en': 0, 'cifra': '40%',          'bajada': 'de margen'},
-              {'clase': 'cifra', 'en': 0, 'cifra': '3.943',        'bajada': 'clientes'},
+              {'clase': 'cifra', 'en': 10, 'cifra': '$275.000.000', 'bajada': 'por mes'},
+              {'clase': 'cifra', 'en': 11, 'cifra': '40%',          'bajada': 'de margen'},
+              {'clase': 'cifra', 'en': 12, 'cifra': '3.943',        'bajada': 'clientes'},
           ])
 
-    pleno('claro', saltar=17, titular={'antes': 'en los siguientes', 'clave': '60 segundos',
-                                       'bajada': 'te muestro cómo replicarlo'},
-          dibujo={'clase': 'anillo', 'valor': '60'})
+    pleno('claro', saltar=17, en_titular=[0, 3, None, 5],
+          titular={'antes': 'en los siguientes', 'clave': '60 segundos',
+                   'bajada': 'te muestro cómo replicarlo'},
+          dibujo={'clase': 'anillo', 'valor': '60', 'en': 3, 'dur': 2.0})
 
-    pleno('claro', saltar=15, titular={'antes': 'sin importar', 'clave': 'dónde estés hoy'},
+    pleno('claro', saltar=15, en_titular=[0, 1],
+          titular={'antes': 'sin importar', 'clave': 'dónde estés hoy'},
           tam=46, elementos=[
               {'clase': 'tarjeta', 'en': 4, 'icono': 'suscripcion', 'titulo': 'De cero',
                'bajada': 'todavía sin vender', 'chica': True},
@@ -219,9 +231,10 @@ def construir(carpeta, video):
          't': {'clave': 'la diferencia', 'bajada': 'entre uno que escala y uno que no'}},
     ])
 
-    pleno('oscuro', saltar=22, titular={'antes': 'la mayoría cree que hay que sacar',
-                                        'clave': 'creativos nuevos', 'despues': 'todas las semanas'},
-          dibujo={'clase': 'semana'})
+    pleno('oscuro', saltar=22, en_titular=[0, 9, 17, 19],
+          titular={'antes': 'la mayoría cree que para escalar', 'clave': 'un winner nuevo',
+                   'despues': 'y creativos nuevos', 'bajada': 'todas las semanas'},
+          dibujo={'clase': 'semana', 'en': 19, 'dur': 1.4})
 
     # ------------------------------------------------------------------------
     # Los tiempos salen de las palabras, no se escriben a mano.

@@ -1,7 +1,7 @@
 import React from 'react';
-import {AbsoluteFill, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Fondo, FondoEscena, entrada} from './fondo';
-import {Abanico, Anillo, Checklist, Semana, TarjetaCifra, TarjetaNum, Titulo, Titular, asoma} from './piezas';
+import {Abanico, Anillo, Checklist, Semana, TarjetaCifra, TarjetaNum, Titulo, Titular, asoma, avance, entra} from './piezas';
 
 export type Recorte = {x: number; y: number; ancho: number};
 
@@ -11,10 +11,11 @@ export type Elemento =
   | {clase: 'titular'; t: Titular; desde: number; tam?: number}
   | {clase: 'check'; items: {texto: string; desde: number}[]};
 
-export type Dibujo =
-  | {clase: 'anillo'; valor: string}
-  | {clase: 'abanico'; n: number}
-  | {clase: 'semana'};
+export type Dibujo = ({clase: 'anillo'; valor: string} | {clase: 'abanico'; n: number} | {clase: 'semana'}) & {
+  /** segundo en que arranca y cuántos segundos tarda en completarse */
+  desde?: number;
+  dur?: number;
+};
 
 export type Escena =
   | {tipo: 'camara'; desde: number; hasta: number; recorte?: Recorte}
@@ -60,23 +61,21 @@ const Toma: React.FC<{video: string; desde: number; recorte?: Recorte; anchoToma
 
 const Pieza: React.FC<{e: Elemento; t: number; sobre: boolean; fondo: Fondo}> = ({e, t, sobre, fondo}) => {
   const {fps} = useVideoConfig();
-  const f = useCurrentFrame();
-  const ap = (d: number) => asoma((t - d) * fps + 2, fps);
+  const ap = (d: number) => entra(t, d, fps);
   if (e.clase === 'tarjeta') {
     return <TarjetaNum n={e.n} icono={e.icono} titulo={e.titulo} bajada={e.bajada} ap={ap(e.desde)} chica={e.chica} />;
   }
   if (e.clase === 'cifra') {
-    return <TarjetaCifra cifra={e.cifra} bajada={e.bajada} ap={ap(e.desde)} />;
+    // la cifra no aparece hecha: cuenta desde cero en tres cuartos de segundo
+    return <TarjetaCifra cifra={e.cifra} bajada={e.bajada} ap={ap(e.desde)}
+                         cuenta={avance(t, e.desde, 0.75)} />;
   }
   if (e.clase === 'check') {
     return <Checklist items={e.items.map((i) => ({texto: i.texto, ap: ap(i.desde)}))} />;
   }
-  const a = ap(e.desde);
   return (
-    <div style={{opacity: a, transform: `translateY(${(1 - a) * 10}px)`}}>
-      <Titulo t={e.t} fondo={sobre ? 'sobre' : fondo} tam={e.tam ?? (sobre ? 34 : 56)}
-              alinear={sobre ? 'left' : 'center'} />
-    </div>
+    <Titulo t={e.t} fondo={sobre ? 'sobre' : fondo} tam={e.tam ?? (sobre ? 34 : 56)}
+            alinear={sobre ? 'left' : 'center'} ahora={t} fps={fps} />
   );
 };
 
@@ -114,7 +113,12 @@ const Sobre: React.FC<{e: Extract<Escena, {tipo: 'sobre'}>; t: number}> = ({e, t
 const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: number}> = ({e, t, dur}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const ap = asoma(f - 2, fps);
+  // el dibujo tarda segundos en completarse, no milisegundos: el anillo se
+  // llena, la semana se va marcando día por día
+  const d = e.dibujo;
+  const ap = d ? avance(t, d.desde ?? e.desde, d.dur ?? 1.6) : 0;
+  // un empuje muy lento para que el cuadro nunca quede del todo quieto
+  const empuje = interpolate(f, [0, dur], [1, 1.035], {extrapolateRight: 'clamp'});
   return (
     <AbsoluteFill>
       <FondoEscena fondo={e.fondo} />
@@ -124,13 +128,20 @@ const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: numb
           alignItems: 'center',
           gap: 30,
           padding: '0 90px',
+          transform: `scale(${empuje})`,
           ...entrada(f, dur),
         }}
       >
-        {e.titular ? <Titulo t={e.titular} fondo={e.fondo} tam={e.tam ?? 56} /> : null}
-        {e.dibujo?.clase === 'anillo' ? <Anillo valor={e.dibujo.valor} ap={ap} fondo={e.fondo} /> : null}
-        {e.dibujo?.clase === 'abanico' ? <Abanico n={e.dibujo.n} ap={ap} /> : null}
-        {e.dibujo?.clase === 'semana' ? <Semana ap={ap} /> : null}
+        {e.titular ? <Titulo t={e.titular} fondo={e.fondo} tam={e.tam ?? 56} ahora={t} fps={fps} /> : null}
+        {d ? (
+          // el dibujo no se queda esperando apagado: entra en su momento
+          <div style={{opacity: Math.min(1, entra(t, d.desde ?? e.desde, fps)),
+                       transform: `scale(${0.92 + 0.08 * Math.min(1, entra(t, d.desde ?? e.desde, fps))})`}}>
+            {d.clase === 'anillo' ? <Anillo valor={d.valor} ap={ap} fondo={e.fondo} /> : null}
+            {d.clase === 'abanico' ? <Abanico n={d.n} ap={ap} /> : null}
+            {d.clase === 'semana' ? <Semana ap={ap} /> : null}
+          </div>
+        ) : null}
         {e.elementos?.length ? (
           <div style={{display: 'flex', gap: 34, alignItems: 'flex-start'}}>
             {e.elementos.map((el, i) => (
@@ -140,6 +151,36 @@ const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: numb
         ) : null}
       </AbsoluteFill>
     </AbsoluteFill>
+  );
+};
+
+/** Un whoosh por cada elemento que entra, bien por debajo de la voz. */
+const Sonidos: React.FC<{escenas: Escena[]; desde: number}> = ({escenas, desde}) => {
+  const {fps} = useVideoConfig();
+  const golpes: number[] = [];
+  for (const e of escenas) {
+    if (e.tipo === 'pleno') {
+      golpes.push(e.desde);
+      if (e.titular?.tClave) golpes.push(e.titular.tClave);
+      if (e.dibujo?.desde) golpes.push(e.dibujo.desde);
+    }
+    const els = e.tipo === 'sobre' ? e.elementos : e.tipo === 'pleno' ? e.elementos ?? [] : [];
+    for (const el of els) {
+      if (el.clase === 'check') el.items.forEach((i) => golpes.push(i.desde));
+      else golpes.push(el.desde);
+    }
+  }
+  const unicos = [...new Set(golpes.map((g) => Math.round((g - desde) * fps)))]
+    .filter((f) => f >= 0)
+    .sort((a, b) => a - b);
+  return (
+    <>
+      {unicos.map((f, i) => (
+        <Sequence key={i} from={Math.max(0, f - 3)} durationInFrames={24} layout="none">
+          <Audio src={staticFile('sfx/whoosh-sube.wav')} volume={0.16} />
+        </Sequence>
+      ))}
+    </>
   );
 };
 
@@ -155,6 +196,7 @@ export const Vsl: React.FC<VslProps> = ({video, duracion, desde = 0, anchoToma =
   return (
     <AbsoluteFill style={{backgroundColor: '#0a0a0a'}}>
       <Toma video={video} desde={desde} recorte={camara?.recorte} anchoToma={anchoToma} />
+      <Sonidos escenas={escenas} desde={desde} />
       {escenas.map((e, i) => {
         if (e.tipo === 'camara') return null;
         const inicio = Math.round((e.desde - desde) * fps);
