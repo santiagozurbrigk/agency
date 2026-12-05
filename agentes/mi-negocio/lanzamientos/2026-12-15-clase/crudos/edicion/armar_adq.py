@@ -10,10 +10,13 @@ import numpy as np
 from PIL import Image
 D = os.path.dirname(os.path.abspath(__file__)) + '/'
 sys.path.insert(0, D)
-import plan_adq, panelar, regalos, flotante
+import plan_adq, panelar, regalos, flotante, cabeza
 
 ANTES, SOMBRA, AIRE, MARGEN = 0.15, 36, 40, 4
-ANCHO_TOPE, ANCHO_BAJO, Y_BAJO = 700, 880, 620
+ANCHO_TOPE, ANCHO_BAJO = 700, 940
+ANCHO_MINIMO = 480    # mas chica que esto no se lee
+ALTO_CARA = 210       # lo que baja la cara desde donde arranca la cabeza, de pie
+TOPE_SUBTITULO = 1250 # el subtitulo arranca cerca de 1270
 RAIZ_REGALOS = '/tmp/claude-0/-home-user-agency/820c4602-69d9-56db-a8ae-b79c2d679f09/scratchpad/regalos/'
 
 def norm(t):
@@ -25,29 +28,35 @@ def corte_de(base):
     import glob
     return sorted(glob.glob(D + f'reels/{base}/*-corte*.mp4'))[0]
 
-def cabeza_en(corte, t):
-    """en que fila arranca la cabeza, en el segundo t del corte"""
-    sal = '/tmp/_cab.jpg'
-    subprocess.run(['ffmpeg','-v','error','-y','-ss',str(round(t,2)),'-i',corte,
-                    '-frames:v','1','-q:v','4', sal], check=True)
-    a = np.array(Image.open(sal).convert('L')).astype(np.int16)
-    H, W = a.shape
-    centro = a[:, int(W*0.25):int(W*0.75)]
-    fondo = np.median(centro[:int(H*0.12)])
-    filas = (np.abs(centro - fondo) > 28).sum(1)
-    umbral = max(30, int(centro.shape[1]*0.06))
-    y = next((k for k in range(H) if filas[k:k+8].min() > umbral), None)
-    return y, W, H
+# la medicion ya esta hecha y guardada: una sola por creativo, la tipica
+_medidas = json.load(open(D + 'cabezas-adq.json')) if os.path.exists(D + 'cabezas-adq.json') else {}
+_fondos = {}
 
-def colocar(origen, destino, cabeza, W):
+def cabeza_en(corte, t):
+    """En que fila arranca la cabeza, sacando el fondo del set.
+
+    Comparar contra el borde de arriba del cuadro fallaba donde el fondo no es liso:
+    en el set de podcast daba y=224 cuando la cabeza arranca en 468, y la captura
+    terminaba tapandole la boca.
+    """
+    pref = os.path.basename(os.path.dirname(corte))[:2]
+    if pref in _medidas: return _medidas[pref], 1080, 1920
+    if corte not in _fondos: _fondos[corte] = cabeza.tipica(corte)
+    return _fondos[corte]
+
+def colocar(origen, destino, cab, W):
     """elige ancho y fila segun donde este la cabeza, y deja la tarjeta lista"""
     im = Image.open(origen); ratio = im.width / im.height
-    if cabeza and cabeza >= 430:                       # sentado: entra arriba
-        ancho = int(min(ANCHO_TOPE, (cabeza - AIRE - SOMBRA - MARGEN) * ratio))
-        y = MARGEN
-    else:                                              # de pie: debajo de la cara
-        ancho = ANCHO_BAJO
-        y = Y_BAJO
+    arriba = int((cab - AIRE - SOMBRA - MARGEN) * ratio) if cab else 0
+    if arriba >= ANCHO_MINIMO:
+        # flotando sobre la cabeza, que es lo aprobado
+        ancho, y = min(ANCHO_TOPE, arriba), MARGEN
+    else:
+        # de pie la cabeza arranca muy arriba y no entra nada legible encima, asi que
+        # va debajo de la cara, donde no la tapa ni llega al subtitulo
+        y = cab + ALTO_CARA
+        alto = TOPE_SUBTITULO - y - SOMBRA*2
+        ancho = min(ANCHO_BAJO, int(alto * ratio))
     ancho = max(360, min(ancho, W - 80))
     flotante.flotante(origen, destino, ancho)
     return y
@@ -66,8 +75,11 @@ def reloj(base):
         bordes.append(round(t, 3))
     return q, bordes, round(t, 3)
 
+MIN_CAPTURA = 2.6   # con 0,35 s de fundido a cada lado, menos que esto no se llega a ver
+
 def hasta_fin(bordes, t, tope=11):
-    return round(min(next((b for b in bordes if b > t + 0.2), t + tope) - 0.02, t + tope), 3)
+    fin = min(next((b for b in bordes if b > t + 0.2), t + tope) - 0.02, t + tope)
+    return round(max(fin, t + MIN_CAPTURA), 3)
 
 def armar(base):
     pref = base[:2]
@@ -94,7 +106,7 @@ def armar(base):
         arch = plan_adq.POR_CIFRA.get(cifra)
         if not arch or not os.path.exists(arch):
             notas.append(f"testimonio {cifra}: sin archivo"); continue
-        objetivo = norm(cifra)
+        objetivo = norm(plan_adq.ANCLA.get((pref, cifra), cifra))
         t0 = next((w['s'] for w in q if norm(w['w']) == objetivo), None)
         if t0 is None:
             notas.append(f"testimonio {cifra}: no lo dice asi en la grabacion"); continue

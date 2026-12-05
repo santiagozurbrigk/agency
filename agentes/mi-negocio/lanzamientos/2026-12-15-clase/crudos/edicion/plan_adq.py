@@ -33,3 +33,7 @@ TESTIMONIOS = {
 }
 # donde Manu YA muestra los regalos en el iPad o la notebook: no va tarjeta
 MUESTRA_REGALOS = {'10', '12', '13', '14', '15'}
+
+# Donde Manu dice la cifra distinto al guion, el ancla va a mano: en el 27 dice "32%"
+# (el margen del alumno) y no "10,4", y en el 29 dice "43%" y nunca el monto.
+ANCLA = {('27', '10,4'): '32%', ('29', '1,7'): '43%'}

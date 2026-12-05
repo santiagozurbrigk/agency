@@ -62,12 +62,14 @@ def componer(carp):
         for i, c in enumerate(caps, 1):
             img = c['img'] if os.path.isabs(c['img']) else D + c['img']
             dur = round(c['out'] - c['in'], 3)
+            # en una ventana corta, 0,35 s de fundido a cada lado se comen casi todo
+            fade = round(min(FADE, max(0.12, (dur - 0.8)/2)), 3)
             entradas += ['-loop', '1', '-t', f'{dur}', '-i', img]
             ancho = info(img)[0]
             x = (W - ancho)//2 + 36
             filtros.append(
-                f"[{i}:v]format=rgba,fade=t=in:st=0:d={FADE}:alpha=1,"
-                f"fade=t=out:st={round(dur-FADE,3)}:d={FADE}:alpha=1,"
+                f"[{i}:v]format=rgba,fade=t=in:st=0:d={fade}:alpha=1,"
+                f"fade=t=out:st={round(dur-fade,3)}:d={fade}:alpha=1,"
                 f"setpts=PTS-STARTPTS+{c['in']}/TB[p{i}]")
             filtros.append(
                 f"[{etiqueta}][p{i}]overlay=x={x}:y={c.get('y',4)}:eval=init:"

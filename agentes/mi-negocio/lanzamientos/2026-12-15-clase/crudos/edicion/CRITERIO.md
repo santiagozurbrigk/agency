@@ -176,7 +176,27 @@ esa pausa se queda. Cuesta cerca de un segundo por creativo y evita el tartamude
 Con el piso, los 22 quedan en 2,7 a 3,2 s de tramo promedio, que es la misma densidad
 del 07 aprobado (2,98 s).
 
-## 4c. Dónde va cada captura
+## 4c. Dónde va cada captura · medir la cabeza con el fondo sacado
+
+**Medir contra el borde de arriba del cuadro solo sirve con fondo liso.** En el set de
+podcast hay estantes y plantas: el detector devolvía y=224 cuando la cabeza arranca en
+468, la regla lo tomaba por un plano de pie y mandaba la captura abajo, justo sobre la
+boca. Se ve en el crudo 13 y el 14 de la primera tanda.
+
+El tono de piel tampoco sirve: la pared naranja del set pasa el test y da la cara
+ocupando el cuadro entero.
+
+**Lo que funciona: sacar el fondo.** El set no se mueve y Manu sí, así que la mediana de
+una docena de cuadros es el fondo, y lo que se despega de esa mediana es él
+(`cabeza.py`). Y la medición va **una sola vez por creativo, como mediana de diez
+momentos**: en un cuadro suelto una mano levantada queda más arriba que la cabeza y el
+detector la toma a ella. De paso la tarjeta queda a la misma altura en todo el video, que
+se ve mejor que si saltara de una captura a otra.
+
+Medido así, los 22 de adquisición dan la cabeza entre y=258 y y=624, no entre 195 y 490
+como decía el método viejo. Está en `cabezas-adq.json`.
+
+## 4d. La regla de ubicación
 
 Los dashboards de alumno (1,47 de ratio) y los roadmaps de regalo (1,56) son altos: a un
 ancho legible no entran sobre la cabeza en el encuadre de pie. La regla, medida sobre el
