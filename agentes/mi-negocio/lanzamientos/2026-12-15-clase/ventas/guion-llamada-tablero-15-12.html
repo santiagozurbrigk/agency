@@ -12,7 +12,7 @@
    PICTURE: el propio flujo de la llamada, de la apertura a la etiqueta en GHL, con las ramas por respuesta.
    COLOUR and TYPE: tarjetas blancas con barra azul (lo que se dice en azul, indicaciones en naranja, decisiones en naranja claro, notas amarillas); Space Grotesk + Inter.
    LAYOUT: tablero infinito con arrastre y zoom; barra arriba con Editar, Copiar y Guardar; zoom abajo a la derecha. */
-:root{color-scheme:light dark;--board:light-dark(#f1f1ee,#15171b);--dot:light-dark(#d3d2cc,#2c3036);--card:light-dark(#fff,#1d2026);--ink:light-dark(#17191f,#eceef2);--mut:light-dark(#5d6472,#9aa2b1);--line:light-dark(#e1e2e6,#30343c);--acc:light-dark(#3557e0,#8aa2ff);--say:light-dark(#eef1fd,#1f2745);--dir:light-dark(#a3540f,#f0a95b);--dirbg:light-dark(#fff4e3,#2b2216);--dec:light-dark(#fff3ea,#2e2219);--decl:light-dark(#f2b48c,#7c4a26);--note:light-dark(#fff6c9,#2e2912);--notel:light-dark(#e3c24a,#8a7420);--ok:light-dark(#1d8a52,#57d394);--edge:light-dark(#9aa0ab,#6b7280);--sh:light-dark(rgba(20,22,28,.08),rgba(0,0,0,.4));--h:"Space Grotesk",Inter,system-ui,sans-serif}
+:root{color-scheme:light dark;--board:light-dark(#f1f1ee,#15171b);--dot:light-dark(#d3d2cc,#2c3036);--card:light-dark(#fff,#1d2026);--ink:light-dark(#17191f,#eceef2);--mut:light-dark(#5d6472,#9aa2b1);--line:light-dark(#e1e2e6,#30343c);--acc:light-dark(#3557e0,#8aa2ff);--say:light-dark(#eef1fd,#1f2745);--dir:light-dark(#a3540f,#f0a95b);--dirbg:light-dark(#fff4e3,#2b2216);--dec:light-dark(#fff3ea,#2e2219);--decl:light-dark(#f2b48c,#7c4a26);--note:light-dark(#fff6c9,#2e2912);--notel:light-dark(#e3c24a,#8a7420);--ok:light-dark(#1d8a52,#57d394);--edge:light-dark(#6f7685,#8f98a8);--sh:light-dark(rgba(20,22,28,.08),rgba(0,0,0,.4));--h:"Space Grotesk",Inter,system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
@@ -69,13 +69,13 @@ body.edit .addl{display:block}
 </head>
 <body>
 <div id="ui">
-<div id="vp" aria-label="Tablero del guion. Arrastrá para moverte; Ctrl más rueda o pellizcar para hacer zoom."><div id="world"><svg id="edges"></svg></div></div>
+<div id="vp" aria-label="Tablero del guion. Arrastrá para moverte; la ruedita o pellizcar hace zoom."><div id="world"><svg id="edges"></svg></div></div>
 <div class="bar">
 <div class="panel"><span><b>Guion de llamada en frío · martes 15</b><small>Clase de Manu Dominguez · para setters</small></span><button class="btn" id="bEdit" type="button">Editar</button><button class="btn" id="bCopy" type="button">Copiar guion</button></div>
 <div class="panel ebar"><button class="btn pri" id="bSave" type="button" disabled>Guardar cambios</button><button class="btn" id="bDiscard" type="button" disabled>Descartar</button><span class="status" id="st">Hacé clic en cualquier texto para cambiarlo.</span></div>
 </div>
 <div class="zoom"><button type="button" id="zIn" aria-label="Acercar">+</button><button type="button" id="zOut" aria-label="Alejar">−</button><button type="button" id="zFit" aria-label="Ver todo el ancho">⤢</button><span id="pct">100%</span></div>
-<div class="hint">Arrastrá para moverte · Ctrl + rueda o pellizcá para el zoom</div>
+<div class="hint">Ruedita: zoom · Arrastrá para moverte</div>
 <div class="toast" id="toast"><span id="tMsg"></span><button class="btn" id="tYes" type="button">Recuperar</button><button class="btn" id="tNo" type="button">Descartar</button></div>
 </div>
 <script type="application/json" id="data">{"nodes":[
@@ -87,9 +87,9 @@ body.edit .addl{display:block}
 {"id":"d4","type":"dec","row":4,"x":760,"head":"Decisión","title":"¿Qué puso en el formulario?","items":[{"k":"text","t":"Si puso cualquier monto en Meta, ya está pautando, y eso da a entender que tiene una marca vendiendo. No le preguntes si está por arrancar: confirmalo."}]},
 {"id":"meta","row":5,"x":380,"head":"Invierte en Meta","title":"Confirmás que tiene marca","items":[{"k":"say","t":"¿Y eso lo invertís en tu propia marca?"},{"k":"dir","t":"No: pauta para un cliente, trabaja en una agencia o la marca es de otro."}]},
 {"id":"cero","row":5,"x":1140,"head":"Puso «0, todavía no tengo marca»","title":"Confirmás que sigue sin marca","items":[{"k":"say","t":"Pusiste que todavía no tenés marca. ¿Sigue así, o ya arrancaste con algo?"}]},
-{"id":"arranca","row":6,"x":380,"head":"Bloque 3 · A","title":"Está por arrancar","items":[{"k":"q","t":"¿Y a qué te dedicás hoy en día?"},{"k":"q","t":"¿Y cómo te va con eso?"},{"k":"q","t":"¿Y qué fue lo que te llamó la atención del ecommerce?"},{"k":"q","t":"¿Hay algún objetivo puntual que tengas en mente, o es solamente poder arrancar?"},{"k":"dir","t":"La 2 solo si con la profesión no te queda claro. Con la profesión la gente es más honesta que con «cuánto podés invertir»."}]},
-{"id":"marca","row":6,"x":1140,"head":"Bloque 3 · B","title":"Ya tiene marca","items":[{"k":"q","t":"¿Qué vendés? ¿Y por dónde: tienda propia, Mercado Libre?"},{"k":"q","t":"¿Y cada cuánto se le termina el producto a tu cliente?"},{"k":"q","t":"¿Y cuánto vienen facturando por mes, más o menos?"},{"k":"q","t":"¿Qué es lo que más te está trabando hoy?"},{"k":"dir","t":"Que tiene marca ya lo sabés porque pauta: acá confirmás qué vende y si es un consumible químico. Cada cuánto se le termina el producto es el dato que no te podés ir sin tener."}]},
-{"id":"noecom","type":"note","row":6,"float":true,"x":0,"w":340,"head":"Corte","title":"Si no sabe qué es un ecommerce","items":[{"k":"text","t":"«¿Qué es Shopify?», «no tengo idea de esto»: cortás ahí y vas al Bloque 5, mandarlo a la clase."}]},
+{"id":"arranca","row":6,"x":1140,"head":"Bloque 3 · A","title":"Está por arrancar","items":[{"k":"q","t":"¿Y a qué te dedicás hoy en día?"},{"k":"q","t":"¿Y cómo te va con eso?"},{"k":"q","t":"¿Y qué fue lo que te llamó la atención del ecommerce?"},{"k":"q","t":"¿Hay algún objetivo puntual que tengas en mente, o es solamente poder arrancar?"},{"k":"dir","t":"La 2 solo si con la profesión no te queda claro. Con la profesión la gente es más honesta que con «cuánto podés invertir»."}]},
+{"id":"marca","row":6,"x":380,"head":"Bloque 3 · B","title":"Ya tiene marca","items":[{"k":"q","t":"¿Qué vendés? ¿Y por dónde: tienda propia, Mercado Libre?"},{"k":"q","t":"¿Y cada cuánto se le termina el producto a tu cliente?"},{"k":"q","t":"¿Y cuánto vienen facturando por mes, más o menos?"},{"k":"q","t":"¿Qué es lo que más te está trabando hoy?"},{"k":"dir","t":"Que tiene marca ya lo sabés porque pauta: acá confirmás qué vende y si es un consumible químico. Cada cuánto se le termina el producto es el dato que no te podés ir sin tener."}]},
+{"id":"noecom","type":"note","row":6,"float":true,"x":1560,"w":340,"head":"Corte","title":"Si no sabe qué es un ecommerce","items":[{"k":"text","t":"«¿Qué es Shopify?», «no tengo idea de esto»: cortás ahí y vas al Bloque 5, mandarlo a la clase."}]},
 {"id":"d7","type":"dec","row":7,"x":760,"head":"Decisión","title":"¿Queda claro si tiene con qué?","items":[{"k":"text","t":"Claro: «soy contador, tengo mi estudio, me va bien», o tiene marca e invierte 100 dólares por día o más en Meta."},{"k":"text","t":"No claro: estudiante, empleado que «más o menos», «depende del mes», o tiene marca y no larga números."}]},
 {"id":"plata","row":8,"x":1140,"head":"Solo si no queda claro","title":"La pregunta de plata, camuflada","items":[{"k":"dir","t":"Si está por arrancar:"},{"k":"say","t":"Ok, y solo para entender, ¿hoy tenés algún presupuesto para arrancar? Me refiero a lo que sería el producto, el primer stock y la pauta, ¿o estás arrancando completamente de cero?"},{"k":"dir","t":"Si dice que tiene algo:"},{"k":"say","t":"Ok, y para saber cuál de los regalos se adapta más a vos, porque tenemos regalos distintos según desde dónde arranca cada uno, ¿cuánto sería más o menos lo que tenés hoy? ¿En pesos o en dólares?"},{"k":"dir","t":"Si tiene marca y no larga números:"},{"k":"say","t":"Y para saber cuál de los regalos te sirve más, porque no es lo mismo una marca que factura 5 palos que una que factura 50: ¿más o menos cuánto están facturando por mes?"}]},
 {"id":"urg","row":9,"x":760,"head":"Bloque 3 · La última, siempre","title":"La urgencia","items":[{"k":"say","t":"Ok, solo para entender: ¿es algo que querés resolver ya, o primero querés ver información antes de arrancar?"},{"k":"dir","t":"Si dice «ya», le preguntás «¿por qué ahora?» y lo anotás textual para el closer."}]},
@@ -103,8 +103,8 @@ body.edit .addl{display:block}
 "edges":[
 {"from":"start","to":"b1"},{"from":"b1","to":"b2"},{"from":"b2","to":"b3"},{"from":"b3","to":"d4"},
 {"from":"d4","to":"meta","label":"Invierte en Meta"},{"from":"d4","to":"cero","label":"«0, todavía no tengo marca»"},
-{"from":"meta","to":"marca","label":"Sí, es mi marca","at":0.2},{"from":"meta","to":"arranca","label":"No"},
-{"from":"cero","to":"arranca","label":"Sigue sin marca","at":0.33},{"from":"cero","to":"marca","label":"Ya arrancó"},
+{"from":"meta","to":"marca","label":"Sí, es mi marca"},{"from":"meta","to":"arranca","label":"No","at":0.22},
+{"from":"cero","to":"arranca","label":"Sigue sin marca"},{"from":"cero","to":"marca","label":"Ya arrancó","at":0.22},
 {"from":"arranca","to":"noecom"},
 {"from":"arranca","to":"d7"},{"from":"marca","to":"d7"},
 {"from":"d7","to":"urg","label":"Queda claro"},{"from":"d7","to":"plata","label":"No queda claro"},{"from":"plata","to":"urg"},
@@ -125,7 +125,7 @@ const SAVED_JSON = $('#data').textContent;
 const SAVED = JSON.parse(SAVED_JSON);
 const KEY = 'guion-llamada-1512-borrador';
 const KINDS = { say: 'Lo que dice', dir: 'Indicación', q: 'Pregunta', text: 'Texto' };
-const GAP = 110, TOP = 40, W0 = 360;
+const GAP = 150, TOP = 40, W0 = 360;
 const world = $('#world'), vp = $('#vp'), svg = $('#edges');
 const t0 = document.createElement('div'); t0.contentEditable = 'plaintext-only';
 const PLAIN = t0.contentEditable === 'plaintext-only' ? 'plaintext-only' : 'true';
@@ -191,27 +191,54 @@ function layout() {
   drawEdges();
 }
 
-function bez(p, t) { const u = 1 - t; return [0, 1].map(k => u*u*u*p[0][k] + 3*u*u*t*p[1][k] + 3*u*t*t*p[2][k] + t*t*t*p[3][k]); }
+function roundPath(pts, r) {
+  let d = 'M' + pts[0][0] + ' ' + pts[0][1];
+  for (let i = 1; i < pts.length - 1; i++) {
+    const [px, py] = pts[i - 1], [x, y] = pts[i], [nx, ny] = pts[i + 1];
+    const l1 = Math.hypot(x - px, y - py), l2 = Math.hypot(nx - x, ny - y), k = Math.min(r, l1 / 2, l2 / 2);
+    if (k < 1) { d += 'L' + x + ' ' + y; continue; }
+    d += 'L' + (x - (x - px) / l1 * k) + ' ' + (y - (y - py) / l1 * k) + 'Q' + x + ' ' + y + ' ' + (x + (nx - x) / l2 * k) + ' ' + (y + (ny - y) / l2 * k);
+  }
+  const L = pts[pts.length - 1]; return d + 'L' + L[0] + ' ' + L[1];
+}
 
 function drawEdges() {
   svg.setAttribute('width', boardW); svg.setAttribute('height', boardH);
-  let html = '<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--edge)"/></marker></defs>';
-  S.edges.forEach((e, i) => {
-    if (!node(e.from) || !node(e.to)) return;
-    const a = box(e.from), b = box(e.to); let p;
-    if (b.y >= a.y + a.h - 2) {
-      const sx = a.x + a.w / 2, sy = a.y + a.h, tx = b.x + b.w / 2, ty = b.y - 2, k = Math.max(40, (ty - sy) / 2);
-      p = [[sx, sy], [sx, sy + k], [tx, ty - k], [tx, ty]];
-    } else if (b.x + b.w <= a.x) {
-      const sy = a.y + 40, ty = b.y + 40, k = Math.max(30, (a.x - b.x - b.w) / 2);
-      p = [[a.x, sy], [a.x - k, sy], [b.x + b.w + k, ty], [b.x + b.w + 2, ty]];
-    } else {
-      const sy = a.y + 40, ty = b.y + 40, k = Math.max(30, (b.x - a.x - a.w) / 2);
-      p = [[a.x + a.w, sy], [a.x + a.w + k, sy], [b.x - k, ty], [b.x - 2, ty]];
+  let html = '<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L9 5L0 9z" style="fill:var(--edge)"/></marker></defs>';
+  const B = {}; S.nodes.forEach(n => { B[n.id] = box(n.id); });
+  const E = S.edges.map((e, i) => ({ e, i })).filter(o => B[o.e.from] && B[o.e.to]);
+  E.forEach(o => { const a = B[o.e.from], b = B[o.e.to]; o.down = b.y >= a.y + a.h - 2; });
+  // puertos: varias flechas que salen o entran por el mismo lado se reparten a lo ancho
+  const port = (list, key, other) => {
+    const g = {};
+    list.forEach(o => { (g[o.e[key]] = g[o.e[key]] || []).push(o); });
+    for (const id in g) {
+      const arr = g[id].sort((p, q) => (B[p.e[other]].x + B[p.e[other]].w / 2) - (B[q.e[other]].x + B[q.e[other]].w / 2)), bx = B[id];
+      arr.forEach((o, k) => { o[key + 'X'] = Math.round(bx.x + bx.w * (k + 1) / (arr.length + 1)); });
     }
-    html += '<path d="M' + p[0] + 'C' + p[1] + ' ' + p[2] + ' ' + p[3] + '" fill="none" style="stroke:var(--edge)" stroke-width="2" marker-end="url(#ah)"/>';
+  };
+  const D = E.filter(o => o.down); port(D, 'from', 'to'); port(D, 'to', 'from');
+  // carriles: las flechas que doblan en el mismo hueco van a alturas distintas
+  const lanes = {};
+  D.forEach(o => { if (o.fromX !== o.toX) (lanes[B[o.e.to].y] = lanes[B[o.e.to].y] || []).push(o); });
+  for (const y in lanes) { const arr = lanes[y]; arr.forEach((o, k) => { o.lane = +y - GAP / 2 + (k - (arr.length - 1) / 2) * 34; }); }
+  E.forEach(({ e, i, down, fromX, toX, lane }) => {
+    const a = B[e.from], b = B[e.to]; let pts, lab;
+    if (down) {
+      const sy = a.y + a.h, ty = b.y - 3;
+      if (fromX === toX) { pts = [[fromX, sy], [fromX, ty]]; lab = [fromX, (sy + ty) / 2]; }
+      else {
+        pts = [[fromX, sy], [fromX, lane], [toX, lane], [toX, ty]];
+        const t = e.at || 0.5; lab = [fromX + (toX - fromX) * t, lane];
+      }
+    } else {
+      const left = b.x + b.w <= a.x, y = Math.max(a.y, b.y) + 40;
+      const sx = left ? a.x : a.x + a.w, tx = left ? b.x + b.w + 3 : b.x - 3;
+      pts = [[sx, y], [tx, y]]; lab = [(sx + tx) / 2, y];
+    }
+    html += '<path d="' + roundPath(pts, 14) + '" fill="none" style="stroke:var(--edge)" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah)"/>';
     const l = world.querySelector('.el[data-e="' + i + '"]');
-    if (l) { const m = bez(p, e.at || 0.5); l.style.left = m[0] + 'px'; l.style.top = m[1] + 'px'; }
+    if (l) { l.style.left = lab[0] + 'px'; l.style.top = lab[1] + 'px'; }
   });
   svg.innerHTML = html;
 }
@@ -245,8 +272,8 @@ const up = e => { P.delete(e.pointerId); if (!P.size) vp.classList.remove('drag'
 vp.addEventListener('pointerup', up); vp.addEventListener('pointercancel', up);
 vp.addEventListener('wheel', e => {
   e.preventDefault();
-  if (e.ctrlKey || e.metaKey) zoomAt(Math.exp(-e.deltaY * 0.01), e.clientX, e.clientY);
-  else { V.x -= e.deltaX; V.y -= e.deltaY; apply(); }
+  const dy = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? 400 : 1);
+  zoomAt(Math.exp(-dy * (e.ctrlKey ? 0.01 : 0.0015)), e.clientX, e.clientY);
 }, { passive: false });
 $('#zIn').addEventListener('click', () => zoomAt(1.2, innerWidth / 2, innerHeight / 2));
 $('#zOut').addEventListener('click', () => zoomAt(1 / 1.2, innerWidth / 2, innerHeight / 2));
