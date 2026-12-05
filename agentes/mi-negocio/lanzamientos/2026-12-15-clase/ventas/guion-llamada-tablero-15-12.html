@@ -40,12 +40,17 @@ body{background:var(--board);color:var(--ink);font:15px/1.5 Inter,system-ui,-app
 .n.note .it.text .tx,.n.dec .it.text .tx{font-size:14.5px}
 .el{position:absolute;transform:translate(-50%,-50%);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 11px;font:600 12.5px/1.35 Inter,system-ui,sans-serif;color:var(--ink);max-width:230px;text-align:center;box-shadow:0 1px 4px var(--sh);outline:none;white-space:pre-wrap}
 .tools{display:none}
-.n:focus-within .tools{display:flex;gap:4px;justify-content:flex-end;margin-top:3px}
+.n:focus-within .tools{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end;margin-top:3px}
 [data-ed]{cursor:text;border-radius:6px}
 [data-ed]:hover{box-shadow:0 0 0 1px var(--acc)}
 [data-ed]:focus{box-shadow:0 0 0 2px var(--acc)}
 [data-ed]:empty::before{content:"Escribí acá";color:var(--mut)}
 .tools button,.tools select,.addl{font:500 12px Inter,system-ui,sans-serif;color:var(--mut);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:2px 8px;cursor:pointer;min-height:28px}
+.tools button{white-space:nowrap}
+.ac{margin-top:5px;background:var(--note);border-left:3px solid var(--notel);border-radius:0 6px 6px 0;padding:4px 8px;font-size:13.5px}
+.it.q .ac{margin-left:30px}
+.ac b{display:block;font:600 11px Inter,system-ui,sans-serif;color:var(--dir);text-transform:uppercase;letter-spacing:.04em}
+.ac .tx{color:var(--ink)}
 .addl{display:none;margin-top:10px;width:100%;border-style:dashed}
 .n:focus-within .addl{display:block}
 .bar{position:fixed;left:12px;top:12px;right:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;pointer-events:none;z-index:5}
@@ -149,12 +154,14 @@ function render() {
       const w = mk('div', 'it ' + it.k);
       const tx = mk('span', 'tx', it.t); tx.dataset.ed = 'item'; tx.dataset.i = i;
       if (it.k === 'q') { const r = mk('div', 'row'); r.append(mk('span', 'num', String(++qn)), tx); w.append(r); } else w.append(tx);
+      if (it.n != null) { const ac = mk('div', 'ac'); ac.append(mk('b', null, 'Aclaración')); const nt = mk('span', 'tx', it.n); nt.dataset.ed = 'note'; nt.dataset.i = i; ac.append(nt); w.append(ac); }
       const tools = mk('div', 'tools');
       const sel = mk('select'); sel.setAttribute('aria-label', 'Tipo de línea'); sel.dataset.i = i;
       for (const k in KINDS) { const o = mk('option', null, KINDS[k]); o.value = k; if (k === it.k) o.selected = true; sel.append(o); }
       const add = mk('button', null, '+ Línea'); add.type = 'button'; add.dataset.act = 'add'; add.dataset.i = i; add.setAttribute('aria-label', 'Agregar una línea abajo');
       const del = mk('button', null, 'Borrar'); del.type = 'button'; del.dataset.act = 'del'; del.dataset.i = i;
-      tools.append(sel, add, del); w.append(tools); d.append(w);
+      const acb = mk('button', null, it.n != null ? '− Aclaración' : '+ Aclaración'); acb.type = 'button'; acb.dataset.act = 'note'; acb.dataset.i = i;
+      tools.append(sel, acb, add, del); w.append(tools); d.append(w);
     });
     const addl = mk('button', 'addl', '+ Agregar línea al final'); addl.type = 'button'; addl.dataset.act = 'end'; d.append(addl);
     world.append(d);
@@ -299,7 +306,7 @@ world.addEventListener('input', e => {
   const el = e.target.closest('[data-ed]'); if (!el) return;
   const kind = el.dataset.ed, v = readText(el);
   if (kind === 'label') S.edges[+el.dataset.e].label = v;
-  else { const n = node(el.closest('.n').dataset.id); if (kind === 'head') n.head = v; else if (kind === 'title') n.title = v; else n.items[+el.dataset.i].t = v; }
+  else { const n = node(el.closest('.n').dataset.id); if (kind === 'head') n.head = v; else if (kind === 'title') n.title = v; else if (kind === 'note') n.items[+el.dataset.i].n = v; else n.items[+el.dataset.i].t = v; }
   markDirty(); relayout();
 });
 world.addEventListener('paste', e => {
@@ -311,6 +318,11 @@ world.addEventListener('click', e => {
   const b = e.target.closest('button[data-act]'); if (!b) return;
   const id = b.closest('.n').dataset.id, n = node(id), i = +b.dataset.i;
   if (b.dataset.act === 'add') { n.items.splice(i + 1, 0, { k: n.items[i].k, t: '' }); markDirty(); render(); focusItem(id, i + 1); }
+  else if (b.dataset.act === 'note') {
+    const it = n.items[i];
+    if (it.n != null) { delete it.n; markDirty(); render(); }
+    else { it.n = ''; markDirty(); render(); const t = world.querySelector('.n[data-id="' + id + '"] [data-ed="note"][data-i="' + i + '"]'); if (t) t.focus(); }
+  }
   else if (b.dataset.act === 'del') { n.items.splice(i, 1); markDirty(); render(); }
   else if (b.dataset.act === 'end') { n.items.push({ k: 'text', t: '' }); markDirty(); render(); focusItem(id, n.items.length - 1); }
 });
@@ -346,7 +358,7 @@ $('#bSave').addEventListener('click', async () => {
 $('#bCopy').addEventListener('click', async () => {
   const out = S.nodes.map(n => {
     let q = 0;
-    const lines = n.items.map(it => it.k === 'say' ? '«' + it.t + '»' : it.k === 'dir' ? '(' + it.t + ')' : it.k === 'q' ? (++q) + '. ' + it.t : it.t);
+    const lines = n.items.map(it => (it.k === 'say' ? '«' + it.t + '»' : it.k === 'dir' ? '(' + it.t + ')' : it.k === 'q' ? (++q) + '. ' + it.t : it.t) + (it.n ? '\n   Aclaración: ' + it.n : ''));
     return [(n.head ? n.head + ' · ' : '') + n.title].concat(lines).join('\n');
   }).join('\n\n');
   try { await navigator.clipboard.writeText(out); $('#bCopy').textContent = 'Copiado'; }
