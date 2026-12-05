@@ -131,7 +131,9 @@ export const EscenaCifra: React.FC<{
   );
 };
 
-export type Tarjeta = {icono: string; titulo: string; bajada?: string; veredicto?: string};
+export type Tarjeta = {icono: string; titulo: string; bajada?: string; veredicto?: string;
+  /** segundo del cortado en que Manu la nombra; si no está, entra escalonada */
+  desde?: number};
 
 /** Las tarjetas con ícono, como «Tu contenido / NO VENDE» de la referencia.
  *  Entran una después de otra, no todas juntas. */
@@ -148,11 +150,14 @@ export const EscenaTarjetas: React.FC<{
   return (
     <AbsoluteFill>
       <FondoEscena fondo={fondo} />
-      <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', gap: 44, ...entrada(f, dur)}}>
+      <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', gap: 44, ...entrada(f, dur, 0)}}>
         {titulo ? <Frase linea={titulo} fondo={fondo} t={t} /> : null}
         <div style={{display: 'flex', gap: 40, alignItems: 'flex-start'}}>
           {items.map((it, i) => {
-            const ap = spring({frame: f - 8 - i * 9, fps, config: {damping: 15, mass: 0.7}});
+            // Cada tarjeta entra cuando la nombra, no todas juntas al arrancar.
+            const cuadro =
+              it.desde !== undefined ? (t - it.desde) * fps + 4 : f - 2 - i * 7;
+            const ap = spring({frame: cuadro, fps, config: {damping: 15, mass: 0.7}});
             return (
               <div
                 key={i}

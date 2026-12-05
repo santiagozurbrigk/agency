@@ -131,9 +131,9 @@ def construir(carpeta, video):
     # ------------------------------------------------------------------ 0:10
     # Los tres «sin». Cada tarjeta aparece cuando la nombra, no todas juntas.
     tarjetas(10.60, 15.40, 'oscuro', titulo=None, saltar=19, items=[
-        {'icono': 'producto',  'titulo': 'Sin depender',  'bajada': 'de un winner'},
-        {'icono': 'creativos', 'titulo': 'Sin renovar',   'bajada': 'creativos todos los días'},
-        {'icono': 'testeo',    'titulo': 'Sin testear',   'bajada': 'a ciegas'},
+        {'icono': 'producto',  'titulo': 'Sin depender',  'bajada': 'de un winner',             'desde': 10.66},
+        {'icono': 'creativos', 'titulo': 'Sin renovar',   'bajada': 'creativos todos los días', 'desde': 12.21},
+        {'icono': 'testeo',    'titulo': 'Sin testear',   'bajada': 'a ciegas',                 'desde': 13.91},
     ])
     texto(15.40, 18.70, 'oscuro', [
         ('chico',   'Y lo más importante,'),
@@ -161,8 +161,8 @@ def construir(carpeta, video):
 
     # ------------------------------------------------------------------ 0:36
     tarjetas(36.40, 39.60, 'claro', titulo='sin importar,', saltar=12, items=[
-        {'icono': 'suscripcion', 'titulo': 'Arrancás',  'bajada': 'de cero'},
-        {'icono': 'dinero',      'titulo': 'Facturás',  'bajada': '50 millones al mes'},
+        {'icono': 'suscripcion', 'titulo': 'Arrancás',  'bajada': 'de cero',             'desde': 37.17},
+        {'icono': 'dinero',      'titulo': 'Facturás',  'bajada': '50 millones al mes', 'desde': 38.01},
     ])
     camara(39.60, 41.40, 'cerrado', saltar=10)
     texto(41.40, 43.40, 'oscuro', [
