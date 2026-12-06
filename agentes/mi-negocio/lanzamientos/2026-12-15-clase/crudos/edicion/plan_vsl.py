@@ -213,8 +213,11 @@ def construir(carpeta, video, variante='apertura1'):
           titular={'antes': 'lo mismo que hacen', 'clave': 'las marcas más grandes',
                    'despues': 'de Estados Unidos'},
           dibujo={'clase': 'marcas', 'en': 10, 'dur': 1.5, 'marcas': [
-              {'nombre': 'Grüns', 'dato': 'gomitas diarias'},
-              {'nombre': 'IM8',   'dato': 'suplemento diario'},
+              {'nombre': 'Grüns', 'dato': 'gomitas diarias',   'logo': 'logos/gruns.svg'},
+              {'nombre': 'IM8',   'dato': 'suplemento diario', 'logo': 'logos/im8.png'},
+              # AG1 bloquea todo pedido con 429 y el host del servicio de logos
+              # está vetado por la red de la sesión: va como tipografía hasta que
+              # aparezca el archivo
               {'nombre': 'AG1',   'dato': 'greens en polvo'},
           ]})
 

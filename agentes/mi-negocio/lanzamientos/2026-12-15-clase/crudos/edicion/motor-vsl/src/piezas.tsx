@@ -524,7 +524,7 @@ export const Barras: React.FC<{datos: {rot: string; valor: number; txt: string}[
 };
 
 /** Las marcas grandes: una tarjeta por marca con su nombre y su cifra. */
-export const Marcas: React.FC<{marcas: {nombre: string; dato: string}[]; ap: number; f: number}> = ({
+export const Marcas: React.FC<{marcas: {nombre: string; dato: string; logo?: string}[]; ap: number; f: number}> = ({
   marcas, ap, f,
 }) => (
   <div style={{display: 'flex', gap: 30, alignItems: 'center'}}>
@@ -543,8 +543,13 @@ export const Marcas: React.FC<{marcas: {nombre: string; dato: string}[]; ap: num
             display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10,
             minWidth: 262,
           }}>
-            <div style={{fontFamily: TIPO, fontSize: 46, fontWeight: 800,
-                         letterSpacing: '-0.03em', color: TINTA}}>{m.nombre}</div>
+            {m.logo ? (
+              <img src={m.logo} alt={m.nombre}
+                   style={{height: 52, width: 'auto', objectFit: 'contain', display: 'block'}} />
+            ) : (
+              <div style={{fontFamily: TIPO, fontSize: 46, fontWeight: 800,
+                           letterSpacing: '-0.03em', color: TINTA}}>{m.nombre}</div>
+            )}
             <div style={{height: 3, width: 54, background: NARANJA, opacity: 0.85}} />
             <div style={{fontFamily: TIPO, fontSize: 17, fontWeight: 600, color: NARANJA}}>{m.dato}</div>
           </div>

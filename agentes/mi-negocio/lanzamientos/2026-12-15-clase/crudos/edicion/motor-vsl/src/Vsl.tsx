@@ -14,7 +14,7 @@ export type Elemento =
 export type Dibujo = ({clase: 'anillo'; valor: string} | {clase: 'abanico'; n: number} | {clase: 'semana'} | {clase: 'flujo'} | {clase: 'cifraGrande'; simbolo?: string; cifra: string}
   | {clase: 'red'; nodos: string[]}
   | {clase: 'barras'; datos: {rot: string; valor: number; txt: string}[]}
-  | {clase: 'marcas'; marcas: {nombre: string; dato: string}[]}) & {
+  | {clase: 'marcas'; marcas: {nombre: string; dato: string; logo?: string}[]}) & {
   /** segundo en que arranca y cuántos segundos tarda en completarse */
   desde?: number;
   dur?: number;
@@ -186,7 +186,10 @@ const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: numb
                 : null}
               {d.clase === 'red' ? <Red nodos={d.nodos} ap={ap} f={f} /> : null}
               {d.clase === 'barras' ? <Barras datos={d.datos} ap={ap} f={f} /> : null}
-              {d.clase === 'marcas' ? <Marcas marcas={d.marcas} ap={ap} f={f} /> : null}
+              {d.clase === 'marcas'
+                ? <Marcas ap={ap} f={f}
+                          marcas={d.marcas.map((m) => ({...m, logo: m.logo ? staticFile(m.logo) : undefined}))} />
+                : null}
             </div>
           ) : null}
         </div>
