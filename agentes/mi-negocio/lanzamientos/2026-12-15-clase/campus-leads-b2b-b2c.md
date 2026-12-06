@@ -63,7 +63,7 @@ Cada landing hace **una pregunta distinta** al final del registro, y tocar una r
 | De 100 a 200 dólares | B2B **[DECIDIR]** | Sí |
 | De 200 a 500 · De 500 a 1.000 · Más de 1.000 dólares | B2B | Sí |
 
-Consecuencia: **todo el que entra por Lite queda B2C**, porque la pregunta de ahorro no distingue a un dueño de marca. Si uno de esos ya vende, lo corrige el SDR a mano (`segment_source = 'manual'`) o lo corrige la aplicación. En OS sí se detecta al B2C que entró por el anuncio equivocado.
+Consecuencia (confirmada): **todo el que entra por Lite queda B2C**, porque la pregunta de ahorro no distingue a un dueño de marca. Si uno de esos ya vende, lo corrige el SDR a mano (`segment_source = 'manual'`) o lo corrige la aplicación. En OS sí se detecta al B2C que entró por el anuncio equivocado.
 
 La landing ya manda el `segmento` calculado; la base lo recalcula si falta (3.3). Prioridad, de mayor a menor: **manual** (SDR o closer) → **aplicación** (facturación) → **registro**. Una fuente de menor prioridad nunca pisa a una mayor. Se guarda de dónde salió (`segment_source`).
 
@@ -107,21 +107,22 @@ create table landing_variants (
   landing_name text not null,            -- «A · Genesis Lite» | «B · Genesis OS»
   target_segment text check (target_segment in ('b2c','b2b')),
   headline text not null default '',     -- el titular, sin HTML
+  subheadline text not null default '',  -- la bajada, sin HTML (también cambia entre versiones)
   active boolean not null default true,
   primary key (launch_id, variant)
 );
 ```
 
-Carga del 15/12 (titulares de `mi-negocio/landing/index.html`, objeto `VERSIONES`):
+Carga del 15/12 (titulares y bajadas de `mi-negocio/landing/index.html`, objeto `VERSIONES`; si se cambia un texto en la landing, se cambia también acá):
 
-| variant | landing | target | headline |
-|---|---|---|---|
-| a1 | lite | b2c | Cómo llegar a tu primer millón por día estable con un ecommerce de químicos, sin perder plata en testeos a ciegas |
-| a2 | lite | b2c | Cómo llegar a tu primer millón por día estable con un ecommerce de químicos y vivir del ecom sin depender de un winner |
-| a3 | lite | b2c | Cómo llegar a tu primer millón por día estable con un ecommerce de químicos, con el modelo que en Argentina casi nadie usa |
-| b1 | os | b2b | Cómo escalar tu ecommerce de químicos a $100M por mes sin depender de renovar creativos todas las semanas |
-| b2 | os | b2b | Cómo escalar tu ecommerce de químicos a $100M por mes sin que el CPA te coma el margen |
-| b3 | os | b2b | Cómo escalar tu ecommerce de químicos a $100M por mes con el modelo que en Argentina casi nadie usa |
+| variant | landing | target | headline | subheadline |
+|---|---|---|---|---|
+| a1 | lite | b2c | Cómo llegar a tu primer millón por día estable con un ecommerce de químicos, sin perder plata en testeos a ciegas | Los químicos se terminan y se vuelven a comprar. Te muestro cómo elegir el producto con criterio y hacer que cada cliente te compre todos los meses: eso se llama modelo de suscripción. |
+| a2 | lite | b2c | Cómo llegar a tu primer millón por día estable con un ecommerce de químicos y vivir del ecom sin depender de un winner | Un químico se termina y hay que reponerlo. En vez de buscar clientes nuevos todos los días, hacés que el que ya te compró te vuelva a comprar solo, cada mes. Eso se llama modelo de suscripción, y te enseño a armarlo desde tu primer producto. |
+| a3 | lite | b2c | Cómo llegar a tu primer millón por día estable con un ecommerce de químicos, con el modelo que en Argentina casi nadie usa | Yo lo uso en mis marcas: 3.943 clientes me compran todos los meses y facturo $275M por mes con 40% de margen. Se llama modelo de suscripción, y te muestro paso a paso cómo aplicarlo desde tu primer producto. |
+| b1 | os | b2b | Cómo escalar tu ecommerce de químicos a $100M por mes sin depender de renovar creativos todas las semanas | Con clientes que te compran todos los meses: eso se llama modelo de suscripción. Y si ya tenés una base de clientes, ahí están tus primeros suscriptores. Te muestro el panel real de mis marcas. |
+| b2 | os | b2b | Cómo escalar tu ecommerce de químicos a $100M por mes sin que el CPA te coma el margen | Yo tengo $50.000 de CPA y facturo $275M por mes con 40% de margen. Me cierra porque cada cliente me compra todos los meses: el modelo de suscripción. Te muestro cómo pasar tu marca sin frenar lo que hoy vendés. |
+| b3 | os | b2b | Cómo escalar tu ecommerce de químicos a $100M por mes con el modelo que en Argentina casi nadie usa | Pasé de $60M a $275M por mes con 40% de margen, con 3.943 clientes que me compran todos los meses. Se llama modelo de suscripción, y ningún mentor en Argentina te lo muestra con sus propias marcas. |
 
 Sumá también una fila en `landing_tests`: `titulares-15-12`, «Lite y OS · 3 titulares cada una», tipo `test`, desde que se publiquen las landings.
 
@@ -175,13 +176,14 @@ $$;
 
 ### 4.2 Ficha del lead
 
-Un bloque **Origen y segmento** arriba de la línea de tiempo:
+Un bloque **Origen y segmento** arriba de la línea de tiempo (titular y bajada salen del catálogo 3.2 según `variant`):
 
 ```
 Segmento   B2B  · salió del registro (invierte De 200 a 500 dólares)   [Cambiar ▾]
 Respuesta  Invierte De 200 a 500 dólares por día en Meta  (en Lite: «Ahorro: Entre USD 1.000 y 3.000»)
 Landing    B · Genesis OS · versión b2
 Titular    «Cómo escalar tu ecommerce de químicos a $100M por mes sin que el CPA te coma el margen»
+Bajada     «Yo tengo $50.000 de CPA y facturo $275M por mes…»
 Llegó por  Anuncios de Meta · campaña / conjunto / anuncio (utm_campaign / utm_medium / utm_content)
 Fecha      Registro 07/12 21:14 · se registró 1 vez
 Carril     OS (sugerido por el segmento)                               [Cambiar ▾]
@@ -201,7 +203,7 @@ Dos tablas nuevas en el resumen de la clase del 15/12:
 | B · OS | | | | | | % B2B | | | | |
 | Total | | | | | | | | | | |
 
-**b) Por versión** (para elegir el titular ganador de cada landing): las mismas columnas, una fila por `a1`…`b3`, con el titular en el tooltip. Las visitas salen de `landing_visits.variant`; los registros, de `lead_launches.variant`.
+**b) Por versión** (para elegir el titular y la bajada ganadores dentro de cada landing): las mismas columnas, una fila por `a1`…`b3`, agrupadas por landing (Lite: a1–a3 · OS: b1–b3), con el titular y la bajada en el tooltip. Así se compara cada versión solo contra las de su mismo avatar. Las visitas salen de `landing_visits.variant`; los registros, de `lead_launches.variant`.
 
 Los cerrados y la caja salen de `sales_calls` y `payments` cruzados con `lead_launches` por `segment` y `landing`, igual que hoy por ciclo. Si `meta_ads_cache` permite unir por anuncio o campaña, se suma el **costo por registro por segmento**; si no, queda para después.
 
@@ -222,7 +224,7 @@ Los cerrados y la caja salen de `sales_calls` y `payments` cruzados con `lead_la
 ```
 
 - Lo mismo va al webhook de GHL: ya se puede etiquetar B2B/B2C y mandar mails distintos.
-- El píxel: `Lead` sale para las respuestas marcadas como Lead en cada landing (tablas de 2.2); `Optin`, para todos. **[DECIDIR]** el corte de Lite: hoy es «ahorro de USD 1.000 o más».
+- El píxel: `Lead` sale para las respuestas marcadas como Lead en cada landing (tablas de 2.2); `Optin`, para todos. Cortes confirmados: Lite, ahorro de USD 1.000 o más; OS, 100 USD/día o más.
 - La landing guarda `landing` y `segmento` en el navegador (`genesis_optin`), para que la aplicación los pueda mandar.
 
 **Falta:** `aplication.html` todavía no manda `launch_id`, `landing` ni `segmento` (depende de las decisiones 3 y 6).
@@ -245,7 +247,7 @@ Los pasos 1 y 2 tienen que estar antes de prender los anuncios del 15/12 (la lan
 | # | Qué | Propuesta |
 |---|---|---|
 | 1 | «De 100 a 200 dólares»: ¿B2B o B2C? | B2B (es el corte actual de «califica») |
-| 1b | Qué ahorro cuenta como Lead para Meta en Lite | USD 1.000 o más (así quedó en la landing) |
+| 1b | ~~Qué ahorro cuenta como Lead para Meta en Lite~~ | Confirmado: USD 1.000 o más. En OS, 100 USD/día o más |
 | 2 | Corte de facturación en la aplicación para B2B | Menos de 10M = B2C |
 | 3 | Mínimo de inversión de Lite en la aplicación | Hoy rechaza «Menos de USD 1.000» para todos |
 | 4 | ¿SDR distinto para B2B y B2C? | — |
