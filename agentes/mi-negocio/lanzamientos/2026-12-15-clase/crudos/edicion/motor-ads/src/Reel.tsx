@@ -48,6 +48,11 @@ export type Estilo = {
 
 export type ReelProps = {
   toma: string;
+  /** tramos en blanco y negro: el formato «objecion en B/N» arranca sin color
+   *  y pasa a color cuando Manu responde */
+  grises?: {t0: number; t1: number}[];
+  /** tramos donde el subtitulo se corre, para no tapar lo que se muestra */
+  subtitulosEn?: {t0: number; t1: number; y: number}[];
   duracion: number;
   segmentos: Segmento[];
   planos: Plano[];
@@ -171,7 +176,10 @@ const Subtitulo: React.FC<{p: ReelProps; t: number; plano: Plano['plano']}> = ({
   const e = p.estilo.subtitulos;
   const linea = p.lineas.find((l) => t >= l.t0 && t < l.t1);
   if (!linea) return null;
-  const y = plano === 'split' ? e.posicionSplit : e.posicionCam;
+  // en algunos tramos el subtitulo tapa lo que se esta mostrando (la pantalla
+  // de la notebook en el 10): ahi se corre a la altura que diga el anuncio
+  const corrido = (p.subtitulosEn || []).find((x) => t >= x.t0 && t < x.t1);
+  const y = corrido ? corrido.y : plano === 'split' ? e.posicionSplit : e.posicionCam;
   const borde = e.borde && e.grosorBorde > 0 ? `${e.grosorBorde}px ${e.borde}` : undefined;
   // La palabra que se está diciendo: la última que ya arrancó.
   let activa = -1;
@@ -271,6 +279,8 @@ export const Reel: React.FC<ReelProps> = (p) => {
   const desenfoque = Math.max(0, ...graficos.filter((g) => DESENFOCA[g.tipo]).map((g) => envolvente(t, g, G.entrada)));
   const tapa = graficos.some((g) => TAPA[g.tipo] && t >= g.t0 && t < g.t1);
 
+  const gris = (p.grises || []).some((g) => t >= g.t0 && t < g.t1);
+  const corrido = (p.subtitulosEn || []).find((x) => t >= x.t0 && t < x.t1);
   const plano = planoEn(p.planos, t);
   const z = p.zooms.find((x) => t >= x.t0 && t < x.t1);
   const zoom = z ? z.zoom : 1;
@@ -282,7 +292,12 @@ export const Reel: React.FC<ReelProps> = (p) => {
 
   return (
     <AbsoluteFill style={{background: e.split.fondo}}>
-      <AbsoluteFill style={desenfoque > 0 ? {filter: `blur(${desenfoque * G.desenfoque}px) brightness(${1 - desenfoque * G.oscurecer})`} : undefined}>
+      <AbsoluteFill style={{
+        filter: [
+          desenfoque > 0 ? `blur(${desenfoque * G.desenfoque}px) brightness(${1 - desenfoque * G.oscurecer})` : '',
+          gris ? 'grayscale(1) contrast(1.08)' : '',
+        ].filter(Boolean).join(' ') || undefined,
+      }}>
       {plano.plano === 'cam' && <Camara p={p} caja={{left: 0, top: 0, width: W, height: H}} zoom={zoom} origenX={origenX} origenY={origenY} />}
       {plano.plano === 'split' && (
         <>

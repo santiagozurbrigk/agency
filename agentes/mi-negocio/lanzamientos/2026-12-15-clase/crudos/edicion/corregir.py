@@ -112,7 +112,7 @@ PUNTUAL = {
         ('ya vivis de el e-commerce',   'ya vivís del e-commerce'),
         ('asi como tengo 3943 clientes', 'así como tengo 3.943 clientes'),
         ('para vivir del ecom de verdad','para vivir del ecom de verdad'),
-        ('porque son tus',              'porque son tuyos'),
+        ('porque son tus',              'porque son tuyos.'),
         ('winner y crees que',          'winner y creés que'),
         ('18 horas te dieron una clase gratis', '18 horas te doy una clase gratis'),
     ],
@@ -131,13 +131,20 @@ PUNTUAL = {
         ('si dejas de subir creativos',  'si dejás de subir creativos'),
     ],
     '26': [
+        ('un 40% de esto es gracias',   'un 40% de margen. Esto es gracias'),
         ('si asistis regalo el sistema','si asistís te regalo el sistema'),
         ('y te veo hoy',                'y te veo ahí'),
     ],
     '27': [
-        ('buscarlos completamente desde', 'buscarlos completamente desde cero'),
+        ('buscarlos completamente desde', 'buscarlos completamente desde cero.'),
         ('asi si asistis',              'así que si asistís'),
         ('seguramente apagas la campana','seguramente apagás la campaña'),
+    ],
+    '28': [
+        # escuchado con escuchar.py: dice «pasa al reves. Cada cliente se suma
+        # al anterior»; al subtitulo le faltaba la palabra y el punto, y por eso
+        # juntaba dos frases en un bloque
+        ('los meses pasa al cada cliente', 'los meses pasa al revés. Cada cliente'),
     ],
     '29': [
         ('hoy en dia yo tenes corriendo','hoy en día ya tenés corriendo'),

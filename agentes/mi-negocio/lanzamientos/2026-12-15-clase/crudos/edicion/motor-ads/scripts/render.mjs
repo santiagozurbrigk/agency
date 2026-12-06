@@ -146,6 +146,13 @@ if (!hook && !visualAlArranque && (planos[0]?.plano ?? "cam") === "cam") avisos.
 
 // 6. Subtítulos en líneas.
 const sub = estilo.subtitulos;
+// El bloque se cerraba SOLO por cantidad de palabras (3). Tres palabras largas
+// no entran en el ancho del cuadro: «aprendiste absolutamente nada» son 29
+// caracteres y el subtitulo se partia en dos lineas. Asi que tambien se cierra
+// por ancho. A 66 px en negrita entran unos 24 caracteres en 1080 de ancho.
+const MAX_LETRAS = sub.letrasPorLinea ?? 24;
+const anchoDe = (bloque) => bloque.reduce((n, x) => n + x.w.length + 1, -1);
+
 const lineas = [];
 let cur = [];
 const cerrar = () => {
@@ -154,15 +161,40 @@ const cerrar = () => {
 };
 quedan.forEach((w, k) => {
   const prev = quedan[k - 1];
-  if (cur.length && (cur.length >= sub.palabrasPorLinea || (prev && w.s - prev.e > 0.3))) cerrar();
-  cur.push({w: sub.sinPuntuacion === false ? w.w : w.w.replace(/[.,;:]+$/, ""), s: w.s, e: w.e});
+  const limpia = sub.sinPuntuacion === false ? w.w : w.w.replace(/[.,;:]+$/, "");
+  const noEntra = cur.length && anchoDe(cur) + 1 + limpia.length > MAX_LETRAS;
+  if (cur.length && (cur.length >= sub.palabrasPorLinea || noEntra || (prev && w.s - prev.e > 0.3))) cerrar();
+  cur.push({w: limpia, s: w.s, e: w.e});
   if (/[.?!]$/.test(w.w)) cerrar();
 });
 cerrar();
+
+// Una palabra corta sola en su bloque («de», «a») se lee como un parpadeo: se
+// junta con el bloque de al lado si ahi entra.
+for (let k = lineas.length - 1; k >= 0; k--) {
+  const L = lineas[k];
+  if (L.palabras.length > 1 || anchoDe(L.palabras) > 4) continue;
+  const antes = lineas[k - 1];
+  const despues = lineas[k + 1];
+  const cabeEnAntes = antes && anchoDe(antes.palabras) + 1 + anchoDe(L.palabras) <= MAX_LETRAS
+    && antes.palabras.length < sub.palabrasPorLinea;
+  const cabeEnDespues = despues && anchoDe(despues.palabras) + 1 + anchoDe(L.palabras) <= MAX_LETRAS
+    && despues.palabras.length < sub.palabrasPorLinea;
+  if (cabeEnAntes) {
+    antes.palabras = antes.palabras.concat(L.palabras);
+    antes.t1 = L.t1;
+    lineas.splice(k, 1);
+  } else if (cabeEnDespues) {
+    despues.palabras = L.palabras.concat(despues.palabras);
+    despues.t0 = L.t0;
+    lineas.splice(k, 1);
+  }
+}
 for (let k = 0; k < lineas.length - 1; k++) lineas[k].t1 = Math.min(lineas[k].t1, lineas[k + 1].t0);
 
 const cierre = {texto: ed.cierre?.texto ?? "15 de Diciembre", desde: duracionVoz};
-const props = {toma: ed.toma, duracion, duracionVoz, segmentos, planos, zooms, lineas, hook, cta, cierre, graficos, estilo};
+const props = {toma: ed.toma, duracion, duracionVoz, segmentos, planos, zooms, lineas, hook, cta, cierre,
+  grises: ed.grises || [], subtitulosEn: ed.subtitulosEn || [], graficos, estilo};
 const dirRender = path.join(carpeta, ".render");
 fs.mkdirSync(dirRender, {recursive: true});
 const fprops = path.join(dirRender, "props.json");
