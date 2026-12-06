@@ -241,10 +241,8 @@ def construir(carpeta, video, variante='apertura1'):
           dibujo={'clase': 'marcas', 'en': 10, 'dur': 1.5, 'marcas': [
               {'nombre': 'Grüns', 'dato': 'gomitas diarias',   'logo': 'logos/gruns.svg'},
               {'nombre': 'IM8',   'dato': 'suplemento diario', 'logo': 'logos/im8.png'},
-              # AG1 bloquea todo pedido con 429 y el host del servicio de logos
-              # está vetado por la red de la sesión: va como tipografía hasta que
-              # aparezca el archivo
-              {'nombre': 'AG1',   'dato': 'greens en polvo'},
+              {'nombre': 'AG1',   'dato': 'greens en polvo',
+               'logo': 'logos/ag1.png', 'cuadrado': True},
           ]})
 
     pleno('claro', saltar=17, en_titular=[0, 3, None, 5],
@@ -331,7 +329,8 @@ def construir(carpeta, video, variante='apertura1'):
     pleno('claro', saltar=13, tam=46, en_titular=[0, 8],
           titular={'antes': 'las tres', 'clave': 'venden por suscripción'},
           dibujo={'clase': 'marcas', 'en': 0, 'dur': 1.6, 'marcas': [
-              {'nombre': 'AG1',   'dato': 'greens en polvo'},
+              {'nombre': 'AG1',   'dato': 'greens en polvo',
+               'logo': 'logos/ag1.png', 'cuadrado': True},
               {'nombre': 'Grüns', 'dato': 'gomitas diarias',   'logo': 'logos/gruns.svg'},
               {'nombre': 'IM8',   'dato': 'suplemento diario', 'logo': 'logos/im8.png'},
           ]})
