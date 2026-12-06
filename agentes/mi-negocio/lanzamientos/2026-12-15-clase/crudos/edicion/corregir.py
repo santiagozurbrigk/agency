@@ -112,7 +112,7 @@ PUNTUAL = {
         ('ya vivis de el e-commerce',   'ya vivís del e-commerce'),
         ('asi como tengo 3943 clientes', 'así como tengo 3.943 clientes'),
         ('para vivir del ecom de verdad','para vivir del ecom de verdad'),
-        ('porque son tus',              'porque son tuyos.'),
+        ('porque son tuyos el martes',  'porque son tuyos. El martes'),
         ('winner y crees que',          'winner y creés que'),
         ('18 horas te dieron una clase gratis', '18 horas te doy una clase gratis'),
     ],
@@ -136,7 +136,7 @@ PUNTUAL = {
         ('y te veo hoy',                'y te veo ahí'),
     ],
     '27': [
-        ('buscarlos completamente desde', 'buscarlos completamente desde cero.'),
+        ('buscarlos completamente desde y asi como', 'buscarlos completamente desde cero. Y así como'),
         ('asi si asistis',              'así que si asistís'),
         ('seguramente apagas la campana','seguramente apagás la campaña'),
     ],
@@ -261,6 +261,12 @@ def corregir(pal, pref=None):
         pal = aplicar_frases(pal, PUNTUAL[pref], cambios)
     # 1b. frases generales
     out = aplicar_frases(pal, FRASE, cambios)
+    # 2z. seguro: una correccion que agrega palabras y cuya frase de busqueda es
+    # prefijo de su propio resultado duplica la palabra si se reaplica. Paso con
+    # «desde cero. cero» en el 27. Mejor que avise a que pase callado.
+    for i in range(1, len(out)):
+        if norm(out[i]['w']) and norm(out[i]['w']) == norm(out[i - 1]['w']):
+            cambios.append((f"!! palabra repetida: «{out[i-1]['w']} {out[i]['w']}»", 'REVISAR'))
     # 2a. la mayuscula de mas
     out = bajar_mayusculas(out, cambios)
     # 2. palabras sueltas
