@@ -37,6 +37,8 @@ Los guiones de los Google Docs son copias. Si se cambia un guion, se cambia prim
 
 ## Landings (`../../landing/`, actualizadas el 03/12)
 
+Cómo llegan al campus los leads B2C y B2B de cada landing: [`campus-leads-b2b-b2c.md`](campus-leads-b2b-b2c.md) (para la sesión del campus).
+
 | Qué | Link | Qué muestra |
 |---|---|---|
 | Landing A · Genesis Lite | dominio + `/lite` | Reparte entre a1, a2 y a3 (también `/` y `/clase`) |

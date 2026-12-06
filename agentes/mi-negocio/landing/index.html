@@ -223,6 +223,21 @@ fbq('track', 'PageView');
   .nota { font-size: 13px; color: #5b574f; text-align: center; margin-top: 2px; }
   .error { display: none; color: #b3261e; font-size: 14px; text-align: center; font-weight: 600; }
   .campo-error { border-color: #b3261e; }
+  /* Pregunta final: tocar una respuesta envía el registro (no hay botón de enviar) */
+  .pregunta { border: 0; padding: 0; margin: 4px 0 0; min-width: 0; }
+  .pregunta legend { padding: 0; font-family: var(--titulos); font-size: 19px; font-weight: 700; line-height: 1.2; color: var(--tinta); }
+  .pregunta .ayuda { font-size: 13px; color: #5b574f; margin: 5px 0 11px; }
+  .opciones-f { display: grid; gap: 8px; }
+  .opc { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; font: inherit; font-size: 15.5px; font-weight: 600; color: var(--tinta); background: #fff; border: 1.5px solid #D6CEC0; border-radius: 12px; padding: 12px 13px; cursor: pointer; transition: border-color .15s, background .15s, transform .1s; }
+  .opc:hover { border-color: var(--naranja); }
+  .opc:active { transform: scale(.99); }
+  .opc:focus-visible { outline: none; border-color: var(--naranja); box-shadow: 0 0 0 3px rgba(var(--naranja-rgb), .2); }
+  .opc i { flex: none; width: 26px; height: 26px; border-radius: 7px; display: grid; place-items: center; font-style: normal; font-size: 13px; font-weight: 800; color: var(--naranja); border: 1.5px solid rgba(var(--naranja-rgb), .55); }
+  .opc[aria-pressed="true"] { border-color: var(--naranja); background: rgba(var(--naranja-rgb), .08); }
+  .opc[aria-pressed="true"] i { background: var(--naranja); color: #fff; border-color: var(--naranja); }
+  .opciones-f.enviando .opc { pointer-events: none; opacity: .55; }
+  .opciones-f.enviando .opc[aria-pressed="true"] { opacity: 1; }
+  .estado-envio { display: none; text-align: center; font-weight: 700; font-size: 14.5px; color: var(--naranja-oscuro); }
   .cd-grande { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: 480px; margin: 22px auto 0; }
   .cd-grande div { background: var(--negro-2); border: 1px solid var(--linea); border-radius: 14px; padding: 12px 4px; text-align: center; }
   .cd-grande div:first-child { background: var(--naranja); color: #fff; border-color: var(--naranja); }
@@ -884,26 +899,58 @@ src="https://www.facebook.com/tr?id=1105986771965346&ev=PageView&noscript=1"
             <input id="tel" name="tel" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="Tu WhatsApp" required>
           </div>
         </div>
-        <div>
-          <label for="inversion_meta">¿Cuánto estás invirtiendo en Meta por día?</label>
-          <select id="inversion_meta" name="inversion_meta" required>
-            <option value="" selected disabled>¿Cuánto invertís en Meta por día?</option>
-            <option>0, todavía no tengo marca</option>
-            <option>Menos de 100 dólares</option>
-            <option>De 100 a 200 dólares</option>
-            <option>De 200 a 500 dólares</option>
-            <option>De 500 a 1.000 dólares</option>
-            <option>Más de 1.000 dólares</option>
-          </select>
-        </div>
+        <!-- Pregunta final: cambia según la landing (PREGUNTAS, abajo). Tocar una respuesta envía el registro. -->
+        <fieldset class="pregunta" id="pregunta">
+          <legend id="preg-titulo"></legend>
+          <p class="ayuda" id="preg-ayuda"></p>
+          <div class="opciones-f" id="opciones" role="group" aria-labelledby="preg-titulo"></div>
+        </fieldset>
         <div class="hp" aria-hidden="true">
           <label for="empresa">Empresa</label>
           <input id="empresa" name="empresa" type="text" tabindex="-1" autocomplete="off">
         </div>
-        <button type="submit" class="btn btn-naranja" id="submit">Reservá tu lugar gratis</button>
+        <p class="estado-envio" id="estado-envio" role="status">Reservando tu lugar…</p>
         <div class="cd-form" aria-label="Falta para la clase"><span><b data-cd="d">00</b>D</span><span><b data-cd="h">00</b>H</span><span><b data-cd="m">00</b>M</span><span><b data-cd="s">00</b>S</span></div>
         <p class="nota">Sin costo y en vivo. El acceso te llega por el grupo de WhatsApp.</p>
         <p class="error" id="error">No pudimos registrarte. Probá de nuevo en unos segundos.</p>
+        <script>
+        /* ===== Pregunta final del registro, una por landing =====
+           A (Lite, B2C): cuánto tiene ahorrado para arrancar. B (OS, B2B): cuánto invierte en Meta por día.
+           clave: el nombre del dato que viaja al campus y a GHL.
+           lead: las respuestas que cuentan como Lead para el píxel de Meta (lo dispara la thank you).
+           segmento: qué tipo de lead es cada respuesta (b2c o b2b); va al campus y a GHL. */
+        var PREGUNTAS = {
+          a: {
+            clave: "ahorro",
+            titulo: "¿Cuánto tenés ahorrado hoy, en dólares, para arrancar tu ecommerce de químicos?",
+            ayuda: "Es confidencial. Nos sirve para armar la clase según el punto en el que estás.",
+            opciones: ["Más de USD 3.000", "Entre USD 1.000 y 3.000", "Entre USD 500 y 1.000", "Menos de USD 500", "No tengo ahorros"],
+            lead: ["Más de USD 3.000", "Entre USD 1.000 y 3.000"],
+            segmento: function () { return "b2c"; }
+          },
+          b: {
+            clave: "inversion_meta",
+            titulo: "¿Cuánto estás invirtiendo en Meta por día?",
+            ayuda: "Nos sirve para armar la clase según el punto en el que estás.",
+            opciones: ["0, todavía no tengo marca", "Menos de 100 dólares", "De 100 a 200 dólares", "De 200 a 500 dólares", "De 500 a 1.000 dólares", "Más de 1.000 dólares"],
+            lead: ["De 100 a 200 dólares", "De 200 a 500 dólares", "De 500 a 1.000 dólares", "Más de 1.000 dólares"],
+            segmento: function (v) { return ["0, todavía no tengo marca", "Menos de 100 dólares"].indexOf(v) > -1 ? "b2c" : "b2b"; }
+          }
+        };
+        var PREGUNTA = PREGUNTAS[LANDING] || PREGUNTAS.a;
+        (function () {
+          document.getElementById("preg-titulo").textContent = PREGUNTA.titulo;
+          document.getElementById("preg-ayuda").textContent = PREGUNTA.ayuda + " Tocá tu respuesta y quedás registrado.";
+          var caja = document.getElementById("opciones"), letras = "ABCDEFGH";
+          PREGUNTA.opciones.forEach(function (o, i) {
+            var b = document.createElement("button");
+            b.type = "button"; b.className = "opc"; b.setAttribute("aria-pressed", "false"); b.setAttribute("data-v", o);
+            b.innerHTML = "<i></i><span></span>";
+            b.firstChild.textContent = letras.charAt(i); b.lastChild.textContent = o;
+            caja.appendChild(b);
+          });
+        })();
+        </script>
       </form>
     </div>
   </div>
@@ -1191,43 +1238,75 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   } catch (e) {}
 
-  /* Form */
+  /* Form: no hay botón de enviar. Tocar una respuesta de la pregunta final envía el registro.
+     Si falta algún dato, se marca, queda elegida la respuesta y se envía al volver a tocarla
+     (o con Enter en un campo). */
   var form = document.getElementById("form");
-  var btn = document.getElementById("submit");
   var err = document.getElementById("error");
-  form.addEventListener("submit", function (ev) {
-    ev.preventDefault();
+  var cajaOpc = document.getElementById("opciones");
+  var estadoEnvio = document.getElementById("estado-envio");
+  var respuesta = "", enviando = false;
+
+  cajaOpc.addEventListener("click", function (ev) {
+    var b = ev.target.closest ? ev.target.closest(".opc") : null;
+    if (!b || enviando) return;
+    respuesta = b.getAttribute("data-v");
+    var bs = cajaOpc.querySelectorAll(".opc");
+    for (var i = 0; i < bs.length; i++) bs[i].setAttribute("aria-pressed", bs[i] === b ? "true" : "false");
+    enviar();
+  });
+  form.addEventListener("submit", function (ev) { ev.preventDefault(); enviar(); });
+  form.addEventListener("keydown", function (ev) {
+    if (ev.key === "Enter" && ev.target.tagName === "INPUT") { ev.preventDefault(); enviar(); }
+  });
+
+  function enviar() {
+    if (enviando) return;
     err.style.display = "none";
-    var nombre = form.nombre, email = form.email, tel = form.tel, inversion = form.inversion_meta;
-    [nombre, email, tel, inversion].forEach(function (i) { i.classList.remove("campo-error"); });
+    err.textContent = "No pudimos registrarte. Probá de nuevo en unos segundos.";
+    var nombre = form.nombre, email = form.email, tel = form.tel;
+    [nombre, email, tel].forEach(function (i) { i.classList.remove("campo-error"); });
 
     if (form.empresa.value) return; /* anti-spam */
 
-    var ok = true;
-    if (nombre.value.trim().length < 2) { nombre.classList.add("campo-error"); ok = false; }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim())) { email.classList.add("campo-error"); ok = false; }
+    var malos = [];
+    if (nombre.value.trim().length < 2) malos.push(nombre);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim())) malos.push(email);
     var numero = tel.value.replace(/\D/g, "").replace(/^0+/, "");
-    if (numero.length < 6) { tel.classList.add("campo-error"); ok = false; }
-    if (!inversion.value) { inversion.classList.add("campo-error"); ok = false; }
+    if (numero.length < 6) malos.push(tel);
     /* Argentina: WhatsApp necesita el 9 después del +54 */
     if (form.pais.value === "54") { numero = numero.replace(/^15/, ""); if (numero.charAt(0) !== "9") numero = "9" + numero; }
-    if (!ok) return;
+    if (malos.length) {
+      malos.forEach(function (i) { i.classList.add("campo-error"); });
+      err.textContent = respuesta ? "Revisá los datos marcados y volvé a tocar tu respuesta." : "Revisá los datos marcados.";
+      err.style.display = "block";
+      malos[0].focus();
+      return;
+    }
+    if (!respuesta) {
+      cajaOpc.scrollIntoView({ behavior: "smooth", block: "center" });
+      var primera = cajaOpc.querySelector(".opc");
+      if (primera) primera.focus({ preventScroll: true });
+      return;
+    }
 
     var datos = {
       nombre: nombre.value.trim(),
       email: email.value.trim().toLowerCase(),
       telefono: "+" + form.pais.value + numero,
-      inversion_meta: inversion.value,
-      tracking: tracking()
+      tracking: tracking(),
+      launch_id: LAUNCH_ID,
+      landing: LANDING === "b" ? "os" : "lite",
+      segmento: PREGUNTA.segmento(respuesta)
     };
+    datos[PREGUNTA.clave] = respuesta;
     if (conVersion) datos.variant = variant;
-    /* Califica = invierte 100 dólares por día o más. Va también al webhook de GHL, para etiquetar. */
-    var califica = INVERSION_LEAD.indexOf(datos.inversion_meta) > -1;
+    /* Califica = la respuesta cuenta como Lead para Meta (PREGUNTAS[…].lead). Va también al webhook de GHL, para etiquetar. */
+    var califica = PREGUNTA.lead.indexOf(respuesta) > -1;
     datos.califica = califica ? "Sí" : "No";
 
     /* Píxel (lo dispara la thank you): TODOS los registrados mandan el evento Optin;
-       solo los que califican mandan Lead, que es con el que optimizan las campañas
-       (los descalificados no se informan como Lead para no entrenar a Meta con ellos). */
+       solo los que califican mandan Lead, que es con el que optimizan las campañas. */
     try {
       sessionStorage.setItem("genesis_lead", JSON.stringify({
         id: "lead-" + Date.now() + "-" + Math.random().toString(36).slice(2, 8), t: Date.now(), calif: califica,
@@ -1236,10 +1315,11 @@ document.addEventListener("DOMContentLoaded", function () {
       }));
     } catch (e) {}
     /* Con qué datos se registró: la aplicación (/aplication) los usa para unirse con este lead. */
-    try { localStorage.setItem("genesis_optin", JSON.stringify({ email: datos.email, telefono: datos.telefono, nombre: datos.nombre })); } catch (e) {}
+    try { localStorage.setItem("genesis_optin", JSON.stringify({ email: datos.email, telefono: datos.telefono, nombre: datos.nombre, landing: datos.landing, segmento: datos.segmento })); } catch (e) {}
 
-    btn.disabled = true;
-    btn.textContent = "Reservando tu lugar...";
+    enviando = true;
+    cajaOpc.classList.add("enviando");
+    estadoEnvio.style.display = "block";
     try {
       fetch("/api/register", {
         method: "POST",
@@ -1248,13 +1328,14 @@ document.addEventListener("DOMContentLoaded", function () {
         keepalive: true
       }).catch(function () {});
     } catch (e) {
-      btn.disabled = false;
-      btn.textContent = "Reservá tu lugar gratis";
+      enviando = false;
+      cajaOpc.classList.remove("enviando");
+      estadoEnvio.style.display = "none";
       err.style.display = "block";
       return;
     }
     location.href = THANK_YOU_URL + (THANK_YOU_URL.indexOf("?") > -1 ? "&" : "?") + "email=" + encodeURIComponent(datos.email);
-  });
+  }
 
   /* Tracking diferido: Hyros y player 300 ms después del load (red de seguridad a 3500 ms).
      El píxel de Meta va en el <head>, como pide Meta. */
@@ -1279,14 +1360,16 @@ document.addEventListener("DOMContentLoaded", function () {
    - THANK_YOU_URL: a dónde va el registrado.
    - El píxel de Meta (ID 1105986771965346) está en el <head>.
    - HYROS_SCRIPT_URL: vacío = no carga.
-   - INVERSION_LEAD: las respuestas de inversión diaria en Meta que cuentan como Lead para Meta.
+   - LAUNCH_ID: el ciclo del campus al que entra cada registro.
+   - La pregunta final de cada landing, sus respuestas, cuáles cuentan como Lead para Meta y el
+     segmento (B2C/B2B) están en PREGUNTAS, junto al form.
    - Las dos landings (A Lite en /lite, B OS en /os), sus 3 titulares cada una, los VSL y el test
      (AB_TEST, VSL_ID, VERSIONES, LANDINGS) están arriba, junto al titular.
    ========================================== */
 var EVENT_DATE       = "2026-12-15T18:00:00-03:00";
 var EVENT_TZ_LABEL   = "18:00 hs (Argentina)";
 var THANK_YOU_URL    = "/thank-you";
-var INVERSION_LEAD   = ["De 100 a 200 dólares", "De 200 a 500 dólares", "De 500 a 1.000 dólares", "Más de 1.000 dólares"];
+var LAUNCH_ID        = "clase-15-12";
 var HYROS_SCRIPT_URL = "";
 // El webhook de GHL NO va acá: vive en la variable de entorno GHL_WEBHOOK_URL de Vercel.
 </script>
