@@ -189,6 +189,39 @@ def como_estaba(nuevo, viejo, arranca_frase=False):
         nuevo = nuevo[:1].upper() + nuevo[1:]
     return nuevo + (cola.group(0) if cola else '')
 
+def repartir_ajustado(viejas, nuevas):
+    """Reparte los tiempos cambiando lo menos posible.
+
+    `repartir` a secas estira TODAS las palabras de la frase sobre el mismo
+    tramo. Cuando la correccion agrega una palabra, eso corre las de al lado, y
+    si el corte tiene un empalme ahi al lado, la palabra corrida cae en el hueco
+    entre dos tramos y desaparece del video: paso en el 28, donde «Cada cliente»
+    se fue al hueco entre 22,21 y 22,495 y de paso dejo al zoom sin su frase.
+
+    Asi que las palabras del principio y del final que no cambian conservan su
+    tiempo exacto, y solo se reparte el pedazo del medio que si cambio.
+    """
+    nv, nn = [norm(w['w']) for w in viejas], [norm(w) for w in nuevas]
+    i = 0
+    while i < len(nv) and i < len(nn) and nv[i] == nn[i]:
+        i += 1
+    j = 0
+    while (j < len(nv) - i and j < len(nn) - i
+           and nv[len(nv) - 1 - j] == nn[len(nn) - 1 - j]):
+        j += 1
+    cabeza = [{'w': nuevas[k], 's': viejas[k]['s'], 'e': viejas[k]['e']} for k in range(i)]
+    cola = [{'w': nuevas[len(nn) - 1 - k], 's': viejas[len(nv) - 1 - k]['s'],
+             'e': viejas[len(nv) - 1 - k]['e']} for k in range(j - 1, -1, -1)]
+    medio_v, medio_n = viejas[i:len(nv) - j], nuevas[i:len(nn) - j]
+    if not medio_n:
+        return cabeza + cola
+    if not medio_v:   # solo se agrega: se mete en el borde de la cabeza
+        ancla = cabeza[-1] if cabeza else cola[0]
+        medio = [{'w': w, 's': ancla['e'], 'e': ancla['e']} for w in medio_n]
+        return cabeza + medio + cola
+    return cabeza + repartir(medio_v, medio_n) + cola
+
+
 def repartir(pal, nuevas):
     a, z = pal[0]['s'], pal[-1]['e']
     largos = [max(1, len(w)) for w in nuevas]; tot = sum(largos)
@@ -213,7 +246,7 @@ def aplicar_frases(pal, pares, cambios):
                     nn[-1] += fin.group(0)
                 if pal[i]['w'][:1].isupper():
                     nn[0] = nn[0][:1].upper() + nn[0][1:]
-                out += repartir(pal[i:i + len(v)], nn)
+                out += repartir_ajustado(pal[i:i + len(v)], nn)
                 cambios.append((' '.join(x['w'] for x in pal[i:i + len(v)]), ' '.join(nn)))
                 i += len(v)
                 hecho = True
