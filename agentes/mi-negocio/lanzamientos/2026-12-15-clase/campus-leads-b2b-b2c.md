@@ -2,7 +2,21 @@
 
 Para la sesión de Claude Code conectada al repo del campus. Escrito el 06/12/2026 con la base real (proyecto de Supabase `zanwrwysbmvgytfzymaz`), leída ese día en solo lectura. No se cambió nada en el campus. La landing ya se cambió (sección 5): **la sesión del campus tiene que aplicar los pasos 1 y 2 de la sección 6 antes de que entren registros**, si no, la respuesta de ahorro de la landing Lite se pierde.
 
-**Objetivo:** que en el módulo de leads se vea de cada registrado de la clase del 15/12 **qué tipo de lead es** (B2C o B2B) y **de dónde viene** (landing Lite u OS, versión del titular y anuncio), y que se pueda filtrar, trabajar y medir por esas dos cosas.
+**Objetivo:** que en el módulo de leads se vea de cada registrado de la clase del 15/12 **qué tipo de lead es** (B2C o B2B) y **de dónde viene** (landing Lite u OS, versión del titular y anuncio), que se pueda filtrar y trabajar por esas dos cosas, y que **todas las métricas del campus** (CPL, CPL calificado, conversión, embudo, ventas, caja) se puedan ver por avatar, para saber cuál de los dos es más rentable.
+
+### Cómo leer este documento
+
+Este documento da **el criterio**: qué queremos lograr, qué significa cada dato y cómo tiene que verse. **No es la receta de implementación.** Quien lo escribió solo leyó la base, no el código del campus.
+
+| Lo que **se verificó** en la base el 06/12 (solo lectura) | Lo que **no se sabe** y tiene que auditar y decidir el agente del campus |
+|---|---|
+| Tablas y columnas de `leads`, `lead_launches`, `launches`, `funnels`, `landing_visits`, `landing_visit_log`, `landing_tests`, `meta_ads_cache`, `vsl_players`, `vsl_daily` | El código del frontend: cómo arma cada pantalla y **cómo sale cada número** (por ejemplo, dónde y cómo se calcula hoy el CPL y con qué gasto) |
+| El cuerpo de `ingest_optin`, `ingest_aplicacion`, `private.califica`, `private.ingest_launch`, `private.lead_source`, `private.ads_leads`, `private.ads_summary` y `crm_ads_metrics` | El cuerpo de la Edge Function `ingest` y de la que llena `meta_ads_cache` |
+| Que `meta_ads_cache` (`kind = 'insights'`) trae `ads`, `adsets`, `campaigns`, `porCampana`, `porConjunto`, `porAnuncio`, `porDia`, `anuncioDia`, `total` | Qué hay adentro de cada uno de esos bloques y cómo los usa el campus |
+| Que `crm_ads_metrics` arma la tabla de versiones con `'1','2','3'` fijas y elige un ganador comparando todas contra todas | El cuerpo de `crm_team_metrics`, `crm_launch_progress`, `crm_landing_tests`, `crm_vsl` y del resto de las `crm_*` |
+| Las restricciones (CHECK) de `lead_launches` | Las políticas RLS y el estilo de las migraciones |
+
+Los nombres de tablas, columnas y funciones nuevas y el SQL de las secciones 3 y 4.4 son **una propuesta para que se entienda la idea**. El agente del campus decide cómo hacerlo según lo que encuentre en el código, siempre que se cumpla el criterio. Si algo de lo que dice este documento no coincide con el código, gana el código y el agente lo avisa.
 
 ---
 
@@ -79,7 +93,7 @@ Hoy `califica = false` para todo el que invierte menos de 100 USD/día. Con dos 
 
 ## 3. Cambios en la base
 
-SQL orientativo; ajustalo al estilo de las migraciones del campus.
+Propuesta, no receta (ver «Cómo leer este documento»). Lo que importa es lo que tiene que quedar guardado; cómo se guarda lo decide el agente del campus según el código.
 
 ### 3.1 Columnas nuevas en `lead_launches`
 
@@ -205,7 +219,7 @@ Dos tablas nuevas en el resumen de la clase del 15/12:
 
 **b) Por versión** (para elegir el titular y la bajada ganadores dentro de cada landing): las mismas columnas, una fila por `a1`…`b3`, agrupadas por landing (Lite: a1–a3 · OS: b1–b3), con el titular y la bajada en el tooltip. Así se compara cada versión solo contra las de su mismo avatar. Las visitas salen de `landing_visits.variant`; los registros, de `lead_launches.variant`.
 
-Los cerrados y la caja salen de `sales_calls` y `payments` cruzados con `lead_launches` por `segment` y `landing`, igual que hoy por ciclo. Si `meta_ads_cache` permite unir por anuncio o campaña, se suma el **costo por registro por segmento**; si no, queda para después.
+Los cerrados y la caja salen de cruzar las ventas y los pagos con el segmento y la landing de cada lead, como hoy se hace por ciclo. El costo de cada avatar está en 4.4.
 
 ### 4.4 Todas las métricas, separadas por avatar
 
@@ -224,26 +238,14 @@ Ejemplo: un B2B que entra por un anuncio de Lite y compra OS suma a la caja **de
 
 #### Cómo se reparte el gasto: cada campaña tiene un avatar
 
-El gasto llega de `meta_ads_cache` (`kind = 'insights'`) con `porCampana`, `porConjunto`, `porAnuncio`, `porDia` y `anuncioDia`. Se le asigna avatar a cada **campaña**:
+**No se sabe** cómo calcula hoy el campus el gasto y el CPL (si lo hace el frontend, una función o la Edge Function que llena `meta_ads_cache`). El agente lo audita. El criterio es este:
 
-1. **Convención de nombre (principal).** Las campañas de adquisición del 15/12 empiezan con `LITE |` o `OS |` (ej.: `OS | ABO | 15/12 | CPA`). La función lee el prefijo.
-2. **Tabla de asignación (respaldo y correcciones):**
+1. **El gasto se atribuye por campaña.** Cada campaña de adquisición del 15/12 es de un avatar: Lite (B2C) o OS (B2B). El gasto de una campaña cuenta entero para su avatar.
+2. **Cómo se sabe el avatar de una campaña.** Propuesta: las campañas se nombran con el prefijo «LITE |» o «OS |» (por ejemplo «OS | ABO | 15/12 | CPA») y el campus lo lee del nombre. Además, que se pueda asignar o corregir a mano desde el campus, para las campañas mal nombradas o viejas. **[DECIDIR]** la convención de nombre (sección 7).
+3. **Control.** Los registros traen la campaña y el anuncio (`tracking`: `utm_campaign`, `utm_content`, `ad_id`) y la landing a la que llegaron. Si una campaña de Lite manda registros a `/os` (o al revés), o si hay gasto de campañas sin avatar, el tablero lo avisa arriba («USD X de gasto sin avatar asignado») con la forma de corregirlo. Ningún gasto se reparte en silencio.
+4. **Gasto común** (reminder, remarketing de registrados, campañas que mandan a las dos landings): se muestra aparte como «Común». **[DECIDIR]** si en el ROAS se prorratea por registros de cada avatar.
 
-```sql
-create table ad_campaign_avatars (
-  campaign_id text primary key,
-  launch_id text not null references launches(id) on update cascade,
-  avatar text not null check (avatar in ('lite','os','comun')),  -- comun = reminder, remarketing, etc.
-  campaign_name text not null default '',
-  source text not null default 'manual' check (source in ('nombre','manual','sugerido')),
-  updated_at timestamptz not null default now()
-);
-```
-
-3. **Control automático:** con el `ad_id` / `utm_campaign` que traen los registros (`lead_launches.tracking`) se ve a qué landing llegó la gente de cada campaña. Si una campaña marcada `LITE` manda registros a `/os` (o al revés), o si hay gasto de campañas **sin avatar**, el tablero muestra un aviso arriba: «USD X de gasto sin avatar asignado» con un botón para asignarlo.
-4. **Gasto común** (reminder, remarketing de registrados, campañas que van a las dos landings): se muestra aparte como «Común», **no** se reparte en silencio. **[DECIDIR]** si se prorratea por cantidad de registros de cada avatar o se deja aparte. Propuesta: aparte, y un total «con común prorrateado» solo en el ROAS.
-
-Para que funcione, los anuncios tienen que llevar estos parámetros de URL en Meta (Anuncio → Seguimiento → Parámetros de URL):
+Para que el control funcione, los anuncios tienen que llevar estos parámetros de URL en Meta (Anuncio → Seguimiento → Parámetros de URL). La landing ya guarda todos los `utm_*` y `ad_id`:
 
 ```
 utm_source=fb&utm_medium=paid&utm_campaign={{campaign.name}}&utm_term={{adset.name}}&utm_content={{ad.name}}&ad_id={{ad.id}}
@@ -251,35 +253,36 @@ utm_source=fb&utm_medium=paid&utm_campaign={{campaign.name}}&utm_term={{adset.na
 
 #### Las métricas, una por una
 
-Cada una sale en tres columnas: **B2C · Lite**, **B2B · OS** y **Total** (más «Común» donde hay gasto).
+**Regla general: toda métrica que hoy muestra el campus, para el ciclo del 15/12, tiene que poder verse por avatar.** La lista de abajo es la que se conoce; si el campus muestra otras, entran igual. Cada una sale en tres columnas: **B2C · Lite**, **B2B · OS** y **Total** (más «Común» donde hay gasto). La fórmula de cada métrica es la que ya usa el campus; lo único que cambia es el corte.
 
-| Bloque | Métrica | Cómo se calcula por avatar |
+| Bloque | Métrica | Criterio del corte por avatar |
 |---|---|---|
 | Meta | Gasto, impresiones, CPM, clics, CTR, CPC | Suma de las campañas de ese avatar |
-| Landing | Visitas (pauta y total), conversión de la landing | `landing_visits` por `variant` → landing (catálogo 3.2); registros de esa landing ÷ visitas |
+| Landing | Visitas (pauta y total), conversión de la landing | Las visitas ya traen la versión (a1…b3), que dice la landing. Conversión = registros de esa landing ÷ visitas de esa landing |
 | Registro | Registros, registros de pauta, **CPL** | Gasto del avatar ÷ registros de pauta de su landing |
 | Registro | Calificados, % calificados, **CPL calificado** | `califica = true` (Lite: ahorro ≥ USD 1.000 · OS: ≥ 100 USD/día) ÷ registros; gasto ÷ calificados |
-| Registro | Respuestas a la pregunta del registro | Lite: reparto de `ahorro`. OS: reparto de `inversion_meta`. Hoy `respuestas_pauta` solo muestra inversión |
+| Registro | Respuestas a la pregunta del registro | Lite: reparto de `ahorro`. OS: reparto de `inversion_meta`. Hoy `crm_ads_metrics` solo reparte la inversión |
 | Registro | Países | Igual que hoy, por avatar |
 | Registro | Mezcla de segmento | % B2C y % B2B dentro de cada landing (en Lite siempre 100% B2C salvo correcciones) |
 | Nutrición | Entraron al grupo, % grupo | Por landing |
 | Clase | Asistencia, retención (si se mide) | Por landing |
-| VSL | Plays, play rate, retención, clics | Cada landing tiene su VSL (`VSL_ID.a` / `VSL_ID.b`): `vsl_players` gana un campo `landing` |
+| VSL | Plays, play rate, retención, clics | Cada landing tiene su propio VSL (`VSL_ID.a` y `VSL_ID.b` en la landing). Cada player tiene que quedar asociado a su landing; cómo se asocia hoy lo ve el agente |
 | SDR | Contactados, tasa de contacto, pickup, contestaron, calificaron SDR, calificación real, agendaron, tasa de agenda, costo por agenda | Por landing; costo por agenda = gasto ÷ agendados |
 | Aplicación | Aplicaron, rechazados, % aplicación, costo por aplicación | Por landing |
 | Ventas | Se presentaron, show rate, cerraron, % cierre, programa vendido (Lite / OS / otro), ticket promedio | Por landing **y** por segmento declarado |
 | Caja | Vendido, cobrado, cuotas vencidas, **CPA** (gasto ÷ ventas), **ROAS** (cobrado ÷ gasto), **ROAS sobre vendido** | Por landing (con y sin gasto común prorrateado) |
 | Objetivo | Avance contra `cash_goal` | Total, con el aporte de cada avatar. **[DECIDIR]** si cada avatar tiene su objetivo de caja |
-| Equipo | Métricas por SDR y closer (`crm_team_metrics`) | Filtro por avatar: un SDR puede ser bueno con B2C y malo con B2B |
-| Test de titulares | Visitas, registros, conversión, % calificados por versión y ganador | **Solo contra las versiones de la misma landing** (a1–a3 entre sí, b1–b3 entre sí). Hoy `crm_ads_metrics` tiene fijas las versiones `'1','2','3'` y compara todas contra todas: hay que leerlas de `landing_variants` y calcular un ganador por landing |
+| Equipo | Métricas por SDR y closer | Filtro por avatar: un SDR puede ser bueno con B2C y malo con B2B |
+| Test de titulares | Visitas, registros, conversión, % calificados por versión y ganador | **Solo contra las versiones de la misma landing** (a1–a3 entre sí, b1–b3 entre sí). Verificado: hoy `crm_ads_metrics` tiene fijas las versiones `'1','2','3'` (las a1…b3 no aparecerían) y compara todas contra todas. Las versiones tienen que salir del ciclo, y el ganador se calcula por landing |
 | Por día | Toda la serie diaria (`por_dia`) | Con las dos líneas, B2C y B2B |
 
-#### Cambios en las funciones
+#### Criterio para implementarlo (el cómo lo decide el agente del campus)
 
-- `crm_ads_metrics`, `crm_team_metrics`, `crm_launch_progress`, `crm_landing_tests` y `crm_vsl` reciben `p_avatar text default null` (`'lite'`, `'os'` o null = todos) y filtran por `lead_launches.landing`, por la landing de `landing_visits.variant` y por el avatar de la campaña.
-- `private.ads_leads` devuelve también `landing`, `segment`, `ahorro` y `califica` ya resuelto.
-- `crm_ads_metrics` devuelve, además del bloque de siempre, un bloque `por_avatar` con el resumen de cada uno (para la vista «Comparar» sin hacer tres llamadas), y los `versiones` y `ganador` agrupados por landing.
-- El cruce con el gasto (que hoy hace el frontend con `meta_ads_cache`) suma el avatar de cada campaña: una función `private.campaign_avatar(campaign_id, campaign_name, launch_id)` que mira primero `ad_campaign_avatars` y después el prefijo del nombre.
+- **Un solo filtro de avatar que llegue a todo.** Lo que hoy calcula métricas para un ciclo (las funciones `crm_*` que reciben `p_launch`, el frontend o lo que sea) tiene que poder calcularlas también para un avatar. Lo más simple probablemente sea un parámetro de avatar donde hoy está el de ciclo, pero lo decide el agente.
+- **Lead → avatar por la landing; gasto → avatar por la campaña.** Las dos puntas tienen que usar la misma definición, para que el CPL de Lite sea gasto de Lite ÷ registros de Lite y no se crucen.
+- **La vista «Comparar» no tiene que duplicar lógica**: los números de cada avatar y el total salen del mismo cálculo.
+- **Los ciclos viejos (17/11 y antes) se siguen viendo igual que hoy.** Para ellos el filtro de avatar no aplica o muestra todo junto.
+- **Antes de tocar nada, el agente lista cómo sale hoy cada número del tablero** (de qué tabla o función, con qué filtro) y confirma que el corte por avatar no cambia los totales: B2C + B2B + Común = Total.
 
 #### Cómo se ve
 
@@ -312,8 +315,9 @@ Cada una sale en tres columnas: **B2C · Lite**, **B2B · OS** y **Total** (más
 
 ## 6. Orden para aplicarlo
 
-1. **Campus:** migración de 3.1 y 3.2, carga del catálogo del 15/12 y `private.segmento_optin`.
-2. **Campus:** `ingest_optin` con segmento y landing. Probarlo con un POST a `/ingest/optin` con `launch_id: "clase-15-12"`, `variant: "b2"`, `inversion_meta: "De 200 a 500 dólares"` y verificar `segment = 'b2b'`, `landing = 'os'`. Borrar el lead de prueba.
+0. **Campus:** auditar el código (lo que dice «Lo que no se sabe» al principio) y confirmar o ajustar este plan antes de cambiar nada.
+1. **Campus:** guardar segmento, landing y ahorro (3.1) y el catálogo de versiones del 15/12 (3.2).
+2. **Campus:** que la ingesta del registro los guarde. Probarlo con un registro de prueba para cada landing (Lite con `ahorro`, OS con `inversion_meta: "De 200 a 500 dólares"`, con el mismo cuerpo que manda la landing, sección 5) y verificar segmento, landing y respuesta. Borrar los leads de prueba.
 3. ~~**Landing (este repo):** los campos de la sección 5.~~ Hecho el 06/12.
 4. **Campus:** filtros, marcas y ficha (4.1 y 4.2).
 5. **Campus:** `ingest_aplicacion`, `crm_set_segment` y reparto, cuando estén las decisiones.
