@@ -55,6 +55,22 @@ a{color:inherit}
 .ver .tst{font-size:13px;color:var(--mute)}
 .main{font:600 11.5px Inter,sans-serif;background:var(--s);color:var(--c);padding:2px 6px;border-radius:4px;margin-left:4px;white-space:nowrap}
 .gap{height:8px}
+.ver{grid-template-columns:auto minmax(0,1fr) 62px}
+.ver .hl,.ver .tst{grid-column:2}
+.ver .th{grid-row:span 2;grid-column:3;width:62px;height:96px;object-fit:cover;object-position:top;border-radius:8px;border:2px solid var(--line);cursor:zoom-in;background:var(--soft)}
+.phone{display:block;width:100%;border:7px solid var(--ink);border-radius:26px;overflow:hidden;background:var(--soft);cursor:zoom-in;padding:0}
+.phone img{display:block;width:100%;height:auto}
+.vd{display:grid;grid-template-columns:170px minmax(0,1fr);gap:18px;align-items:start}
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:26px}
+.cmp .land>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.cmp figure{margin:0}
+.cmp figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
+.cmp .shot{display:block;width:100%;border:1px solid var(--line);border-radius:10px;overflow:hidden;padding:0;cursor:zoom-in;background:var(--soft)}
+.cmp .shot img{display:block;width:100%;height:auto}
+.zoom{position:fixed;inset:0;background:rgba(10,11,13,.86);display:none;place-items:center;z-index:9;padding:16px;overflow:auto}
+.zoom.on{display:grid}
+.zoom img{max-width:min(420px,100%);height:auto;border-radius:14px;margin:auto}
+.zoom button{position:fixed;top:12px;right:12px;min-width:44px;min-height:44px;border:0;border-radius:22px;background:#fff;color:#111;font:600 15px Inter,sans-serif;padding:0 14px;cursor:pointer}
 /* detalle */
 .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
 .land{border-top:6px solid var(--c);padding-top:14px}
@@ -87,6 +103,7 @@ a{color:inherit}
 .note{font-size:13.5px;color:var(--mute);margin-top:18px}
 .scroll{overflow-x:auto}
 @media(max-width:860px){
+ .cmp{grid-template-columns:minmax(0,1fr)}
  .top{grid-template-columns:minmax(0,1fr)}
  .map{grid-template-columns:minmax(0,1fr);row-gap:10px}
  .map>svg,.colh{display:none}
@@ -94,6 +111,7 @@ a{color:inherit}
  .cols,.rules{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:600px){
+ .vd{grid-template-columns:120px minmax(0,1fr);gap:12px}
  .diff thead{display:none}.diff tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.diff td{border:0;padding:4px 0;width:auto!important}
  .diff td::before{content:attr(data-l);display:block;font-size:12.5px;color:var(--mute);font-weight:600}
  .facts b{font-size:24px}
@@ -131,7 +149,7 @@ a{color:inherit}
 <section class="band" style="background:var(--soft)">
  <div class="in">
   <h2>Qué dice cada versión</h2>
-  <p style="color:var(--mute);margin-bottom:18px">Entre versiones de una misma landing cambia solo el headline y la bajada. En negrita, la parte del headline que se pone a prueba.</p>
+  <p style="color:var(--mute);margin-bottom:18px">Primera pantalla de cada versión en el celular, como la ve alguien que llega del anuncio (capturas del sitio publicado, 06/12). Entre versiones de una misma landing cambia solo el headline y la bajada; en negrita, la parte que se pone a prueba. Tocá una captura para verla en grande.</p>
   <div class="cols" id="detail"></div>
  </div>
 </section>
@@ -149,6 +167,16 @@ a{color:inherit}
     <tr><td data-l="">VSL</td><td data-l="Lite">Sin video por ahora: titular y registro arriba</td><td data-l="OS">Sin video por ahora: titular y registro arriba</td></tr>
    </tbody>
   </table></div>
+  <div class="cmp">
+   <div class="land lite"><h3>Landing Lite</h3><p>Lo que incluye la clase y los regalos, en este orden</p><div>
+    <figure><button class="shot" data-z="capturas/a-inc.webp" aria-label="Ver en grande"><img src="capturas/a-inc.webp" alt="Sección lo que incluye la clase, landing Lite" width="780" height="1566" loading="lazy"></button><figcaption>Lo que incluye la clase</figcaption></figure>
+    <figure><button class="shot" data-z="capturas/a-reg.webp" aria-label="Ver en grande"><img src="capturas/a-reg.webp" alt="Sección de regalos, landing Lite: agente, estrategia, sistema" width="780" height="3278" loading="lazy"></button><figcaption>Regalos: agente, estrategia, sistema</figcaption></figure>
+   </div></div>
+   <div class="land os"><h3>Landing OS</h3><p>Lo que incluye la clase y los regalos, en este orden</p><div>
+    <figure><button class="shot" data-z="capturas/b-inc.webp" aria-label="Ver en grande"><img src="capturas/b-inc.webp" alt="Sección lo que incluye la clase, landing OS" width="780" height="1603" loading="lazy"></button><figcaption>Lo que incluye la clase</figcaption></figure>
+    <figure><button class="shot" data-z="capturas/b-reg.webp" aria-label="Ver en grande"><img src="capturas/b-reg.webp" alt="Sección de regalos, landing OS: sistema, agente, estrategia" width="780" height="3278" loading="lazy"></button><figcaption>Regalos: sistema, agente, estrategia</figcaption></figure>
+   </div></div>
+  </div>
  </div>
 </section>
 
@@ -169,6 +197,7 @@ a{color:inherit}
  </div>
 </section>
 
+<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Captura en grande"><button type="button" id="zc">Cerrar</button><img id="zi" alt=""></div>
 <script>
 {
 const AV=[
@@ -198,7 +227,7 @@ document.querySelector(".facts div:nth-child(3) b").textContent=total;
 const avs=document.getElementById("avs"),hubs=document.getElementById("hubs"),vers=document.getElementById("vers");
 avs.innerHTML=AV.map((a,i)=>`<div class="av ${a.cls}" data-to="${a.to}" style="--o:${a.to==="a"?1:4}"><h3>${a.name}<small>${a.tag} · ${a.ads.length} anuncios</small></h3><p>${a.who}</p><div class="ads">${a.ads.map(x=>`<span>${x}</span>`).join("")}</div></div>`).join("");
 hubs.innerHTML=["a","b"].map(k=>{const L=LAND[k];return `<div class="hub" id="hub-${k}" style="--c:var(--${L.cls})"><small>${L.offer}</small><h3>${L.name}</h3><code>${D}${L.path}</code><p>Reparte en tercios entre ${k}1, ${k}2 y ${k}3</p></div>`}).join('<div class="gap"></div>');
-vers.innerHTML=V.map(v=>`<div class="ver ${LAND[v.l].cls}" data-l="${v.l}"><span class="id">${v.id}</span><span class="hl">${hl(v)}</span><span class="tst">${v.test}${v.id.endsWith("1")?'<span class="main">main</span>':""}</span></div>`).join("");
+vers.innerHTML=V.map(v=>`<div class="ver ${LAND[v.l].cls}" data-l="${v.l}"><span class="id">${v.id}</span><span class="hl">${hl(v)}</span><span class="tst">${v.test}${v.id.endsWith("1")?'<span class="main">main</span>':""}</span><img class="th" src="capturas/${v.id}.webp" alt="Primera pantalla de ${v.id} en el celular" data-z="capturas/${v.id}.webp" loading="lazy"></div>`).join("");
 
 /* En el celular: Lite (avatares → landing → versiones) y después OS, cada una como una lista */
 const mq=matchMedia("(max-width:860px)");
@@ -223,8 +252,12 @@ const draw=()=>{
 const ro=new ResizeObserver(draw);ro.observe(map);
 document.fonts&&document.fonts.ready.then(draw);
 
-document.getElementById("detail").innerHTML=["a","b"].map(k=>{const L=LAND[k];return `<div class="land ${L.cls}"><h3 style="font-size:24px">${L.name}</h3><p>Link de los anuncios: <b>${D}${L.path}</b></p>${V.filter(v=>v.l===k).map(v=>`<div class="vd"><div class="row"><strong>${v.id}</strong>${v.id.endsWith("1")?'<span class="main">main</span>':""}${url("/"+v.id)}</div><p class="h">${hl(v)}</p><p class="s">${v.s}</p><p class="t"><span style="color:var(--mute)">Pone a prueba:</span> ${v.test}</p></div>`).join("")}</div>`}).join("");
+document.getElementById("detail").innerHTML=["a","b"].map(k=>{const L=LAND[k];return `<div class="land ${L.cls}"><h3 style="font-size:24px">${L.name}</h3><p>Link de los anuncios: <b>${D}${L.path}</b></p>${V.filter(v=>v.l===k).map(v=>`<div class="vd"><button class="phone" data-z="capturas/${v.id}.webp" aria-label="Ver ${v.id} en grande"><img src="capturas/${v.id}.webp" alt="Primera pantalla de ${v.id} en el celular" width="780" height="1688" loading="lazy"></button><div><div class="row"><strong>${v.id}</strong>${v.id.endsWith("1")?'<span class="main">main</span>':""}${url("/"+v.id)}</div><p class="h">${hl(v)}</p><p class="s">${v.s}</p><p class="t"><span style="color:var(--mute)">Pone a prueba:</span> ${v.test}</p></div></div>`).join("")}</div>`}).join("");
 
+const Z=document.getElementById("zoom"),ZI=document.getElementById("zi");
+const cerrar=()=>{Z.classList.remove("on");ZI.removeAttribute("src")};
+document.addEventListener("click",e=>{const t=e.target.closest("[data-z]");if(t){ZI.src=t.dataset.z;ZI.alt=(t.querySelector("img")||t).alt||"";Z.classList.add("on");Z.scrollTop=0;return}if(e.target===Z||e.target.id==="zc")cerrar()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")cerrar()});
 document.addEventListener("click",e=>{const b=e.target.closest("button[data-u]");if(!b)return;const t=b.textContent;navigator.clipboard.writeText(b.dataset.u).then(()=>{b.textContent="Copiado"},()=>{b.textContent="Copialo a mano"}).finally(()=>setTimeout(()=>b.textContent=t,1600))});
 }
 </script>
