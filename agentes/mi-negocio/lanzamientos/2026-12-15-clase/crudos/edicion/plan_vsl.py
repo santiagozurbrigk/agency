@@ -181,15 +181,18 @@ def construir(carpeta, video, variante='apertura1'):
           elementos=[{'clase': 'titular', 'en': h['en'][2],
                       't': {'clave': '', 'despues': h['despues']}, 'tam': 62}])
     pleno('claro', hasta='suscripción', tam=50, en_titular=h['en2'],
-          titular={'antes': 'solamente aplicando', 'clave': 'el modelo de suscripción'})
+          titular={'antes': 'solamente aplicando', 'clave': 'el modelo de suscripción'},
+          dibujo={'clase': 'red', 'en': h['en2'][1], 'dur': 1.6,
+                  'nodos': ['Producto', 'Suscripción', 'Recompra',
+                            'Cliente fijo', 'Ingreso estable', 'Sin testear']})
 
     sobre('abajo', saltar=19, retrasos_items=True, elementos=[
         {'clase': 'tarjeta', 'en': 0,  'n': 1, 'icono': 'producto',
-         'titulo': 'Sin winner', 'bajada': 'ni uno nuevo'},
+         'titulo': 'Sin winner', 'tachado': True, 'bajada': 'ni uno nuevo'},
         {'clase': 'tarjeta', 'en': 5,  'n': 2, 'icono': 'creativos',
-         'titulo': 'Sin creativos', 'bajada': 'todos los días'},
+         'titulo': 'Sin creativos', 'tachado': True, 'bajada': 'todos los días'},
         {'clase': 'tarjeta', 'en': 12, 'n': 3, 'icono': 'testeo',
-         'titulo': 'Sin testear', 'bajada': 'a ciegas'},
+         'titulo': 'Sin testear', 'tachado': True, 'bajada': 'a ciegas'},
     ])
 
     pleno('claro', saltar=16, en_titular=[0, 4, None, 7], titular={
@@ -203,14 +206,17 @@ def construir(carpeta, video, variante='apertura1'):
         {'clase': 'cifra', 'en': 22, 'cifra': '3.943',        'bajada': 'clientes'},
     ])
 
+    # Las marcas que Manu nombra en el guion. Van como tarjetas tipográficas, no
+    # con los logos reales: usar marcas de terceros en un anuncio es decisión del
+    # usuario. Si deja los archivos, se cambian por los logos.
     pleno('claro', saltar=16, tam=46, en_titular=[0, 9, 13],
           titular={'antes': 'lo mismo que hacen', 'clave': 'las marcas más grandes',
                    'despues': 'de Estados Unidos'},
-          elementos=[
-              {'clase': 'cifra', 'en': 10, 'cifra': '$275.000.000', 'bajada': 'por mes'},
-              {'clase': 'cifra', 'en': 11, 'cifra': '40%',          'bajada': 'de margen'},
-              {'clase': 'cifra', 'en': 12, 'cifra': '3.943',        'bajada': 'clientes'},
-          ])
+          dibujo={'clase': 'marcas', 'en': 10, 'dur': 1.5, 'marcas': [
+              {'nombre': 'Grüns', 'dato': 'gomitas diarias'},
+              {'nombre': 'IM8',   'dato': 'suplemento diario'},
+              {'nombre': 'AG1',   'dato': 'greens en polvo'},
+          ]})
 
     pleno('claro', saltar=17, en_titular=[0, 3, None, 5],
           titular={'antes': 'en los siguientes', 'clave': '60 segundos',
@@ -219,12 +225,12 @@ def construir(carpeta, video, variante='apertura1'):
 
     pleno('claro', saltar=15, en_titular=[0, 1],
           titular={'antes': 'sin importar', 'clave': 'dónde estés hoy'},
-          tam=46, elementos=[
-              {'clase': 'tarjeta', 'en': 4, 'icono': 'suscripcion', 'titulo': 'De cero',
-               'bajada': 'todavía sin vender', 'chica': True},
-              {'clase': 'tarjeta', 'en': 8, 'icono': 'dinero', 'titulo': '50 millones',
-               'bajada': 'al mes', 'chica': True},
-          ])
+          tam=46,
+          dibujo={'clase': 'barras', 'en': 4, 'dur': 1.6, 'datos': [
+              {'rot': 'hoy',     'valor': 1,  'txt': '$0'},
+              {'rot': 'mes 3',   'valor': 4,  'txt': '$12M'},
+              {'rot': 'mes 6',   'valor': 9,  'txt': '$50M'},
+          ]})
 
     sobre('derecha', saltar=22, elementos=[
         {'clase': 'titular', 'en': 10,
@@ -246,6 +252,30 @@ def construir(carpeta, video, variante='apertura1'):
             desde = max(desde, escenas[-1]['desde'] + 0.6)
             escenas[-1]['hasta'] = round(desde, 3)
         spec['desde'] = round(desde, 3)
+        # lo primero de la escena entra EN el arranque, no 0,3 s después: si no,
+        # cada escena abría con un cuadro vacío y eran tres segundos en total
+        momentos = []
+        if spec.get('titular'):
+            momentos += [spec['titular'][k] for k in ('tAntes', 'tClave', 'tDespues', 'tBajada')
+                         if spec['titular'].get(k) is not None]
+        if spec.get('dibujo', {}).get('desde') is not None:
+            momentos.append(spec['dibujo']['desde'])
+        for el in spec.get('elementos', []):
+            if el.get('desde') is not None:
+                momentos.append(el['desde'])
+        if momentos:
+            primero = min(momentos)
+            if primero > spec['desde']:
+                corre = primero - spec['desde']
+                if spec.get('titular'):
+                    for k in ('tAntes', 'tClave', 'tDespues', 'tBajada'):
+                        if spec['titular'].get(k) == primero:
+                            spec['titular'][k] = spec['desde']
+                if spec.get('dibujo', {}).get('desde') == primero:
+                    spec['dibujo']['desde'] = spec['desde']
+                for el in spec.get('elementos', []):
+                    if el.get('desde') == primero:
+                        el['desde'] = spec['desde']
         escenas.append(spec)
     ult = L.p[L.i - 1]
     escenas[-1]['hasta'] = round(ult.get('e', ult['s'] + 0.4) + COLA, 3)

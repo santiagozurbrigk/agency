@@ -1,17 +1,20 @@
 import React from 'react';
 import {AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Fondo, FondoEscena, entrada} from './fondo';
-import {Abanico, Anillo, Checklist, CifraGrande, Flujo, Semana, TarjetaCifra, TarjetaNum, Titulo, Titular, avance, entra} from './piezas';
+import {Abanico, Anillo, Barras, Checklist, CifraGrande, Flujo, Marcas, Red, Semana, TarjetaCifra, TarjetaNum, Titulo, Titular, avance, entra, flota} from './piezas';
 
 export type Recorte = {x: number; y: number; ancho: number};
 
 export type Elemento =
-  | {clase: 'tarjeta'; n?: number; icono: string; titulo: string; bajada?: string; desde: number; chica?: boolean}
+  | {clase: 'tarjeta'; n?: number; icono: string; titulo: string; bajada?: string; desde: number; chica?: boolean; tachado?: boolean}
   | {clase: 'cifra'; cifra: string; bajada?: string; desde: number}
   | {clase: 'titular'; t: Titular; desde: number; tam?: number}
   | {clase: 'check'; items: {texto: string; desde: number}[]};
 
-export type Dibujo = ({clase: 'anillo'; valor: string} | {clase: 'abanico'; n: number} | {clase: 'semana'} | {clase: 'flujo'} | {clase: 'cifraGrande'; simbolo?: string; cifra: string}) & {
+export type Dibujo = ({clase: 'anillo'; valor: string} | {clase: 'abanico'; n: number} | {clase: 'semana'} | {clase: 'flujo'} | {clase: 'cifraGrande'; simbolo?: string; cifra: string}
+  | {clase: 'red'; nodos: string[]}
+  | {clase: 'barras'; datos: {rot: string; valor: number; txt: string}[]}
+  | {clase: 'marcas'; marcas: {nombre: string; dato: string}[]}) & {
   /** segundo en que arranca y cuántos segundos tarda en completarse */
   desde?: number;
   dur?: number;
@@ -82,23 +85,30 @@ const Toma: React.FC<{
   );
 };
 
-const Pieza: React.FC<{e: Elemento; t: number; sobre: boolean; fondo: Fondo}> = ({e, t, sobre, fondo}) => {
+const Pieza: React.FC<{e: Elemento; t: number; sobre: boolean; fondo: Fondo; i?: number}> = ({
+  e, t, sobre, fondo, i = 0,
+}) => {
   const {fps} = useVideoConfig();
+  const f = useCurrentFrame();
   const ap = (d: number) => entra(t, d, fps);
+  // lo que ya entró no se queda clavado: deriva muy despacio, con su propia fase
+  const vivo = flota(f, i, sobre ? 2.2 : 3.2);
   if (e.clase === 'tarjeta') {
-    return <TarjetaNum n={e.n} icono={e.icono} titulo={e.titulo} bajada={e.bajada} ap={ap(e.desde)} chica={e.chica} />;
+    return <div style={vivo}><TarjetaNum n={e.n} icono={e.icono} titulo={e.titulo} bajada={e.bajada} ap={ap(e.desde)} chica={e.chica} tachado={e.tachado} /></div>;
   }
   if (e.clase === 'cifra') {
     // la cifra no aparece hecha: cuenta desde cero en tres cuartos de segundo
-    return <TarjetaCifra cifra={e.cifra} bajada={e.bajada} ap={ap(e.desde)}
-                         cuenta={avance(t, e.desde, 0.75)} />;
+    return <div style={vivo}><TarjetaCifra cifra={e.cifra} bajada={e.bajada} ap={ap(e.desde)}
+                         cuenta={avance(t, e.desde, 0.75)} /></div>;
   }
   if (e.clase === 'check') {
     return <Checklist items={e.items.map((i) => ({texto: i.texto, ap: ap(i.desde)}))} />;
   }
   return (
-    <Titulo t={e.t} fondo={sobre ? 'sobre' : fondo} tam={e.tam ?? (sobre ? 34 : 56)}
-            alinear={sobre ? 'left' : 'center'} ahora={t} fps={fps} />
+    <div style={vivo}>
+      <Titulo t={e.t} fondo={sobre ? 'sobre' : fondo} tam={e.tam ?? (sobre ? 34 : 56)}
+              alinear={sobre ? 'left' : 'center'} ahora={t} fps={fps} />
+    </div>
   );
 };
 
@@ -127,7 +137,7 @@ const Sobre: React.FC<{e: Extract<Escena, {tipo: 'sobre'}>; t: number}> = ({e, t
       }}
     >
       {e.elementos.map((el, i) => (
-        <Pieza key={i} e={el} t={t} sobre fondo="oscuro" />
+        <Pieza key={i} e={el} t={t} sobre fondo="oscuro" i={i} />
       ))}
     </AbsoluteFill>
   );
@@ -141,7 +151,8 @@ const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: numb
   const d = e.dibujo;
   const ap = d ? avance(t, d.desde ?? e.desde, d.dur ?? 1.6) : 0;
   // un empuje muy lento para que el cuadro nunca quede del todo quieto
-  const empuje = interpolate(f, [0, dur], [1, 1.035], {extrapolateRight: 'clamp'});
+  // el empuje más marcado: el cuadro nunca queda del todo quieto entre eventos
+  const empuje = interpolate(f, [0, dur], [1, 1.065], {extrapolateRight: 'clamp'});
   return (
     <AbsoluteFill>
       <FondoEscena fondo={e.fondo} />
@@ -159,7 +170,7 @@ const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: numb
                      display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 34}}>
           {/* sin dibujo, los elementos ocupan la banda del medio */}
           {!d && e.elementos?.length
-            ? e.elementos.map((el, i) => <Pieza key={i} e={el} t={t} sobre={false} fondo={e.fondo} />)
+            ? e.elementos.map((el, i) => <Pieza key={i} e={el} t={t} sobre={false} fondo={e.fondo} i={i} />)
             : null}
           {d ? (
             <div style={{opacity: Math.min(1, entra(t, d.desde ?? e.desde, fps)),
@@ -173,6 +184,9 @@ const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: numb
                                ap={entra(t, d.desde ?? e.desde, fps)}
                                cuenta={avance(t, d.desde ?? e.desde, 0.9)} />
                 : null}
+              {d.clase === 'red' ? <Red nodos={d.nodos} ap={ap} f={f} /> : null}
+              {d.clase === 'barras' ? <Barras datos={d.datos} ap={ap} f={f} /> : null}
+              {d.clase === 'marcas' ? <Marcas marcas={d.marcas} ap={ap} f={f} /> : null}
             </div>
           ) : null}
         </div>
@@ -180,7 +194,7 @@ const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: numb
           <div style={{position: 'absolute', bottom: '11%', left: 90, right: 90,
                        display: 'flex', gap: 34, justifyContent: 'center'}}>
             {e.elementos.map((el, i) => (
-              <Pieza key={i} e={el} t={t} sobre={false} fondo={e.fondo} />
+              <Pieza key={i} e={el} t={t} sobre={false} fondo={e.fondo} i={i} />
             ))}
           </div>
         ) : null}

@@ -432,3 +432,124 @@ export const CifraGrande: React.FC<{simbolo?: string; cifra: string; ap: number;
     </div>
   </div>
 );
+
+/** Deriva continua: cada elemento flota con su propia fase, muy poco, pero
+ *  entre muchos elementos el cuadro deja de estar quieto. */
+export const flota = (f: number, i: number, amp = 3.5, periodo = 95) => ({
+  transform: `translate(${Math.sin(f / periodo + i * 1.7) * amp}px, ${
+    Math.cos(f / (periodo * 1.3) + i * 2.3) * amp * 0.8}px)`,
+});
+
+/** Red de nodos que se dibuja sola, como la de la referencia: las líneas se
+ *  trazan, los nodos entran en orden y cada uno queda flotando. */
+export const Red: React.FC<{nodos: string[]; ap: number; f: number}> = ({nodos, ap, f}) => {
+  const W = 920, H = 300;
+  const pos = nodos.map((_, i) => {
+    const col = i % 3, fila = Math.floor(i / 3);
+    return {x: 130 + col * 330 + (fila % 2 ? 80 : 0), y: 50 + fila * 100};
+  });
+  const lineas: [number, number][] = [];
+  for (let i = 0; i < nodos.length - 1; i++) {
+    lineas.push([i, i + 1]);
+    if (i + 3 < nodos.length) lineas.push([i, i + 3]);
+  }
+  return (
+    <div style={{position: 'relative', width: W, height: H}}>
+      <svg width={W} height={H} style={{position: 'absolute', left: 0, top: 0}}>
+        {lineas.map(([a, b], i) => {
+          const p = Math.max(0, Math.min(1, ap * lineas.length - i));
+          const A = pos[a], B = pos[b];
+          const largo = Math.hypot(B.x - A.x, B.y - A.y);
+          return (
+            <line key={i} x1={A.x} y1={A.y} x2={B.x} y2={B.y}
+                  stroke={NARANJA} strokeWidth="1.4" opacity={0.42}
+                  strokeDasharray={largo} strokeDashoffset={largo * (1 - p)} />
+          );
+        })}
+      </svg>
+      {nodos.map((n, i) => {
+        const p = Math.max(0, Math.min(1, ap * nodos.length * 1.15 - i));
+        return (
+          <div key={i}
+               style={{
+                 position: 'absolute', left: pos[i].x, top: pos[i].y,
+                 transform: `translate(-50%,-50%) scale(${0.8 + 0.2 * p})`,
+                 opacity: p,
+               }}>
+            <div style={{...flota(f, i, 2.6)}}>
+              <div style={{
+                background: '#fff', borderRadius: 999, padding: '9px 18px',
+                boxShadow: '0 8px 22px rgba(130,70,40,.16)',
+                fontFamily: TIPO, fontSize: 16, fontWeight: 650, color: TINTA,
+                whiteSpace: 'nowrap', border: `1px solid rgba(228,102,43,.22)`,
+              }}>
+                <span style={{color: NARANJA, marginRight: 7}}>+</span>{n}
+              </div>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
+/** Barras que crecen una tras otra, con su cifra arriba. */
+export const Barras: React.FC<{datos: {rot: string; valor: number; txt: string}[]; ap: number; f: number}> = ({
+  datos, ap, f,
+}) => {
+  const alto = 230;
+  const max = Math.max(...datos.map((d) => d.valor));
+  return (
+    <div style={{display: 'flex', alignItems: 'flex-end', gap: 46, height: alto + 60}}>
+      {datos.map((d, i) => {
+        const p = Math.max(0, Math.min(1, ap * datos.length * 1.2 - i));
+        const h = (d.valor / max) * alto * p;
+        const ult = i === datos.length - 1;
+        return (
+          <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8}}>
+            <div style={{fontFamily: TIPO, fontSize: 19, fontWeight: 750,
+                         color: ult ? NARANJA : TINTA, opacity: p}}>{d.txt}</div>
+            <div style={{
+              width: 84, height: h, borderRadius: '10px 10px 4px 4px',
+              background: ult ? NARANJA : '#efe9e5',
+              boxShadow: ult ? '0 10px 26px rgba(228,102,43,.3)' : 'none',
+              ...flota(f, i, 1.6, 120),
+            }} />
+            <div style={{fontFamily: TIPO, fontSize: 14, fontWeight: 500, color: GRIS, opacity: p}}>{d.rot}</div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
+/** Las marcas grandes: una tarjeta por marca con su nombre y su cifra. */
+export const Marcas: React.FC<{marcas: {nombre: string; dato: string}[]; ap: number; f: number}> = ({
+  marcas, ap, f,
+}) => (
+  <div style={{display: 'flex', gap: 30, alignItems: 'center'}}>
+    {marcas.map((m, i) => {
+      const p = Math.max(0, Math.min(1, ap * marcas.length * 1.25 - i));
+      return (
+        <div key={i}
+             style={{
+               opacity: p,
+               transform: `translateY(${(1 - p) * 22}px) scale(${0.9 + 0.1 * p})`,
+             }}>
+          <div style={{
+            ...flota(f, i, 3.2, 110),
+            background: '#fff', borderRadius: 20, padding: '34px 44px 26px',
+            boxShadow: '0 18px 44px rgba(130,70,40,.16)',
+            display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10,
+            minWidth: 262,
+          }}>
+            <div style={{fontFamily: TIPO, fontSize: 46, fontWeight: 800,
+                         letterSpacing: '-0.03em', color: TINTA}}>{m.nombre}</div>
+            <div style={{height: 3, width: 54, background: NARANJA, opacity: 0.85}} />
+            <div style={{fontFamily: TIPO, fontSize: 17, fontWeight: 600, color: NARANJA}}>{m.dato}</div>
+          </div>
+        </div>
+      );
+    })}
+  </div>
+);
