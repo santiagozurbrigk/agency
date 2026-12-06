@@ -12,6 +12,7 @@
 | Regalos para el iPad | https://claude.ai/artifact/VsSDiazRPBKB1QFJmLE33E | `ads/regalos-ipad.html` |
 | Nutrición y reminder | https://claude.ai/artifact/T8wt1qwCjH9VUNSJuxjHVu | `ads/nutricion-reminder.html` |
 | Post-clase y VSL | https://claude.ai/artifact/MTMWJmUufnv3nx13EfFrzH | `ads/post-clase-y-vsl.html` |
+| Mapa de landings (avatar → anuncios → landing → versión) | https://claude.ai/artifact/YZFoWSmXd7rX9D3Zss62hF | `mapa-landings/` (con capturas del sitio publicado) |
 | Historias de IG (04/12 al 19/12) | — | `historias/historias-15-12.md` |
 | Tablero semana 1 del orgánico (7 al 13/12) | https://claude.ai/artifact/81pCMqNfx2bXVCeEDYwFQC | `../../evergreen/tablero-semana-1.html` |
 | Plan del orgánico evergreen | https://claude.ai/artifact/XDnR8iBJgWKqo17w5ij6yj | `../../evergreen/plan-contenido-organico.md` |
@@ -47,4 +48,11 @@ Cómo llegan al campus los leads B2C y B2B de cada landing: [`campus-leads-b2b-b
 | Thank you | dominio + `/thank-you` | Grupo de WhatsApp con el roadmap y los 3 regalos |
 | Repetición | dominio + `/replay` | Arriba hasta el viernes 18/12 a las 23:59 |
 
-Falta cargar: los ids de vTurb (`VSL_ID` en `index.html`, `VSL_TY_ID` en `thank-you.html`, `REPLAY_VSL_ID` en `replay.html`) y el link del grupo de WhatsApp nuevo (`WHATSAPP_URL` en `thank-you.html`).
+**Revisión del 06/12 (antes de arrancar la adquisición):** probadas en celular y escritorio las 6 versiones (`/a1` … `/b3`), `/lite`, `/os`, `/` y `/clase`: headline y bajada de cada una igual a `narrativa-y-regalos.md`, en la B los bullets propios y el sistema de creativos primero, sin errores ni imágenes rotas, el reparto al azar entre las 3 versiones funciona y el registro viaja con la versión (`variant` y `tracking.ab`) y las UTM hasta `/thank-you`.
+
+Pendiente antes de prender los anuncios:
+
+1. ~~El sitio en producción estaba caído~~ (`402 · DEPLOYMENT_DISABLED` en la cuenta OTC). **Resuelto el 06/12:** el proyecto `optin-genesis` se transfirió a la cuenta de Vercel GENESIS (`genesis-d74d`) y se desplegó `main` con la versión del 15/12; probados en producción `/lite`, `/os`, `/a1` … `/b3`, `/thank-you`, `/replay` y `/api/visita`. **Ojo: el proyecto no tiene Git conectado** (la cuenta GENESIS está vinculada al GitHub `genesisosecom-cmyk`, que no ve `santiagozurbrigk/agency`), así que un cambio en la landing no se publica solo: se despliega a mano con `vercel deploy --prod` desde una copia de `agentes/mi-negocio/landing` (el proyecto tiene ese Root Directory).
+2. ~~Grupo de WhatsApp~~: **decidido el 06/12, se usa el mismo grupo del 17/11** (`HBbSIYz620WJgSQp0ZuVDJ`), que es el que ya tiene la thank you.
+3. **VSL (opcional):** sin los ids de vTurb (`VSL_ID` en `index.html`, `VSL_TY_ID` en `thank-you.html`, `REPLAY_VSL_ID` en `replay.html`) las landings salen sin video (titular + registro), que funciona bien. Se pueden cargar después sin tocar los links de los anuncios.
+4. **Píxel:** los eventos `Optin` y `Lead` todavía mandan `content_name: 'Clase 19/10'`. No afecta la optimización por Lead; cambiarlo solo si no hay una conversión personalizada que filtre por ese texto.
