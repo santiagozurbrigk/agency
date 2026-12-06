@@ -1,6 +1,6 @@
 # Leads B2C y B2B de la clase del 15/12 en el campus
 
-Para la sesión de Claude Code conectada al repo del campus. Escrito el 06/12/2026 con la base real (proyecto de Supabase `zanwrwysbmvgytfzymaz`), leída ese día en solo lectura. No se cambió nada en el campus ni en la landing.
+Para la sesión de Claude Code conectada al repo del campus. Escrito el 06/12/2026 con la base real (proyecto de Supabase `zanwrwysbmvgytfzymaz`), leída ese día en solo lectura. No se cambió nada en el campus. La landing ya se cambió (sección 5): **la sesión del campus tiene que aplicar los pasos 1 y 2 de la sección 6 antes de que entren registros**, si no, la respuesta de ahorro de la landing Lite se pierde.
 
 **Objetivo:** que en el módulo de leads se vea de cada registrado de la clase del 15/12 **qué tipo de lead es** (B2C o B2B) y **de dónde viene** (landing Lite u OS, versión del titular y anuncio), y que se pueda filtrar, trabajar y medir por esas dos cosas.
 
@@ -40,18 +40,32 @@ Equivalencia con las ofertas (de `ventas/llamadas-b2b-b2c/README.md` y las landi
 | **B2C** | Arranca de cero o vende sin estabilidad | A · `/lite` | Genesis Lite → `lane = 'lite'` |
 | **B2B** | Ya vende con marca y quiere escalar | B · `/os` | Genesis OS → `lane = 'os'` |
 
-### 2.2 Regla del segmento en el registro
+### 2.2 La pregunta de cada landing y la regla del segmento
 
-Con la pregunta que ya tiene el formulario (`inversion_meta`), sin sumar preguntas:
+Cada landing hace **una pregunta distinta** al final del registro, y tocar una respuesta envía el registro (no hay botón de enviar).
 
-| Respuesta | Segmento |
-|---|---|
-| 0, todavía no tengo marca | B2C |
-| Menos de 100 dólares | B2C |
-| De 100 a 200 dólares | B2B **[DECIDIR: ¿B2B o B2C?]** |
-| De 200 a 500 · De 500 a 1.000 · Más de 1.000 dólares | B2B |
+**Landing A · Lite (B2C):** `ahorro` — «¿Cuánto tenés ahorrado hoy, en dólares, para arrancar tu ecommerce de químicos?»
 
-Prioridad, de mayor a menor: **manual** (lo corrige el SDR o el closer) → **aplicación** (facturación de la marca) → **registro** (inversión en Meta). Una fuente de menor prioridad nunca pisa a una mayor. Se guarda de dónde salió (`segment_source`) para poder mostrarlo.
+| Respuesta | Segmento | Lead para Meta |
+|---|---|---|
+| Más de USD 3.000 | B2C | Sí |
+| Entre USD 1.000 y 3.000 | B2C | Sí |
+| Entre USD 500 y 1.000 | B2C | No |
+| Menos de USD 500 | B2C | No |
+| No tengo ahorros | B2C | No |
+
+**Landing B · OS (B2B):** `inversion_meta` — «¿Cuánto estás invirtiendo en Meta por día?» (la de siempre)
+
+| Respuesta | Segmento | Lead para Meta |
+|---|---|---|
+| 0, todavía no tengo marca | B2C | No |
+| Menos de 100 dólares | B2C | No |
+| De 100 a 200 dólares | B2B **[DECIDIR]** | Sí |
+| De 200 a 500 · De 500 a 1.000 · Más de 1.000 dólares | B2B | Sí |
+
+Consecuencia: **todo el que entra por Lite queda B2C**, porque la pregunta de ahorro no distingue a un dueño de marca. Si uno de esos ya vende, lo corrige el SDR a mano (`segment_source = 'manual'`) o lo corrige la aplicación. En OS sí se detecta al B2C que entró por el anuncio equivocado.
+
+La landing ya manda el `segmento` calculado; la base lo recalcula si falta (3.3). Prioridad, de mayor a menor: **manual** (SDR o closer) → **aplicación** (facturación) → **registro**. Una fuente de menor prioridad nunca pisa a una mayor. Se guarda de dónde salió (`segment_source`).
 
 ### 2.3 «Califica» pasa a ser por segmento
 
@@ -73,7 +87,8 @@ SQL orientativo; ajustalo al estilo de las migraciones del campus.
 alter table lead_launches
   add column segment text check (segment in ('b2c','b2b')),
   add column segment_source text check (segment_source in ('optin','aplicacion','manual')),
-  add column landing text;   -- 'lite' | 'os' (texto libre: el próximo webinar puede tener otras)
+  add column landing text,   -- 'lite' | 'os' (texto libre: el próximo webinar puede tener otras)
+  add column ahorro text;    -- respuesta de la landing Lite (cuánto tiene ahorrado para arrancar)
 create index lead_launches_launch_segment on lead_launches(launch_id, segment);
 create index lead_launches_launch_landing on lead_launches(launch_id, landing);
 ```
@@ -113,10 +128,11 @@ Sumá también una fila en `landing_tests`: `titulares-15-12`, «Lite y OS · 3 
 ### 3.3 Funciones
 
 ```sql
--- Segmento a partir de la inversión del registro
-create or replace function private.segmento_optin(inversion text) returns text
+-- Segmento a partir de la respuesta del registro (si la landing no lo mandó)
+create or replace function private.segmento_optin(inversion text, ahorro text) returns text
 language sql immutable set search_path to '' as $$
   select case
+    when nullif(trim(ahorro), '') is not null then 'b2c'
     when inversion in ('0, todavía no tengo marca','Menos de 100 dólares') then 'b2c'
     when inversion in ('De 100 a 200 dólares','De 200 a 500 dólares','De 500 a 1.000 dólares','Más de 1.000 dólares') then 'b2b'
   end;
@@ -126,10 +142,12 @@ $$;
 **`ingest_optin`**, además de lo que ya hace:
 
 - `landing := coalesce(nullif(p->>'landing',''), (select landing from landing_variants where launch_id = launch and variant = variante))`.
-- `seg := coalesce(nullif(lower(p->>'segmento'),''), private.segmento_optin(inv))` (el payload manda `segmento`, pero la base lo recalcula si falta).
-- En el insert: `segment = seg, segment_source = 'optin', landing = landing`.
+- `ah := nullif(trim(p->>'ahorro'), '')`.
+- `seg := coalesce(nullif(lower(p->>'segmento'),''), private.segmento_optin(inv, ah))` (el payload manda `segmento`, pero la base lo recalcula si falta).
+- En el insert: `segment = seg, segment_source = 'optin', landing = landing, ahorro = ah`. En el `on conflict`, `ahorro = coalesce(excluded.ahorro, ll.ahorro)`. Sumar `ahorro`, `segmento` y `landing` al `data` del evento.
+- `califica`: en Lite no viene `inversion_meta`, así que `private.califica(null, p->>'califica')` usa el «Sí»/«No» que manda la landing (Sí = ahorro de USD 1.000 o más). No hay que tocarla.
 - En el `on conflict`: `landing` igual que `variant` (queda la del primer registro). `segment` solo se actualiza si `segment_source` es null u `'optin'`.
-- El `summary` del evento suma el segmento y la landing: `Se registró en la landing · B2B · OS (b2) · De 200 a 500 dólares · Anuncios de Meta`.
+- El `summary` del evento suma el segmento, la landing y la respuesta que corresponda: `Se registró en la landing · B2B · OS (b2) · invierte De 200 a 500 dólares · Anuncios de Meta` o `… · B2C · Lite (a3) · ahorro Entre USD 1.000 y 3.000 · …`.
 
 **`ingest_aplicacion`**:
 
@@ -153,7 +171,7 @@ $$;
   - Segmento: **B2B** (un color) o **B2C** (otro), con un puntito si lo corrigió alguien a mano.
   - Origen: `OS · b2` en gris, con el titular completo en el tooltip.
 - **Cruzado:** un aviso cuando el segmento no coincide con el `target_segment` de su landing (un B2B que entró por Lite o un B2C que entró por OS). Sirve para ver qué anuncios traen al avatar equivocado.
-- Las columnas existentes («califica», inversión, etapa, SDR) siguen igual.
+- La columna de inversión pasa a ser **«Respuesta»**: muestra `inversion_meta` o `ahorro`, la que tenga (con un prefijo corto: «Invierte …» / «Ahorro …»). El resto («califica», etapa, SDR) sigue igual.
 
 ### 4.2 Ficha del lead
 
@@ -161,6 +179,7 @@ Un bloque **Origen y segmento** arriba de la línea de tiempo:
 
 ```
 Segmento   B2B  · salió del registro (invierte De 200 a 500 dólares)   [Cambiar ▾]
+Respuesta  Invierte De 200 a 500 dólares por día en Meta  (en Lite: «Ahorro: Entre USD 1.000 y 3.000»)
 Landing    B · Genesis OS · versión b2
 Titular    «Cómo escalar tu ecommerce de químicos a $100M por mes sin que el CPA te coma el margen»
 Llegó por  Anuncios de Meta · campaña / conjunto / anuncio (utm_campaign / utm_medium / utm_content)
@@ -190,28 +209,34 @@ Los cerrados y la caja salen de `sales_calls` y `payments` cruzados con `lead_la
 
 ## 5. Cambios en la landing (este repo, `mi-negocio/landing/`)
 
-Se hacen acá, no en el campus. Son chicos y no rompen nada si el campus todavía no los usa:
+**Hechos el 06/12** en `index.html`:
 
-1. `index.html`, en `datos` del formulario: sumar `launch_id: "clase-15-12"` (para no depender de cuál está `is_current`), `landing: LANDING === "b" ? "os" : "lite"` y `segmento` calculado con la misma tabla de 2.2.
-2. Los mismos datos van al webhook de GHL (ya recibe el body entero): permiten **etiquetar B2B/B2C en GHL** y mandar mails distintos a cada uno.
-3. `aplication.html`: sumar `launch_id`, y leer la landing y el segmento del registro (`localStorage`) para mandarlos.
+- La pregunta final cambia por landing (objeto `PREGUNTAS`, junto al form): Lite pregunta el ahorro, OS la inversión en Meta (2.2).
+- Las respuestas son botones: tocar una envía el registro y pasa a la thank you. Si falta el nombre, el email o el WhatsApp, se marcan los campos, la respuesta queda elegida y se envía al volver a tocarla.
+- Cada registro manda, además de lo de antes: `launch_id: "clase-15-12"`, `landing` (`lite`/`os`), `segmento` (`b2c`/`b2b`) y `ahorro` **o** `inversion_meta` según la landing. Ejemplo de Lite:
 
-**[DECIDIR] el píxel de Meta.** Hoy el evento `Lead` solo sale para los que invierten 100 USD/día o más. Las campañas de la landing Lite, que buscan B2C, quedarían optimizando hacia B2B o casi sin eventos. Opciones:
-- `Lead` para el avatar de cada landing (en Lite, los B2C; en OS, los B2B) y `Optin` para todos. **Recomendado.**
-- Dos eventos personalizados (`LeadB2C`, `LeadB2B`) y que cada campaña optimice por el suyo.
+```json
+{"nombre":"…","email":"…","telefono":"+549…","tracking":{"utm_source":"fb","utm_medium":"paid","ab":"a3"},
+ "launch_id":"clase-15-12","landing":"lite","segmento":"b2c","ahorro":"Entre USD 1.000 y 3.000",
+ "variant":"a3","califica":"Sí"}
+```
 
----
+- Lo mismo va al webhook de GHL: ya se puede etiquetar B2B/B2C y mandar mails distintos.
+- El píxel: `Lead` sale para las respuestas marcadas como Lead en cada landing (tablas de 2.2); `Optin`, para todos. **[DECIDIR]** el corte de Lite: hoy es «ahorro de USD 1.000 o más».
+- La landing guarda `landing` y `segmento` en el navegador (`genesis_optin`), para que la aplicación los pueda mandar.
+
+**Falta:** `aplication.html` todavía no manda `launch_id`, `landing` ni `segmento` (depende de las decisiones 3 y 6).
 
 ## 6. Orden para aplicarlo
 
 1. **Campus:** migración de 3.1 y 3.2, carga del catálogo del 15/12 y `private.segmento_optin`.
 2. **Campus:** `ingest_optin` con segmento y landing. Probarlo con un POST a `/ingest/optin` con `launch_id: "clase-15-12"`, `variant: "b2"`, `inversion_meta: "De 200 a 500 dólares"` y verificar `segment = 'b2b'`, `landing = 'os'`. Borrar el lead de prueba.
-3. **Landing (este repo):** los campos de la sección 5. Antes de que corran los anuncios.
+3. ~~**Landing (este repo):** los campos de la sección 5.~~ Hecho el 06/12.
 4. **Campus:** filtros, marcas y ficha (4.1 y 4.2).
 5. **Campus:** `ingest_aplicacion`, `crm_set_segment` y reparto, cuando estén las decisiones.
 6. **Campus:** tablero (4.3).
 
-Los pasos 1 a 3 tienen que estar antes de prender los anuncios del 15/12; el resto puede ir mientras entran los registros, porque los datos ya quedan guardados.
+Los pasos 1 y 2 tienen que estar antes de prender los anuncios del 15/12 (la landing ya manda `ahorro`, y hoy la base lo descarta); el resto puede ir mientras entran los registros, porque los datos ya quedan guardados.
 
 ---
 
@@ -220,8 +245,9 @@ Los pasos 1 a 3 tienen que estar antes de prender los anuncios del 15/12; el res
 | # | Qué | Propuesta |
 |---|---|---|
 | 1 | «De 100 a 200 dólares»: ¿B2B o B2C? | B2B (es el corte actual de «califica») |
+| 1b | Qué ahorro cuenta como Lead para Meta en Lite | USD 1.000 o más (así quedó en la landing) |
 | 2 | Corte de facturación en la aplicación para B2B | Menos de 10M = B2C |
 | 3 | Mínimo de inversión de Lite en la aplicación | Hoy rechaza «Menos de USD 1.000» para todos |
 | 4 | ¿SDR distinto para B2B y B2C? | — |
-| 5 | Evento `Lead` del píxel por landing | `Lead` para el avatar de cada landing |
+| 5 | ~~Evento `Lead` del píxel por landing~~ | Resuelto en la landing: cada una tiene sus respuestas de Lead (2.2) |
 | 6 | ¿La aplicación tiene que ser distinta para B2C? | Las preguntas hoy hablan de «tu marca» y facturación |
