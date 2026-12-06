@@ -333,7 +333,7 @@ Los pasos 1 y 2 tienen que estar antes de prender los anuncios del 15/12 (la lan
 | 3 | Mínimo de inversión de Lite en la aplicación | Hoy rechaza «Menos de USD 1.000» para todos |
 | 4 | ¿SDR distinto para B2B y B2C? | — |
 | 5 | ~~Evento `Lead` del píxel por landing~~ | Resuelto en la landing: cada una tiene sus respuestas de Lead (2.2) |
+| 6 | ¿La aplicación tiene que ser distinta para B2C? | Las preguntas hoy hablan de «tu marca» y facturación |
 | 7 | Gasto común (reminder, remarketing): ¿aparte o prorrateado? | Aparte; prorrateado solo en el ROAS |
 | 8 | ¿Objetivo de caja por avatar? | — |
 | 9 | Nombre de las campañas con prefijo `LITE |` / `OS |` | Sí, desde la primera campaña del 15/12 |
-| 6 | ¿La aplicación tiene que ser distinta para B2C? | Las preguntas hoy hablan de «tu marca» y facturación |
