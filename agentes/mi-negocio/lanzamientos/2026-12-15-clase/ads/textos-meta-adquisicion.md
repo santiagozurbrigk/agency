@@ -1,0 +1,333 @@
+# Adquisición 15/12 · Configuración y textos para Meta
+
+Cuenta: **CP - 18** (`743212988264436`). Referencia: «ADQUISICION | ABO | 17/11 | PUTO PRIME» (`120248468977170108`), versión de público sin Advantage+.
+
+## Campañas (borradores creados el 06/12)
+
+| Campaña | ID | Landing |
+|---|---|---|
+| ADQUISICION \| ABO \| 15/12 \| B2C | `120248851659150108` | https://applygenesis.com/lite |
+| ADQUISICION \| ABO \| 15/12 \| B2B | `120248851659240108` | https://applygenesis.com/os |
+
+## Configuración aprobada
+
+- Objetivo: Clientes potenciales (OUTCOME_LEADS), subasta, ABO.
+- Un conjunto por anuncio, con el mismo nombre que el anuncio en el Drive.
+- Presupuesto: **USD 11 por día por conjunto** (22 conjuntos = USD 242 por día).
+- Fechas: del **06/12 a las 09:00** al **15/12 a las 16:00** (hora de Argentina, −03:00).
+- Optimización: conversiones en el sitio, evento **Lead** del píxel `1105986771965346`, puja «Mayor volumen», facturación por impresiones.
+- Atribución: 7 días después del clic y 1 día después de la visualización.
+- Público: Argentina (personas que viven, estuvieron hace poco o suelen estar ahí), **edad de 18 a 35 como límite fijo, sin Advantage+**. **Sin exclusiones.**
+- Ubicaciones: Facebook e Instagram, **sin Audience Network**.
+- Identidad: página `1220346051151075` y cuenta de Instagram `17841468282481662`.
+- Llamada a la acción: `SIGN_UP` («Registrarte»).
+- Parámetros de URL:
+  `utm_source=facebook&utm_medium={{placement}}&utm_campaign={{campaign.name}}&utm_term={{adset.name}}&utm_content={{ad.name}}&ad_id={{ad.id}}`
+- Descripción del enlace: `Clase privada · Gratis · En vivo`.
+- Se crea todo como borrador y se publica solo cuando hay ok.
+
+## Textos B2C · Genesis Lite (11 variaciones, una por anuncio)
+
+### B2C-01
+**Título:** MARTES 15/12 · 18 HS · CLASE GRATIS EN VIVO
+
+El martes 15/12 a las 18 hs (Argentina) doy una clase privada y gratuita EN VIVO: te muestro cómo llegar a tu primer millón por día estable con un ecommerce de químicos, sin perder plata en testeos a ciegas.
+
+🎁 Cómo saber si un producto se puede testear antes de gastar en pauta
+🎁 Por qué el "winner" no existe y qué hacer en lugar de buscarlo
+🎁 Cómo hacer que cada cliente te compre todos los meses: eso se llama modelo de suscripción, y en Argentina casi nadie lo usa
+
+Y a todos los que estén en vivo les regalo el agente que filtra tu producto antes de testear y la estrategia para llegar a tu primer $1.000.000 por día. 100% gratis.
+
+Cupos limitados. Registrate gratis 👇
+
+### B2C-02
+**Título:** CLASE EN VIVO · MARTES 15/12 · 18 HS (ARG)
+
+¿Querés llegar a tu primer millón por día con un ecommerce de químicos sin seguir tirando plata en testeos? Este martes 15 de diciembre, a las 18 hs (Argentina), lo explico paso a paso en una clase privada EN VIVO.
+
+Vas a ver:
+✅ Cómo saber si un producto se puede testear antes de gastar en pauta
+✅ Por qué el "winner" no existe y qué hacer en su lugar
+✅ Cómo lograr que tus clientes te compren todos los meses (el modelo de suscripción) y por qué casi nadie lo usa en Argentina
+
+Y si estás en vivo, te llevás el agente que filtra tu producto antes de testear y la estrategia para tu primer $1.000.000 por día. Sin costo.
+
+Cupos limitados. Anotate acá 👇
+
+### B2C-03
+**Título:** MARTES 15/12 · 18 HS · CUPOS LIMITADOS
+
+Clase privada EN VIVO · Martes 15/12 · 18 hs (Argentina)
+
+Te muestro paso a paso cómo llegar a tu primer millón por día estable con un ecommerce de químicos, sin testear a ciegas:
+
+👉 Cómo saber si un producto vale la pena antes de gastar en pauta
+👉 Por qué buscar un "winner" te hace perder plata, y qué hacer en cambio
+👉 Qué es el modelo de suscripción (clientes que te compran todos los meses) y por qué en Argentina casi nadie lo usa
+
+Los que estén en vivo se llevan gratis el agente que filtra tu producto y la estrategia para llegar a tu primer $1.000.000 por día.
+
+Es gratis y los cupos son limitados. Reservá tu lugar 👇
+
+### B2C-04
+**Título:** EN VIVO · MARTES 15/12 · 18 HS
+
+El martes 15 de diciembre, a las 18 hs (Argentina), doy una clase privada EN VIVO: explicando el paso a paso para llegar a tu primer millón por día estable con un ecommerce de químicos.
+
+🎁 Cómo filtrar un producto antes de gastar un peso en pauta
+🎁 Por qué el "winner" no existe y qué hacer en lugar de buscarlo
+🎁 Cómo hacer que el mismo cliente te compre todos los meses: el modelo de suscripción, que en Argentina casi nadie usa
+
+A los que estén en vivo les regalo el agente que filtra tu producto antes de testear y la estrategia para tu primer $1.000.000 por día. 100% gratis.
+
+Cupos limitados. Registrate gratis 👇
+
+### B2C-05
+**Título:** MARTES 15/12 · 18 HS · CLASE EN VIVO
+
+¿Cansado de testear productos y que ninguno funcione? El martes 15/12 a las 18 hs (Argentina) doy una clase privada EN VIVO para mostrarte cómo llegar a tu primer millón por día estable con un ecommerce de químicos.
+
+✅ Cómo saber si un producto se puede testear antes de pautar
+✅ Por qué el "winner" no existe y qué hacer en lugar de buscarlo
+✅ Cómo tener clientes que te compran todos los meses: eso se llama modelo de suscripción, y casi nadie lo usa en Argentina
+
+Regalo para los que estén en vivo: el agente que filtra tu producto y la estrategia para llegar a tu primer $1.000.000 por día. Sin costo.
+
+Cupos limitados. Anotate gratis 👇
+
+### B2C-06
+**Título:** MARTES 15/12 (ARG) · CLASE PRIVADA GRATIS
+
+Si vas a arrancar en ecommerce o ya tiraste testeos sin resultado, esto es para vos. El martes 15/12, 18 hs (Argentina), clase privada y gratuita EN VIVO.
+
+Te muestro cómo llegar a tu primer millón por día estable con un ecommerce de químicos:
+
+👉 Cómo elegir un producto con criterio antes de gastar en pauta
+👉 Por qué el "winner" no existe y qué hacer en su lugar
+👉 Cómo hacer que cada cliente te compre todos los meses (modelo de suscripción), algo que en Argentina casi nadie hace
+
+Si estás en vivo, te llevás gratis el agente que filtra tu producto y la estrategia para tu primer $1.000.000 por día.
+
+Cupos limitados. Reservá tu lugar gratis 👇
+
+### B2C-07
+**Título:** CLASE GRATIS · MARTES 15/12 · 18 HS
+
+Este martes 15 de diciembre, a las 18 hs (Argentina), doy una clase privada EN VIVO: explico cómo llegar a tu primer millón por día estable con un ecommerce de químicos, sin perder plata en testeos.
+
+🎁 Cómo saber si un producto se puede testear antes de gastar en pauta
+🎁 Por qué el "winner" no existe y qué hacer en lugar de buscarlo
+🎁 Qué es el modelo de suscripción (clientes que te compran todos los meses) y por qué casi nadie lo usa en Argentina
+
+Y te regalo el agente que filtra tu producto antes de testear y la estrategia para llegar a tu primer $1.000.000 por día, si estás en vivo. 100% gratis.
+
+Cupos limitados. Registrate gratis acá 👇
+
+### B2C-08
+**Título:** MARTES 15/12 · 18 HS · SOLO EN VIVO
+
+Tu primer millón por día con un ecommerce de químicos, estable y sin testear a ciegas. Eso es lo que te muestro el martes 15/12 a las 18 hs (Argentina), en una clase privada y gratuita EN VIVO.
+
+Vas a ver:
+✅ Cómo saber si un producto se puede testear antes de gastar en pauta
+✅ Por qué el "winner" no existe y qué hacer en su lugar
+✅ Cómo lograr que tus clientes te compren todos los meses: el modelo de suscripción, que en Argentina casi nadie usa
+
+Solo para los que estén en vivo: el agente que filtra tu producto y la estrategia para tu primer $1.000.000 por día. Gratis.
+
+Cupos limitados. Anotate acá 👇
+
+### B2C-09
+**Título:** CLASE PRIVADA · MARTES 15/12 · 18 HS
+
+Martes 15/12 · 18 hs (Argentina) · Clase privada EN VIVO y gratis
+
+Si querés vivir del ecommerce sin depender de pegarla con un producto, te muestro cómo llegar a tu primer millón por día estable con un ecommerce de químicos:
+
+👉 Cómo saber si un producto se puede testear antes de pautar
+👉 Por qué el "winner" no existe y qué hacer en lugar de buscarlo
+👉 Cómo tener clientes que te compran todos los meses (modelo de suscripción), algo que casi nadie usa en Argentina
+
+Los que estén en vivo se llevan el agente que filtra tu producto y la estrategia para su primer $1.000.000 por día.
+
+Cupos limitados. Reservá tu lugar 👇
+
+### B2C-10
+**Título:** MARTES 15/12 · 18 HS (ARG) · EN VIVO
+
+El martes 15/12, a las 18 hs (Argentina), doy una clase privada EN VIVO: te explico el paso a paso para llegar a tu primer millón por día estable con un ecommerce de químicos.
+
+🎁 Cómo filtrar tu producto antes de gastar en pauta
+🎁 Por qué el "winner" no existe y qué hacer en su lugar
+🎁 Cómo hacer que cada cliente te compre todos los meses: eso se llama modelo de suscripción, y en Argentina casi nadie lo aplica
+
+Para todos los que estén en vivo: el agente que filtra tu producto antes de testear y la estrategia para tu primer $1.000.000 por día. 100% gratis.
+
+Cupos limitados. Anotate gratis 👇
+
+### B2C-11
+**Título:** 15/12 · 18 HS · CLASE GRATIS Y EN VIVO
+
+¿No sabés por dónde empezar o ya perdiste plata testeando? El martes 15 de diciembre, a las 18 hs (Argentina), te muestro en una clase privada EN VIVO cómo llegar a tu primer millón por día estable con un ecommerce de químicos.
+
+✅ Cómo saber si un producto se puede testear antes de gastar en pauta
+✅ Por qué el "winner" no existe y qué hacer en lugar de buscarlo
+✅ Qué es el modelo de suscripción (clientes que te compran todos los meses) y por qué casi nadie lo usa en Argentina
+
+Regalo para los que estén en vivo: el agente que filtra tu producto y la estrategia para tu primer $1.000.000 por día. Sin costo.
+
+Cupos limitados. Registrate acá 👇
+
+## Textos B2B · Genesis OS (11 variaciones, una por anuncio)
+
+### B2B-01
+**Título:** MARTES 15/12 · 18 HS · PARA MARCAS QUE YA VENDEN
+
+El martes 15/12 a las 18 hs (Argentina) doy una clase privada EN VIVO: te muestro cómo escalar tu ecommerce de químicos a $100M por mes sin depender de renovar creativos todas las semanas.
+
+🎁 Cómo pasé de $60M a $275M por mes con 40% de margen
+🎁 Cómo hacer que tus clientes te compren todos los meses: eso se llama modelo de suscripción, y ningún mentor en Argentina te lo muestra con sus propias marcas
+🎁 Cómo escalar sin que el CPA te coma el margen y sin frenar lo que hoy vendés
+
+Y te regalo el sistema de agentes de IA que renueva mis creativos en automático, todos los días. 100% gratis.
+
+Cupos limitados. Reservá tu lugar 👇
+
+### B2B-02
+**Título:** CLASE EN VIVO · MARTES 15/12 · 18 HS (ARG)
+
+¿Tu marca ya vende pero el CPA te come el margen? Este martes 15 de diciembre, a las 18 hs (Argentina), te muestro en una clase privada EN VIVO cómo escalar tu ecommerce de químicos a $100M por mes.
+
+Vas a ver:
+✅ Cómo pasé de $60M a $275M por mes con 40% de margen
+✅ Cómo lograr que tus clientes te compren todos los meses (el modelo de suscripción), que casi nadie usa en Argentina
+✅ Cómo escalar sin depender de renovar creativos todas las semanas
+
+Y si estás en vivo, te llevás el sistema de agentes de IA que renueva mis creativos en automático. Sin costo.
+
+Cupos limitados. Anotate acá 👇
+
+### B2B-03
+**Título:** MARTES 15/12 · 18 HS · CUPOS LIMITADOS
+
+Clase privada EN VIVO · Martes 15/12 · 18 hs (Argentina)
+
+Para dueños de marca: te muestro paso a paso cómo escalar tu ecommerce de químicos a $100M por mes:
+
+👉 Cómo pasé de $60M a $275M por mes con 40% de margen
+👉 Qué es el modelo de suscripción (clientes que te compran todos los meses) y cómo pasar tu marca sin frenar lo que hoy vendés
+👉 Cómo dejar de depender de sacar creativos nuevos todas las semanas
+
+Los que estén en vivo se llevan gratis el sistema de agentes de IA que renueva mis creativos todos los días.
+
+Es gratis y los cupos son limitados. Reservá tu lugar 👇
+
+### B2B-04
+**Título:** EN VIVO · MARTES 15/12 · 18 HS
+
+El martes 15 de diciembre, a las 18 hs (Argentina), doy una clase privada EN VIVO: explicando cómo escalar tu ecommerce de químicos a $100M por mes sin que el CPA te coma el margen.
+
+🎁 Cómo pasé de $60M a $275M por mes con 40% de margen
+🎁 Cómo hacer que el mismo cliente te compre todos los meses: el modelo de suscripción, que ningún mentor en Argentina te muestra con sus marcas
+🎁 Cómo escalar sin renovar creativos todas las semanas
+
+A los que estén en vivo les regalo el sistema de agentes de IA que renueva mis creativos en automático. 100% gratis.
+
+Cupos limitados. Registrate gratis 👇
+
+### B2B-05
+**Título:** MARTES 15/12 · 18 HS · CLASE EN VIVO
+
+¿Cada mes tenés que salir a buscar clientes nuevos para sostener la facturación? El martes 15/12 a las 18 hs (Argentina) te muestro en una clase privada EN VIVO cómo escalar tu ecommerce de químicos a $100M por mes.
+
+✅ Cómo pasé de $60M a $275M por mes con 40% de margen
+✅ Cómo tener clientes que te compran todos los meses: eso se llama modelo de suscripción, y casi nadie lo usa en Argentina
+✅ Cómo escalar sin que el CPA te coma el margen
+
+Regalo para los que estén en vivo: el sistema de agentes de IA que renueva mis creativos todos los días. Sin costo.
+
+Cupos limitados. Anotate gratis 👇
+
+### B2B-06
+**Título:** PARA MARCAS QUE YA FACTURAN · 15/12 · 18 HS
+
+Si ya tenés una marca que vende y querés escalarla sin depender de los creativos, esto es para vos. Martes 15/12, 18 hs (Argentina), clase privada EN VIVO.
+
+Te muestro cómo escalar tu ecommerce de químicos a $100M por mes:
+
+👉 Cómo pasé de $60M a $275M por mes con 40% de margen
+👉 Cómo convertir tu base de clientes en tus primeros suscriptores (clientes que te compran todos los meses)
+👉 Cómo escalar sin frenar lo que hoy vendés y sin que el CPA te coma el margen
+
+Si estás en vivo, te llevás gratis el sistema de agentes de IA que renueva mis creativos en automático.
+
+Cupos limitados. Reservá tu lugar gratis 👇
+
+### B2B-07
+**Título:** CLASE GRATIS · MARTES 15/12 · 18 HS
+
+Este martes 15 de diciembre, a las 18 hs (Argentina), doy una clase privada EN VIVO: explico cómo escalar tu ecommerce de químicos a $100M por mes sin renovar creativos todas las semanas.
+
+🎁 Cómo pasé de $60M a $275M por mes con 40% de margen
+🎁 Qué es el modelo de suscripción (clientes que te compran todos los meses) y por qué ningún mentor en Argentina te lo muestra
+🎁 Cómo escalar sin que el CPA te coma el margen
+
+Y te regalo el sistema de agentes de IA que renueva mis creativos todos los días, si estás en vivo. 100% gratis.
+
+Cupos limitados. Registrate gratis acá 👇
+
+### B2B-08
+**Título:** MARTES 15/12 · 18 HS · SOLO EN VIVO
+
+Escalar tu ecommerce de químicos a $100M por mes sin depender de los creativos ni del CPA. Eso te muestro el martes 15/12 a las 18 hs (Argentina), en una clase privada EN VIVO.
+
+Vas a ver:
+✅ Cómo pasé de $60M a $275M por mes con 40% de margen
+✅ Cómo lograr que tus clientes te compren todos los meses: el modelo de suscripción, que en Argentina casi nadie usa
+✅ Cómo pasar tu marca a ese modelo sin frenar lo que hoy vendés
+
+Solo para los que estén en vivo: el sistema de agentes de IA que renueva mis creativos en automático. Gratis.
+
+Cupos limitados. Anotate acá 👇
+
+### B2B-09
+**Título:** CLASE PRIVADA · MARTES 15/12 · 18 HS
+
+Martes 15/12 · 18 hs (Argentina) · Clase privada EN VIVO y gratis
+
+Si tu marca factura pero todavía depende de sacar creativos todas las semanas, te muestro cómo escalar tu ecommerce de químicos a $100M por mes:
+
+👉 Cómo pasé de $60M a $275M por mes con 40% de margen
+👉 Cómo tener clientes que te compran todos los meses (modelo de suscripción), algo que casi nadie usa en Argentina
+👉 Cómo escalar sin que el CPA te coma el margen
+
+Los que estén en vivo se llevan el sistema de agentes de IA que renueva mis creativos todos los días.
+
+Cupos limitados. Reservá tu lugar 👇
+
+### B2B-10
+**Título:** MARTES 15/12 · 18 HS (ARG) · EN VIVO
+
+El martes 15/12, a las 18 hs (Argentina), doy una clase privada EN VIVO: te explico cómo escalar tu ecommerce de químicos a $100M por mes con clientes que te compran todos los meses.
+
+🎁 Cómo pasé de $60M a $275M por mes con 40% de margen
+🎁 Qué es el modelo de suscripción y cómo aplicarlo a tu marca sin frenar lo que hoy vendés
+🎁 Cómo escalar sin depender de renovar creativos ni de que baje el CPA
+
+Para todos los que estén en vivo: el sistema de agentes de IA que renueva mis creativos en automático. 100% gratis.
+
+Cupos limitados. Anotate gratis 👇
+
+### B2B-11
+**Título:** 15/12 · 18 HS · CLASE PARA DUEÑOS DE MARCA
+
+¿Tu facturación sube y baja según cuántos creativos sacás? El martes 15 de diciembre, a las 18 hs (Argentina), te muestro en una clase privada EN VIVO cómo escalar tu ecommerce de químicos a $100M por mes.
+
+✅ Cómo pasé de $60M a $275M por mes con 40% de margen
+✅ Cómo hacer que tus clientes te compren todos los meses: eso se llama modelo de suscripción, y ningún mentor en Argentina te lo muestra con sus propias marcas
+✅ Cómo escalar sin que el CPA te coma el margen
+
+Regalo para los que estén en vivo: el sistema de agentes de IA que renueva mis creativos todos los días. Sin costo.
+
+Cupos limitados. Registrate acá 👇
