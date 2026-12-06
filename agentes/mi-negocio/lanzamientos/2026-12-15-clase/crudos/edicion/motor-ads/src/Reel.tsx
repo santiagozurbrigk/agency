@@ -19,7 +19,10 @@ import {DESENFOCA, GRAFICOS_DEFECTO, Grafico, Graficos, EstiloGraficos, TAPA, en
 
 export type Segmento = {in: number; out: number; desde: number};
 export type Plano = {t: number; plano: 'cam' | 'split' | 'broll'; broll?: string};
-export type Zoom = {t0: number; t1: number; zoom: number};
+/** origenX: desde donde se agranda, de 0 a 1. Sin el, el motor agrandaba
+ *  siempre desde el centro del cuadro, y en la pizarra Manu esta parado a la
+ *  izquierda: el zoom lo dejaba medio afuera. */
+export type Zoom = {t0: number; t1: number; zoom: number; origenX?: number; origenY?: number};
 export type Linea = {t0: number; t1: number; palabras: {w: string; s: number; e: number}[]};
 
 export type Estilo = {
@@ -36,7 +39,7 @@ export type Estilo = {
     posicionCam: number;
     posicionSplit: number;
   };
-  zoom: {origenY: number};
+  zoom: {origenY: number; origenX?: number};
   hook: {fondo: string; color: string; tamano: number; posicionY: number; fuente: string; borde?: string | null};
   cta: {fuente: string; tamano: number; color: string; posicionY: number};
   split: {fondo: string; encuadreCam: number; ajusteBroll: 'cover' | 'contain'};
@@ -103,7 +106,7 @@ const planoEn = (planos: Plano[], t: number): Plano => {
 };
 
 // La toma a cámara: un tramo por segmento, pegados uno atrás del otro.
-const Camara: React.FC<{p: ReelProps; caja: {left: number; top: number; width: number; height: number}; zoom: number}> = ({p, caja, zoom}) => {
+const Camara: React.FC<{p: ReelProps; caja: {left: number; top: number; width: number; height: number}; zoom: number; origenX?: number; origenY?: number}> = ({p, caja, zoom, origenX, origenY}) => {
   const {fps} = useVideoConfig();
   return (
     <div style={{position: 'absolute', overflow: 'hidden', ...caja}}>
@@ -112,7 +115,7 @@ const Camara: React.FC<{p: ReelProps; caja: {left: number; top: number; width: n
           position: 'absolute',
           inset: 0,
           transform: `scale(${zoom})`,
-          transformOrigin: `50% ${p.estilo.zoom.origenY * 100}%`,
+          transformOrigin: `${(origenX ?? 0.5) * 100}% ${(origenY ?? p.estilo.zoom.origenY) * 100}%`,
         }}
       >
         {p.segmentos.map((s, i) => {
@@ -271,6 +274,8 @@ export const Reel: React.FC<ReelProps> = (p) => {
   const plano = planoEn(p.planos, t);
   const z = p.zooms.find((x) => t >= x.t0 && t < x.t1);
   const zoom = z ? z.zoom : 1;
+  const origenX = z?.origenX ?? p.estilo.zoom.origenX;
+  const origenY = z?.origenY;
   const mitad = H / 2;
   // el cta de texto no se mete en la placa del cierre
   const enCta = p.cta && t >= p.cta.desde && t < (p.duracionVoz ?? Infinity);
@@ -278,11 +283,11 @@ export const Reel: React.FC<ReelProps> = (p) => {
   return (
     <AbsoluteFill style={{background: e.split.fondo}}>
       <AbsoluteFill style={desenfoque > 0 ? {filter: `blur(${desenfoque * G.desenfoque}px) brightness(${1 - desenfoque * G.oscurecer})`} : undefined}>
-      {plano.plano === 'cam' && <Camara p={p} caja={{left: 0, top: 0, width: W, height: H}} zoom={zoom} />}
+      {plano.plano === 'cam' && <Camara p={p} caja={{left: 0, top: 0, width: W, height: H}} zoom={zoom} origenX={origenX} origenY={origenY} />}
       {plano.plano === 'split' && (
         <>
           {plano.broll && <Broll archivo={plano.broll} desde={plano.t} caja={{left: 0, top: 0, width: W, height: mitad}} ajuste={e.split.ajusteBroll} />}
-          <Camara p={p} caja={{left: 0, top: mitad, width: W, height: mitad}} zoom={zoom} />
+          <Camara p={p} caja={{left: 0, top: mitad, width: W, height: mitad}} zoom={zoom} origenX={origenX} origenY={origenY} />
         </>
       )}
       {plano.plano === 'broll' && (

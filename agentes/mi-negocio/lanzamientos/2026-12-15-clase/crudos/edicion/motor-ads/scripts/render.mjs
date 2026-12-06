@@ -102,7 +102,7 @@ const zooms = (ed.zooms || []).map((z, n) => {
   const {t, i} = resolver(z, 0, `zoom ${n + 1}`);
   const t1 = typeof z.dur === "number" ? t + z.dur : finDeFrase(Math.max(0, i));
   if (i >= 0 && CONECTORES.has(quedanN[i])) avisos.push(`el zoom ${n + 1} arranca en "${quedan[i].w}", que es un conector`);
-  return {t0: +t.toFixed(3), t1: +t1.toFixed(3), zoom: z.zoom || estilo.zoom.cuanto};
+  return {t0: +t.toFixed(3), t1: +t1.toFixed(3), zoom: z.zoom || estilo.zoom.cuanto, origenX: z.origenX ?? ed.origenX, origenY: z.origenY ?? ed.origenY};
 });
 
 // 5. Hook y CTA.
