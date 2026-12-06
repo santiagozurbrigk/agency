@@ -500,10 +500,15 @@ export const Barras: React.FC<{datos: {rot: string; valor: number; txt: string}[
   const alto = 310;
   const max = Math.max(...datos.map((d) => d.valor));
   return (
-    <div style={{display: 'flex', alignItems: 'flex-end', gap: 64, height: alto + 70}}>
+    <div style={{position: 'relative', display: 'flex', alignItems: 'flex-end', gap: 64, height: alto + 70}}>
+      <div style={{position: 'absolute', left: -24, right: -24, bottom: 26, height: 1.5,
+                   background: 'rgba(21,17,15,.12)'}} />
       {datos.map((d, i) => {
         const p = Math.max(0, Math.min(1, ap * datos.length * 1.2 - i));
-        const h = (d.valor / max) * alto * p;
+        // piso mínimo: con el valor real la primera barra era un hilo de 30 px y
+        // encima iba casi del color del fondo, así que no se veía
+        const prop = Math.max(0.22, d.valor / max);
+        const h = prop * alto * p;
         const ult = i === datos.length - 1;
         return (
           <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8}}>
@@ -511,7 +516,8 @@ export const Barras: React.FC<{datos: {rot: string; valor: number; txt: string}[
                          color: ult ? NARANJA : TINTA, opacity: p}}>{d.txt}</div>
             <div style={{
               width: 128, height: h, borderRadius: '12px 12px 4px 4px',
-              background: ult ? NARANJA : '#efe9e5',
+              background: ult ? NARANJA : 'rgba(228,102,43,.16)',
+              border: ult ? 'none' : `1.5px solid rgba(228,102,43,.42)`,
               boxShadow: ult ? '0 10px 26px rgba(228,102,43,.3)' : 'none',
               ...flota(f, i, 1.6, 120),
             }} />
