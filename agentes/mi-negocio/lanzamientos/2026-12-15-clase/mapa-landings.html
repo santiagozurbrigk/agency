@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa de landings 15/12</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: un plano de referencia para el equipo de ads, denso y exacto
+   IDEA el mapa de líneas de un subte: cada avatar es una estación, cada landing una línea, cada versión un andén
+   PICTURE el recorrido avatar → anuncios → landing → 3 versiones, con las líneas dibujadas entre columnas
+   COLOUR blanco, tinta casi negra, naranja Génesis para Lite, azul para OS
+   TYPE Inter Tight 800 + Inter
+   LAYOUT laptop: 3 columnas unidas por líneas; teléfono: cada landing apilada como una lista de paradas */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#16171a,#eceef2);--mute:light-dark(#5d6470,#9aa1ad);--line:light-dark(#e3e6eb,#2a2d33);--card:light-dark(#ffffff,#181a1e);--soft:light-dark(#f5f6f8,#1a1c20);--lite:#F26A1B;--liteS:light-dark(#fff1e8,#2e1d12);--os:light-dark(#2457e6,#6b93ff);--osS:light-dark(#eaf0ff,#141d33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,4.6vw,48px);font-weight:800;text-wrap:balance;max-width:20ch}
+h2{font-size:clamp(24px,3vw,32px);font-weight:800;margin-bottom:6px}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end;padding-bottom:12px}
+.lead{color:var(--mute);font-size:17px;max-width:60ch;margin-top:12px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink)}
+.facts div{padding:10px 12px 0 0}
+.facts b{display:block;font:800 30px/1.1 "Inter Tight",sans-serif}
+.facts span{color:var(--mute);font-size:14px}
+/* el mapa */
+.map{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.8fr) minmax(0,1.25fr);column-gap:clamp(36px,6vw,90px);row-gap:22px;margin-top:28px}
+.map>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.colh{font-size:14px;font-weight:600;color:var(--mute);padding-bottom:2px;border-bottom:1px solid var(--line)}
+.stack{display:grid;gap:12px;align-content:center;position:relative;z-index:1}
+.av{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:10px;padding:12px 14px}
+.av h3{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.av h3 small{font:600 13px Inter,sans-serif;color:var(--c)}
+.av p{font-size:14px;color:var(--mute);margin-top:3px}
+.ads{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.ads span{font:600 12.5px/1 Inter,sans-serif;padding:5px 7px;border-radius:5px;background:var(--s);color:var(--ink);white-space:nowrap}
+.hub{background:var(--c);color:#fff;border-radius:14px;padding:16px;text-align:left}
+.hub small{display:block;font-size:13px;opacity:.9}
+.hub h3{font-size:22px;margin:2px 0 6px;color:#fff}
+.hub code{display:inline-block;font:700 17px/1.2 "Inter Tight",sans-serif;background:rgba(255,255,255,.18);padding:6px 9px;border-radius:7px;overflow-wrap:anywhere}
+.hub p{font-size:13.5px;margin-top:8px;opacity:.95}
+.ver{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:start}
+.ver .id{grid-row:span 2;width:40px;height:40px;border-radius:50%;border:4px solid var(--c);display:grid;place-items:center;font:800 15px "Inter Tight",sans-serif;background:var(--bg)}
+.ver .hl{font-size:14.5px;line-height:1.4}
+.ver .hl b{color:var(--c)}
+.ver .tst{font-size:13px;color:var(--mute)}
+.main{font:600 11.5px Inter,sans-serif;background:var(--s);color:var(--c);padding:2px 6px;border-radius:4px;margin-left:4px;white-space:nowrap}
+.gap{height:8px}
+/* detalle */
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.land{border-top:6px solid var(--c);padding-top:14px}
+.land>p{color:var(--mute);margin:4px 0 14px}
+.vd{border-bottom:1px solid var(--line);padding:14px 0}
+.vd:last-of-type{border-bottom:0}
+.vd .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.vd .row strong{font:800 18px "Inter Tight",sans-serif;color:var(--c)}
+.vd .h{font-weight:600;font-size:16px;line-height:1.4}
+.vd .s{color:var(--mute);font-size:15px;margin-top:4px}
+.vd .t{font-size:13.5px;margin-top:6px}
+.url{display:inline-flex;align-items:center;gap:6px;font:600 13.5px Inter,sans-serif;border:1px solid var(--line);border-radius:7px;padding:0 0 0 9px;background:var(--soft);white-space:nowrap}
+.url button{font:600 13px Inter,sans-serif;border:0;border-left:1px solid var(--line);background:transparent;color:var(--c,var(--ink));padding:0 10px;min-height:34px;cursor:pointer;border-radius:0 7px 7px 0}
+.url button:hover{background:var(--line)}
+.url button:focus-visible{outline:2px solid var(--c,var(--ink));outline-offset:2px}
+.diff{width:100%;border-collapse:collapse;font-size:15px}
+.diff th,.diff td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+.diff th{font-size:14px;color:var(--mute);font-weight:600}
+.diff td:first-child{font-weight:600;width:16%}
+.diff ol{margin:0;padding-left:18px}
+.lite{--c:var(--lite);--s:var(--liteS)}
+.os{--c:var(--os);--s:var(--osS)}
+.all{--c:light-dark(#4b5160,#a3aab8);--s:var(--soft)}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.rules h3{margin-bottom:6px}
+.rules p{color:var(--mute);font-size:15px}
+.shared{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin-top:16px}
+.shared div{background:var(--soft);border-radius:10px;padding:14px}
+.shared p{font-size:14px;color:var(--mute);margin:4px 0 10px}
+.note{font-size:13.5px;color:var(--mute);margin-top:18px}
+.scroll{overflow-x:auto}
+@media(max-width:860px){
+ .top{grid-template-columns:minmax(0,1fr)}
+ .map{grid-template-columns:minmax(0,1fr);row-gap:10px}
+ .map>svg,.colh{display:none}
+ .stack:empty{display:none}
+ .cols,.rules{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+ .diff thead{display:none}.diff tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.diff td{border:0;padding:4px 0;width:auto!important}
+ .diff td::before{content:attr(data-l);display:block;font-size:12.5px;color:var(--mute);font-weight:600}
+ .facts b{font-size:24px}
+}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="in top">
+  <div>
+   <h1>Dos landings, seis versiones: a dónde manda cada anuncio</h1>
+   <p class="lead">Clase privada del martes 15/12, 18 hs. Cada avatar tiene su landing con su promesa, y dentro de cada una el tráfico se reparte en partes iguales entre tres headlines. Todo vive en <b>applygenesis.com</b>.</p>
+  </div>
+  <div class="facts">
+   <div><b>2</b><span>landings · Lite y OS</span></div>
+   <div><b>6</b><span>versiones de headline</span></div>
+   <div><b>28</b><span>anuncios repartidos</span></div>
+  </div>
+ </div>
+</header>
+
+<section class="band" style="padding-top:0">
+ <div class="in">
+  <div class="map" id="map">
+   <svg id="wires" aria-hidden="true"></svg>
+   <div class="colh">Avatar y anuncios</div><div class="colh">Landing (link del anuncio)</div><div class="colh">Versiones que reparte</div>
+   <div class="stack" id="avs"></div>
+   <div class="stack" id="hubs"></div>
+   <div class="stack" id="vers"></div>
+  </div>
+  <p class="note">El quinto perfil del board, el que vende sin marca y no le dura, no tiene anuncios propios: entra por cualquiera de las dos. La oferta (Lite u OS) se decide en la llamada, no en la landing.</p>
+ </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
+ <div class="in">
+  <h2>Qué dice cada versión</h2>
+  <p style="color:var(--mute);margin-bottom:18px">Entre versiones de una misma landing cambia solo el headline y la bajada. En negrita, la parte del headline que se pone a prueba.</p>
+  <div class="cols" id="detail"></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="in">
+  <h2>Qué cambia entre la landing Lite y la OS</h2>
+  <p style="color:var(--mute);margin-bottom:14px">Además del headline. El resto de la página (testimonios, Manu, formulario, cierre) es igual en las dos.</p>
+  <div class="scroll"><table class="diff">
+   <thead><tr><th></th><th>Landing Lite · /lite</th><th>Landing OS · /os</th></tr></thead>
+   <tbody>
+    <tr><td data-l="">Promesa</td><td data-l="Lite">Tu primer millón por día estable con un ecommerce de químicos</td><td data-l="OS">Escalar tu ecommerce de químicos a $100M por mes</td></tr>
+    <tr><td data-l="">Lo que incluye la clase</td><td data-l="Lite"><ol><li>Cómo saber si un producto se puede testear antes de gastar en pauta</li><li>Por qué el winner no existe y qué hacer en lugar de buscarlo</li><li>Qué es el modelo de suscripción y por qué casi nadie lo usa en Argentina</li><li>Los 3 regalos, solo para los que estén en vivo</li></ol></td><td data-l="OS"><ol><li>Cómo vender sin depender de renovar creativos todas las semanas</li><li>Cómo tener $50.000 de CPA y seguir siendo rentable</li><li>Cómo pasar tu base de clientes al modelo de suscripción sin frenar lo que hoy vendés</li><li>Los 3 regalos, solo para los que estén en vivo</li></ol></td></tr>
+    <tr><td data-l="">Orden de los regalos</td><td data-l="Lite"><ol><li>El agente que filtra tu producto antes de testear</li><li>La estrategia para tu primer $1.000.000 por día</li><li>El sistema que renueva tus creativos en automático</li></ol></td><td data-l="OS"><ol><li>El sistema que renueva tus creativos en automático</li><li>El agente que filtra tu producto antes de testear</li><li>La estrategia para tu primer $1.000.000 por día</li></ol></td></tr>
+    <tr><td data-l="">VSL</td><td data-l="Lite">Sin video por ahora: titular y registro arriba</td><td data-l="OS">Sin video por ahora: titular y registro arriba</td></tr>
+   </tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
+ <div class="in">
+  <h2>Cómo funciona el reparto</h2>
+  <div class="rules" style="margin-top:14px">
+   <div><h3>Mitad y mitad no: tercios</h3><p>El link de la landing (/lite u /os) le asigna al azar una de sus tres versiones a cada persona nueva. Con tráfico suficiente, cada versión recibe un tercio.</p></div>
+   <div><h3>La misma persona, la misma versión</h3><p>La versión queda guardada en su navegador: si vuelve desde otro anuncio de la misma landing, ve el mismo headline. Los links fijos (/a1 … /b3) ganan sobre lo guardado.</p></div>
+   <div><h3>Cada registro lleva su versión</h3><p>La visita y el registro viajan con la versión (a1 … b3) junto con las UTM. Métrica principal: registros por versión; después, asistencia y aplicaciones.</p></div>
+  </div>
+  <div class="shared">
+   <div><h3>Thank you</h3><p>La misma para las dos landings: grupo de WhatsApp (el mismo del 17/11) y los 3 regalos.</p><span class="url">applygenesis.com/thank-you<button data-u="https://applygenesis.com/thank-you">Copiar</button></span></div>
+   <div><h3>Repetición</h3><p>Arriba hasta el viernes 18/12 a las 23:59.</p><span class="url">applygenesis.com/replay<button data-u="https://applygenesis.com/replay">Copiar</button></span></div>
+   <div><h3>Link sin ruta</h3><p>applygenesis.com y /clase caen en la landing Lite y reparten entre a1, a2 y a3.</p><span class="url">applygenesis.com<button data-u="https://applygenesis.com">Copiar</button></span></div>
+  </div>
+  <p class="note">Fuente: narrativa-y-regalos.md, guiones-ads.md y la landing publicada en applygenesis.com (revisada el 06/12/2026).</p>
+ </div>
+</section>
+
+<script>
+{
+const AV=[
+ {cls:"lite",to:"a",tag:"Lite A",name:"El que ya testeó",who:"Tiró testeos, a veces ya pagó otra mentoría, y no vendió o no sabe por qué.",ads:["A1-pod","A1-piz","A2-piz","A3-bn","A4-piz","A5-piz","A6-piz","Q2-piz"]},
+ {cls:"lite",to:"a",tag:"Lite B",name:"El que arranca con sus ahorros",who:"Todavía no arrancó, tiene miedo de perder lo que juntó y quiere dejar el sueldo.",ads:["B1-bn","B2-pod","B3-pod","B3-mesa","B4-piz","B5-piz","M4-pod"]},
+ {cls:"all",to:"a",tag:"Todos",name:"Anuncios para los dos",who:"Ya nombran los químicos y el millón por día, por eso van a la landing Lite.",ads:["M1-piz","M2-note","M5-bn","Q1-pod"]},
+ {cls:"os",to:"b",tag:"OS",name:"El que ya vende con su marca",who:"Factura, pero le queda poco margen y depende de sacar creativos.",ads:["O1-pod","O1-piz","O2-pod","O3-mesa","O4-piz","O5-bn","O6-piz","M3-piz","M6-piz"]}
+];
+const LAND={
+ a:{cls:"lite",name:"Landing Lite",offer:"Genesis Lite",path:"/lite",core:"Cómo llegar a tu primer millón por día estable con un ecommerce de químicos"},
+ b:{cls:"os",name:"Landing OS",offer:"Genesis OS",path:"/os",core:"Cómo escalar tu ecommerce de químicos a $100M por mes"}
+};
+const V=[
+ {id:"a1",l:"a",tail:"sin perder plata en testeos a ciegas",join:", ",test:"El dolor: testear a ciegas",s:"Los químicos se terminan y se vuelven a comprar. Te muestro cómo elegir el producto con criterio y hacer que cada cliente te compre todos los meses: eso se llama modelo de suscripción."},
+ {id:"a2",l:"a",tail:"vivir del ecom sin depender de un winner",join:" y ",test:"El deseo: vivir del ecom",s:"Un químico se termina y hay que reponerlo. En vez de buscar clientes nuevos todos los días, hacés que el que ya te compró te vuelva a comprar solo, cada mes. Eso se llama modelo de suscripción, y te enseño a armarlo desde tu primer producto."},
+ {id:"a3",l:"a",tail:"con el modelo que en Argentina casi nadie usa",join:", ",test:"La oportunidad y la prueba",s:"Yo lo uso en mis marcas: 3.943 clientes me compran todos los meses y facturo $275M por mes con 40% de margen. Se llama modelo de suscripción, y te muestro paso a paso cómo aplicarlo desde tu primer producto."},
+ {id:"b1",l:"b",tail:"sin depender de renovar creativos todas las semanas",join:" ",test:"El dolor: los creativos",s:"Con clientes que te compran todos los meses: eso se llama modelo de suscripción. Y si ya tenés una base de clientes, ahí están tus primeros suscriptores. Te muestro el panel real de mis marcas."},
+ {id:"b2",l:"b",tail:"sin que el CPA te coma el margen",join:" ",test:"El dolor: el CPA y el margen",s:"Yo tengo $50.000 de CPA y facturo $275M por mes con 40% de margen. Me cierra porque cada cliente me compra todos los meses: el modelo de suscripción. Te muestro cómo pasar tu marca sin frenar lo que hoy vendés."},
+ {id:"b3",l:"b",tail:"con el modelo que en Argentina casi nadie usa",join:" ",test:"La oportunidad y la prueba",s:"Pasé de $60M a $275M por mes con 40% de margen, con 3.943 clientes que me compran todos los meses. Se llama modelo de suscripción, y ningún mentor en Argentina te lo muestra con sus propias marcas."}
+];
+const D="applygenesis.com";
+const url=(p,c)=>`<span class="url">${D}${p}<button data-u="https://${D}${p}">Copiar</button></span>`;
+const hl=v=>`${LAND[v.l].core}${v.join}<b>${v.tail}</b>`;
+const total=AV.reduce((n,a)=>n+a.ads.length,0);
+document.querySelector(".facts div:nth-child(3) b").textContent=total;
+
+const avs=document.getElementById("avs"),hubs=document.getElementById("hubs"),vers=document.getElementById("vers");
+avs.innerHTML=AV.map((a,i)=>`<div class="av ${a.cls}" data-to="${a.to}" style="--o:${a.to==="a"?1:4}"><h3>${a.name}<small>${a.tag} · ${a.ads.length} anuncios</small></h3><p>${a.who}</p><div class="ads">${a.ads.map(x=>`<span>${x}</span>`).join("")}</div></div>`).join("");
+hubs.innerHTML=["a","b"].map(k=>{const L=LAND[k];return `<div class="hub" id="hub-${k}" style="--c:var(--${L.cls})"><small>${L.offer}</small><h3>${L.name}</h3><code>${D}${L.path}</code><p>Reparte en tercios entre ${k}1, ${k}2 y ${k}3</p></div>`}).join('<div class="gap"></div>');
+vers.innerHTML=V.map(v=>`<div class="ver ${LAND[v.l].cls}" data-l="${v.l}"><span class="id">${v.id}</span><span class="hl">${hl(v)}</span><span class="tst">${v.test}${v.id.endsWith("1")?'<span class="main">main</span>':""}</span></div>`).join("");
+
+/* En el celular: Lite (avatares → landing → versiones) y después OS, cada una como una lista */
+const mq=matchMedia("(max-width:860px)");
+/* En pantalla ancha no se mueve nada; en angosta se arma la lista una vez */
+let listo=false;
+const armarLista=()=>{if(listo||!mq.matches)return;listo=true;const m=document.getElementById("map");const items=[];["a","b"].forEach(k=>{avs.querySelectorAll(`.av[data-to="${k}"]`).forEach(e=>items.push(e));items.push(document.getElementById("hub-"+k));vers.querySelectorAll(`.ver[data-l="${k}"]`).forEach(e=>items.push(e))});items.forEach(e=>m.appendChild(e));};
+armarLista();
+mq.addEventListener("change",()=>{if(!mq.matches&&listo)location.reload();else armarLista();});
+
+const map=document.getElementById("map"),svg=document.getElementById("wires");
+const draw=()=>{
+ if(mq.matches){svg.innerHTML="";return}
+ const R=map.getBoundingClientRect();
+ const pos=e=>{const r=e.getBoundingClientRect();return{l:r.left-R.left,r:r.right-R.left,y:r.top-R.top+r.height/2}};
+ const css=getComputedStyle(document.documentElement);
+ let out="";
+ const curve=(x1,y1,x2,y2,c)=>{const mx=(x1+x2)/2;out+=`<path d="M${x1} ${y1}C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round"/><circle cx="${x1}" cy="${y1}" r="5" fill="${c}"/><circle cx="${x2}" cy="${y2}" r="5" fill="${c}"/>`};
+ avs.querySelectorAll(".av").forEach(e=>{const a=pos(e),h=pos(document.getElementById("hub-"+e.dataset.to));curve(a.r,a.y,h.l,h.y,getComputedStyle(e).borderLeftColor)});
+ vers.querySelectorAll(".ver").forEach(e=>{const v=pos(e),h=pos(document.getElementById("hub-"+e.dataset.l));curve(h.r,h.y,v.l+20,v.y,getComputedStyle(e.querySelector(".id")).borderTopColor)});
+ svg.innerHTML=out;
+};
+const ro=new ResizeObserver(draw);ro.observe(map);
+document.fonts&&document.fonts.ready.then(draw);
+
+document.getElementById("detail").innerHTML=["a","b"].map(k=>{const L=LAND[k];return `<div class="land ${L.cls}"><h3 style="font-size:24px">${L.name}</h3><p>Link de los anuncios: <b>${D}${L.path}</b></p>${V.filter(v=>v.l===k).map(v=>`<div class="vd"><div class="row"><strong>${v.id}</strong>${v.id.endsWith("1")?'<span class="main">main</span>':""}${url("/"+v.id)}</div><p class="h">${hl(v)}</p><p class="s">${v.s}</p><p class="t"><span style="color:var(--mute)">Pone a prueba:</span> ${v.test}</p></div>`).join("")}</div>`}).join("");
+
+document.addEventListener("click",e=>{const b=e.target.closest("button[data-u]");if(!b)return;const t=b.textContent;navigator.clipboard.writeText(b.dataset.u).then(()=>{b.textContent="Copiado"},()=>{b.textContent="Copialo a mano"}).finally(()=>setTimeout(()=>b.textContent=t,1600))});
+}
+</script>
+</body>
+</html>
