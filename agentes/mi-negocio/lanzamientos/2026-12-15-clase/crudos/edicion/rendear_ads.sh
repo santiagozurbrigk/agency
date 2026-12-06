@@ -11,8 +11,12 @@ REELS="${CRUDOS:?falta CRUDOS}reels"
 export REMOTION_CHROME=${REMOTION_CHROME:-/opt/pw-browsers/chromium}
 cd "$AQUI" || exit 1
 
+# Sin argumentos van los 22; con argumentos, solo esos. La pasada completa tarda
+# mas de las dos horas que aguanta el entorno, asi que conviene poder retomar.
+PEDIDOS=${*:-$(seq 10 31)}
+
 fallaron=()
-for n in $(seq 10 31); do
+for n in $PEDIDOS; do
   D=$(ls -d "$REELS"/${n}_* 2>/dev/null | head -1)
   [ -z "$D" ] && continue
   nombre=$(basename "$D")
