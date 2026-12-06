@@ -22,7 +22,7 @@ Cuenta: **CP - 18** (`743212988264436`). Referencia: «ADQUISICION | ABO | 17/11
 - Identidad: página `1220346051151075` y cuenta de Instagram `17841468282481662`.
 - Llamada a la acción: `SIGN_UP` («Registrarte»).
 - Parámetros de URL:
-  `utm_source=facebook&utm_medium={{placement}}&utm_campaign={{campaign.name}}&utm_term={{adset.name}}&utm_content={{ad.name}}&ad_id={{ad.id}}`
+  `utm_source=fb&utm_medium=paid&utm_campaign={{campaign.name}}&utm_term={{adset.name}}&utm_content={{ad.name}}&ad_id={{ad.id}}`
 - Descripción del enlace: `Clase privada · Gratis · En vivo`.
 - Se crea todo como borrador y se publica solo cuando hay ok.
 
