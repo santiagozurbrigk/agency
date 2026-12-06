@@ -311,6 +311,40 @@ export const Icono: React.FC<{nombre: string; color: string; tam: number}> = ({n
         <path {...comun} d="M10 3 6.5 10h4l-1.5 11L17 12h-4l2-9z" />
       </>
     ),
+    filtro: (
+      <>
+        <path {...comun} d="M3.5 5h17l-6.5 7.5V20l-4-2.5v-5z" />
+      </>
+    ),
+    robot: (
+      <>
+        <rect {...comun} x="4" y="8" width="16" height="11" rx="3" />
+        <path {...comun} d="M12 5.5V8M9 12.5h.01M15 12.5h.01" />
+        <path {...comun} d="M9 16h6" />
+        <circle {...comun} cx="12" cy="4" r="1.3" />
+      </>
+    ),
+    cohete: (
+      <>
+        <path {...comun} d="M13.5 3c3.5 1.5 5.5 4.5 5.5 8.5L14 17l-4-4 5.5-5c-1 0-2.5.5-3.5 1.5" />
+        <path {...comun} d="M10 13 6 12l1.5-3 3 .5M13 17l1 4 3-1.5-.5-3" />
+        <path {...comun} d="M7.5 16.5 5 19" />
+      </>
+    ),
+    calendario: (
+      <>
+        <rect {...comun} x="3.5" y="5.5" width="17" height="15" rx="2.5" />
+        <path {...comun} d="M3.5 10h17M8 3.5v4M16 3.5v4" />
+        <path {...comun} d="M8 14h3v3H8z" />
+      </>
+    ),
+    nieve: (
+      <>
+        <circle {...comun} cx="8" cy="16" r="4" />
+        <circle {...comun} cx="16.5" cy="13.5" r="5.5" />
+        <path {...comun} d="M4 7.5 6 9M9 3.5v2.5M14 4.5l-1 2" />
+      </>
+    ),
   };
   return (
     <svg width={tam} height={tam} viewBox="0 0 24 24">

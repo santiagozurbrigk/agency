@@ -47,6 +47,17 @@ export const CURVA_DE: Record<string, string> = {
   flujo: 'salida',
   marcas: 'rebote',
   cifraGrande: 'salida',
+  // el tramo largo
+  caida: 'ambas',        // el trazo se dibuja parejo y frena al final
+  contraste: 'salida',
+  bola: 'salida',        // los bloques se apilan y asientan
+  piso: 'rebote',
+  paralelo: 'salida',
+  trio: 'rebote',
+  fecha: 'rebote',
+  salto: 'rebote',
+  rueda: 'ambas',        // la vuelta arranca despacio, acelera y frena
+  captura: 'salida',
 };
 
 /** El número cuenta desde cero hasta su valor, respetando los separadores. */
@@ -610,3 +621,392 @@ export const Captura: React.FC<{src: string; ancho: number; ap: number; f: numbe
     </div>
   </div>
 );
+
+// ===========================================================================
+// Piezas del tramo largo. Mismo molde que las de arriba: entran por `ap` (0 a 1,
+// ya pasado por su curva), flotan con `f`, y van sobre blanco.
+// ===========================================================================
+
+/** Los winners que se mueren cada vez más rápido: picos que bajan y se angostan.
+ *  Ilustra «cada winner dura menos y cada creativo te rinde menos». */
+export const Caida: React.FC<{ap: number; f: number}> = ({ap, f}) => {
+  const W = 760, H = 300;
+  const picos = [
+    {x: 70,  alto: 0.95, rot: 'winner 1'},
+    {x: 250, alto: 0.62, rot: 'winner 2'},
+    {x: 420, alto: 0.38, rot: 'winner 3'},
+    {x: 570, alto: 0.20, rot: 'winner 4'},
+    {x: 700, alto: 0.09, rot: ''},
+  ];
+  const piso = H - 46;
+  const d = picos
+    .map((p, i) => {
+      const y = piso - p.alto * (piso - 26);
+      const prev = i === 0 ? {x: 0, y: piso} : {x: picos[i - 1].x, y: piso - picos[i - 1].alto * (piso - 26)};
+      const cx = (prev.x + p.x) / 2;
+      return `${i === 0 ? `M ${prev.x} ${prev.y} ` : ''}C ${cx} ${prev.y} ${cx} ${y} ${p.x} ${y}`;
+    })
+    .join(' ');
+  const largo = 1800;
+  return (
+    <div style={{position: 'relative', width: W, height: H}}>
+      <svg width={W} height={H} style={{overflow: 'visible'}}>
+        <line x1={0} y1={piso} x2={W} y2={piso} stroke="rgba(21,17,15,.12)" strokeWidth={1.5} />
+        <path d={d} fill="none" stroke={NARANJA} strokeWidth={3.4} strokeLinecap="round"
+              strokeDasharray={largo} strokeDashoffset={largo * (1 - ap)} />
+      </svg>
+      {picos.map((p, i) => {
+        // cada pico se enciende cuando el trazo ya lo pasó
+        const q = Math.max(0, Math.min(1, ap * picos.length * 1.1 - i));
+        const y = piso - p.alto * (piso - 26);
+        return (
+          <div key={i} style={{position: 'absolute', left: p.x, top: y, opacity: q,
+                               transform: 'translate(-50%,-50%)'}}>
+            <div style={{...flota(f, i, 2.2, 95), width: 15 - i * 1.6, height: 15 - i * 1.6,
+                         borderRadius: 999, background: NARANJA,
+                         boxShadow: `0 0 0 ${5 - i}px rgba(228,102,43,.18)`}} />
+            {p.rot ? (
+              <div style={{position: 'absolute', top: -34, left: '50%', transform: 'translateX(-50%)',
+                           fontFamily: TIPO, fontSize: 15, fontWeight: 600, color: GRIS,
+                           whiteSpace: 'nowrap'}}>{p.rot}</div>
+            ) : null}
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
+/** Los dos modelos uno al lado del otro. La columna de la izquierda entra
+ *  primero y queda apagada; la de la derecha entra después, en naranja. */
+export const Contraste: React.FC<{
+  izq: {titulo: string; icono: string; puntos: string[]};
+  der: {titulo: string; icono: string; puntos: string[]};
+  ap: number; f: number;
+}> = ({izq, der, ap, f}) => {
+  const lados = [
+    {d: izq, bueno: false, p: Math.max(0, Math.min(1, ap * 2.1))},
+    {d: der, bueno: true,  p: Math.max(0, Math.min(1, ap * 2.1 - 1))},
+  ];
+  return (
+    <div style={{display: 'flex', gap: 34, alignItems: 'stretch'}}>
+      {lados.map(({d, bueno, p}, i) => (
+        <div key={i} style={{opacity: p, transform: `translateY(${(1 - p) * 54}px) scale(${0.9 + 0.1 * p})`}}>
+          <div style={{
+            ...flota(f, i, 3, 115),
+            width: 352, minHeight: 258, borderRadius: 20, padding: '26px 28px',
+            background: '#fff',
+            border: bueno ? `2px solid ${NARANJA}` : '1px solid rgba(21,17,15,.1)',
+            boxShadow: bueno ? '0 20px 48px rgba(228,102,43,.22)' : '0 12px 32px rgba(130,70,40,.1)',
+            display: 'flex', flexDirection: 'column', gap: 14,
+          }}>
+            <div style={{display: 'flex', alignItems: 'center', gap: 12}}>
+              <Icono nombre={d.icono} color={bueno ? NARANJA : GRIS} tam={38} />
+              <div style={{fontFamily: TIPO, fontSize: 25, fontWeight: 750, letterSpacing: '-0.02em',
+                           color: bueno ? NARANJA : GRIS}}>{d.titulo}</div>
+            </div>
+            <div style={{height: 1, background: 'rgba(21,17,15,.08)'}} />
+            {d.puntos.map((t, j) => {
+              const q = Math.max(0, Math.min(1, p * (d.puntos.length + 1) - j));
+              return (
+                <div key={j} style={{display: 'flex', gap: 10, alignItems: 'flex-start', opacity: q,
+                                     transform: `translateX(${(1 - q) * 14}px)`}}>
+                  <div style={{marginTop: 7, width: 7, height: 7, borderRadius: 999, flexShrink: 0,
+                               background: bueno ? NARANJA : 'rgba(21,17,15,.22)'}} />
+                  <div style={{fontFamily: TIPO, fontSize: 18, fontWeight: 500, lineHeight: 1.32,
+                               color: bueno ? TINTA : GRIS}}>{t}</div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+};
+
+/** La bola de nieve: cada mes suma los suscriptores del mes anterior más los
+ *  nuevos. Es el gráfico central de la VSL, así que los bloques entran uno por
+ *  uno de abajo hacia arriba, mes por mes. */
+export const Bola: React.FC<{meses: number; ap: number; f: number}> = ({meses, ap, f}) => {
+  const altoBloque = 34, hueco = 5, anchoCol = 104, sep = 26;
+  const total = meses * (altoBloque + hueco);
+  // cuantos bloques hay en total, para repartir el avance entre todos
+  const bloques = (meses * (meses + 1)) / 2;
+  let puestos = 0;
+  const cols: React.ReactNode[] = [];
+  for (let m = 0; m < meses; m++) {
+    const piezas: React.ReactNode[] = [];
+    for (let b = 0; b <= m; b++) {
+      const orden = puestos++;
+      const p = Math.max(0, Math.min(1, ap * bloques * 1.08 - orden));
+      const nuevo = b === m;
+      piezas.push(
+        <div key={b} style={{
+          width: anchoCol, height: altoBloque, borderRadius: 7, marginTop: hueco,
+          background: nuevo ? NARANJA : 'rgba(228,102,43,.2)',
+          border: nuevo ? 'none' : '1.5px solid rgba(228,102,43,.4)',
+          boxShadow: nuevo ? '0 8px 20px rgba(228,102,43,.3)' : 'none',
+          opacity: p,
+          transform: `translateY(${(1 - p) * -26}px) scaleY(${0.5 + 0.5 * p})`,
+        }} />
+      );
+    }
+    const vista = Math.max(0, Math.min(1, ap * meses * 1.06 - m));
+    cols.push(
+      <div key={m} style={{display: 'flex', flexDirection: 'column', alignItems: 'center',
+                           justifyContent: 'flex-end', height: total + 8}}>
+        <div style={{display: 'flex', flexDirection: 'column-reverse', ...flota(f, m, 1.8, 130)}}>
+          {piezas}
+        </div>
+        <div style={{marginTop: 12, fontFamily: TIPO, fontSize: 15, fontWeight: 600,
+                     color: m === meses - 1 ? NARANJA : GRIS, opacity: vista}}>
+          mes {m + 1}
+        </div>
+      </div>
+    );
+  }
+  return (
+    <div style={{position: 'relative', display: 'flex', gap: sep, alignItems: 'flex-end'}}>
+      <div style={{position: 'absolute', left: -22, right: -22, bottom: 30, height: 1.5,
+                   background: 'rgba(21,17,15,.12)'}} />
+      {cols}
+    </div>
+  );
+};
+
+/** El piso de facturación: la parte de abajo ya está puesta antes de empezar el
+ *  mes (los suscriptores) y arriba se le suma lo que vendas nuevo. */
+export const Piso: React.FC<{ap: number; f: number}> = ({ap, f}) => {
+  const alto = 300, meses = [
+    {rot: 'mes 1', piso: 0.18, nuevo: 0.22},
+    {rot: 'mes 2', piso: 0.38, nuevo: 0.2},
+    {rot: 'mes 3', piso: 0.58, nuevo: 0.2},
+    {rot: 'mes 4', piso: 0.76, nuevo: 0.2},
+  ];
+  return (
+    <div style={{position: 'relative', display: 'flex', gap: 46, alignItems: 'flex-end', height: alto + 56}}>
+      <div style={{position: 'absolute', left: -22, right: -22, bottom: 28, height: 1.5,
+                   background: 'rgba(21,17,15,.12)'}} />
+      {meses.map((m, i) => {
+        const p = Math.max(0, Math.min(1, ap * meses.length * 1.15 - i));
+        return (
+          <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 9}}>
+            <div style={{display: 'flex', flexDirection: 'column', justifyContent: 'flex-end',
+                         ...flota(f, i, 1.5, 125)}}>
+              <div style={{width: 112, height: m.nuevo * alto * p, borderRadius: '10px 10px 0 0',
+                           background: 'rgba(228,102,43,.2)',
+                           borderLeft: '1.5px solid rgba(228,102,43,.42)',
+                           borderRight: '1.5px solid rgba(228,102,43,.42)',
+                           borderTop: '1.5px solid rgba(228,102,43,.42)'}} />
+              <div style={{width: 112, height: m.piso * alto * p, borderRadius: '0 0 4px 4px',
+                           background: NARANJA, boxShadow: '0 10px 24px rgba(228,102,43,.26)'}} />
+            </div>
+            <div style={{fontFamily: TIPO, fontSize: 14, fontWeight: 500, color: GRIS, opacity: p}}>{m.rot}</div>
+          </div>
+        );
+      })}
+      {/* las dos referencias, para que se entienda qué es cada color */}
+      <div style={{position: 'absolute', right: -186, bottom: 92, display: 'flex',
+                   flexDirection: 'column', gap: 13, opacity: Math.max(0, Math.min(1, ap * 1.6 - 0.6))}}>
+        {[{c: 'rgba(228,102,43,.2)', t: 'ventas nuevas'}, {c: NARANJA, t: 'tus suscriptores'}].map((r, i) => (
+          <div key={i} style={{display: 'flex', alignItems: 'center', gap: 9}}>
+            <div style={{width: 16, height: 16, borderRadius: 4, background: r.c,
+                         border: i === 0 ? '1.5px solid rgba(228,102,43,.42)' : 'none'}} />
+            <div style={{fontFamily: TIPO, fontSize: 15, fontWeight: 600,
+                         color: i === 0 ? GRIS : NARANJA, whiteSpace: 'nowrap'}}>{r.t}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+/** Dos vías que corren a la vez: lo que ya tenés arriba, la suscripción abajo.
+ *  Ilustra «no rompés nada, lo implementás en paralelo». */
+export const Paralelo: React.FC<{ap: number; f: number}> = ({ap, f}) => {
+  const W = 700;
+  const vias = [
+    {t: 'tu compra única', sub: 'sigue corriendo igual', bueno: false},
+    {t: 'suscripción', sub: 'se suma en paralelo', bueno: true},
+  ];
+  return (
+    <div style={{display: 'flex', flexDirection: 'column', gap: 30}}>
+      {vias.map((v, i) => {
+        const p = Math.max(0, Math.min(1, ap * 2.2 - i * 1.1));
+        return (
+          <div key={i} style={{display: 'flex', alignItems: 'center', gap: 18, opacity: p,
+                               transform: `translateX(${(1 - p) * (i ? 34 : -34)}px)`}}>
+            <div style={{...flota(f, i, 2.4, 120), width: 212, textAlign: 'right'}}>
+              <div style={{fontFamily: TIPO, fontSize: 22, fontWeight: 750, letterSpacing: '-0.02em',
+                           color: v.bueno ? NARANJA : GRIS}}>{v.t}</div>
+              <div style={{fontFamily: TIPO, fontSize: 15, fontWeight: 500, color: GRIS}}>{v.sub}</div>
+            </div>
+            <svg width={W - 212} height={34} style={{overflow: 'visible'}}>
+              <line x1={0} y1={17} x2={(W - 250) * p} y2={17}
+                    stroke={v.bueno ? NARANJA : 'rgba(21,17,15,.2)'}
+                    strokeWidth={v.bueno ? 5 : 3} strokeLinecap="round"
+                    strokeDasharray={v.bueno ? undefined : '2 9'} />
+              <path d={`M ${(W - 250) * p} 6 l 13 11 l -13 11`} fill="none"
+                    stroke={v.bueno ? NARANJA : 'rgba(21,17,15,.2)'} strokeWidth={3.4}
+                    strokeLinecap="round" strokeLinejoin="round" opacity={p} />
+            </svg>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
+/** Las tres cosas que se regalan en vivo, o los tres puntos de lo que se va a
+ *  dar en la clase. Entran de a una, numeradas. */
+export const Trio: React.FC<{
+  items: {icono: string; titulo: string; bajada: string}[];
+  ap: number; f: number;
+}> = ({items, ap, f}) => (
+  <div style={{display: 'flex', gap: 26, alignItems: 'stretch'}}>
+    {items.map((it, i) => {
+      const p = Math.max(0, Math.min(1, ap * items.length * 1.2 - i));
+      return (
+        <div key={i} style={{opacity: p, transform: `translateY(${(1 - p) * 62}px) scale(${0.86 + 0.14 * p})`}}>
+          <div style={{
+            ...flota(f, i, 3.4, 105),
+            width: 290, minHeight: 236, borderRadius: 20, padding: '24px 26px',
+            background: '#fff', boxShadow: '0 18px 44px rgba(130,70,40,.15)',
+            border: '1px solid rgba(228,102,43,.16)',
+            display: 'flex', flexDirection: 'column', gap: 12,
+          }}>
+            <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between'}}>
+              <Icono nombre={it.icono} color={NARANJA} tam={44} />
+              <div style={{fontFamily: TIPO, fontSize: 46, fontWeight: 800, letterSpacing: '-0.04em',
+                           color: 'rgba(228,102,43,.2)', lineHeight: 1}}>{i + 1}</div>
+            </div>
+            <div style={{fontFamily: TIPO, fontSize: 23, fontWeight: 750, letterSpacing: '-0.02em',
+                         color: TINTA, lineHeight: 1.2}}>{it.titulo}</div>
+            <div style={{fontFamily: TIPO, fontSize: 16, fontWeight: 500, color: GRIS, lineHeight: 1.35}}>
+              {it.bajada}
+            </div>
+          </div>
+        </div>
+      );
+    })}
+  </div>
+);
+
+/** La fecha de la clase, para el cierre. */
+export const Fecha: React.FC<{dia: string; mes: string; hora: string; ap: number; f: number}> = ({
+  dia, mes, hora, ap, f,
+}) => {
+  const p = Math.max(0, Math.min(1, ap * 1.5));
+  const q = Math.max(0, Math.min(1, ap * 1.8 - 0.7));
+  return (
+    <div style={{display: 'flex', alignItems: 'center', gap: 28}}>
+      <div style={{opacity: p, transform: `translateY(${(1 - p) * 46}px) scale(${0.88 + 0.12 * p})`}}>
+        <div style={{
+          ...flota(f, 0, 3, 110),
+          background: '#fff', borderRadius: 22, overflow: 'hidden', minWidth: 236,
+          boxShadow: '0 22px 52px rgba(130,70,40,.18)',
+        }}>
+          <div style={{background: NARANJA, padding: '11px 0', textAlign: 'center',
+                       fontFamily: TIPO, fontSize: 19, fontWeight: 700, letterSpacing: '.06em',
+                       color: '#fff', textTransform: 'uppercase'}}>{mes}</div>
+          <div style={{padding: '18px 34px 22px', textAlign: 'center'}}>
+            <div style={{fontFamily: TIPO, fontSize: 104, fontWeight: 800, letterSpacing: '-0.05em',
+                         lineHeight: 1, color: TINTA}}>{dia}</div>
+          </div>
+        </div>
+      </div>
+      <div style={{opacity: q, transform: `translateX(${(1 - q) * 26}px)`}}>
+        <div style={{...flota(f, 1, 2.4, 128), display: 'flex', alignItems: 'center', gap: 13,
+                     background: '#fff', borderRadius: 999, padding: '15px 28px',
+                     boxShadow: '0 14px 34px rgba(130,70,40,.14)'}}>
+          <Icono nombre="reloj" color={NARANJA} tam={34} />
+          <div style={{fontFamily: TIPO, fontSize: 38, fontWeight: 800, letterSpacing: '-0.03em',
+                       color: TINTA}}>{hora}</div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+/** Dos cifras enfrentadas, como el 5% de la primera venta contra el 45% de la
+ *  segunda. No es `Barras`: acá importa el salto entre las dos, no una serie. */
+export const Salto: React.FC<{
+  de: {rot: string; cifra: string; valor: number};
+  a: {rot: string; cifra: string; valor: number};
+  ap: number; f: number;
+}> = ({de, a, ap, f}) => {
+  const alto = 268;
+  const max = Math.max(de.valor, a.valor);
+  const lados = [
+    {d: de, bueno: false, p: Math.max(0, Math.min(1, ap * 2.2))},
+    {d: a,  bueno: true,  p: Math.max(0, Math.min(1, ap * 2.2 - 1))},
+  ];
+  return (
+    <div style={{position: 'relative', display: 'flex', gap: 88, alignItems: 'flex-end', height: alto + 92}}>
+      <div style={{position: 'absolute', left: -22, right: -22, bottom: 30, height: 1.5,
+                   background: 'rgba(21,17,15,.12)'}} />
+      {lados.map(({d, bueno, p}, i) => (
+        <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10}}>
+          <div style={{fontFamily: TIPO, fontSize: bueno ? 52 : 38, fontWeight: 800,
+                       letterSpacing: '-0.04em', color: bueno ? NARANJA : GRIS, opacity: p}}>
+            <Contador valor={d.cifra} p={p} />
+          </div>
+          <div style={{
+            width: 150, height: (d.valor / max) * alto * p, borderRadius: '12px 12px 4px 4px',
+            background: bueno ? NARANJA : 'rgba(228,102,43,.18)',
+            border: bueno ? 'none' : '1.5px solid rgba(228,102,43,.4)',
+            boxShadow: bueno ? '0 12px 30px rgba(228,102,43,.3)' : 'none',
+            ...flota(f, i, 1.6, 122),
+          }} />
+          <div style={{fontFamily: TIPO, fontSize: 16, fontWeight: 600, color: GRIS, opacity: p}}>{d.rot}</div>
+        </div>
+      ))}
+    </div>
+  );
+};
+
+/** La rueda de la que no se sale: buscar clientes nuevos todos los meses y
+ *  pagar cada vez más por cada uno. */
+export const Rueda: React.FC<{ap: number; f: number}> = ({ap, f}) => {
+  const R = 118, C = 150;
+  const vueltas = ['buscar clientes', 'pagar CPA', 'sacar creativos', 'volver a empezar'];
+  const largo = 2 * Math.PI * R;
+  return (
+    <div style={{position: 'relative', width: 560, height: 300, display: 'flex', alignItems: 'center'}}>
+      <div style={{position: 'relative', width: C * 2, height: C * 2}}>
+        <svg width={C * 2} height={C * 2} style={{overflow: 'visible'}}>
+          <circle cx={C} cy={C} r={R} fill="none" stroke="rgba(228,102,43,.16)" strokeWidth={10} />
+          <circle cx={C} cy={C} r={R} fill="none" stroke={NARANJA} strokeWidth={10}
+                  strokeLinecap="round" strokeDasharray={largo}
+                  strokeDashoffset={largo * (1 - ap)}
+                  transform={`rotate(-90 ${C} ${C})`} />
+        </svg>
+        {vueltas.map((t, i) => {
+          const a = (-90 + i * 90) * Math.PI / 180;
+          const p = Math.max(0, Math.min(1, ap * vueltas.length * 1.1 - i));
+          return (
+            <div key={i} style={{
+              position: 'absolute', left: C + Math.cos(a) * R, top: C + Math.sin(a) * R,
+              transform: `translate(-50%,-50%) scale(${0.6 + 0.4 * p})`, opacity: p,
+            }}>
+              <div style={{...flota(f, i, 2.4, 100), background: '#fff', borderRadius: 999,
+                           padding: '9px 18px', whiteSpace: 'nowrap',
+                           boxShadow: '0 8px 22px rgba(130,70,40,.16)',
+                           border: '1px solid rgba(228,102,43,.22)',
+                           fontFamily: TIPO, fontSize: 17, fontWeight: 650, color: TINTA}}>{t}</div>
+            </div>
+          );
+        })}
+      </div>
+      <div style={{marginLeft: 44, opacity: Math.max(0, Math.min(1, ap * 1.7 - 0.7))}}>
+        <div style={{...flota(f, 4, 3, 118), fontFamily: TIPO, textAlign: 'left'}}>
+          <div style={{fontSize: 17, fontWeight: 600, color: GRIS}}>y todos los meses</div>
+          <div style={{fontSize: 44, fontWeight: 800, letterSpacing: '-0.04em', color: NARANJA,
+                       lineHeight: 1.1}}>de cero</div>
+          <div style={{fontSize: 17, fontWeight: 600, color: GRIS}}>otra vez</div>
+        </div>
+      </div>
+    </div>
+  );
+};

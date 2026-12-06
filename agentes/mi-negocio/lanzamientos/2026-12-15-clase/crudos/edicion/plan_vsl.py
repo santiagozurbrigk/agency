@@ -105,19 +105,35 @@ class Lector:
         self.avisos.append(f'no encontré la palabra «{marca}» para cerrar el hook')
 
 
+# Dónde arranca el cuerpo en apertura1: «Sin depender de un winner…». Antes de
+# eso va el hook, que es distinto en cada apertura.
+CUERPO = 20
+
+
 def construir(carpeta, video, variante='apertura1'):
-    pal = palabras_del_corte(carpeta, video)
-    L = Lector(pal)
-    crudas = []     # (escena, índice de su primera palabra)
+    propias = palabras_del_corte(carpeta, video)
+    # El cuerpo es EL MISMO audio en las dos aperturas, corrido un tiempo fijo
+    # (0,15 s, medido). Whisper, en cambio, transcribe cada corte por separado y
+    # se le mueve alguna palabra: entre las dos transcripciones hay dieciséis
+    # diferencias y la cuenta de palabras llega a desfasarse en tres para el
+    # final. Contando palabras sobre cada corte, media VSL quedaba corrida casi
+    # un segundo. Así que el cuerpo se escribe UNA sola vez, con el reloj de
+    # apertura1, y para la otra apertura se le suma el desfase medido.
+    cuerpo = (propias if variante == 'apertura1'
+              else palabras_del_corte(carpeta, f'{BASE}-corte-apertura1.mp4'))
+
+    pal, desfase = propias, 0.0
+    L = Lector(propias)
+    crudas = []     # (escena, segundo de su primera palabra)
 
     def cuando(ini, en):
         """El segundo en que Manu dice la palabra número `en` de esta escena."""
-        return round(pal[min(ini + en, len(pal) - 1)]['s'], 3)
+        return round(pal[min(ini + en, len(pal) - 1)]['s'] + desfase, 3)
 
     def camara(saltar=None, hasta=None):
         ini = L.i
         L.saltar_hasta(hasta) if hasta else L.saltar(saltar)
-        crudas.append(({'tipo': 'camara'}, ini))
+        crudas.append(({'tipo': 'camara'}, cuando(ini, 0)))
 
     def sobre(zona, elementos, saltar=None, hasta=None, retrasos_items=False):
         """Gráficos ENCIMA de Manu. Cada elemento lleva `en`: a cuántas palabras
@@ -129,7 +145,7 @@ def construir(carpeta, video, variante='apertura1'):
                 for it in el['items']:
                     it['desde'] = cuando(ini, it.pop('en'))
         L.saltar_hasta(hasta) if hasta else L.saltar(saltar)
-        crudas.append(({'tipo': 'sobre', 'zona': zona, 'elementos': elementos}, ini))
+        crudas.append(({'tipo': 'sobre', 'zona': zona, 'elementos': elementos}, cuando(ini, 0)))
 
     def pleno(fondo, saltar=None, hasta=None, titular=None, en_titular=None, dibujo=None, elementos=None, tam=None):
         """en_titular: a cuántas palabras del arranque entra cada parte del titular,
@@ -155,7 +171,7 @@ def construir(carpeta, video, variante='apertura1'):
         if elementos:
             e['elementos'] = elementos
         L.saltar_hasta(hasta) if hasta else L.saltar(saltar)
-        crudas.append((e, ini))
+        crudas.append((e, cuando(ini, 0)))
 
     # ------------------------------------------------------------------------
     # El guión. Todo medido sobre la referencia:
@@ -185,6 +201,14 @@ def construir(carpeta, video, variante='apertura1'):
           dibujo={'clase': 'red', 'en': h['en2'][1], 'dur': 1.6,
                   'nodos': ['Producto', 'Suscripción', 'Recompra',
                             'Cliente fijo', 'Ingreso estable', 'Sin testear']})
+
+    # De acá en adelante es cuerpo: mismas palabras y mismo audio en las dos
+    # aperturas. Se pasa al reloj de apertura1 más el desfase, así los saltos de
+    # palabra de abajo valen igual para las dos.
+    desfase = round(propias[L.i]['s'] - cuerpo[CUERPO]['s'], 3)
+    pal = cuerpo
+    L = Lector(cuerpo)
+    L.i = CUERPO
 
     sobre('abajo', saltar=19, retrasos_items=True, elementos=[
         {'clase': 'tarjeta', 'en': 0,  'n': 1, 'icono': 'producto',
@@ -247,12 +271,298 @@ def construir(carpeta, video, variante='apertura1'):
                    'despues': 'y creativos nuevos', 'bajada': 'todas las semanas'},
           dibujo={'clase': 'semana', 'en': 19, 'dur': 1.4})
 
+    # ====================== LA TRAMPA ======================
+    # Los saltos de abajo son índices del cuerpo de apertura1, que es el reloj
+    # compartido. Los cortes están medidos contra la referencia: 47 escenas en
+    # 209 s, una cada 4,4 s, con la mediana en 4,1.
+    pleno('claro', saltar=23, tam=44, en_titular=[0, 11, None, 14],
+          titular={'antes': 'producto nuevo, creativos nuevos', 'clave': 'la trampa',
+                   'bajada': 'en la que cae todo el mercado'},
+          dibujo={'clase': 'abanico', 'n': 6, 'en': 1, 'dur': 1.5})
+
+    pleno('claro', saltar=12, en_titular=[0, 4],
+          titular={'antes': 'cada winner', 'clave': 'muere más rápido'},
+          dibujo={'clase': 'caida', 'en': 1, 'dur': 1.5})
+
+    sobre('derecha', saltar=15, elementos=[
+        {'clase': 'titular', 'en': 1,
+         't': {'clave': 'nunca fue el producto', 'bajada': 'ni el creativo'}},
+    ])
+
+    pleno('claro', saltar=13, tam=46, en_titular=[0, 5],
+          titular={'antes': 'tus creativos y tu CPA son', 'clave': 'un espejo de tu modelo'},
+          dibujo={'clase': 'flujo', 'en': 6, 'dur': 1.6})
+
+    sobre('abajo', saltar=20, elementos=[
+        {'clase': 'tarjeta', 'en': 1,  'n': 1, 'icono': 'dinero',
+         'titulo': 'Pagás más', 'bajada': 'por cada cliente'},
+        {'clase': 'tarjeta', 'en': 14, 'n': 2, 'icono': 'creativos',
+         'titulo': 'Rinden más', 'bajada': 'tus creativos'},
+    ])
+
+    pleno('claro', saltar=18, tam=44, en_titular=[0, 6, None, 13],
+          titular={'antes': 'si tus creativos no venden', 'clave': 'no es problema de ellos',
+                   'bajada': 'es el modelo'},
+          dibujo={'clase': 'barras', 'en': 7, 'dur': 1.6, 'datos': [
+              {'rot': 'mes 1', 'valor': 3, 'txt': 'CPA'},
+              {'rot': 'mes 2', 'valor': 6, 'txt': '+'},
+              {'rot': 'mes 3', 'valor': 10, 'txt': '++'},
+          ]})
+
+    # El contraste de los dos modelos: es la idea central de toda la VSL.
+    pleno('claro', saltar=19, tam=44, en_titular=[0, 3],
+          titular={'antes': 'estás usando', 'clave': 'el modelo equivocado'},
+          dibujo={'clase': 'contraste', 'en': 8, 'dur': 2.0,
+                  'izq': {'titulo': 'Una sola vez', 'icono': 'producto', 'puntos': [
+                      'Le vendés una vez y se termina',
+                      'Todos los meses salís de cero',
+                      'El CPA te sube siempre']},
+                  'der': {'titulo': 'Suscripción', 'icono': 'suscripcion', 'puntos': [
+                      'Te paga todos los meses',
+                      'Cada cliente se suma al anterior',
+                      'Podés pagar más por cada uno']}})
+
+    sobre('derecha', saltar=19, elementos=[
+        {'clase': 'titular', 'en': 2,
+         't': {'clave': 'el modelo que eligen', 'bajada': 'esa es la diferencia'}},
+    ])
+
+    # Segunda vez que nombra las marcas. Acá sí con los logos reales.
+    pleno('claro', saltar=13, tam=46, en_titular=[0, 8],
+          titular={'antes': 'las tres', 'clave': 'venden por suscripción'},
+          dibujo={'clase': 'marcas', 'en': 0, 'dur': 1.6, 'marcas': [
+              {'nombre': 'AG1',   'dato': 'greens en polvo'},
+              {'nombre': 'Grüns', 'dato': 'gomitas diarias',   'logo': 'logos/gruns.svg'},
+              {'nombre': 'IM8',   'dato': 'suplemento diario', 'logo': 'logos/im8.png'},
+          ]})
+
+    pleno('claro', saltar=14, en_titular=[0, 1],
+          titular={'antes': 'todas', 'clave': 'sin excepción'},
+          dibujo={'clase': 'anillo', 'valor': '100%', 'en': 1, 'dur': 1.8})
+
+    sobre('derecha', saltar=14, elementos=[
+        {'clase': 'titular', 'en': 1,
+         't': {'clave': 'si vendiera una sola vez', 'bajada': 'el caso de AG1'}},
+    ])
+
+    # La rueda de la que no se sale.
+    pleno('claro', saltar=13, tam=44, en_titular=[0, 4],
+          titular={'antes': 'tendría que salir a', 'clave': 'buscar clientes nuevos'},
+          dibujo={'clase': 'rueda', 'en': 1, 'dur': 2.2})
+
+    pleno('claro', saltar=13, tam=44, en_titular=[0, 5, None, 9],
+          titular={'antes': 'y encima', 'clave': 'cada vez más CPA',
+                   'bajada': 'sacando creativos sin parar'},
+          dibujo={'clase': 'barras', 'en': 6, 'dur': 1.7, 'datos': [
+              {'rot': 'antes', 'valor': 3,  'txt': '$'},
+              {'rot': 'hoy',   'valor': 7,  'txt': '$$'},
+              {'rot': 'mañana', 'valor': 11, 'txt': '$$$'},
+          ]})
+
+    sobre('derecha', saltar=18, elementos=[
+        {'clase': 'titular', 'en': 3,
+         't': {'clave': '¿y si se suscribe?', 'bajada': 'te paga todos los meses'}},
+    ])
+
+    # ====================== LA BOLA DE NIEVE ======================
+    pleno('claro', saltar=31, tam=42, en_titular=[0, 6, None, 14],
+          titular={'antes': 'le llega a su casa', 'clave': 'sin volver a comprarlo',
+                   'bajada': 'y vos sin poner un peso más en pauta'},
+          dibujo={'clase': 'semana', 'en': 7, 'dur': 1.8})
+
+    pleno('claro', saltar=16, tam=46, en_titular=[0, 3],
+          titular={'antes': 'cada cliente', 'clave': 'se suma al anterior'},
+          dibujo={'clase': 'bola', 'meses': 5, 'en': 4, 'dur': 2.4})
+
+    sobre('derecha', saltar=12, elementos=[
+        {'clase': 'cifra', 'en': 1, 'cifra': '+', 'bajada': 'suscriptores cada mes'},
+        {'clase': 'titular', 'en': 7,
+         't': {'clave': 'ingresos recurrentes', 'bajada': 'que no se reinician'}},
+    ])
+
+    sobre('abajo', saltar=15, elementos=[
+        {'clase': 'tarjeta', 'en': 4, 'n': 1, 'icono': 'reloj',
+         'titulo': 'No empezás', 'tachado': True, 'bajada': 'de cero cada mes'},
+        {'clase': 'tarjeta', 'en': 10, 'n': 2, 'icono': 'suscripcion',
+         'titulo': 'Arrancás', 'bajada': 'con lo del mes pasado'},
+    ])
+
+    sobre('derecha', saltar=22, elementos=[
+        {'clase': 'titular', 'en': 2,
+         't': {'clave': 'dejás de depender', 'bajada': 'de un producto winner'}},
+        {'clase': 'titular', 'en': 13,
+         't': {'clave': 'podés pagar más', 'bajada': 'por cada cliente'}},
+    ])
+
+    pleno('claro', saltar=13, tam=46, en_titular=[0, 4],
+          titular={'antes': 'tu mes arranca con', 'clave': 'un piso de facturación'},
+          dibujo={'clase': 'piso', 'en': 5, 'dur': 2.0})
+
+    sobre('derecha', saltar=12, elementos=[
+        {'clase': 'titular', 'en': 1,
+         't': {'clave': 'no necesitás ser AG1', 'bajada': 'ni Grüns ni IM8'}},
+    ])
+
+    pleno('claro', saltar=11, tam=44, en_titular=[0, 4],
+          titular={'antes': 'lo mismo', 'clave': 'en Argentina'},
+          elementos=[{'clase': 'captura', 'en': 1, 'src': 'capturas/panel-manu.png', 'ancho': 700}])
+
+    # ====================== LOS NÚMEROS ======================
+    pleno('claro', saltar=24, tam=42, en_titular=[0, 2],
+          titular={'antes': 'el margen', 'clave': 'de la segunda venta'},
+          dibujo={'clase': 'salto', 'en': 5, 'dur': 2.0,
+                  'de': {'rot': '1ª venta', 'cifra': '5%',  'valor': 5},
+                  'a':  {'rot': '2ª venta', 'cifra': '45%', 'valor': 45}})
+
+    sobre('derecha', saltar=14, elementos=[
+        {'clase': 'cifra', 'en': 3, 'cifra': '50.000', 'bajada': 'de CPA por cliente'},
+    ])
+
+    sobre('derecha', saltar=15, elementos=[
+        {'clase': 'cifra', 'en': 0, 'cifra': '50.000', 'bajada': 'de CPA'},
+        {'clase': 'cifra', 'en': 9, 'cifra': '40%',    'bajada': 'de margen igual'},
+    ])
+
+    sobre('derecha', saltar=23, elementos=[
+        {'clase': 'titular', 'en': 10,
+         't': {'clave': 'en Argentina sí se suscriben', 'bajada': 'al contrario de lo que se cree'}},
+    ])
+
+    pleno('claro', saltar=13, tam=42, en_titular=[0, 1],
+          titular={'antes': 'suscriptos hoy', 'clave': 'y se quedan'},
+          dibujo={'clase': 'anillo', 'valor': '7,2%', 'en': 7, 'dur': 2.0},
+          elementos=[{'clase': 'cifra', 'en': 1, 'cifra': '3.943', 'bajada': 'clientes suscriptos'}])
+
+    pleno('claro', saltar=16, tam=44, en_titular=[0, 5],
+          titular={'antes': 'un químico', 'clave': 'se termina y se repone'},
+          dibujo={'clase': 'semana', 'en': 6, 'dur': 1.7})
+
+    sobre('abajo', saltar=18, elementos=[
+        {'clase': 'tarjeta', 'en': 0, 'n': 1, 'icono': 'cohete',
+         'titulo': 'Desde el minuto 1', 'bajada': 'si arrancás de cero'},
+        {'clase': 'tarjeta', 'en': 9, 'n': 2, 'icono': 'romper',
+         'titulo': 'Sin romper nada', 'bajada': 'si ya estás vendiendo'},
+    ])
+
+    pleno('claro', saltar=21, tam=44, en_titular=[0, 11],
+          titular={'antes': 'no dejás de vender', 'clave': 'va en paralelo'},
+          dibujo={'clase': 'paralelo', 'en': 12, 'dur': 1.9})
+
+    # ====================== LA PRUEBA ======================
+    sobre('derecha', saltar=18, elementos=[
+        {'clase': 'titular', 'en': 2,
+         't': {'clave': 'eso hizo José', 'bajada': 'solo ordenó su marca'}},
+    ])
+
+    pleno('claro', saltar=11, tam=42, en_titular=[0, 2],
+          titular={'antes': 'un domingo', 'clave': 'en un solo día'},
+          elementos=[
+              {'clase': 'cifra', 'en': 0, 'cifra': '810',  'bajada': 'pedidos'},
+              {'clase': 'cifra', 'en': 3, 'cifra': '45',   'bajada': 'millones de pesos'},
+          ])
+
+    sobre('derecha', saltar=14, elementos=[
+        {'clase': 'titular', 'en': 1,
+         't': {'clave': 'un alumno de cero', 'bajada': 'sin pegar un winner'}},
+    ])
+
+    pleno('claro', saltar=18, tam=42, en_titular=[0, 5],
+          titular={'antes': 'sin winner', 'clave': 'en un solo día'},
+          dibujo={'clase': 'captura', 'en': 1, 'dur': 1.4,
+                  'src': 'capturas/10.4M-32.5.png', 'ancho': 760})
+
+    # ====================== LA CLASE ======================
+    pleno('claro', saltar=11, tam=44, en_titular=[0, 3],
+          titular={'antes': 'el martes 15', 'clave': 'te revelo todo'},
+          dibujo={'clase': 'fecha', 'dia': '15', 'mes': 'martes', 'hora': '18 h',
+                  'en': 2, 'dur': 1.6})
+
+    pleno('claro', saltar=14, tam=42, en_titular=[0, 1],
+          titular={'antes': 'primero', 'clave': 'el método base'},
+          dibujo={'clase': 'trio', 'en': 2, 'dur': 2.0, 'items': [
+              {'icono': 'producto', 'titulo': 'Qué producto elegir',
+               'bajada': 'el que se termina y se repone'},
+              {'icono': 'cohete', 'titulo': 'Cómo lanzar tu marca',
+               'bajada': 'el lanzamiento paso a paso'},
+              {'icono': 'suscripcion', 'titulo': 'Suscripción desde el día 1',
+               'bajada': 'armado desde el minuto cero'},
+          ]})
+
+    sobre('abajo', saltar=17, elementos=[
+        {'clase': 'tarjeta', 'en': 6, 'n': 1, 'icono': 'suscripcion',
+         'titulo': 'Desde el minuto 1', 'bajada': 'el modelo armado'},
+        {'clase': 'tarjeta', 'en': 13, 'n': 2, 'icono': 'reloj',
+         'titulo': 'Sin frenar nada', 'bajada': 'de lo que ya tenés'},
+    ])
+
+    sobre('derecha', saltar=16, elementos=[
+        {'clase': 'titular', 'en': 1,
+         't': {'clave': 'sin frenar lo que tenés', 'bajada': 'si ya tenés una marca'}},
+    ])
+
+    pleno('claro', saltar=12, tam=46, en_titular=[0, 2],
+          titular={'antes': 'segundo', 'clave': 'tres regalos en vivo'},
+          dibujo={'clase': 'trio', 'en': 3, 'dur': 2.2, 'items': [
+              {'icono': 'filtro', 'titulo': 'Agente que filtra productos',
+               'bajada': 'antes de salir a correrlos'},
+              {'icono': 'cohete', 'titulo': 'Estrategia para escalar',
+               'bajada': 'a más de un millón por día'},
+              {'icono': 'robot', 'titulo': 'IA que te arma los creativos',
+               'bajada': 'en automático, sin editor'},
+          ]})
+
+    sobre('derecha', saltar=15, elementos=[
+        {'clase': 'titular', 'en': 1,
+         't': {'clave': 'regalo 1', 'bajada': 'el agente que filtra tus productos'}},
+    ])
+
+    sobre('derecha', saltar=19, elementos=[
+        {'clase': 'titular', 'en': 1,
+         't': {'clave': 'regalo 2', 'bajada': 'la estrategia para escalar estable'}},
+    ])
+
+    pleno('claro', saltar=15, tam=42, en_titular=[0, 2],
+          titular={'antes': 'regalo 3', 'clave': 'la IA que arma tus creativos'},
+          dibujo={'clase': 'abanico', 'n': 7, 'en': 3, 'dur': 1.7})
+
+    sobre('derecha', saltar=14, elementos=[
+        {'clase': 'titular', 'en': 1,
+         't': {'clave': 'sin renovar creativos', 'bajada': 'ni pagarle a un editor'}},
+    ])
+
+    sobre('abajo', saltar=21, elementos=[
+        {'clase': 'tarjeta', 'en': 6,  'n': 1, 'icono': 'cohete',
+         'titulo': 'Si arrancás de cero', 'bajada': 'el camino desde el día 1'},
+        {'clase': 'tarjeta', 'en': 12, 'n': 2, 'icono': 'dinero',
+         'titulo': 'Si ya facturás', 'bajada': 'cómo sumarlo en paralelo'},
+    ])
+
+    # ====================== EL CIERRE ======================
+    sobre('derecha', saltar=16, elementos=[
+        {'clase': 'titular', 'en': 3,
+         't': {'clave': 'dejá de buscar winners', 'bajada': 'y de renovar creativos'}},
+    ])
+
+    pleno('claro', saltar=16, tam=46, en_titular=[0, 1, None, 9],
+          titular={'antes': 'registrate', 'clave': 'en el formulario de acá abajo',
+                   'bajada': 'y te llevás el acceso a la clase privada'},
+          dibujo={'clase': 'trio', 'en': 2, 'dur': 2.0, 'items': [
+              {'icono': 'calendario', 'titulo': 'Martes 15', 'bajada': 'a las 18 h'},
+              {'icono': 'gente', 'titulo': 'Clase privada', 'bajada': 'en vivo, con regalos'},
+              {'icono': 'nieve', 'titulo': 'Modelo completo', 'bajada': 'de principio a fin'},
+          ]})
+
+    pleno('claro', saltar=9, tam=46, en_titular=[0, 2],
+          titular={'antes': 'nos vemos', 'clave': 'el martes 15'},
+          dibujo={'clase': 'fecha', 'dia': '15', 'mes': 'martes', 'hora': '18 h',
+                  'en': 3, 'dur': 1.6})
+
     # ------------------------------------------------------------------------
     # Los tiempos salen de las palabras, no se escriben a mano.
     # ------------------------------------------------------------------------
     escenas = []
-    for k, (spec, ini) in enumerate(crudas):
-        desde = 0.0 if k == 0 else max(0.0, pal[ini]['s'] - ANTICIPO)
+    for k, (spec, t0) in enumerate(crudas):
+        desde = 0.0 if k == 0 else max(0.0, t0 - ANTICIPO)
         if escenas:
             desde = max(desde, escenas[-1]['desde'] + 0.6)
             escenas[-1]['hasta'] = round(desde, 3)
@@ -284,7 +594,7 @@ def construir(carpeta, video, variante='apertura1'):
         escenas.append(spec)
 
     ult = L.p[L.i - 1]
-    escenas[-1]['hasta'] = round(ult.get('e', ult['s'] + 0.4) + COLA, 3)
+    escenas[-1]['hasta'] = round(ult.get('e', ult['s'] + 0.4) + desfase + COLA, 3)
 
     # Nada puede quedar cortado a mitad de la animación. Cada cosa necesita su
     # entrada (0,65 s), lo que tarde su dibujo, y medio segundo de lectura. Si no
@@ -316,7 +626,7 @@ def construir(carpeta, video, variante='apertura1'):
 
 
     return ({'video': video, 'duracion': escenas[-1]['hasta'], 'desde': 0,
-             'anchoToma': 1920, 'escenas': escenas}, L.avisos)
+             'anchoToma': 1920, 'desfase': desfase, 'escenas': escenas}, L.avisos)
 
 
 if __name__ == '__main__':
@@ -327,6 +637,7 @@ if __name__ == '__main__':
     destino = carpeta + f'vsl-props-{variante}.json'
     json.dump(plan, open(destino, 'w'), ensure_ascii=False, indent=1)
     avatar = {'apertura1': 'Genesis Lite', 'apertura2': 'Genesis OS'}.get(variante, '?')
+    print(f'  (desfase del cuerpo contra apertura1: {plan["desfase"]:+.3f}s)')
     print(f'{variante} · {avatar} · {len(plan["escenas"])} escenas · {plan["duracion"]}s  ->  {destino}')
     manu = pantalla = 0.0
     for e in plan['escenas']:

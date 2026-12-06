@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Fondo, FondoEscena, entrada} from './fondo';
-import {Abanico, Anillo, Barras, Captura, Checklist, CifraGrande, Flujo, Marcas, Red, Semana, TarjetaCifra, TarjetaNum, Titulo, Titular, avance, entra, flota, curvas, CURVA_DE} from './piezas';
+import {Abanico, Anillo, Barras, Bola, Caida, Captura, Checklist, CifraGrande, Contraste, Fecha, Flujo, Marcas, Paralelo, Piso, Red, Rueda, Salto, Semana, TarjetaCifra, TarjetaNum, Titulo, Titular, Trio, avance, entra, flota, curvas, CURVA_DE} from './piezas';
 
 export type Recorte = {x: number; y: number; ancho: number};
 
@@ -195,6 +195,18 @@ const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: numb
               {d.clase === 'marcas'
                 ? <Marcas ap={ap} f={f}
                           marcas={d.marcas.map((m) => ({...m, logo: m.logo ? staticFile(m.logo) : undefined}))} />
+                : null}
+              {d.clase === 'caida' ? <Caida ap={ap} f={f} /> : null}
+              {d.clase === 'contraste' ? <Contraste izq={d.izq} der={d.der} ap={ap} f={f} /> : null}
+              {d.clase === 'bola' ? <Bola meses={d.meses ?? 5} ap={ap} f={f} /> : null}
+              {d.clase === 'piso' ? <Piso ap={ap} f={f} /> : null}
+              {d.clase === 'paralelo' ? <Paralelo ap={ap} f={f} /> : null}
+              {d.clase === 'trio' ? <Trio items={d.items} ap={ap} f={f} /> : null}
+              {d.clase === 'fecha' ? <Fecha dia={d.dia} mes={d.mes} hora={d.hora} ap={ap} f={f} /> : null}
+              {d.clase === 'salto' ? <Salto de={d.de} a={d.a} ap={ap} f={f} /> : null}
+              {d.clase === 'rueda' ? <Rueda ap={ap} f={f} /> : null}
+              {d.clase === 'captura'
+                ? <Captura src={staticFile(d.src)} ancho={d.ancho ?? 760} ap={ap} f={f} />
                 : null}
             </div>
           ) : null}
