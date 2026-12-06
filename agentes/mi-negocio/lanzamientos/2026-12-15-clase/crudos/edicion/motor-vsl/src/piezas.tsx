@@ -1,15 +1,19 @@
 import React from 'react';
 import {interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
-import {Fondo, NARANJA, NARANJA_SUAVE, TIPO} from './fondo';
+import {Fondo, GRIS, NARANJA, NARANJA_SUAVE, TINTA, TIPO} from './fondo';
 import {Icono} from './escenas';
 
-/** Entrada con un rebote corto: lo que aparece tiene que golpear, no asomarse. */
+// Medido sobre dieciséis entradas de la referencia, cuadro a cuadro: tardan
+// entre 0,5 y 0,8 s en asentarse, con 0,65 de mediana. Las mías duraban 0,2 y
+// por eso se leían como un parpadeo en vez de un movimiento.
+const CURVA = {damping: 15, mass: 1.1, stiffness: 95};
+
 export const asoma = (f: number, fps: number, retraso = 0) =>
-  spring({frame: f - retraso, fps, config: {damping: 13, mass: 0.5, stiffness: 170}});
+  spring({frame: f - retraso, fps, config: CURVA});
 
 /** Lo mismo pero por segundos absolutos del cortado. */
 export const entra = (t: number, desde: number, fps: number) =>
-  spring({frame: (t - desde) * fps, fps, config: {damping: 13, mass: 0.5, stiffness: 170}});
+  spring({frame: (t - desde) * fps, fps, config: CURVA});
 
 /** Avance lineal para los dibujos que tienen que durar segundos: el anillo que
  *  se llena, la semana que se completa, el número que cuenta. */
@@ -29,9 +33,9 @@ export const Contador: React.FC<{valor: string; p: number}> = ({valor, p}) => {
 };
 
 export const tinta = (fondo: Fondo | 'sobre') =>
-  fondo === 'claro' ? '#15110f' : '#ffffff';
+  fondo === 'claro' ? TINTA : '#ffffff';
 export const tintaSuave = (fondo: Fondo | 'sobre') =>
-  fondo === 'claro' ? '#938a84' : 'rgba(255,255,255,.66)';
+  fondo === 'claro' ? GRIS : 'rgba(255,255,255,.66)';
 // Encima de Manu el acento NO puede ser naranja: el fondo del set ya es naranja
 // y no se lee. Ahí va blanco, como hace la referencia.
 export const acento = (fondo: Fondo | 'sobre') =>
@@ -321,6 +325,53 @@ export const Semana: React.FC<{ap: number}> = ({ap}) => {
               </svg>
             </div>
           </div>
+        );
+      })}
+    </div>
+  );
+};
+
+
+/** Tres cajas conectadas que se encienden una tras otra: «lo que ya tenés
+ *  corriendo». El avance va de 0 a 1 a lo largo de los segundos de la escena. */
+export const Flujo: React.FC<{ap: number; fondo?: Fondo}> = ({ap, fondo = 'oscuro'}) => {
+  const claro = fondo === 'claro';
+  const cajas = ['Tu producto', 'Tus anuncios', 'Tus ventas'];
+  return (
+    <div style={{display: 'flex', alignItems: 'center', gap: 0}}>
+      {cajas.map((c, i) => {
+        const vis = Math.max(0, Math.min(1, ap * cajas.length - i));
+        return (
+          <React.Fragment key={i}>
+            {i ? (
+              <div style={{width: 52, height: 2, background: claro ? '#e0dbd7' : '#2e2b29', position: 'relative'}}>
+                <div style={{position: 'absolute', inset: 0, width: `${vis * 100}%`,
+                             background: claro ? NARANJA : NARANJA_SUAVE}} />
+              </div>
+            ) : null}
+            <div
+              style={{
+                minWidth: 164,
+                borderRadius: 14,
+                padding: '16px 18px',
+                background: claro ? '#fff' : '#131313',
+                border: `1px solid ${vis > 0.6 ? (claro ? NARANJA : NARANJA_SUAVE) : claro ? '#ece7e3' : '#262524'}`,
+                boxShadow: claro ? '0 12px 30px rgba(120,60,30,.12)' : '0 12px 30px rgba(0,0,0,.45)',
+                opacity: interpolate(vis, [0, 0.35], [0.3, 1], {extrapolateRight: 'clamp'}),
+                transform: `translateY(${interpolate(vis, [0, 1], [10, 0])}px)`,
+                fontFamily: TIPO,
+                fontSize: 17,
+                fontWeight: 650,
+                color: claro ? TINTA : '#fff',
+                textAlign: 'center',
+              }}
+            >
+              {c}
+              <div style={{fontSize: 12, fontWeight: 500, color: claro ? GRIS : '#7d7571', marginTop: 3}}>
+                sigue igual
+              </div>
+            </div>
+          </React.Fragment>
         );
       })}
     </div>

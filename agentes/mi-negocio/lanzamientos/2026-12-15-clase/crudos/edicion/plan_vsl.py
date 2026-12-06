@@ -25,6 +25,12 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 CRUDOS = os.environ.get('CRUDOS', D)
 BASE = '01_VSL-REGISTRO_VSL-de-registro'
 
+# El hook es distinto en cada apertura, así que su titular también.
+HOOK = {
+    'apertura1': {'clave': 'primer millón por día', 'bajada': 'estable, con el modelo de suscripción'},
+    'apertura2': {'clave': '100 millones por mes',  'bajada': 'con el modelo de suscripción'},
+}
+
 # Cuánto antes de su primera palabra entra cada escena. Con 0,3 s termina de
 # entrar justo cuando Manu la dice; sin esto llegaba tarde y se notaba.
 ANTICIPO = 0.30
@@ -114,7 +120,7 @@ class Lector:
         self.avisos.append(f'no encontré la palabra «{marca}» para cerrar el hook')
 
 
-def construir(carpeta, video):
+def construir(carpeta, video, variante='apertura1'):
     pal = palabras_del_corte(carpeta, video)
     L = Lector(pal)
     crudas = []     # (escena, índice de su primera palabra)
@@ -128,7 +134,7 @@ def construir(carpeta, video):
         L.saltar_hasta(hasta) if hasta else L.saltar(saltar)
         crudas.append(({'tipo': 'camara'}, ini))
 
-    def sobre(zona, elementos, saltar):
+    def sobre(zona, elementos, saltar=None, hasta=None, retrasos_items=False):
         """Gráficos ENCIMA de Manu. Cada elemento lleva `en`: a cuántas palabras
         del arranque de la escena se lo nombra."""
         ini = L.i
@@ -137,7 +143,7 @@ def construir(carpeta, video):
             if el['clase'] == 'check':
                 for it in el['items']:
                     it['desde'] = cuando(ini, it.pop('en'))
-        L.saltar(saltar)
+        L.saltar_hasta(hasta) if hasta else L.saltar(saltar)
         crudas.append(({'tipo': 'sobre', 'zona': zona, 'elementos': elementos}, ini))
 
     def pleno(fondo, saltar, titular=None, en_titular=None, dibujo=None, elementos=None, tam=None):
@@ -167,21 +173,23 @@ def construir(carpeta, video):
         crudas.append((e, ini))
 
     # ------------------------------------------------------------------------
-    # El guión.
+    # El guión. Todo medido sobre la referencia:
     #
-    # Lo que se lee en pantalla NO es la oración de Manu palabra por palabra:
-    # es la idea condensada en tres a seis palabras, con la clave en mayúsculas
-    # y en naranja, igual que la referencia. Y los gráficos no solo cortan a
-    # pantalla completa: la mayor parte del tiempo van ENCIMA de él, en la mitad
-    # vacía del cuadro.
-    #
-    # Reparto: Manu en pantalla el 54% del tiempo (solo o con gráficos encima),
-    # pantalla completa de gráfico el 46%. La referencia va 47/53.
+    #   · corta cada 4,2 s (75 cortes en 312 s). Acá van 12 escenas en 45 s,
+    #     una cada 3,8 s. Antes eran 9, una cada 5.
+    #   · entra algo cada medio segundo en los tramos cargados.
+    #   · el texto es un titular de tres a seis palabras con la clave en
+    #     mayúsculas y en el naranja de marca, no la oración de Manu.
+    #   · la mayor parte del tiempo los gráficos van ENCIMA de él, no cortando.
     # ------------------------------------------------------------------------
-    camara(hasta='suscripción')                                    # EL HOOK, él solo
+    camara(saltar=7)                                               # arranca el hook, él solo
 
-    # Los tres «sin», como tarjetas numeradas que se apilan sobre él
-    sobre('abajo', saltar=19, elementos=[
+    # sobre el final del hook entra la promesa, condensada
+    sobre('derecha', saltar=None, hasta='suscripción', elementos=[
+        {'clase': 'titular', 'en': 0, 't': dict(HOOK[variante])},
+    ])
+
+    sobre('abajo', saltar=19, retrasos_items=True, elementos=[
         {'clase': 'tarjeta', 'en': 0,  'n': 1, 'icono': 'producto',
          'titulo': 'Sin winner', 'bajada': 'ni uno nuevo'},
         {'clase': 'tarjeta', 'en': 5,  'n': 2, 'icono': 'creativos',
@@ -192,16 +200,17 @@ def construir(carpeta, video):
 
     pleno('oscuro', saltar=16, en_titular=[0, 4, None, 7], titular={
         'antes': 'y lo más importante', 'clave': 'sin romper nada',
-        'bajada': 'de lo que ya tenés corriendo'})
+        'bajada': 'de lo que ya tenés corriendo'},
+        dibujo={'clase': 'flujo', 'en': 7, 'dur': 1.8})
 
-    # Se presenta y las cifras se van acumulando a su derecha
-    sobre('derecha', saltar=35, elementos=[
-        {'clase': 'cifra', 'en': 6,  'cifra': '$275.000.000', 'bajada': 'por mes'},
-        {'clase': 'cifra', 'en': 17, 'cifra': '40%',          'bajada': 'de margen'},
-        {'clase': 'cifra', 'en': 22, 'cifra': '3.943',        'bajada': 'clientes'},
+    sobre('derecha', saltar=15, elementos=[
+        {'clase': 'cifra', 'en': 6, 'cifra': '$275.000.000', 'bajada': 'por mes'},
+    ])
+    sobre('derecha', saltar=20, elementos=[
+        {'clase': 'cifra', 'en': 2, 'cifra': '40%',   'bajada': 'de margen'},
+        {'clase': 'cifra', 'en': 7, 'cifra': '3.943', 'bajada': 'clientes'},
     ])
 
-    # Corta a pleno y las mismas tres cifras se reagrupan en fila
     pleno('oscuro', saltar=16, tam=46, en_titular=[0, 9, 13],
           titular={'antes': 'lo mismo que hacen', 'clave': 'las marcas más grandes',
                    'despues': 'de Estados Unidos'},
@@ -225,16 +234,17 @@ def construir(carpeta, video):
                'bajada': 'al mes', 'chica': True},
           ])
 
-    # El titular aparece sobre él, sin cortar
     sobre('derecha', saltar=22, elementos=[
         {'clase': 'titular', 'en': 10,
          't': {'clave': 'la diferencia', 'bajada': 'entre uno que escala y uno que no'}},
     ])
 
-    pleno('oscuro', saltar=22, en_titular=[0, 9, 17, 19],
-          titular={'antes': 'la mayoría cree que para escalar', 'clave': 'un winner nuevo',
-                   'despues': 'y creativos nuevos', 'bajada': 'todas las semanas'},
-          dibujo={'clase': 'semana', 'en': 19, 'dur': 1.4})
+    pleno('oscuro', saltar=14, en_titular=[0, 6],
+          titular={'antes': 'la mayoría cree que para escalar', 'clave': 'un winner nuevo'},
+          dibujo={'clase': 'abanico', 'n': 5, 'en': 9, 'dur': 1.3})
+    pleno('oscuro', saltar=8, en_titular=[0, 3, 5],
+          titular={'antes': 'y encima', 'clave': 'creativos nuevos', 'despues': 'todas las semanas'},
+          dibujo={'clase': 'semana', 'en': 5, 'dur': 1.3})
 
     # ------------------------------------------------------------------------
     # Los tiempos salen de las palabras, no se escriben a mano.
@@ -258,7 +268,7 @@ if __name__ == '__main__':
     variante = sys.argv[1] if len(sys.argv) > 1 else 'apertura1'
     carpeta = CRUDOS + 'reels/' + BASE + '/'
     video = f'{BASE}-corte-{variante}.mp4'
-    plan, avisos = construir(carpeta, video)
+    plan, avisos = construir(carpeta, video, variante)
     destino = carpeta + f'vsl-props-{variante}.json'
     json.dump(plan, open(destino, 'w'), ensure_ascii=False, indent=1)
     avatar = {'apertura1': 'Genesis Lite', 'apertura2': 'Genesis OS'}.get(variante, '?')
