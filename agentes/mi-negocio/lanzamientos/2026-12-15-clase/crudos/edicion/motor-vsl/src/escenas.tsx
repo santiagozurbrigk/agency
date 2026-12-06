@@ -106,7 +106,9 @@ export const EscenaCifra: React.FC<{
                   fontSize: claro ? 58 : 86,
                   fontWeight: claro ? 700 : 800,
                   letterSpacing: '-0.03em',
-                  color: claro ? '#15110f' : '#fff',
+                  // sobre blanco la cifra va en naranja: medido #E05B12 sobre el
+                  // hook en 4K, que es el naranja puro de la marca
+                  color: claro ? NARANJA : '#fff',
                 }}
               >
                 {simbolo}
@@ -120,7 +122,7 @@ export const EscenaCifra: React.FC<{
               fontSize: claro ? 76 : 98,
               fontWeight: claro ? 700 : 800,
               letterSpacing: '-0.035em',
-              color: claro ? '#15110f' : '#fff',
+              color: claro ? NARANJA : '#fff',
             }}
           >
             {cifra}

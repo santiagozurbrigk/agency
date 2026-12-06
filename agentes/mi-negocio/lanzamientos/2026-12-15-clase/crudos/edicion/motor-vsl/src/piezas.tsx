@@ -75,6 +75,7 @@ export const Titulo: React.FC<{
         {t.antes}
       </div>
     ) : null}
+    {t.clave ? (
     <div
       style={{
         fontSize: tam,
@@ -88,6 +89,7 @@ export const Titulo: React.FC<{
     >
       {t.clave}
     </div>
+    ) : null}
     {t.despues ? (
       <div style={{fontSize: tam * 0.46, fontWeight: 700, color: tinta(fondo), marginTop: 4,
                    ...vestir(paso(t.tDespues, 1), 12)}}>
@@ -113,7 +115,9 @@ export const TarjetaNum: React.FC<{
   bajada?: string;
   ap: number;
   chica?: boolean;
-}> = ({n, icono, titulo, bajada, ap, chica}) => {
+  /** cruza el ícono con una diagonal, como los «sin» de la referencia */
+  tachado?: boolean;
+}> = ({n, icono, titulo, bajada, ap, chica, tachado}) => {
   const w = chica ? 158 : 190;
   return (
     <div
@@ -160,7 +164,17 @@ export const TarjetaNum: React.FC<{
           gap: 8,
         }}
       >
-        <Icono nombre={icono} color={NARANJA} tam={chica ? 40 : 48} />
+        <div style={{position: 'relative', lineHeight: 0}}>
+          <Icono nombre={icono} color={NARANJA} tam={chica ? 40 : 48} />
+          {tachado ? (
+            <svg width={chica ? 40 : 48} height={chica ? 40 : 48} viewBox="0 0 24 24"
+                 style={{position: 'absolute', left: 0, top: 0}}>
+              <path d="M3.5 20.5 20.5 3.5" fill="none" stroke={NARANJA} strokeWidth="1.7"
+                    strokeLinecap="round" strokeDasharray={25}
+                    strokeDashoffset={25 * (1 - Math.max(0, Math.min(1, (ap - 0.35) / 0.65)))} />
+            </svg>
+          ) : null}
+        </div>
         <div
           style={{
             fontFamily: TIPO,
@@ -377,3 +391,44 @@ export const Flujo: React.FC<{ap: number; fondo?: Fondo}> = ({ap, fondo = 'oscur
     </div>
   );
 };
+
+
+/** La cifra grande del hook: tarjeta blanca, el símbolo separado por una línea
+ *  fina, todo en el naranja de marca, y el número contando desde cero. */
+export const CifraGrande: React.FC<{simbolo?: string; cifra: string; ap: number; cuenta: number}> = ({
+  simbolo, cifra, ap, cuenta,
+}) => (
+  <div style={{position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+    {/* el anillo fino que la referencia dibuja detrás */}
+    <svg width={430} height={430} style={{position: 'absolute'}}>
+      <circle cx={215} cy={215} r={205} fill="none" stroke={NARANJA} strokeWidth="2.5"
+              strokeDasharray={2 * Math.PI * 205}
+              strokeDashoffset={2 * Math.PI * 205 * (1 - Math.max(0, Math.min(1, (ap - 0.1) / 0.9)))}
+              opacity={0.55} />
+    </svg>
+    <div
+      style={{
+        display: 'flex',
+        alignItems: 'center',
+        gap: 26,
+        background: '#fff',
+        borderRadius: 20,
+        padding: '18px 46px',
+        boxShadow: '0 20px 54px rgba(130,70,40,.18), 0 2px 8px rgba(0,0,0,.05)',
+        transform: `scale(${0.93 + 0.07 * Math.min(1, ap)})`,
+        opacity: Math.min(1, ap * 1.4),
+        zIndex: 1,
+      }}
+    >
+      {simbolo ? (
+        <>
+          <span style={{fontFamily: TIPO, fontSize: 62, fontWeight: 700, color: NARANJA}}>{simbolo}</span>
+          <div style={{width: 2, height: 66, background: '#e8e3df'}} />
+        </>
+      ) : null}
+      <span style={{fontFamily: TIPO, fontSize: 82, fontWeight: 700, letterSpacing: '-0.035em', color: NARANJA}}>
+        <Contador valor={cifra} p={cuenta} />
+      </span>
+    </div>
+  </div>
+);

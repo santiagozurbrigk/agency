@@ -25,14 +25,20 @@ D = os.path.dirname(os.path.abspath(__file__)) + '/'
 CRUDOS = os.environ.get('CRUDOS', D)
 BASE = '01_VSL-REGISTRO_VSL-de-registro'
 
-# El hook es distinto en cada apertura, así que su titular también.
+# El hook es distinto en cada apertura, y va resuelto con motion graphics porque
+# en esa parte Manu mira para otro lado. Lleva los dos tiempos: hasta qué palabra
+# se extiende y a cuántas palabras entra cada parte.
 HOOK = {
-    'apertura1': {'clave': 'primer millón por día', 'bajada': 'estable, con el modelo de suscripción'},
-    'apertura2': {'clave': '100 millones por mes',  'bajada': 'con el modelo de suscripción'},
+    'apertura1': {'hasta': 'químicos', 'antes': 'llegá a tu', 'simbolo': '$',
+                  'cifra': '1.000.000', 'despues': 'por día, estable', 'en': [0, 3, 5],
+                  'en2': [0, 2]},
+    'apertura2': {'hasta': 'mes', 'antes': 'escalá tu ecommerce a', 'simbolo': '$',
+                  'cifra': '100.000.000', 'despues': 'por mes', 'en': [0, 7, 11],
+                  'en2': [0, 2]},
 }
 
 # Cuánto antes de su primera palabra entra cada escena. Con 0,3 s termina de
-# entrar justo cuando Manu la dice; sin esto llegaba tarde y se notaba.
+# entrar justo cuando Manu la dice.
 ANTICIPO = 0.30
 COLA = 0.55          # lo que sigue la última escena después de la última palabra
 
@@ -43,27 +49,6 @@ PLANOS = {
     'medio':   {'x': 218, 'y': 45,  'ancho': 1300},
     'cerrado': {'x': 398, 'y': 95,  'ancho': 940},
 }
-
-
-# Lo que se muestra sale de lo que Manu realmente dice, no de lo que yo escriba:
-# las dos aperturas tienen diferencias («podés» en una, «puedes» en la otra) y el
-# gráfico tiene que coincidir con el audio. Esto solo arregla el voseo y lo que
-# el oído automático escribe mal.
-CORRECCIONES = {
-    'puedes': 'podés', 'podes': 'podés', 'necesitas': 'necesitás', 'necesitan': 'necesitás',
-    'tenes': 'tenés', 'queres': 'querés',
-    'arrancas': 'arrancás', 'facturas': 'facturás', 'como': 'cómo',
-    'cual': 'cuál', 'tu': 'tu', 'grabate': 'grabate',
-}
-
-
-def mostrar(dicha, escrita):
-    """Qué palabra se dibuja: la dicha, corregida, salvo que lo escrito sea igual."""
-    base = CORRECCIONES.get(normal(dicha))
-    if base is None:
-        return dicha if normal(dicha) != normal(escrita) else escrita
-    # respetamos la mayúscula inicial de lo que venía
-    return base.capitalize() if dicha[:1].isupper() else base
 
 
 def normal(p):
@@ -146,7 +131,7 @@ def construir(carpeta, video, variante='apertura1'):
         L.saltar_hasta(hasta) if hasta else L.saltar(saltar)
         crudas.append(({'tipo': 'sobre', 'zona': zona, 'elementos': elementos}, ini))
 
-    def pleno(fondo, saltar, titular=None, en_titular=None, dibujo=None, elementos=None, tam=None):
+    def pleno(fondo, saltar=None, hasta=None, titular=None, en_titular=None, dibujo=None, elementos=None, tam=None):
         """en_titular: a cuántas palabras del arranque entra cada parte del titular,
         en el orden antes / clave / despues / bajada. Un None saltea esa parte.
         Sin esto el titular entraba entero en el primer cuarto de segundo y la
@@ -169,7 +154,7 @@ def construir(carpeta, video, variante='apertura1'):
             e['dibujo'] = dibujo
         if elementos:
             e['elementos'] = elementos
-        L.saltar(saltar)
+        L.saltar_hasta(hasta) if hasta else L.saltar(saltar)
         crudas.append((e, ini))
 
     # ------------------------------------------------------------------------
@@ -184,10 +169,19 @@ def construir(carpeta, video, variante='apertura1'):
     #     mayúsculas y en el naranja de marca, no la oración de Manu.
     #   · la mayor parte del tiempo los gráficos van ENCIMA de él, no cortando.
     # ------------------------------------------------------------------------
-    # EL HOOK, en un solo plano: la promesa entra sobre él a mitad de camino
-    sobre('derecha', hasta='suscripción', elementos=[
-        {'clase': 'titular', 'en': 7, 't': dict(HOOK[variante])},
-    ])
+    # EL HOOK va con motion graphics sobre blanco, no a cámara, porque ahí Manu
+    # mira para otro lado. Dos tiempos: la cifra y después la promesa.
+    h = HOOK[variante]
+    pleno('claro', hasta=h['hasta'], tam=44,
+          titular={'antes': h['antes'], 'clave': ''}, en_titular=[h['en'][0]],
+          dibujo={'clase': 'cifraGrande', 'simbolo': h['simbolo'], 'cifra': h['cifra'],
+                  'en': h['en'][1], 'dur': 0.9},
+          # la línea de abajo va en oscuro y en caja baja, como el «dólares extras
+          # al mes» de la referencia, no en naranja mayúscula
+          elementos=[{'clase': 'titular', 'en': h['en'][2],
+                      't': {'clave': '', 'despues': h['despues']}, 'tam': 62}])
+    pleno('claro', hasta='suscripción', tam=50, en_titular=h['en2'],
+          titular={'antes': 'solamente aplicando', 'clave': 'el modelo de suscripción'})
 
     sobre('abajo', saltar=19, retrasos_items=True, elementos=[
         {'clase': 'tarjeta', 'en': 0,  'n': 1, 'icono': 'producto',
@@ -198,7 +192,7 @@ def construir(carpeta, video, variante='apertura1'):
          'titulo': 'Sin testear', 'bajada': 'a ciegas'},
     ])
 
-    pleno('oscuro', saltar=16, en_titular=[0, 4, None, 7], titular={
+    pleno('claro', saltar=16, en_titular=[0, 4, None, 7], titular={
         'antes': 'y lo más importante', 'clave': 'sin romper nada',
         'bajada': 'de lo que ya tenés corriendo'},
         dibujo={'clase': 'flujo', 'en': 7, 'dur': 1.8})
@@ -209,7 +203,7 @@ def construir(carpeta, video, variante='apertura1'):
         {'clase': 'cifra', 'en': 22, 'cifra': '3.943',        'bajada': 'clientes'},
     ])
 
-    pleno('oscuro', saltar=16, tam=46, en_titular=[0, 9, 13],
+    pleno('claro', saltar=16, tam=46, en_titular=[0, 9, 13],
           titular={'antes': 'lo mismo que hacen', 'clave': 'las marcas más grandes',
                    'despues': 'de Estados Unidos'},
           elementos=[
@@ -237,7 +231,7 @@ def construir(carpeta, video, variante='apertura1'):
          't': {'clave': 'la diferencia', 'bajada': 'entre uno que escala y uno que no'}},
     ])
 
-    pleno('oscuro', saltar=22, en_titular=[0, 8, 17, 19],
+    pleno('claro', saltar=22, en_titular=[0, 8, 17, 19],
           titular={'antes': 'la mayoría cree que para escalar', 'clave': 'un winner nuevo',
                    'despues': 'y creativos nuevos', 'bajada': 'todas las semanas'},
           dibujo={'clase': 'semana', 'en': 19, 'dur': 1.4})

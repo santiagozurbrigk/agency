@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Fondo, FondoEscena, entrada} from './fondo';
-import {Abanico, Anillo, Checklist, Flujo, Semana, TarjetaCifra, TarjetaNum, Titulo, Titular, avance, entra} from './piezas';
+import {Abanico, Anillo, Checklist, CifraGrande, Flujo, Semana, TarjetaCifra, TarjetaNum, Titulo, Titular, avance, entra} from './piezas';
 
 export type Recorte = {x: number; y: number; ancho: number};
 
@@ -11,7 +11,7 @@ export type Elemento =
   | {clase: 'titular'; t: Titular; desde: number; tam?: number}
   | {clase: 'check'; items: {texto: string; desde: number}[]};
 
-export type Dibujo = ({clase: 'anillo'; valor: string} | {clase: 'abanico'; n: number} | {clase: 'semana'} | {clase: 'flujo'}) & {
+export type Dibujo = ({clase: 'anillo'; valor: string} | {clase: 'abanico'; n: number} | {clase: 'semana'} | {clase: 'flujo'} | {clase: 'cifraGrande'; simbolo?: string; cifra: string}) & {
   /** segundo en que arranca y cuántos segundos tarda en completarse */
   desde?: number;
   dur?: number;
@@ -168,6 +168,11 @@ const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: numb
               {d.clase === 'abanico' ? <Abanico n={d.n} ap={ap} /> : null}
               {d.clase === 'semana' ? <Semana ap={ap} /> : null}
               {d.clase === 'flujo' ? <Flujo ap={ap} fondo={e.fondo} /> : null}
+              {d.clase === 'cifraGrande'
+                ? <CifraGrande simbolo={d.simbolo} cifra={d.cifra}
+                               ap={entra(t, d.desde ?? e.desde, fps)}
+                               cuenta={avance(t, d.desde ?? e.desde, 0.9)} />
+                : null}
             </div>
           ) : null}
         </div>

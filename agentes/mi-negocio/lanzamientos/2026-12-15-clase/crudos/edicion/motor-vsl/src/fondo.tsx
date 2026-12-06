@@ -30,15 +30,15 @@ export const FondoEscena: React.FC<{fondo: Fondo; semilla?: number}> = ({fondo, 
 
   if (fondo === 'claro') {
     return (
-      <AbsoluteFill style={{backgroundColor: '#f6f6f6'}}>
+      <AbsoluteFill style={{backgroundColor: '#fbfbfa'}}>
         <AbsoluteFill
           style={{
-            background: `radial-gradient(85% 95% at ${-10 + v(90, 2)}% ${-12 + v(105, 3)}%, rgba(222,150,112,.92) 0%, rgba(222,150,112,.35) 38%, rgba(222,150,112,0) 68%)`,
+            background: `radial-gradient(85% 95% at ${-10 + v(90, 2)}% ${-12 + v(105, 3)}%, rgba(236,184,155,.98) 0%, rgba(236,184,155,.42) 36%, rgba(236,184,155,0) 66%)`,
           }}
         />
         <AbsoluteFill
           style={{
-            background: `radial-gradient(85% 95% at ${110 + v(100, 2)}% ${112 + v(95, 3)}%, rgba(222,150,112,.92) 0%, rgba(222,150,112,.35) 38%, rgba(222,150,112,0) 68%)`,
+            background: `radial-gradient(85% 95% at ${110 + v(100, 2)}% ${112 + v(95, 3)}%, rgba(236,184,155,.98) 0%, rgba(236,184,155,.42) 36%, rgba(236,184,155,0) 66%)`,
           }}
         />
       </AbsoluteFill>
