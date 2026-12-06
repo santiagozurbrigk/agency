@@ -107,7 +107,7 @@ const zooms = (ed.zooms || []).map((z, n) => {
 
 // 5. Hook y CTA.
 const primerCambio = planos.find((p) => p.t > 0.5)?.t ?? 3;
-const hook = ed.hook ? {texto: ed.hook.texto, desde: ed.hook.desde ?? 0, hasta: ed.hook.hasta ?? Math.min(primerCambio, estilo.hook.duracion ?? 3)} : null;
+const hook = ed.hook ? {texto: ed.hook.texto, desde: ed.hook.desde ?? 0, hasta: ed.hook.hasta ?? Math.min(primerCambio, estilo.hook.duracion ?? 3), posicionY: ed.hook.posicionY} : null;
 const cta = ed.cta ? {texto: ed.cta.texto, desde: resolver(ed.cta, 0, "cta").t} : null;
 // 5b. Motion graphics. Arrancan en "cue" (o "t") y duran "dur" segundos, o hasta que se dice
 //     "hasta", o lo que diga estilo.md (graficos.duracion).

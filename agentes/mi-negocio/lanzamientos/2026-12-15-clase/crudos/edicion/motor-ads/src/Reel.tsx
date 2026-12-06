@@ -50,7 +50,9 @@ export type ReelProps = {
   planos: Plano[];
   zooms: Zoom[];
   lineas: Linea[];
-  hook: {texto: string; desde: number; hasta: number} | null;
+  /** posicionY: la altura la fija cada anuncio segun donde tenga la cabeza;
+   *  sin ella vale la del estilo */
+  hook: {texto: string; desde: number; hasta: number; posicionY?: number} | null;
   cta: {texto: string; desde: number} | null;
   /** la placa del final: «15 de Diciembre» y la flecha al boton */
   cierre?: {texto: string; desde: number} | null;
@@ -299,7 +301,7 @@ export const Reel: React.FC<ReelProps> = (p) => {
       {p.cierre && t >= p.cierre.desde ? <Cierre p={p} t={t} /> : null}
 
       {p.hook && t >= p.hook.desde && t < p.hook.hasta && (
-        <div style={{position: 'absolute', left: 0, right: 0, top: `${e.hook.posicionY * 100}%`, display: 'flex', justifyContent: 'center'}}>
+        <div style={{position: 'absolute', left: 0, right: 0, top: `${(p.hook.posicionY ?? e.hook.posicionY) * 100}%`, display: 'flex', justifyContent: 'center'}}>
           <div
             style={{
               background: e.hook.fondo,
