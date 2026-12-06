@@ -1,0 +1,1275 @@
+<title>Mapa de ventas Génesis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/* Layout: tablero infinito estilo pizarra (fondo punteado) con un marco por fase; barra de fases arriba, zoom abajo a la derecha, panel de ejemplo a la derecha. Un solo look claro, a propósito. */
+:root {
+  color-scheme: light;
+  --board: var(--soft);
+  --dot: #d8d3c8;
+  --frame: #ffffff;
+  --ink: #1b1c1e;
+  --muted: #6c6b66;
+  --line: #e2ded4;
+  --edge: #2a2b2d;
+  --sdr: #c2410c;
+  --closer: #4f46e5;
+  --form: #475569;
+  --team: #0f766e;
+  --dec-bg: #fff3ea;
+  --dec-line: #f2b48c;
+  --dec-ico: #ea580c;
+  --no-bg: #fdf1f0;
+  --no-line: #efb4ad;
+  --no-ink: #b42318;
+  --note-bg: #fbf5e2;
+  --note-line: #d9a72b;
+  --note-ink: #8a6100;
+  --yes: #15803d;
+  --bubble: #dcf8c6;
+  --bubble-ink: #14280c;
+  --p1: #3b5bdb; --p2: #e8590c; --p3: #b08900; --p4: #d6336c; --p5: #7048e8; --p6: #2b8a3e;
+  --surface: #ffffff;
+  --soft: #f2f0eb;
+  --on-ink: #ffffff;
+  --on-accent: #ffffff;
+  --edge-strong: #1b1c1e;
+  --yes-bg: #e3f4e8;
+  --no-text: #7a1f17;
+  --note-text: #5c4a12;
+  --note-border: #ecd9a6;
+  --sh1: rgba(27,28,30,.08);
+  --sh2: rgba(27,28,30,.16);
+  --veil: rgba(255,255,255,.92);
+  --vw-bg: rgba(27,28,30,.06);
+  --font-display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", sans-serif;
+  --font-body: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+  --board: #121417; --dot: #2b2f35; --frame: #1b1e23; --ink: #ecebe7; --muted: #9d9b95; --line: #30343a; --edge: #bdbab3;
+  --sdr: #fb8a4c; --closer: #9496fb; --form: #a3b1c2; --team: #2dd4bf;
+  --dec-bg: #352318; --dec-line: #7c4a26; --dec-ico: #fb923c;
+  --no-bg: #34191a; --no-line: #74322d; --no-ink: #f87171;
+  --note-bg: #2f2711; --note-line: #d9a72b; --note-ink: #f0c75e;
+  --yes: #4ade80; --bubble: #1e3a28; --bubble-ink: #dcf7d0;
+  --p1: #7392ff; --p2: #ff8f4a; --p3: #e3b52b; --p4: #f06595; --p5: #9b7cfa; --p6: #5bd174;
+  --surface: #1b1e23; --soft: #24282e; --on-ink: #121417; --on-accent: #ffffff; --edge-strong: #ecebe7;
+  --yes-bg: #173322; --no-text: #f1c9c4; --note-text: #f1e2b8; --note-border: #4a3d17;
+  --sh1: rgba(0,0,0,.35); --sh2: rgba(0,0,0,.55); --veil: rgba(27,30,35,.93); --vw-bg: rgba(236,235,231,.08);
+  color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --board: #121417; --dot: #2b2f35; --frame: #1b1e23; --ink: #ecebe7; --muted: #9d9b95; --line: #30343a; --edge: #bdbab3;
+  --sdr: #fb8a4c; --closer: #9496fb; --form: #a3b1c2; --team: #2dd4bf;
+  --dec-bg: #352318; --dec-line: #7c4a26; --dec-ico: #fb923c;
+  --no-bg: #34191a; --no-line: #74322d; --no-ink: #f87171;
+  --note-bg: #2f2711; --note-line: #d9a72b; --note-ink: #f0c75e;
+  --yes: #4ade80; --bubble: #1e3a28; --bubble-ink: #dcf7d0;
+  --p1: #7392ff; --p2: #ff8f4a; --p3: #e3b52b; --p4: #f06595; --p5: #9b7cfa; --p6: #5bd174;
+  --surface: #1b1e23; --soft: #24282e; --on-ink: #121417; --on-accent: #ffffff; --edge-strong: #ecebe7;
+  --yes-bg: #173322; --no-text: #f1c9c4; --note-text: #f1e2b8; --note-border: #4a3d17;
+  --sh1: rgba(0,0,0,.35); --sh2: rgba(0,0,0,.55); --veil: rgba(27,30,35,.93); --vw-bg: rgba(236,235,231,.08);
+  color-scheme: dark;
+}
+
+html, body { height: 100%; }
+body { background: var(--board); color: var(--ink); font-family: var(--font-body); overflow: hidden; }
+* { box-sizing: border-box; }
+button { font: inherit; color: inherit; }
+
+#viewport { position: fixed; inset: 0; overflow: hidden; cursor: grab; touch-action: none;
+  background-color: var(--board);
+  background-image: radial-gradient(var(--dot) 1.2px, transparent 1.3px);
+  background-size: 22px 22px; }
+#viewport.dragging { cursor: grabbing; }
+#viewport, .topbar, .zoom, .hint { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.panel { -webkit-user-select: text; user-select: text; }
+#world { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+#edges { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; z-index: 1; }
+
+/* Barra superior */
+.topbar { position: fixed; left: 16px; right: 16px; top: calc(14px + env(safe-area-inset-top, 0px)); display: flex; gap: 10px; align-items: stretch; flex-wrap: wrap; pointer-events: none; z-index: 5; }
+.brand, .tabs { pointer-events: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 2px 10px var(--sh1); }
+.brand { display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 10px; }
+.brand .logo { width: 30px; height: 30px; border-radius: 8px; background: var(--sdr); color: var(--on-accent); display: grid; place-items: center; font-family: var(--font-display); font-weight: 800; font-size: 15px; }
+.brand b { display: block; font-size: 14px; font-weight: 700; }
+.brand small { display: block; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .1em; color: var(--muted); text-transform: uppercase; }
+.tabs { display: flex; align-items: center; gap: 2px; padding: 4px; overflow-x: auto; max-width: 100%; scrollbar-width: none; }
+.tab { border: 0; background: transparent; border-radius: 8px; padding: 7px 10px; font-size: 13px; font-weight: 500; white-space: nowrap; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.tab i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.tab:hover { background: var(--soft); }
+.tab[aria-current="true"] { background: var(--soft); font-weight: 700; }
+.tab.mapa { color: var(--sdr); font-weight: 700; }
+.tab:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+
+/* Controles */
+.zoom { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); display: grid; gap: 8px; z-index: 5; }
+.zoom button { width: 42px; height: 42px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); font-size: 18px; cursor: pointer; box-shadow: 0 2px 8px var(--sh1); }
+.zoom button:focus-visible { outline: 2px solid var(--ink); }
+.zoom .pct { font-family: var(--font-mono); font-size: 10.5px; text-align: center; color: var(--muted); }
+.hint { transition: opacity .4s ease, transform .4s ease; }
+.hint.gone { opacity: 0; transform: translateY(8px); pointer-events: none; }
+.hint { position: fixed; left: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .06em; color: var(--muted); text-transform: uppercase; z-index: 5; max-width: calc(100% - 100px); }
+
+/* Marcos */
+.frame { position: absolute; background: var(--frame); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 4px 24px var(--sh1); }
+.frame::before { content: ""; position: absolute; left: -1px; right: -1px; top: -1px; height: 5px; border-radius: 16px 16px 0 0; background: var(--fc); }
+.fhead { position: absolute; left: 28px; top: 26px; right: 28px; display: flex; align-items: center; gap: 16px; cursor: zoom-in; }
+.fchip { font-family: var(--font-mono); font-size: 13px; letter-spacing: .14em; color: var(--fc); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; background: var(--surface); white-space: nowrap; }
+.ftitle { font-family: var(--font-display); font-weight: 800; font-size: 30px; letter-spacing: -.01em; }
+.fmeta { font-size: 14px; color: var(--muted); margin-left: auto; }
+.fsep { position: absolute; left: 0; right: 0; top: 96px; border-top: 1px solid var(--line); }
+.board-title { position: absolute; left: 0; top: 0; }
+.board-title h1 { font-family: var(--font-display); font-weight: 800; font-size: 56px; margin: 0; letter-spacing: -.02em; }
+.board-title p { margin: 8px 0 0; font-size: 18px; color: var(--muted); max-width: 900px; line-height: 1.45; }
+.personas { display: flex; gap: 16px; margin-top: 22px; }
+.persona { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; width: 470px; font-size: 15px; line-height: 1.45; }
+.persona .pt { font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
+.persona b { display: block; font-family: var(--font-display); font-size: 22px; margin: 2px 0 4px; }
+.persona p { margin: 0; color: var(--muted); }
+.offers { position: absolute; left: 1560px; top: 4px; width: 1720px; }
+.offers h2 { font-family: var(--font-display); font-weight: 800; font-size: 34px; margin: 0 0 4px; letter-spacing: -.01em; }
+.offers > p { margin: 0 0 16px; font-size: 16px; color: var(--muted); }
+.ogrid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+.offer { background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--oc); border-radius: 14px; padding: 16px 18px 14px; font-size: 14px; line-height: 1.45; }
+.offer .pt { font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--oc); }
+.offer .on { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 2px 0 10px; }
+.offer .on b { font-family: var(--font-display); font-size: 26px; font-weight: 800; }
+.offer .on span { font-family: var(--font-display); font-size: 20px; font-weight: 800; white-space: nowrap; }
+.offer .on small { display: block; font-family: var(--font-body); font-size: 12.5px; font-weight: 500; color: var(--muted); text-align: right; }
+.offer dl { margin: 0; display: grid; grid-template-columns: 104px 1fr; gap: 7px 12px; }
+.offer dt { font-family: var(--font-mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding-top: 3px; }
+.offer dd { margin: 0; }
+
+/* Nodos */
+.n { position: absolute; width: 200px; border-radius: 10px; font-size: 12.5px; line-height: 1.42; text-align: left; }
+.n.step, .n.dec { cursor: pointer; }
+.n.plain { cursor: default; }
+@media (prefers-reduced-motion: no-preference) { .n.plain:hover { transform: none !important; } }
+.n:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.n.step { background: var(--surface); border: 1px solid var(--line); padding: 12px 14px 12px; box-shadow: 0 1px 3px var(--sh1); }
+.n.step:hover, .n.dec:hover { box-shadow: 0 0 0 2px var(--ink); }
+.n.active { box-shadow: 0 0 0 2.5px var(--ink) !important; }
+.badge { display: inline-block; font-family: var(--font-mono); font-size: 9.5px; font-weight: 700; letter-spacing: .08em; border: 1px solid currentColor; border-radius: 999px; padding: 1px 6px; margin-right: 6px; vertical-align: 1px; text-transform: uppercase; }
+.k-sdr { color: var(--sdr); } .k-closer { color: var(--closer); } .k-form { color: var(--form); } .k-team { color: var(--team); } .k-manu { color: var(--p2); }
+.n .tt { font-weight: 700; font-size: 13.5px; color: var(--ink); }
+.n .dd { color: var(--muted); margin-top: 5px; }
+.n .ver { display: inline-block; margin-top: 9px; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--line); border-radius: 999px; padding: 3px 9px; color: var(--muted); }
+.n.start { background: var(--ink); color: var(--on-ink); border-radius: 10px; padding: 14px 16px; font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; text-align: center; box-shadow: 0 2px 8px var(--sh2); }
+.n.dec { background: var(--dec-bg); border: 1px solid var(--dec-line); padding: 11px 14px 11px 34px; font-weight: 700; font-size: 13px; }
+.n.dec::before { content: ""; position: absolute; left: 13px; top: 15px; width: 10px; height: 10px; background: var(--dec-ico); transform: rotate(45deg); border-radius: 2px; }
+.n.dec .dd { font-weight: 400; }
+.n.no { background: var(--no-bg); border: 1px solid var(--no-line); border-left: 3px solid var(--no-ink); padding: 11px 13px; color: var(--no-text); font-size: 12px; }
+.n.no .act { margin-top: 8px; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--no-ink); }
+.n.note { background: var(--note-bg); border: 1px solid var(--note-border); border-left: 3px solid var(--note-line); padding: 11px 13px; color: var(--note-text); font-size: 12px; }
+.n.note .lab, .n.mile .lab, .n.yesbox .lab { font-family: var(--font-mono); font-size: 9.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--note-ink); margin-bottom: 4px; }
+.n.mile { background: var(--surface); border: 1.5px solid var(--ink); padding: 14px 16px; text-align: center; border-radius: 12px; }
+.n.mile .lab { color: var(--sdr); }
+.n.mile .tt { font-family: var(--font-display); font-size: 19px; font-weight: 800; line-height: 1.15; }
+.n.mile .dd { margin-top: 6px; }
+.n.jump { background: var(--surface); border: 1.5px dashed var(--fc2, var(--ink)); padding: 12px 14px; cursor: pointer; }
+.n.jump .lab { font-family: var(--font-mono); font-size: 9.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--fc2, var(--ink)); }
+.n.jump:hover { box-shadow: 0 0 0 2px var(--fc2, var(--ink)); }
+.n.route { background: var(--surface); border: 1px solid var(--line); padding: 11px 13px; }
+.n.route .lab { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--sdr); margin-bottom: 3px; }
+.elab { font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: .06em; }
+
+/* Panel */
+.panel { position: fixed; right: 16px; top: calc(78px + env(safe-area-inset-top, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); width: 410px; max-width: calc(100% - 32px); background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 12px 40px var(--sh2); z-index: 6; display: flex; flex-direction: column; }
+.panel[hidden] { display: none !important; }
+.ph { padding: 16px 18px 12px; border-bottom: 1px solid var(--line); display: grid; gap: 4px; position: relative; }
+.ph .close { position: absolute; right: 12px; top: 12px; border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 4px 10px; cursor: pointer; font-size: 12.5px; }
+.ph .fase { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; }
+.ph h2 { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 22px; line-height: 1.15; padding-right: 64px; text-wrap: balance; }
+.pb { padding: 14px 18px 22px; overflow-y: auto; display: grid; gap: 16px; align-content: start; font-size: 14.5px; line-height: 1.5; }
+.pb h3 { margin: 0 0 8px; font-family: var(--font-mono); font-weight: 500; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.pb p { margin: 0; }
+.ex { display: grid; gap: 8px; margin-bottom: 12px; }
+.exh { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12.5px; color: var(--muted); }
+.copy { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 3px 10px; cursor: pointer; font-size: 12px; }
+.copy:focus-visible, .ph .close:focus-visible { outline: 2px solid var(--ink); }
+.bubbles { display: grid; gap: 6px; }
+.bubble { background: var(--bubble); color: var(--bubble-ink); border-radius: 12px 12px 12px 4px; padding: 10px 12px; display: grid; gap: 8px; }
+.call { border-left: 3px solid var(--sdr); padding: 2px 0 2px 12px; display: grid; gap: 8px; }
+.call.closer { border-left-color: var(--closer); }
+.call .w { font-weight: 700; }
+.call .w.l { color: var(--muted); }
+.notebox { background: var(--soft); border-radius: 10px; padding: 10px 12px; display: grid; gap: 6px; }
+.rule { border: 1px dashed var(--note-line); background: var(--note-bg); border-radius: 10px; padding: 10px 12px; }
+.br { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: start; margin-bottom: 6px; }
+.pill { font-family: var(--font-mono); font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--yes-bg); color: var(--yes); }
+.pill.no { background: var(--no-bg); color: var(--no-ink); }
+
+body.panel-open .zoom { right: 442px; }
+body.panel-wide .panel { width: 650px; }
+body.panel-open.panel-wide .zoom { right: 682px; }
+.n.route.doc { cursor: pointer; box-shadow: 0 1px 3px var(--sh1); border-color: var(--closer); }
+.n.route.doc .lab { color: var(--closer); }
+.n.route.doc:hover { box-shadow: 0 0 0 2px var(--ink); }
+.n.route.doc:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.dsub { color: var(--muted); }
+.dtools { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); }
+.dsec { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.dsec > summary { list-style: none; cursor: pointer; padding: 12px 14px; font-weight: 700; font-size: 15px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.dsec > summary::-webkit-details-marker { display: none; }
+.dsec > summary::after { content: "+"; font-family: var(--font-mono); color: var(--muted); font-size: 16px; }
+.dsec[open] > summary::after { content: "–"; }
+.dsec > summary:focus-visible { outline: 2px solid var(--ink); border-radius: 12px; }
+.dsec[open] > summary { border-bottom: 1px solid var(--line); }
+.db { padding: 12px 14px 14px; display: grid; gap: 10px; }
+.db h4 { margin: 6px 0 0; font-family: var(--font-mono); font-weight: 500; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.db ul, .db ol { margin: 0; padding-left: 20px; display: grid; gap: 5px; }
+.db .kv b { font-weight: 700; }
+.dtab { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; }
+.dtab table { width: 100%; border-collapse: collapse; font-size: 13px; line-height: 1.4; }
+.dtab th, .dtab td { text-align: left; vertical-align: top; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+.dtab tr:last-child td { border-bottom: 0; }
+.dtab th { font-weight: 600; color: var(--muted); background: var(--soft); }
+
+/* Botón de tema */
+.themebtn { pointer-events: auto; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 12px; padding: 0 14px; font-size: 13px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 2px 10px var(--sh1); min-height: 44px; }
+.themebtn:hover { border-color: var(--ink); }
+.themebtn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.themebtn .ico { width: 16px; height: 16px; border-radius: 50%; border: 2px solid var(--ink); background: linear-gradient(90deg, var(--ink) 50%, transparent 50%); }
+/* Mejoras de uso */
+.n.step, .n.dec, .n.jump { transition: box-shadow .15s ease, transform .15s ease; }
+@media (prefers-reduced-motion: no-preference) { .n.step:hover, .n.dec:hover, .n.jump:hover { transform: translateY(-2px); } }
+.legend { pointer-events: auto; margin-left: auto; display: flex; gap: 14px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 0 14px; font-size: 12px; color: var(--muted); box-shadow: 0 2px 10px var(--sh1); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.legend i.dia { transform: rotate(45deg); border-radius: 2px; width: 9px; height: 9px; }
+.bigname { position: absolute; inset: 0; display: none; align-items: center; justify-content: center; flex-direction: column; gap: 36px; background: var(--veil); border-radius: 16px; z-index: 3; pointer-events: none; text-align: center; padding: 80px; }
+.bigname b { font-family: var(--font-mono); font-size: 96px; letter-spacing: .14em; color: var(--fc); }
+.bigname span { font-family: var(--font-display); font-weight: 800; font-size: 150px; line-height: 1.02; letter-spacing: -.02em; color: var(--ink); text-wrap: balance; }
+#world.far .bigname { display: flex; }
+#world.far .fhead { visibility: hidden; }
+.minimap { position: fixed; left: 16px; bottom: calc(62px + env(safe-area-inset-bottom, 0px)); width: 236px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 2px 10px var(--sh1); z-index: 5; padding: 8px 10px 10px; touch-action: none; }
+.minimap .ml { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; display: flex; justify-content: space-between; }
+.minimap .mm { position: relative; width: 216px; overflow: hidden; cursor: pointer; border-radius: 6px; background: var(--board); }
+.minimap .mf { position: absolute; border-radius: 2px; opacity: .8; }
+.minimap .vw { position: absolute; border: 2px solid var(--ink); border-radius: 3px; background: var(--vw-bg); pointer-events: none; }
+.pnav { border-top: 1px solid var(--line); padding: 10px 14px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.pnav button { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 7px 12px; cursor: pointer; font-size: 13px; font-weight: 600; }
+.pnav button:hover:not(:disabled) { border-color: var(--ink); }
+.pnav button:disabled { opacity: .35; cursor: default; }
+.pnav button:focus-visible { outline: 2px solid var(--ink); }
+.pnav span { font-family: var(--font-mono); font-size: 11px; color: var(--muted); text-align: center; }
+.kindrow { display: flex; gap: 8px; align-items: center; }
+.extabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.extab { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 5px 11px; font-size: 12.5px; cursor: pointer; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.extab[aria-selected="true"] { background: var(--ink); color: var(--on-ink); border-color: var(--ink); }
+.extab:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+@media (max-width: 1660px) { .legend { display: none; } }
+.legend { min-height: 44px; }
+@media (max-width: 720px) {
+  .topbar { left: 12px; right: 12px; gap: 8px; }
+  .brand { order: 1; flex: 1 1 auto; min-width: 0; padding: 6px 12px 6px 8px; }
+  #themebtn { order: 3; padding: 0 13px; }
+  #themelab { display: none; }
+  .tabs { order: 4; flex: 1 1 100%; }
+  .minimap { display: none; }
+  body.panel-open .zoom { right: 16px; bottom: calc(70% + 12px); }
+  .brand small { display: none; }
+  .hint { display: none; }
+  .panel { left: 0; right: 0; bottom: 0; top: auto; width: auto; max-width: none; max-height: 70%; border-radius: 16px 16px 0 0; padding-bottom: env(safe-area-inset-bottom, 0px); }
+  .zoom { bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+}
+</style>
+
+<div id="viewport" aria-label="Tablero del proceso de ventas. Arrastrá para moverte, usá la rueda o los botones para hacer zoom.">
+  <div id="world">
+    <svg id="edges"></svg>
+  </div>
+</div>
+
+<div class="topbar">
+  <div class="brand"><span class="logo">G</span><span><b>Mapa de ventas</b><small>Génesis · clase 15/12</small></span></div>
+  <nav class="tabs" id="tabs" aria-label="Fases"></nav>
+  <button type="button" class="themebtn" id="themebtn" aria-label="Cambiar a modo oscuro"><span class="ico"></span><span id="themelab">Modo oscuro</span></button>
+  <div class="legend" aria-label="Referencias"><span><i style="background:var(--sdr)"></i>SDR</span><span><i style="background:var(--closer)"></i>Closer</span><span><i style="background:var(--form)"></i>Formulario</span><span><i style="background:var(--team)"></i>Equipo</span><span><i class="dia" style="background:var(--dec-ico)"></i>Decisión</span><span><i style="background:var(--note-line)"></i>Nota</span></div>
+</div>
+<div class="minimap" id="minimap" aria-label="Minimapa"><div class="ml"><span>Vista general</span><span id="mmf"></span></div><div class="mm" id="mm"></div></div>
+
+<div class="zoom">
+  <button type="button" id="zin" aria-label="Acercar">+</button>
+  <button type="button" id="zout" aria-label="Alejar">−</button>
+  <button type="button" id="zfit" aria-label="Ver todo el mapa">⤢</button>
+  <div class="pct" id="pct">100%</div>
+</div>
+<div class="hint">Rueda = zoom · arrastrá para moverte · doble clic = acercar · clic en un paso = ejemplo · ← → = pasos</div>
+
+<aside class="panel" id="panel" hidden aria-live="polite">
+  <div class="ph"><button class="close" type="button" id="pclose">Cerrar</button><span class="fase" id="pfase"></span><h2 id="ptitle"></h2></div>
+  <div class="pb" id="pbody"></div>
+  <div class="pnav"><button type="button" id="pprev">← Anterior</button><span id="ppos"></span><button type="button" id="pnext">Siguiente →</button></div>
+</aside>
+
+<script>
+/* ---------- Datos ---------- */
+const COLS = [40, 285, 530, 775, 1020, 1265, 1510];
+const FW = 1760;
+const B = 220; // desplazamiento de las cajas de abajo (no / nota)
+
+/* ---------- Documentos de la llamada (tarjetas "Guion y manual") ---------- */
+const DOCS = {
+ fases: {
+  sub: "La llamada dura cerca de una hora y la toma Manu o el closer. Cada fase construye sobre la anterior: si salteás una, el lead te responde a medias.",
+  secs: [
+   { h: "La lógica de la llamada", open: true, b: [
+     { p: "Partimos la llamada en fases para que el proceso lo manejes vos, no el lead. Subís la intensidad de las preguntas de a poco: cuando llegás al problema y a la solución, ya está cómodo y te da la respuesta verdadera." },
+     { h4: "El motor: el gap" },
+     { p: "El gap es la distancia entre dónde está la marca hoy y dónde el dueño quiere que esté. Toda la llamada sirve para agrandarlo con datos y hacerlo vívido: cuanto más grande y claro, más urgencia." },
+     { t: { h: ["Hoy", "Donde quiere estar"], r: [
+       ["Factura más de 30 millones, pero en breakeven", "Una base que cobra sola todos los meses"],
+       ["Cada venta le cuesta lo mismo que la anterior", "La 2ª, 3ª y 4ª compra entran con el margen entero"],
+       ["Puede pagar por cliente lo que le deja un pedido", "Puede pagar 2,5 veces más que su competencia"],
+       ["El 1 del mes arranca en cero", "El mes arranca con los suscriptores ya cobrados"],
+       ["Si Meta le baja la cuenta, se corta todo", "Si Meta le baja la cuenta, la base se sigue cobrando"]] } },
+     { rule: "La venta se hace en el descubrimiento, no en la presentación. Si el gap está bien armado, el pitch es mostrarle el puente. Si no, el pitch es un folleto y el precio parece caro." },
+     { h4: "Por qué este orden" },
+     { ul: [
+       "Conexión antes que todo: sin contexto ni confianza, las preguntas sobre el problema suenan invasivas.",
+       "Situación antes que Problema: primero entendés cómo funciona la marca y sus números; recién después te cuenta qué cambiaría.",
+       "Solución después de Problema, sin agrandar el dolor: si el problema fuera tan grave, ya lo habría resuelto. Lo que lo mueve es ver el futuro resuelto.",
+       "Compromiso antes de Consecuencia: primero dice en voz alta que está dispuesto a hacer algo, y llega al precio coherente con eso.",
+       "Consecuencia justo antes del pitch: crea la urgencia. Llegás a la presentación con el contraste entre los dos futuros bien fresco."] },
+     { h4: "Cuánto dura cada parte" },
+     { t: { h: ["Fase", "Tiempo"], r: [["1 · Conexión (con la sentada de base)", "5 min"], ["2 · Situación", "10 min"], ["3 · Problema", "10 min"], ["4 · Solución", "10 min"], ["5 · Compromiso", "2 min"], ["6 · Consecuencia", "5 min"], ["7 · Presentación", "10 min máximo"], ["Cierre y objeciones", "Lo que haga falta"]] } },
+     { p: "El pitch nunca ocupa más del 15% de la llamada. Si te encontrás presentando 25 minutos, el descubrimiento quedó corto." },
+     { h4: "El error en cada fase es el viejo modelo" },
+     { p: "Marcar la agenda, demostrar autoridad, avisar que “al final vas a tener que tomar una decisión”, clavarte en el problema al minuto 2 o decir “obviamente no te está funcionando, por algo estás acá”. Este lead ya compró mentorías y vio llamadas de venta: si le hacés el guion viejo, se cierra." }
+   ] },
+   { h: "Fase 1 · Conexión (5 min)", b: [
+     { kv: ["Objetivo", "Que esté relajado y saber qué vino a buscar, en una frase. Cuanto menos piense en vos como vendedor, mejores respuestas te da."] },
+     { h4: "Qué cubrís" },
+     { ul: ["Por qué agendó y qué vio en la clase que le hizo pensar que esto le sirve.", "El objetivo general de la marca, en una frase. Sin cavar.", "La sentada de base: cómo va a ser la llamada y que, si encajan, al final se decide. Dicho como un acuerdo entre pares, no como una advertencia."] },
+     { h4: "Cómo suena" },
+     { say: [["Closer", "¿Todo bien, Martín? Por lo que veo agendaste para ver si te podemos ayudar a pasar tu marca a suscripción. Tengo lo que llenaste en el formulario, pero quiero que me lo cuentes vos: ¿por qué agendaste?"], ["Closer", "¿Qué fue lo que viste en la clase del martes que te hizo pensar que esto te podía servir?"], ["Lead", "La cuenta del techo. Nunca lo había pensado así."], ["Closer", "¿Y hoy cuál es el objetivo con la marca?"], ["Lead", "Quiero dejar de depender tanto de la pauta."]] },
+     { h4: "La sentada de base (cuando ya tenés el objetivo)" },
+     { say: [["Closer", "Perfecto. Te cuento cómo trabajamos: pasamos marcas de consumibles al modelo de suscripción y lo hacemos nosotros, con vos. La idea de esta llamada es ver qué están haciendo hoy, cómo les está yendo, dónde se está trabando, y en base a eso ver qué roadmap tendría sentido para tu marca. Si al final sentimos que encajamos, vemos de arrancar. ¿Te parece?"]] },
+     { kv: ["El error", "Clavarte en el problema al toque (“¿hace cuánto que la pauta no te rinde?”): todavía no te ganaste esa pregunta. Y abrir con el currículum de Manu: ya lo vio en la clase."] },
+     { kv: ["Pasás a Situación cuando", "Tenés el objetivo en una frase, responde tranquilo y todavía no cavaste en ningún problema."] }
+   ] },
+   { h: "Fase 2 · Situación (10 min)", b: [
+     { kv: ["Objetivo", "El mapa de cómo funciona la marca hoy, con números. Todavía no atacás nada."] },
+     { h4: "Qué cubrís" },
+     { ul: ["Facturación mensual, tamaño del equipo, qué vende y en qué plataforma.", "Cómo consigue clientes (casi siempre Meta Ads) y cuánto pauta.", "Sus números: CPA, margen de contribución por pedido, ticket promedio, cada cuánto se termina el producto, cuántos vuelven a comprar.", "Hace cuánto lo hace así y por qué eligió ese camino."] },
+     { h4: "Cómo suena" },
+     { say: [["Closer", "Para ubicarme: ¿cuánto están facturando por mes? ¿Cuántos son en el equipo? ¿Qué venden y por dónde?"], ["Closer", "¿Tenés los números bajados? CPA, margen por pedido, ticket promedio, cada cuánto se termina el producto, cuántos te vuelven a comprar."], ["Closer", "¿Hace cuánto lo vienen haciendo así? ¿Fue criterio propio o lo aprendieron de alguien?"]] },
+     { ul: ["Si no tiene los números: “¿Y cómo deciden cuánto pautar? ¿Cómo saben si un mes fue bueno?”. Ahí aparece solo el primer problema: maneja a ciegas.", "Si los tiene: anotalos todos. Margen por pedido y ciclo de reposición son los dos que no te podés ir sin tener: los usás en el Simulador."] },
+     { h4: "La jugada clave: permiso para quejarse" },
+     { say: [["Closer", "¿Te gusta cómo lo vienen manejando?"], ["Lead", "Sí, la verdad que vendemos bien."], ["Closer", "Buenísimo, ¿qué es lo que más te gusta?"], ["Lead", "Que tenemos los creativos aceitados, sacamos uno nuevo por semana."], ["Closer", "Suena que funciona. Si pudieras cambiar algo, de cómo lo hacen o de los resultados, ¿qué sería?"], ["Lead", "Que cada venta nos deje algo. Hoy vendemos mucho y no queda nada."]] },
+     { p: "No lo socaves: si le destruís su forma de manejar la marca demasiado temprano, al final no va a tener confianza para decidir. Lo querés en el punto justo: confía en su criterio, pero sabe que solo no llega." },
+     { kv: ["El error", "“Obviamente no te está funcionando, por algo estás acá.” Lo pone a la defensiva y la charla pasa de colaborativa a pelea."] },
+     { kv: ["Pasás a Problema cuando", "Tenés sus números, empezó a decir qué cambiaría y sigue colaborando."] },
+     { rule: "Acá ves qué oferta le toca. Si ya vende con marca un consumible químico e invierte 100 dólares por día o más en Meta (unos 30 millones de facturación por mes): Genesis OS. Si arranca, ya testeó sin resultado o no llega a esa inversión, la llamada sigue igual con otro objetivo: Genesis Lite (ver la última sección)." }
+   ] },
+   { h: "Fase 3 · Problema (10 min)", b: [
+     { kv: ["Objetivo", "Cuatro datos, de forma neutral y sin atacar: el problema, hace cuánto, el impacto y la causa. Que él desarme su propio proceso."] },
+     { h4: "Qué cubrís, en este orden" },
+     { ol: ["El problema, aclarado: “Cuando decís que no queda nada, ¿a qué te referís puntualmente?”.", "Hace cuánto: querés un plazo. “Desde mitad de año, cuando entraron 7 marcas a pautar lo mismo.”", "El impacto, en la marca y en él: “No podemos pagar más pauta” · “El 1 del mes arranco en cero, no duermo”.", "La causa: él la dice como la ve (“la competencia”, “Meta”). Vos sabés que la raíz es que su unidad de venta es la compra, no el cliente. No se lo corrijas acá: eso es el pitch."] },
+     { h4: "Cómo suena" },
+     { say: [["Closer", "Cuando decís que no queda nada, ¿a qué te referís puntualmente?"], ["Closer", "¿Hace cuánto te pasa?"], ["Closer", "¿Y de dónde creés que viene?"], ["Closer", "Eso de los últimos seis meses, ¿qué impacto tuvo en la marca? ¿Y a vos, en lo personal, cómo te está pegando?"]] },
+     { h4: "La pregunta de la fase" },
+     { say: [["Closer", "Para entender bien la lógica: ¿por qué querés resolverlo ahora con suscripción, en vez de hacer más de lo mismo? Más creativos, más pauta, sumar productos."], ["Lead", "Porque ya lo hicimos, y cada creativo nuevo me cuesta más que el anterior."]] },
+     { p: "Lo dice él, no vos. Eso vale más que cualquier argumento tuyo." },
+     { p: "Frases que vas a escuchar, anotalas textuales para el pitch: “los CPAs nos empezaron a reventar”, “salieron 7 a pautar un producto muy parecido”, “7 lucas de ganancia, sobreviviendo”, “ayer íbamos 600 lucas abajo y apagamos”, “si paso a responsable inscripto no me cierra”." },
+     { kv: ["El error", "Atacar el proceso directo (“clarísimo que tu modelo no da más”): defensa y pelea."] },
+     { kv: ["Pasás a Solución cuando", "Tenés los 4 datos concretos y él mismo justificó por qué su forma actual no alcanza."] }
+   ] },
+   { h: "Fase 4 · Solución (10 min)", b: [
+     { kv: ["Objetivo", "Que vea vivo el futuro con el problema resuelto. La venta no se hace agrandando el problema: la hace la visión del futuro."] },
+     { h4: "Los 3 elementos" },
+     { ol: ["Criterio ideal: qué tendría que tener la solución para que le funcione. Vas a escuchar “que no me rompa lo que ya vende”, “que lo hagan con nosotros, no un curso”, “que sea alguien que lo haya hecho”. Son los pilares que vas a resaltar.", "Tangible: qué va a poder hacer que hoy no puede. “Pagar más pauta sin miedo”, “contratar”, “tomarme una semana sin mirar el administrador de anuncios”.", "Emocional: qué se siente. Acá está la venta."] },
+     { h4: "Cómo suena" },
+     { say: [["Closer", "Si tu equipo y el nuestro se sentaran a armar esto 1 a 1, ¿qué tendría que tener para que te funcione de verdad?"], ["Closer", "Si mañana tenés tu base de suscriptores cobrando todos los meses, ¿qué vas a poder hacer que hoy no podés?"], ["Closer", "Imaginate que es día 1 del mes. Abrís el panel y ya tenés cobrados 800 suscriptores antes de prender un anuncio. ¿Qué se siente? ¿A quién se lo contás primero?"]] },
+     { p: "Preguntalo en presente (“qué se siente”), no en condicional. El presente lo mete en la escena." },
+     { h4: "La cuenta con sus números" },
+     { p: "Hacés la cuenta del techo en el Simulador con los datos de la fase 2. Si su margen por pedido es 30.000, hoy puede pagar 30.000 por cliente; con 3 compras, el techo es 90.000 y se opera en 75.000. Que vea su número, no el de Manu. Techo y punto operativo, siempre juntos." },
+     { h4: "El cierre de la fase" },
+     { say: [["Closer", "Con lo que tenés hoy, el equipo y cómo lo vienen haciendo, ¿qué tan cerca estás de llegar a eso?"], ["Lead", "Lejos."]] },
+     { p: "Ahí ves el gap. Si te dice que está cerca, no es lead para Genesis OS o hay que subir el objetivo." },
+     { kv: ["El error", "Saltear lo emocional y quedarte solo en números. Compra con la cabeza, pero decide con lo que siente al imaginarse el mes arrancando cobrado."] },
+     { kv: ["Pasás a Compromiso cuando", "Tenés criterio, tangible y emocional, vio su cuenta del techo y le pegó la distancia entre hoy y ese futuro."] }
+   ] },
+   { h: "Fase 5 · Compromiso (2 min)", b: [
+     { kv: ["Objetivo", "Que diga con sus palabras que está dispuesto a hacer algo. Es corta, pero no se saltea."] },
+     { h4: "Cómo suena" },
+     { say: [["Closer", "¿Sentís que es momento de hacer un cambio, entonces? ¿Por qué ahora y no en 6 meses?"]] },
+     { h4: "El empujón para atrás (en tono liviano, casi jugando)" },
+     { say: [["Closer", "Mirá, no tenés que hacerlo, eh. La marca factura 45 millones, está funcionando. ¿Por qué no lo dejás para más adelante?"], ["Lead", "Porque si sigo así, en 6 meses estoy peor. Ya me quedé quieto todo el año."]] },
+     { p: "Cuando lo empujás suave para atrás, se empuja solo para adelante. Una vez que lo dijo en voz alta, queda coherente con eso y llega al precio comprometido, no como alguien que “está viendo”." },
+     { kv: ["El error", "Saltearla porque “ya se ve que quiere”. Si no lo dijo él, no cuenta."] },
+     { kv: ["Pasás a Consecuencia cuando", "Dijo que está dispuesto y te dio su “por qué ahora”."] }
+   ] },
+   { h: "Fase 6 · Consecuencia (5 min)", b: [
+     { kv: ["Objetivo", "Que vea el costo de no hacer nada con el mismo detalle con el que vio el éxito. Acá nace la urgencia."] },
+     { h4: "Cómo suena" },
+     { say: [["Closer", "Esa es una cara de la moneda. ¿Y si no cambia nada? Si en 6 meses seguís igual: el CPA sigue subiendo, cada venta te deja lo mismo y el 1 de cada mes arrancás en cero. ¿Qué pasa con la marca?"], ["Closer", "¿Y si un día Meta te baja la cuenta y no tenés base? ¿Qué pasa ese mes? ¿Y el siguiente?"], ["Closer", "¿Y con vos? ¿Seguís pudiendo bancarte otros 6 meses así?"], ["Closer", "Al final, ¿de quién es la responsabilidad de cambiarlo? ¿Y sentís que el momento es ahora?"]] },
+     { p: "No le aceptes el “ya lo voy a resolver”. La gente que no mira el fracaso vuelve en 6 o 12 meses más atrás que antes. Que lo explore en detalle: es incómodo, y de eso se trata." },
+     { kv: ["El error", "Quedarte en lo abstracto (“y bueno, vas a seguir igual”). El fracaso tiene que ser tan concreto como el éxito: el mes, el número, la cuenta bloqueada."] },
+     { kv: ["Pasás a Presentación cuando", "Exploró el fracaso sin esquivarlo, hay urgencia real y se siente la tensión entre los dos futuros."] }
+   ] },
+   { h: "Fase 7 · Presentación (10 min máximo)", b: [
+     { kv: ["Objetivo", "Mostrar el puente. Corto: no más del 15% de la llamada."] },
+     { h4: "La transición: cerrás el gap con sus palabras y pedís permiso" },
+     { say: [["Closer", "Mirá Martín, por todo lo que me contaste, esto te sirve. Me dijiste que querés dejar de depender de la pauta, pero hoy cada venta te deja lo mismo y el 1 del mes arrancás en cero, y eso te tiene sin dormir. Dejame mostrarte cómo lo resolveríamos y cómo se vería tu roadmap. ¿Dale?"]] },
+     { h4: "Después del pitch, la secuencia de cierre" },
+     { ol: ["Buscás el sí: “¿Sentís que esto es lo que estabas buscando para tu marca?”.", "Pedís el por qué: “¿Por qué?”. Que se lo venda él.", "Que reafirme lo puntual: “¿Hay algo que sientas que es la llave para vos?”.", "Pedís la venta con el próximo paso concreto: pago, onboarding y auditoría de sus números."] },
+     { p: "El pitch completo, paso a paso, está en el documento “Presentación y objeciones”." },
+     { kv: ["La llamada cerró cuando", "Pasaste los 3 pilares, cada uno atado a un problema suyo con su “¿tiene sentido?”; conseguiste el sí, el por qué y la llave; y pediste la venta con el próximo paso."] }
+   ] },
+   { h: "Las 7 fases en una línea", b: [
+     { ol: ["Conexión: sacá el foco de vos y encontrá el objetivo general. No caves.", "Situación: cómo funciona la marca, con números. Permiso para quejarse sin socavarlo.", "Problema: cuál, hace cuánto, qué impacto, qué lo causa, y “¿por qué no más de lo mismo?”.", "Solución: el futuro resuelto (criterio, tangible, emocional) y su cuenta del techo. Cerrá con “¿qué tan cerca estás?”.", "Compromiso: que diga que está dispuesto. Empujón para atrás.", "Consecuencia: el fracaso con el mismo detalle que el éxito.", "Presentación: pitch corto, 3 pilares atados a sus problemas, y sí → por qué → llave → pedir la venta."] }
+   ] },
+   { h: "Si no califica: misma llamada, otro objetivo", b: [
+     { p: "Lo ves en la fase 2, con sus números: arranca de cero, ya testeó sin resultado, vende sin marca, invierte menos de 100 dólares por día en Meta o no vende un consumible químico. La llamada no se corta ni se acelera: hacés las 7 fases igual, pero el destino es Genesis Lite. La oferta de USD 800 aparece solo si arranca de cero y no puede pagar Lite ni en cuotas." },
+     { t: { h: ["Fase", "Lead de Genesis OS", "Lead de Genesis Lite"], r: [
+       ["Problema", "El CPA, el margen, la dependencia de Meta", "No sabe por dónde empezar, testea a ciegas, lo que vende no le dura"],
+       ["Solución", "La base que cobra sola y la cuenta del techo", "Su primer millón por día estable: elegir el producto con criterio y clientes que le vuelven a comprar. Sin cuenta del techo"],
+       ["Consecuencia", "Seguir en breakeven, arrancar cada mes en cero", "Seguir testeando a ciegas y perdiendo sus ahorros"],
+       ["Presentación", "Genesis OS, USD 5.000", "Genesis Lite, USD 2.000"]] } },
+     { p: "La transición y el pitch de Genesis Lite están en el documento “Presentación y objeciones”." }
+   ] }
+  ] },
+
+ b2b: {
+  sub: "El lead de Genesis OS es un dueño de marca que ya factura. Las 7 fases son las mismas; lo que cambia es el tono: de igual a igual, lógico y técnico.",
+  secs: [
+   { h: "Lo que cambia con un dueño de empresa", open: true, b: [
+     { ul: ["De igual a igual: le hablás como dueño a dueño. Nada de explicar lo obvio ni tono de coach. Sabe de pauta, márgenes y proveedores más que la mayoría.", "Lógico y directo: compra con la cabeza, aunque la emoción esté abajo. Vas al grano: números, dónde se traba, cuánto le cuesta.", "Técnico: quiere entender el cómo por dentro. Si pregunta cómo se cobra la recurrencia, cómo se convierte la base o cómo se arma la variante de suscripción, contestás con detalle. Acá el detalle técnico convence y construye autoridad."] },
+     { rule: "El error que más ventas mata: tratarlo como principiante. Emocional, básico, sobreexplicando (“la suscripción es cuando el cliente paga todos los meses…”). Le subís la guardia y perdés el deal." },
+     { h4: "La emoción, desde su mundo" },
+     { p: "En la fase 4 la parte emocional no se saltea, pero se hace desde su mundo: el mes que arranca cobrado, la cuenta de Meta que deja de ser un riesgo, poder contratar, dormir tranquilo. Nada de “cerrá los ojos e imaginá tu vida soñada”." }
+   ] },
+   { h: "La sentada de base", b: [
+     { p: "Va al final de la Conexión, cuando ya tenés el objetivo. Enmarca toda la llamada como un roadmap." },
+     { say: [["Closer", "Te cuento cómo trabajamos: pasamos marcas de consumibles al modelo de suscripción y lo hacemos nosotros, con vos. La idea de esta llamada es ver qué están haciendo hoy, cómo les está yendo, dónde se está trabando, y en base a eso ver qué roadmap tendría sentido para tu marca. Si al final sentimos que encajamos, vemos de arrancar. ¿Te parece?"]] },
+     { p: "No es “al final vas a tener que tomar una decisión” (eso es el viejo modelo): es un acuerdo entre dos dueños sobre cómo usar la hora." }
+   ] },
+   { h: "Las métricas: cómo ramificar la Situación", b: [
+     { p: "En la fase 2 preguntás si tiene los números bajados a tierra." },
+     { ul: ["No los tiene: vas al proceso. “¿Y cómo deciden cuánto pautar? ¿Cómo saben si fue una buena decisión?” Aparece un problema real: maneja a ciegas. No lo hagas sentir tonto: muchos dueños que facturan 40 millones no tienen el margen por pedido calculado.", "Los tiene: con los números ubicás dónde se traba."] },
+     { t: { h: ["Métrica", "Para qué la querés"], r: [
+       ["Margen de contribución por pedido", "Es su techo de hoy: lo máximo que puede pagar por cliente con compra única"],
+       ["CPA", "Cuánto le cuesta hoy cada venta y qué tan cerca está del techo"],
+       ["Ticket promedio", "Para calcular el margen y la variante de suscripción"],
+       ["Ciclo de reposición", "Cada cuánto se termina el producto: cuándo cae la primera recurrencia"],
+       ["Recompra", "Cuántos vuelven solos: cuánta plata deja sobre la mesa"],
+       ["Facturación e inversión en pauta", "El tamaño del negocio y cuánto depende de Meta"]] } },
+     { say: [["Closer", "Más o menos, ¿cuánto te queda por pedido después de producto, envío y comisiones?"]] },
+     { p: "Si no sabe el margen o el ciclo de reposición, lo estimás con él en la llamada. Sin esos dos no podés mostrarle el gap con su número." }
+   ] },
+   { h: "La calculadora: el Simulador de Suscripción", b: [
+     { p: "En una venta a un dueño de empresa se suma una pieza que en otras ventas no hace falta: la calculadora que muestra con números dónde está hoy y dónde estaría con el método." },
+     { ul: ["Qué hace: toma sus números de la fase 2 (margen por pedido, CPA, ciclo de reposición) y le muestra su techo de hoy al lado del techo con suscripción.", "Por qué funciona: el dueño compra con la cabeza. Ver el gap en un número hace el caso solo, y como el número lo pone él, no lo puede discutir.", "Dónde va: la primera vez en la fase 4, para que vea el gap. En el pitch, como refuerzo del roadmap y antes del precio."] },
+     { say: [["Closer", "Con tu margen de 30.000 por pedido, hoy podés pagar 30.000 por cliente. Con 3 compras, tu techo es 90.000, y nosotros operamos un poco abajo, en 75.000, para que siempre te quede margen vivo."]] },
+     { rule: "Nunca prometas facturación (“vas a facturar 150 millones”). Mostrás la cuenta con sus números y el caso de Manu: el resultado depende de su ejecución y de su producto." }
+   ] },
+   { h: "La presentación B2B: problema → cómo → qué significa", b: [
+     { p: "No es un pitch genérico: le devolvés sus problemas mapeados a un roadmap, con el detalle del cómo. Por cada problema, 3 pasos:" },
+     { ol: ["Repetís el problema y su consecuencia.", "Explicás cómo lo resolvemos, con detalle.", "Le decís qué significa para él."] },
+     { say: [["Closer", "Vos me dijiste que con el CPA de hoy el margen del pedido se te va entero en pauta, y que eso te tiene sin poder crecer."], ["Closer", "La forma en que lo resolvemos es pasar tu unidad de venta de la compra al cliente: calculamos con tus números cuánto vale un cliente en 3 compras, definimos la variante de suscripción con su precio, la instalamos al lado de la compra única y rearmamos los anuncios para operar en el CPA nuevo."], ["Closer", "Y lo que eso significa es que podés pagar por cada cliente más que las 7 marcas que pautan lo mismo que vos, y seguir ganando. ¿Vas conmigo con eso? ¿Cómo ves que esa parte te ayuda?"]] },
+     { p: "El roadmap se ordena según dónde se traba: si no tiene los números, primero remarcás la auditoría; si su miedo es romper lo que vende, la instalación al lado de la compra única; si es Meta, El Piso." },
+     { p: "Si te pregunta algo técnico que no sabés, decís “eso lo vemos en la auditoría con Manu”. No lo inventás." }
+   ] },
+   { h: "La inversión y el compromiso", b: [
+     { p: "Siempre “inversión”, nunca “presupuesto”. Y no es “cerrar”: es pedir compromiso." },
+     { say: [["Closer", "La inversión es de USD 5.000, para que pases tu marca a suscripción. ¿Alguna duda de cómo funciona?"], ["Closer", "¿Sentís que esto es lo que estabas buscando para la marca? ¿Por qué?"], ["Closer", "El próximo paso es hacer el pago y arrancamos con el onboarding y la auditoría de tus números. ¿Te parece que avancemos?"]] }
+   ] },
+   { h: "Una llamada, no dos", b: [
+     { p: "Las dos llamadas (descubrimiento y estrategia por separado) se reservan para tickets de más de USD 30.000. Genesis OS es USD 5.000: se cierra en una llamada. Partirla en dos enfría al lead y, con la ventana cerrando el viernes 18/12 a las 23:59, lo deja afuera." },
+     { p: "La única segunda llamada que se agenda es la de la rama Socio, con los dos dueños, y siempre antes del cierre." }
+   ] },
+   { h: "Lo que hacen los que cierran y los errores", b: [
+     { h4: "Lo que hacen los que cierran" },
+     { ul: ["Tratan al dueño de igual a igual.", "Van con números: los suyos, no los de Manu.", "Contestan el cómo con detalle cuando lo piden.", "Presentan poco y preguntan mucho.", "Le devuelven sus problemas en el roadmap."] },
+     { h4: "Los errores" },
+     { ul: ["Tratarlo como principiante: el que más ventas mata.", "Presentar antes de armar el gap.", "Esquivar lo técnico por miedo a no saber.", "Pitch genérico en vez de roadmap atado a sus problemas.", "Discutir la objeción en vez de aclararla.", "Ir a 2 llamadas cuando no hace falta."] }
+   ] }
+  ] },
+
+ pitch: {
+  sub: "La presentación no es para vender, es para mostrar el puente: la venta ya se hizo en el descubrimiento. Las objeciones no son una pelea: son un problema para resolver.",
+  secs: [
+   { h: "La regla madre del pitch", open: true, b: [
+     { p: "Si presentás sin haber armado el gap, es un folleto. Si lo armaste bien, es la confirmación de una decisión que el lead ya tomó." },
+     { p: "Toda la presentación responde tres cosas, en este orden: qué es Genesis OS (30 segundos), cómo lo lleva al resultado (pilar por pilar, atado a sus dolores) y para qué (el resultado, con lo que él dijo que quería)." },
+     { p: "Dura de 5 a 10 minutos. No recitás todo lo que incluye: mostrás lo que resuelve lo suyo, anclado en su problema principal, no en los cinco." },
+     { h4: "La transición" },
+     { say: [["Closer", "Mirá Martín, por todo lo que me contaste, esto te sirve. Me dijiste que querés dejar de depender de la pauta, pero hoy cada venta te deja lo mismo y el 1 del mes arrancás en cero. Dejame mostrarte cómo lo resolveríamos y cómo se vería tu roadmap. ¿Dale?"]] }
+   ] },
+   { h: "El pitch de Genesis OS, en 8 partes", b: [
+     { t: { h: ["#", "Parte", "Qué tiene que lograr"], r: [["1", "Destino y tiempo", "Que vea el destino con sus palabras"], ["2", "Quién lo acompaña", "Que sepa que no está solo y que lo hace quien ya lo hizo"], ["3", "Los 3 pilares", "Que vea qué recibe, atado a lo suyo"], ["4", "El roadmap mes a mes", "Que vea el camino con hitos"], ["5", "Los primeros 7 días", "Que se saque la duda de “¿y cómo arranco?”"], ["6", "La calculadora", "Que vea su número de hoy al lado del proyectado"], ["7", "La prueba", "Que vea que ya funcionó con alguien como él"], ["8", "El precio", "Que llegue al precio habiendo visto todo el valor"]] } },
+     { h4: "1 · Destino y tiempo" },
+     { say: [["Closer", "Genesis OS es una consultoría de 4 meses, 1 a 1 y hecha por nosotros, con el Método B.A.S.E., para que pases tu marca de pagar cada cliente de nuevo a una base de suscriptores que cobra sola todos los meses, sin frenar lo que hoy vendés."]] },
+     { h4: "2 · Quién te acompaña" },
+     { say: [["Closer", "Tenés chat 1 a 1 directo con Manu y con José, del primer día al último. Y una vez que la suscripción está instalada, sesiones 1 a 1 con Manu cuando las pidas, para revisar números y ajustar."]] },
+     { h4: "3 · Los 3 pilares" },
+     { p: "Por cada pilar, cuatro cosas: qué es → para qué sirve → “porque me dijiste que…” (textual) → “¿tiene sentido?”. Recién con el sí, avanzás." },
+     { t: { h: ["Pilar", "Qué es", "El dolor que resuelve"], r: [
+       ["La Cuenta", "Auditoría de números y roadmap: cuánto puede pagar por cliente con suscripción", "CPA: “los CPAs nos empezaron a reventar”"],
+       ["La Instalación, hecha por nosotros", "Variante de suscripción validada y con precio, tienda con suscripción al lado de la compra única, conversión de la base y anuncios al CPA nuevo", "Márgenes y miedo a romper lo que vende: “7 lucas de ganancia, sobreviviendo”"],
+       ["El Piso", "Retención y recuperación de bajas, proyección de stock, panel de suscriptores, churn y recompra, cuenta de formalización", "Metadependencia: “el 1 del mes arranco en cero”"]] } },
+     { say: [["Closer", "El pilar 1 es La Cuenta. Lo primero que hacemos es auditar tus números y calcular cuánto podés pagar por cliente con suscripción. ¿Te acordás que me dijiste que desde que entraron 7 marcas a pautar lo mismo el CPA se te fue al techo? Esto es lo que lo da vuelta: no vas a ganar bajando el CPA, vas a ganar pudiendo pagar más que ellos. ¿Tiene sentido?"], ["Closer", "El pilar 2 es La Instalación, y la hacemos nosotros. Me dijiste que lo que más te preocupa es romper lo que hoy vende. Por eso la suscripción va al lado de la compra única, sin tocarla, y la base que ya tenés la convertimos por mail y WhatsApp. Vos seguís vendiendo; nosotros instalamos. ¿Tiene sentido?"], ["Closer", "El pilar 3 es El Piso. Me dijiste que el 1 del mes arrancás en cero y que no dormís. Esto es lo que hace que el mes arranque con los suscriptores ya cobrados, y que si Meta te baja la cuenta, la base se siga cobrando. ¿Tiene sentido?"]] },
+     { h4: "4 · El roadmap mes a mes" },
+     { ul: ["Mes 1 · La cuenta: auditoría de la operación y los números, techo de pauta con LTV, variante de suscripción definida, validada y con precio.", "Mes 2 · La instalación: tienda con suscripción al lado de la compra única y conversión de la base por mail y WhatsApp.", "Mes 3 · Escalar al CPA nuevo: anuncios recalculados con su LTV, backend de retención, proyección de stock.", "Mes 4 · El piso: panel de suscriptores, churn y recompra con reporte mensual, cuenta de formalización y sesiones con Manu."] },
+     { rule: "[CONFIRMAR con Manu: que este reparto por mes y el orden de la primera semana son los reales.]" },
+     { h4: "5 · Los primeros 7 días" },
+     { say: [["Closer", "Apenas entrás, abrimos el chat directo con Manu y José, te pedimos tus números y arrancamos la auditoría de tu operación. El primer cobro recurrente cae cuando se cumple tu primer ciclo de reposición: si tu producto se termina en 30 días, a los 30."]] },
+     { p: "El roadmap y los primeros 7 días son obligatorios: buena parte de los “lo tengo que pensar” nacen de no ver cómo sería trabajar con nosotros." },
+     { h4: "6 · La calculadora" },
+     { p: "En el Simulador, sus números de hoy al lado de los proyectados: su margen por pedido es su techo de hoy; con 3 compras, se triplica. Techo y punto operativo, siempre juntos." },
+     { h4: "7 · La prueba" },
+     { p: "El caso de Manu, contado desde el mismo punto de partida que el lead: facturaba 60 millones por mes en compra única y cada venta le costaba lo mismo que la anterior. Hoy sus marcas facturan 275 millones por mes con 40% de margen, pagando 50.000 de CPA, con 3.943 personas que le compran todos los meses y 7,2% de bajas. Se muestra el panel, sin nombrar las marcas." },
+     { h4: "8 · El precio" },
+     { say: [["Closer", "La inversión es de USD 5.000, para que pases tu marca a suscripción y puedas pagar por cada cliente más que tu competencia. ¿Alguna duda de cómo funciona?"]] },
+     { rule: "Después del precio, silencio. El primero que habla pierde. No justifiques ni agregues nada. Las cuotas (2 de USD 2.850 o 3 de USD 2.000) aparecen solo dentro de la objeción de plata." }
+   ] },
+   { h: "El cierre", b: [
+     { say: [["Closer", "¿Sentís que esto es lo que estabas buscando para tu marca?"], ["Lead", "Sí."], ["Closer", "¿Por qué?"], ["Closer", "¿Hay algo puntual que sientas que es la llave para vos?"], ["Closer", "Perfecto. El próximo paso es hacer el pago, y de ahí arrancamos con el onboarding y la auditoría de tus números. ¿Te parece que avancemos?"]] },
+     { p: "La urgencia es real y es la única que se usa: son 10 cupos de Genesis OS, el bonus de USD 1.000 es para los primeros 10 que compran y la ventana cierra el viernes 18/12 a las 23:59." },
+     { p: "Todos los que compran suman la revisión 1 a 1 de su producto o tienda (regalo 4). Si viene de la pre-venta, entrar ahora le reserva uno de los 10 cupos antes de la clase y lo deja entre los primeros 10, con el bonus de USD 1.000." },
+     { rule: "[DECIDIR con Manu: si el bonus de USD 1.000 aplica también a Genesis OS, y el plazo del regalo 4 (solo en la clase o hasta 48 hs después).]" }
+   ] },
+   { h: "Errores que matan la presentación", b: [
+     { ul: ["Presentar antes de armar el gap.", "Mostrar los 12 entregables en fila en vez de lo que resuelve lo suyo.", "Leer las slides o monologar sin “¿tiene sentido?”.", "Saltear el roadmap o los primeros 7 días.", "Poner el precio antes de mostrar el valor.", "Contar el caso de Manu de forma genérica en vez de desde el mismo punto de partida que el lead.", "Explicar el mecanismo (apps, flujos de mail) en vez de la solución, salvo que el dueño pregunte el cómo."] }
+   ] },
+   { h: "Objeciones: el primer movimiento", b: [
+     { p: "Una objeción es como una cebolla: casi nunca es lo que parece a primera vista. Antes de responder, la pelás hasta la raíz real. Nunca rebatís con datos: preguntás para que él llegue solo a la conclusión." },
+     { say: [["Lead", "Lo tengo que pensar."], ["Closer", "Perfecto. ¿Qué es puntualmente lo que tenés que pensar?"]] },
+     { p: "Con cualquier objeción: “Cuando decís eso, ¿a qué te referís puntualmente?”. Casi siempre sale plata o falta de claridad." }
+   ] },
+   { h: "La Matriz y el recorrido", b: [
+     { p: "Dos ejes. Casi toda objeción es una mezcla de dos:" },
+     { t: { h: ["", "Logística", "Miedo"], r: [["Plata", "No tiene los fondos líquidos ahora", "No sabe si va a recuperar la inversión"], ["“Lo voy a pensar”", "Necesita ordenar algo concreto", "No se anima a decidir"], ["Socio", "El socio tiene que firmar", "Usa al socio para no decir que tiene miedo"]] } },
+     { p: "Afuera de la Matriz está el humo: excusas una atrás de otra, ninguna real. Ahí no hay venta; lo difícil es darte cuenta rápido." },
+     { p: "Con este avatar, “pareja” casi siempre es “socio”: muchas marcas tienen 2 o 3 dueños." },
+     { h4: "El recorrido" },
+     { ol: ["Identificá el tipo con la Matriz.", "Ruteá a una rama: Plata, Socio o Miedo. Lo logístico se resuelve primero; si no se resuelve, desemboca en Miedo.", "Cerrá, o agendá un seguimiento con fecha antes del viernes 18/12 a las 23:59."] }
+   ] },
+   { h: "Rama Plata", b: [
+     { ol: ["Si tuviera los fondos: “Si tuvieras la plata, ¿esto te funcionaría? ¿Por qué?”.", "Que la solución la proponga él: “¿Cómo pensás que podés resolverlo? ¿De dónde podrías sacar los fondos?”. Un dueño que factura 45 millones casi siempre tiene de dónde: caja de la marca, stock, la tarjeta de la empresa.", "La tarjeta: “¿Pensaste en ponerlo en una tarjeta y pagarlo con lo que te va a dejar la base?”.", "Las cuotas, recién acá: 2 de USD 2.850 o 3 de USD 2.000. Si paga en cuotas, la tienda con suscripción se instala después de la cuota 2.", "Genesis Lite, como último recurso: solo si quiere y no puede pagar Genesis OS ni en cuotas. Se presenta como otro programa, no como “OS barato”. La oferta de USD 800 queda solo para el que arranca de cero y no llega a Lite.", "Si después de 2 intentos no se compromete con nada: no es plata, es miedo. Pasás a los reframes."] },
+     { say: [["Lead", "Es mucha plata."], ["Closer", "Te entiendo. Si tuvieras los fondos, ¿esto te funcionaría?"], ["Lead", "Sí."], ["Closer", "¿Por qué?"], ["Closer", "USD 5.000 son unos 7,5 millones. Con 45.000 más de capacidad de compra por cliente, se pagan con unos 170 clientes al techo nuevo. ¿De dónde podrías sacar los fondos para arrancar?"]] },
+     { rule: "El precio no se baja nunca. Este lead ya nos dijo que lo que más desconfianza le genera es que el precio cambie según quién lo atienda: bajarlo confirma ese miedo." }
+   ] },
+   { h: "Rama Socio", b: [
+     { h4: "Paso 1 · Ponete del mismo lado de la mesa" },
+     { say: [["Closer", "Re entendible. Si tu socio estuviera acá ahora y estuviera 100% de acuerdo, ¿esto sería la respuesta para la marca? ¿Por qué? ¿Qué sentís que más le suma? ¿Y si no quiere avanzar, cómo van a llegar ahí?"]] },
+     { h4: "Paso 2 · ¿El socio está a bordo?" },
+     { ul: ["No está a bordo, pero él igual quiere avanzar: cierre suave y pasás a la siguiente objeción. Lo que queda es miedo.", "No avanza sin él: preguntale cómo se lo va a plantear y ayudalo a hacerlo desde el problema y el impacto (el CPA, el margen, el 1 del mes en cero), no desde la solución. Después, el test de la billetera abierta."] },
+     { say: [["Closer", "Tenemos dos opciones: o hacemos una llamada con tu socio, o hacés el pago ahora. No es para guardarte el lugar: es un compromiso con lo que querés lograr. Cuando llevás a tu socio una decisión ya tomada, lo hacés parte igual, pero llevás una seguridad que se nota. ¿Cómo querés avanzar?"]] },
+     { h4: "Paso 3 · Si sigue sin querer" },
+     { p: "Agendás la llamada con los dos, con día y hora, siempre antes del viernes 18/12 a las 23:59." }
+   ] },
+   { h: "Rama Miedo: 3 reframes, en orden", b: [
+     { p: "Si llegás acá, lo logístico ya está resuelto: lo único que queda es que cambie la forma en que mira el problema. Si el primero no alcanza, vas al segundo, y después al tercero. Nunca minimices el miedo (“tranqui, no pasa nada”)." },
+     { h4: "1 · Cambio de proceso" },
+     { say: [["Closer", "Entiendo que es un paso grande. ¿Te puedo hacer una pregunta? ¿Sentís que tu forma de ver las cosas afecta cómo decidís?"], ["Lead", "Sí, obvio."], ["Closer", "¿Y estás 100% conforme con dónde está la marca hoy?"], ["Lead", "Y… no."], ["Closer", "¿Y querés que esa misma forma de decidir siga marcando los resultados de la marca de acá en adelante? ¿Por qué no?"]] },
+     { h4: "2 · El administrador de anuncios" },
+     { say: [["Closer", "Hoy mirás la marca desde el administrador de anuncios: CPA, CPM, ROAS a 30 días. Desde ahí, todas tus decisiones salen de lo mismo: bajar el CPA. Para ver la marca como es de verdad, tenés que mirarla desde lo que te deja cada cliente en el tiempo. Lo difícil es creer que esa vista existe, y después animarte a decidir desde ahí. ¿Qué sentís que necesitás hacer para decidir como el que ya la mira desde ahí?"]] },
+     { h4: "3 · La marca en breakeven" },
+     { say: [["Closer", "Una marca está en breakeven porque toma las decisiones de una marca en breakeven: sale a comprar cada cliente de nuevo todos los meses. Recién cuando empieza a decidir como una marca con base, se convierte en una. ¿Qué decisiones necesitás empezar a tomar para ser esa marca?"]] }
+   ] },
+   { h: "Las objeciones de este avatar", b: [
+     { t: { h: ["Lo que dice", "Rama", "Cómo la trabajás"], r: [
+       ["“Lo tengo que pensar”", "Plata → Miedo", "“¿Qué es puntualmente lo que tenés que pensar?” y seguís la rama que salga"],
+       ["“Es mucha plata”", "Plata", "La cuenta de los 170 clientes al techo nuevo, y después la secuencia de fondos"],
+       ["“No es el momento”", "Plata → Miedo", "“¿Qué es más riesgoso: poner el capital y resolverlo, o seguir otros 6 meses arrancando cada mes en cero?”"],
+       ["“Lo hablo con mi socio”", "Socio", "Mismo lado de la mesa → billetera abierta → llamada con los dos antes del 18/12"],
+       ["“En Argentina no están acostumbrados a la suscripción”", "Miedo", "“Manu pensaba lo mismo. Hoy 3.943 personas le compran todos los meses acá. ¿Qué te hace pensar que con tus clientes sería distinto?”"],
+       ["“Se suscriben por el descuento y se dan de baja”", "Miedo", "“7,2% de bajas. ¿Qué tendría que pasar para que tus clientes se queden?” → eso es El Piso"],
+       ["“Ya pagué mentorías y no me sirvieron”", "Miedo", "“¿Qué te enseñaron? ¿Qué te frenó?” Casi siempre producto ganador o pauta. Esto es para el que ya tiene producto, y lo hacemos nosotros"],
+       ["“No quiero romper lo que funciona”", "Miedo", "“La suscripción va al lado de la compra única, sin tocarla. ¿Qué parte te preocupa que se rompa?”"],
+       ["“No estoy en Tiendanube”", "Logística", "“No importa: Shopify o la que uses. ¿En cuál estás?”"],
+       ["“¿Esto es real?”", "Miedo", "El panel de Manu, sin nombrar las marcas: 3.943 personas que le compran todos los meses. “¿Qué necesitarías ver para creerlo?”"],
+       ["“No sé nada de Meta”", "Logística", "Si es de Lite: “Por eso arrancás por el paso a paso, desde el primer producto. ¿Qué es lo que más te frena de la pauta?”"],
+       ["“¿Tienen garantía?”", "Miedo", "No hay garantía: no se ofrece ni se menciona. Si la pide: “¿Qué necesitarías ver para estar tranquilo?” → roadmap, primeros 7 días y la cuenta con sus números"],
+       ["“Está lleno de pirañas”", "Miedo", "“Por eso no te pido que me creas: en la auditoría ves la cuenta con tus números. ¿Qué necesitarías ver para confiar?”"],
+       ["“Haceme el diagnóstico y después veo”", "Humo o miedo", "El diagnóstico completo es el primer entregable del programa. En la llamada se ve el gap, no se arma el plan"],
+       ["Excusas una atrás de otra, sin ganas", "Humo", "No hay venta. Cerrá con respeto"]] } }
+   ] },
+   { h: "Lo que nunca se hace", b: [
+     { ul: ["Bajar el precio o inventar un descuento.", "Prometer una garantía o un número de facturación.", "Ofrecer Genesis Lite al que es para OS y puede pagarlo, venderle OS al que no es para OS, u ofrecer la de USD 800 a alguien que puede pagar Lite.", "Discutir la objeción con datos en vez de aclararla y preguntar.", "Minimizar el miedo.", "Inventar urgencia. La real es: 10 cupos de OS, bonus para los primeros 10 y cierre el viernes 18/12 a las 23:59."] }
+   ] },
+   { h: "Si no es para OS: el pitch de Genesis Lite", b: [
+     { h4: "La transición, honesta" },
+     { say: [["Closer", "Mirá Lucía, te voy a ser honesto. Genesis OS hoy no es para vos: lo armamos para marcas de consumibles químicos que ya facturan más de 30 millones por mes, porque lo que hacemos ahí es instalar la suscripción sobre una base que ya existe. Si hoy te vendiera Genesis OS, te estaría cobrando por instalar una suscripción sobre una base que todavía no tenés, y la cuenta no te cerraría. Primero necesitás que la marca venda todos los meses de forma constante. Para eso tenemos otro programa. ¿Te lo muestro?"]] },
+     { p: "Decirle que no a OS suma confianza: este lead ya vio closers que le venden cualquier cosa." },
+     { h4: "Los 3 pilares de Genesis Lite" },
+     { t: { h: ["Pilar", "Qué incluye", "Lo atás a"], r: [["Acompañamiento", "Chat 1 a 1 directo con José, 1 clase grupal por semana con Manu y 2 con José", "“Estoy solo con esto” · “Necesito que alguien me diga qué decisión tomaría”"], ["El sistema", "El paso a paso del Método B.A.S.E. en el curso grabado en Whop: SOPs, roadmaps, sistemas y contactos", "“No sé por dónde empezar” · “Testeo a ciegas” · “Pruebo cosas sueltas”"], ["La comunidad", "Otros dueños de marca en el mismo punto", "“No tengo con quién hablarlo”"]] } },
+     { p: "Duración: 3 meses. La implementa él, con nosotros al lado: no es hecha por nosotros y no tiene el 1 a 1 con Manu." },
+     { say: [["Closer", "La inversión es de USD 2.000, para que llegues a tu primer millón por día estable, con clientes que te vuelven a comprar. ¿Alguna duda de cómo funciona?"]] },
+     { rule: "Después del precio, silencio. Las 2 cuotas de USD 1.100 aparecen solo si sale la objeción de plata. El precio no se baja, y Genesis Lite nunca se presenta como “OS barato”: cuando la marca crezca, OS es el paso siguiente." },
+     { h4: "Si no llega ni a Lite" },
+     { p: "Solo si arranca de cero y no puede pagar Lite ni en cuotas: la oferta de USD 800. No tiene nombre, no se anuncia y nunca se ofrece primero. [CONFIRMAR con Manu: qué incluye y cómo se cobra.]" }
+   ] }
+  ] }
+};
+
+const FRAMES = [
+ { id: "f1", tab: "01 Primer contacto", chip: "FASE 01", title: "Del opt-in a la calificación", meta: "SDR · apenas entra el opt-in", color: "var(--p1)", rows: [140, 600],
+   nodes: [
+    { id: "s1", t: "start", r: 0, c: 0, title: "Entra el opt-in" },
+    { id: "optin", t: "step", k: "form", r: 0, c: 1, n: "1", title: "Lo que captura el formulario", d: "Nombre · email · teléfono · cuánto invierte en Meta por día.",
+      ex: [{ type: "note", head: "Lo que ve el SDR en GHL: Martín", lines: ["Nombre: Martín", "Email: martin@[marca].com", "Teléfono: +54 9 11 [número]", "¿Cuánto invertís en Meta por día? → De 100 a 200 dólares"] }, { type: "note", head: "Lo que ve el SDR en GHL: Lucía", lines: ["¿Cuánto invertís en Meta por día? → Menos de 100 dólares"] }, { type: "note", head: "Las opciones del formulario y cómo se leen", lines: ["Inversión en Meta por día → facturación aproximada por día → ganancia al 10%", "✗ 0, todavía no tengo marca → 0 → 0", "✗ Menos de 100 dólares → menos de 500k → 50k por día", "✓ De 100 a 200 dólares → 1M → 100k por día", "✓ De 200 a 500 dólares → 2,3M → 230k por día", "✓ De 500 a 1.000 dólares → 3,6M → 360k por día", "✓ Más de 1.000 dólares → 4,7M → 470k por día", "✓ puede ir a Genesis OS · ✗ va por Genesis Lite (o, si arranca de cero y no llega, la de USD 800)"] }],
+      rule: "Las respuestas del formulario son lo primero que lee el SDR. Lo que el lead ya contestó no se le vuelve a preguntar: se confirma." },
+    { id: "nopt", t: "note", r: 0, c: 1, below: true, from: "optin", lab: "Lectura rápida", text: "Invierte 100 dólares por día o más en Meta (1M de facturación por día o más): puede ir a OS. Si pone 0 o menos de 100: va por Lite. Si vende un consumible químico y cada cuánto se le termina al cliente, lo confirmás hablando." },
+    { id: "msg", t: "step", k: "sdr", r: 0, c: 2, n: "2", title: "Mensaje inicial", d: "Siempre antes de llamarlo. Te presentás, nombrás la clase y le proponés llamarlo para armarle un recurso personalizado. Todavía no le mandás ningún recurso.",
+      ex: [{ type: "wa", split: true, head: "A Martín, apenas se anota · 3 mensajes seguidos", lines: ["Hola Martín, ¿cómo va? Soy [tu nombre], del equipo de Manu Dominguez. Vi que te anotaste a la clase en vivo del martes 15.", "Según lo que pusiste en el formulario, te quiero enviar un recurso personalizado para tu marca, pero antes necesito entender más en detalle cómo venís.", "¿Te llamo 10 minutos? ¿O preferís contarme por acá?"] }],
+      rule: "Obligatorio: este mensaje va siempre antes de la primera llamada, nunca después. Llamar a un número que no te tiene agendado y que nunca te escribió hace que WhatsApp lo marque como spam y te banee la cuenta. Primero el mensaje, después la llamada. Además, en la página de gracias le dijimos que en el grupo recibe recursos exclusivos y personalizados. Este mensaje cumple esa promesa. El recurso lo arma la IA con toda la información de la Skool de Manu, a partir de lo que el lead cuenta." },
+    { id: "nmsg", t: "note", r: 0, c: 2, below: true, from: "msg", lab: "Sí o sí antes de llamar", text: "Nunca llames sin haberle mandado este mensaje: evita que te baneen la cuenta. Y con «¿Te llamo? ¿O preferís contarme por acá?», el que no quiere hablar igual entra al proceso." },
+    { id: "d5", t: "dec", r: 0, c: 3, title: "¿Contestó en 5 minutos?",
+      branches: [["Sí", "Seguís por las ramas del chat."], ["No", "Lo llamás 3 veces seguidas."]],
+      ex: [{ type: "wa", head: "Si no atiende las 3 llamadas", lines: ["Te acabo de llamar por lo del recurso para tu marca. ¿Te queda mejor hoy a la tarde o mañana a la mañana?"] }] },
+    { id: "d5no", t: "no", r: 0, c: 3, below: true, from: "d5", text: "Llamás igual, 3 veces seguidas. La primera la ve como número raro; las siguientes, como algo que pasa.", act: "↺ Llamar" },
+    { id: "ramas", t: "step", k: "sdr", r: 0, c: 4, n: "3", title: "Ramas del chat", d: "Pide info por escrito · no puede ahora · pregunta el precio · está arrancando. Siempre proponés llamarlo en el momento; si no puede hablar, que te mande un audio o arreglás un horario.",
+      ex: [{ type: "wa", head: "Pide la info por escrito", lines: ["Te la puedo mandar, pero sin saber cómo vienen te mandaría algo genérico, y eso ya lo tenés. ¿Te llamo ahora 10 minutos y lo vemos? Si te queda más cómodo, mandame un audio contándome cómo vienen y con eso arranco."] }, { type: "wa", head: "Pregunta el precio del recurso", lines: ["No, el recurso es totalmente gratis. Es para que lo apliques en tu marca. Por eso necesito entender cómo vienen: ¿te llamo ahora 10 minutos?"] }, { type: "wa", head: "Pregunta el precio del programa", lines: ["Depende de tu caso puntual, por eso no te tiro un número al aire. Primero veo cómo vienen y, si tiene sentido, lo ves con tus números en una llamada. ¿Te llamo ahora 10 minutos y lo vemos?"] }, { type: "wa", head: "No puede ahora", lines: ["Dale, sin drama. Si no podés hablar, mandame un audio contándome cómo vienen con la marca y con eso arranco. Y si preferís que hablemos, ¿te llamo hoy a las 18 o mañana a las 11?"] }, { type: "wa", head: "Está arrancando (recién empieza con la marca)", lines: ["Buenísimo que lo pienses desde ahora. ¿Te llamo ahora 10 minutos y me contás en qué punto estás? Si no podés hablar, mandame un audio y te digo qué te sirve más."] }],
+      rule: "Siempre proponés llamarlo en el momento: «¿te llamo ahora 10 minutos?». Si no puede hablar, le pedís que te mande un audio contándote cómo viene; si prefiere hablar, arreglás un horario concreto para llamarlo. La línea que más rinde: «mandame audio si querés». El audio da diez veces más información que el texto." },
+    { id: "nramas", t: "note", r: 0, c: 4, below: true, from: "ramas", lab: "La línea que más rinde", text: "«Mandame audio si querés». Te da diez veces más información que el texto y escuchás el tono." },
+    { id: "aten", t: "dec", r: 0, c: 5, title: "¿Atendió?",
+      branches: [["Sí", "Apertura de la llamada."], ["No", "Cadencia hasta la clase: llamada, texto y audio, turnándose."]],
+      ex: [{ type: "wa", head: "Texto del día 1 de la cadencia", lines: ["Te llamé para armarte el recurso, pero todavía no conozco lo que estás haciendo con tu marca. ¿Cuándo te quedan bien 10 minutos?"] }, { type: "wa", head: "Audio del día 2 (30 s)", lines: ["Hola Martín, soy [tu nombre], del equipo de Manu. Vi que te anotaste a la clase del martes 15. Te quiero armar un recurso puntual para tu marca, pero necesito diez minutos para entender cómo vienen. Decime qué horario te queda y te llamo."] }] },
+    { id: "atenno", t: "no", r: 0, c: 5, below: true, from: "aten", text: "«Te llamé para armarte el recurso pero todavía no conozco lo que estás haciendo». Llamada, texto y audio hasta la clase.", act: "↺ Seguir la cadencia" },
+    { id: "aper", t: "step", k: "sdr", r: 1, c: 0, n: "4", title: "Apertura", d: "«¿Pudiste ver el mensaje que te envié?». Si no te ubica, te volvés a presentar.",
+      ex: [{ type: "call", head: "Llamada con Martín", lines: [["SDR", "Buenas Martín, ¿cómo vas? ¿Pudiste ver el mensaje que te envié?"], ["Martín", "Sí, vi algo, pero no me acuerdo bien."], ["SDR", "Soy [tu nombre], del equipo de Manu Dominguez. Te anotaste a la clase en vivo del martes 15, la de cómo escalar tu ecommerce de químicos con clientes que te compran todos los meses. ¿Te acordás?"]] }] },
+    { id: "razones", t: "step", k: "sdr", r: 1, c: 1, n: "5", title: "Para qué lo llamás", d: "Al lead le decís una sola razón: conocer su marca para mandarle un recurso personalizado. Ver si califica es interno.",
+      ex: [{ type: "call", head: "Llamada con Martín", lines: [["SDR", "Te cuento por qué te llamo: quiero conocer un poco tu marca para mandarte un recurso armado para tu caso, no algo genérico. ¿Todo check hasta acá?"]] }],
+      rule: "Ver si califica es una razón interna: no se le dice al lead. Mencionar los cupos queda a criterio de quien toma la llamada." },
+    { id: "nraz", t: "note", r: 1, c: 1, below: true, from: "razones", lab: "Ojo", text: "La calificación es interna. Si abrís por el cupo, es una llamada de venta y se te cierra. Los cupos, solo si quien llama lo ve viable." },
+    { id: "sit", t: "step", k: "sdr", r: 1, c: 2, n: "6", title: "Situación", d: "Del formulario solo tenés cuánto invierte en Meta por día. Lo confirmás y preguntás todo lo demás: cuánto factura, por dónde vende, cada cuánto se le termina al cliente, cuánto le queda, equipo, objetivo y qué lo frena.",
+      ex: [{ type: "call", head: "Llamada con Martín", lines: [["SDR", "Pusiste que invertís entre 100 y 200 dólares por día en Meta. ¿Sigue así? ¿Y cuánto están facturando por mes?"], ["Martín", "Sí, más o menos. Estamos en unos 45 palos."], ["SDR", "¿Y por dónde venden?"], ["Martín", "Tiendanube y un poco de Mercado Libre."], ["SDR", "¿Y cada cuánto se le termina el producto a tu cliente?"], ["Martín", "Entre 30 y 60 días, más o menos."], ["SDR", "¿Y cuánto te queda a vos después de todo?"], ["Martín", "Poco, la verdad. Estamos casi en cero."]] }],
+      rule: "Lo único que respondió en el formulario es cuánto invierte en Meta por día: eso se confirma, no se pregunta. Todo lo demás no lo sabés y lo preguntás acá, empezando por la facturación. Lo que sí o sí tenés que sacar: cada cuánto se le termina el producto al cliente. No le preguntás qué vende." },
+    { id: "dolor", t: "step", k: "sdr", r: 1, c: 3, n: "7", title: "Dolor y consecuencia", d: "Cavás en una sola cosa: hace cuánto, qué probó, qué le cuesta. Ejemplo para cada dolor: CPA, Meta y márgenes.",
+      ex: [{ type: "call", head: "Si el dolor es el CPA", lines: [["SDR", "¿Qué es lo que más te está frenando hoy?"], ["Lead", "El CPA. Salieron como siete marcas a pautar lo mismo que nosotros."], ["SDR", "¿Hace cuánto te pasa? ¿Y qué probaste?"], ["Lead", "Desde mitad de año. Más creativos, cambiamos de agencia… y nada."], ["SDR", "¿Y si el CPA sigue subiendo seis meses más, qué pasa con la marca?"]] },
+           { type: "call", head: "Si el dolor es la dependencia de Meta", lines: [["SDR", "¿Qué es lo que más te está frenando hoy?"], ["Lead", "Que si apago la pauta, no vendo. Un día bajan las ventas y ya estoy mirando el administrador de anuncios."], ["SDR", "¿Hace cuánto vienen así? ¿Les pasó que les frenaran la cuenta?"], ["Lead", "Una vez, una semana. Fue un desastre."], ["SDR", "¿Y si mañana te bajan la cuenta otra vez, qué pasa ese mes?"]] },
+           { type: "call", head: "Si el dolor son los márgenes", lines: [["SDR", "¿Qué es lo que más te está frenando hoy?"], ["Lead", "Vendemos un montón, pero no queda nada. Siete lucas de ganancia por pedido, sobreviviendo."], ["SDR", "¿Hace cuánto te pasa? ¿Qué probaste?"], ["Lead", "Subimos precios, armamos combos… y seguimos igual."], ["SDR", "¿Y si en seis meses la marca sigue facturando lo mismo y dejando lo mismo, qué pasa?"]] }],
+      rule: "Mostrás el tamaño del agujero, no cómo taparlo. La cuenta completa es munición para la llamada de venta." },
+    { id: "ndol", t: "note", r: 1, c: 3, below: true, from: "dolor", lab: "Límite", text: "Mostrás el tamaño del agujero, no cómo taparlo. La cuenta completa es para la llamada de venta." },
+    { id: "comp", t: "step", k: "sdr", r: 1, c: 4, n: "8", title: "Compromiso", d: "«¿Es algo que querés cambiar ahora o lo querés dejar para después?»",
+      ex: [{ type: "call", head: "Llamada con Martín", lines: [["SDR", "¿Es algo que querés cambiar ahora o lo querés dejar para después?"], ["Martín", "Ahora. Si sigo así, para fin de año estoy pagando por vender."], ["SDR", "¿Por qué ahora?"]] }],
+      rule: "Lo que conteste al «¿por qué ahora?» va textual al traspaso para el closer." },
+    { id: "cal", t: "dec", r: 1, c: 5, title: "¿Califica para OS?", d: "Ya vende con marca un consumible químico + 100 dólares por día o más en Meta.",
+      branches: [["Sí", "Martín (limpieza, 100 a 200 dólares por día en Meta) → Fase 02, ruta pre-venta."], ["No", "Lucía (limpieza ecológica, menos de 100 dólares por día) → Fase 03, ruta a la clase."]],
+      ex: [{ type: "note", head: "Cómo se resuelve", lines: ["Martín → consumible químico ✓ · 100 dólares por día o más en Meta ✓ → Genesis OS", "Lucía → consumible químico ✓ · 100 dólares por día o más en Meta ✗ → todavía no → Genesis Lite, que le ofrece el closer después de la clase"] }],
+      rule: "Lo decide el que está en la llamada, hablando. El formulario no alcanza para saberlo." },
+    { id: "calno", t: "jump", r: 1, c: 5, below: true, from: "cal", go: "f3", lab: "No · Fase 03", text: "Ruta a la clase. Le educás, le mandás el recurso hecho con la IA y lo confirmás para el martes." },
+    { id: "calsi", t: "jump", r: 1, c: 6, go: "f2", lab: "Sí · Fase 02", text: "Ruta pre-venta. Agenda una llamada con Manu en esta misma llamada." }
+   ],
+   edges: [["s1","optin","h"],["optin","nopt","n"],["optin","msg","h"],["msg","nmsg","n"],["msg","d5","h"],["d5","d5no","d","NO"],["d5","ramas","h","SÍ"],["ramas","nramas","n"],["ramas","aten","h"],["aten","atenno","d","NO"],["aten","aper","w","SÍ"],["aper","razones","h"],["razones","nraz","n"],["razones","sit","h"],["sit","dolor","h"],["dolor","ndol","n"],["dolor","comp","h"],["comp","cal","h"],["cal","calsi","h","SÍ"],["cal","calno","d","NO"]] },
+
+ { id: "f2", tab: "02 Pre-venta", chip: "FASE 02", title: "Califica en la llamada: ruta pre-venta", meta: "SDR + Manu · en la misma llamada · ej. Martín", color: "var(--p2)", rows: [140, 600],
+   nodes: [
+    { id: "s2", t: "start", r: 0, c: 0, title: "Califica en la llamada" },
+    { id: "ofr", t: "step", k: "sdr", r: 0, c: 1, n: "1", title: "Le ofrecés la llamada con Manu", d: "Como algo exclusivo: no se le ofrece a cualquiera, son 10 lugares y entrar ahora tiene una ventaja. La llamada es con Manu, no con un closer.",
+      ex: [{ type: "call", head: "Llamada con Martín", lines: [["SDR", "Martín, por lo que me contás, tu marca es justo el tipo de marca con la que trabaja Manu. Y te soy sincero: esto no se lo ofrecemos a cualquiera. Manu trabaja 1 a 1 con 10 marcas, las que ve que puede ayudar al 100%."], ["SDR", "Me gustaría que tengas una llamada directo con él, para ver tus números y si tiene sentido trabajar juntos. Al entrar ahora te asegurás uno de los 10 lugares antes de que se abra para todos en la clase del martes 15, y quedás entre los primeros 10, que suman un bonus de USD 1.000. ¿Lo agendamos ahora?"]] }],
+      rule: "La llamada es con Manu porque esto se le ofrece solo a los más calificados. Dos ventajas reales por entrar en la pre-venta: reservar uno de los 10 lugares y el bonus de USD 1.000 de los primeros 10 que compran. [CONFIRMAR con Manu: que hay pre-venta para el 15/12 y que el bonus aplica a OS.]" },
+    { id: "nofr", t: "note", r: 0, c: 1, below: true, from: "ofr", lab: "Exclusivo y con urgencia real", text: "Se asegura uno de los 10 lugares antes de la clase · entra entre los primeros 10, con el bonus de USD 1.000. Nunca inventar escasez." },
+    { id: "form", t: "step", k: "form", r: 0, c: 2, n: "2", title: "Agenda en la llamada, con el formulario", d: "Le mandás el link de Calendly de la pre-venta mientras sigue en el teléfono: elige el horario con Manu y responde 4 preguntas.",
+      ex: [{ type: "call", head: "Llamada con Martín", lines: [["SDR", "Te paso el link por WhatsApp: elegís día y horario con Manu y respondés cuatro preguntas cortitas. Lo hacemos juntos ahora, así te queda reservado."]] }, { type: "note", head: "Lo que completó Martín", lines: ["Tu WhatsApp con código de país → +54 9 11 [número]", "¿Qué querés lograr con tu marca en los próximos 6 meses? → Poder pagar más por cada cliente y seguir siendo rentable", "¿Qué es lo que más te frena hoy para llegar a eso? → El CPA me sube todos los meses", "¿Hace cuánto te pasa y qué probaste? → «Desde mitad de año. Salieron siete marcas a pautar lo mismo. Probamos más creativos y cambiamos de agencia.»", "Si esto tuviera solución, ¿en cuánto tiempo tenés pensado resolverlo? → Lo quiero resolver ya: cada mes así me cuesta plata"] }],
+      rule: "Agenda en la llamada, no después de cortar. El link es el de Calendly de la pre-venta (evento «Sesión de diagnóstico con el equipo de Manu Dominguez»), nunca el link limpio sin preguntas." },
+    { id: "nform", t: "note", r: 0, c: 2, below: true, from: "form", lab: "Qué pregunta", text: "WhatsApp · qué quiere lograr en 6 meses · qué lo frena · hace cuánto y qué probó · en cuánto tiempo lo quiere resolver." },
+    { id: "res", t: "dec", r: 0, c: 3, title: "¿Agendó en la llamada?",
+      branches: [["Sí", "Confirmación y recurso."], ["No", "No cortás hasta que agende."]],
+      ex: [{ type: "wa", head: "Si la llamada se cortó sin agendar", lines: ["Martín, te quedó pendiente elegir el horario con Manu: [link de Calendly]. El lugar no queda reservado hasta que lo completás. ¿Lo hacés ahora?"] }] },
+    { id: "resno", t: "no", r: 0, c: 3, below: true, from: "res", text: "No cortes hasta que agende. Si la llamada se cortó: llamada + texto el mismo día. El lugar no se reserva solo.", act: "↺ Volver a llamar" },
+    { id: "conf", t: "step", k: "sdr", r: 0, c: 4, n: "3", title: "Confirmación", d: "Le pedís un ok explícito y le contás que el recurso le llega por el grupo, hoy mismo.",
+      ex: [{ type: "wa", head: "Al cortar", lines: ["Quedás para el [día] a las [hora] con Manu. Tirame un ok así te reservo el lugar. Hoy te mando por el grupo el recurso que te prometí, armado para tu marca."] }] },
+    { id: "grupo", t: "step", k: "sdr", r: 0, c: 5, n: "4", title: "Grupo de WhatsApp con Manu", d: "El SDR, Manu y el lead, dentro de la comunidad. El SDR le da la bienvenida y después habla Manu.",
+      ex: [{ type: "wa", head: "Grupo «Martín · jueves 10, 11 hs» · el SDR", lines: ["Martín, bienvenido. Te armé este grupo con Manu para que tengas todo a mano antes de la llamada del jueves a las 11.", "Manu, te presento a Martín: tiene [marca], productos de limpieza para el hogar. Lo que más le pesa hoy es el CPA."] }, { type: "wa", head: "Grupo · Manu", lines: ["Martín, ¿cómo va? Un gusto. Ya vi lo que pusiste: lo del CPA es justo lo que vemos el jueves. Te mando un par de cosas antes para que lleguemos con todo."] }],
+      rule: "Nombre del grupo: [nombre del lead] · [día y hora que agendó]. No se dice la facturación en el grupo: Manu la ve en lo que agendó y en la ficha de GHL." },
+    { id: "ngrupo", t: "note", r: 0, c: 5, below: true, from: "grupo", lab: "Traspaso a Manu", text: "Ficha en GHL con lo que no está en el formulario: qué vende, facturación, cuánto le queda, presupuesto que habló y el «por qué ahora»." },
+    { id: "ia", t: "step", k: "sdr", r: 1, c: 0, n: "5", title: "Armás el recurso con la IA", d: "Le cargás a la IA de la Skool de Manu lo que respondió en el formulario y lo que te contó en la llamada. Te devuelve un recurso hecho para su marca.",
+      ex: [{ type: "note", head: "Lo que le cargás a la IA para Martín", lines: ["Marca: productos de limpieza para el hogar · Tiendanube y Mercado Libre", "Inversión en Meta: de 100 a 200 dólares por día · facturación: unos 45M por mes · ciclo de reposición: entre 30 y 60 días", "Objetivo: poder pagar más por cada cliente y seguir siendo rentable", "Freno: el CPA le sube todos los meses", "Lo que probó: «Más creativos, cambiamos de agencia… y nada»", "Pedido: un recurso que le muestre con claridad por qué hoy no puede pagar más por cliente, sin resolvérselo"] }],
+      rule: "La IA tiene toda la información de la Skool de Manu. El recurso se arma para cada lead, no se manda uno genérico. Acompaña el interés por la llamada con Manu: nunca le soluciona el problema." },
+    { id: "nia", t: "note", r: 1, c: 0, below: true, from: "ia", lab: "Qué le das a la IA", text: "Qué vende, facturación y ciclo (llamada) · inversión en Meta (opt-in) · objetivo, freno, qué probó y plazo (formulario) · lo que te dijo en la llamada, con sus palabras." },
+    { id: "env", t: "step", k: "sdr", r: 1, c: 1, n: "6", title: "Le mandás el recurso por el grupo", d: "El mismo día de la llamada, atado a lo que lo frena. Es lo que le prometiste y llega antes de hablar con Manu.",
+      ex: [{ type: "wa", head: "Si lo frena el CPA", lines: ["Martín, como te prometí: te armé este recurso para tu marca [recurso]. Arrancá por la parte de cuánto podés pagar por cada cliente. El jueves lo ves con Manu con tus números."] }, { type: "wa", head: "Si lo frenan los márgenes", lines: ["Martín, como te prometí: te armé este recurso para tu marca [recurso]. Mirá sobre todo la parte de cuánto te deja cada cliente en el tiempo, no solo en la primera venta."] }, { type: "wa", head: "Si depende de Meta", lines: ["Martín, como te prometí: te armé este recurso para tu marca [recurso]. Mirá la parte de cómo armar una base que te compre sin depender de la pauta."] }] },
+    { id: "m2", t: "mile", r: 1, c: 2, lab: "Milestone", title: "Llamada con Manu agendada", text: "Con el recurso personalizado entregado. Sigue en el núcleo." },
+   ],
+   edges: [["s2","ofr","h"],["ofr","nofr","n"],["ofr","form","h"],["form","nform","n"],["form","res","h"],["res","resno","d","NO"],["res","conf","h","SÍ"],["conf","grupo","h"],["grupo","ngrupo","n"],["grupo","ia","w"],["ia","nia","n"],["ia","env","h"],["env","m2","h"]] },
+
+ { id: "f3", tab: "03 Ruta a la clase", chip: "FASE 03", title: "No califica todavía: ruta a la clase", meta: "SDR · en la misma llamada · ej. Lucía", color: "var(--p3)", rows: [140, 600],
+   nodes: [
+    { id: "s3", t: "start", r: 0, c: 0, title: "No califica todavía" },
+    { id: "ns3", t: "note", r: 0, c: 0, below: true, from: "s3", lab: "Quién entra acá", text: "Invierte menos de 100 dólares por día en Meta (o todavía no tiene marca), o no vende un consumible químico. También el que arranca de cero o ya testeó sin resultado. Igual recibe el recurso y va a la clase. Después, el closer le ofrece Genesis Lite (USD 2.000)." },
+    { id: "edup", t: "step", k: "sdr", r: 0, c: 1, n: "1", title: "Educás sobre el problema", d: "En la misma llamada. Le mostrás que lo que cree que le pasa no es lo que le pasa. Un camino por dolor: CPA, Meta y márgenes.",
+      ex: [{ type: "call", head: "Si el dolor es el CPA", lines: [["Lucía", "Cada vez me cuesta más vender por Meta. El CPA no para de subir."], ["SDR", "Te entiendo. Pero el problema no es el creativo ni el CPA: es que cada venta la pagás entera, porque tu clienta te compra una vez. Mientras eso no cambie, cada mes el CPA te va a pesar más."]] },
+           { type: "call", head: "Si el dolor es la dependencia de Meta", lines: [["Lucía", "Si apago la pauta, no vendo nada."], ["SDR", "No dependés de Meta porque Meta sea malo. Dependés porque no tenés una base de clientas que te vuelva a comprar sola."]] },
+           { type: "call", head: "Si el dolor son los márgenes", lines: [["Lucía", "Vendo, pero no me queda nada."], ["SDR", "No es que vendas barato. Es que pagás para conseguir a la clienta en cada venta, incluso a las que ya te compraron."]] }],
+      rule: "Vos no le decís que no califica ni le hablás de otro programa: eso lo hace el closer después de la clase. Para nutrirlo mejor, podés consultarle a la IA cómo se resuelve su problema y así explicárselo con más claridad." },
+    { id: "nedup", t: "note", r: 0, c: 1, below: true, from: "edup", lab: "No cortes y vuelvas a llamar", text: "El lead tibio se enfría en el momento en que colgás. Todo esto pasa en la primera llamada." },
+    { id: "edus", t: "step", k: "sdr", r: 0, c: 2, n: "2", title: "Educás sobre la solución", d: "Que existe una salida y que tiene un orden. El qué y el por qué, nunca el cómo completo.",
+      ex: [{ type: "call", head: "Si el dolor es el CPA", lines: [["SDR", "Las marcas que salen de ahí dejan de pelear por bajar el CPA y pasan a poder pagar más por cada clienta, porque cada una les compra más de una vez. Hay un orden para hacerlo, y Manu lo muestra paso a paso el martes 15 en la clase."]] },
+           { type: "call", head: "Si el dolor es la dependencia de Meta", lines: [["SDR", "Las marcas que salen de ahí arman una base que les compra todos los meses, y la pauta pasa a sumar clientas nuevas en vez de sostener todo. Hay un orden para hacerlo, y Manu lo muestra paso a paso el martes 15 en la clase."]] },
+           { type: "call", head: "Si el dolor son los márgenes", lines: [["SDR", "Las marcas que salen de ahí pagan la primera venta, pero la segunda, la tercera y la cuarta les entran con el margen entero. Hay un orden para hacerlo, y Manu lo muestra paso a paso el martes 15 en la clase."]] }] },
+    { id: "nedus", t: "note", r: 0, c: 2, below: true, from: "edus", lab: "Límite", text: "Si se lleva el cómo entero, no va a la clase: ya tiene lo que fue a buscar. La IA te ayuda a entender su caso; no se lo resuelve." },
+    { id: "sop", t: "step", k: "sdr", r: 0, c: 3, n: "3", title: "Le mandás el recurso hecho con la IA", d: "El mismo día. Lo armás con la IA de la Skool de Manu, con lo que te contó en la llamada.",
+      ex: [{ type: "note", head: "Lo que le cargás a la IA para Lucía", lines: ["Marca: limpieza ecológica · Instagram y tienda propia", "Inversión en Meta: menos de 100 dólares por día · facturación: unos 14M por mes · ciclo de reposición: entre 30 y 60 días", "Dolor: [el que salió en la llamada], con sus palabras", "Pedido: un recurso sobre ese dolor que le muestre el problema con claridad y le dé ganas de ver la clase, sin resolverlo"] },
+           { type: "wa", head: "WhatsApp a Lucía · si el dolor es el CPA", lines: ["Te paso lo que te prometí: te armé este recurso para tu marca [recurso]. Es justo para lo del CPA. Arrancá por la parte de cuánto podés pagar por cada clienta y después contame cómo te fue."] },
+           { type: "wa", head: "WhatsApp a Lucía · si depende de Meta", lines: ["Te paso lo que te prometí: te armé este recurso para tu marca [recurso]. Es justo para lo de depender de la pauta. Arrancá por la parte de cómo hacer que tus clientas te vuelvan a comprar y después contame cómo te fue."] },
+           { type: "wa", head: "WhatsApp a Lucía · si son los márgenes", lines: ["Te paso lo que te prometí: te armé este recurso para tu marca [recurso]. Es justo para lo de que no te queda nada. Arrancá por la parte de cuánto te deja cada clienta en el tiempo y después contame cómo te fue."] }],
+      rule: "Cualquier recurso que mandamos lo crea nuestra IA con la información de la Skool de Manu. El recurso acompaña el interés por entrar a la clase: nunca le soluciona el problema." },
+    { id: "nsop", t: "note", r: 0, c: 3, below: true, from: "sop", lab: "Acompaña, no resuelve", text: "Cumple la promesa y suma ganas de ver la clase, pero nunca le soluciona el problema. Pretexto del seguimiento: «¿pudiste ver el recurso?»." },
+    { id: "int", t: "step", k: "sdr", r: 0, c: 4, n: "4", title: "Subís el interés por la clase", d: "Conectás su problema con lo que se va a mostrar: «esto que te pasa es justo lo que vamos a ver».",
+      ex: [{ type: "call", head: "Si el dolor es el CPA", lines: [["SDR", "Esto que te pasa con el CPA es justo lo que Manu va a mostrar el martes 15 a las 18: por qué cada venta te cuesta lo mismo que la anterior y cómo salir de eso. La clase es privada, así que entrás porque estás anotada."]] },
+           { type: "call", head: "Si el dolor es la dependencia de Meta", lines: [["SDR", "Esto que te pasa con la pauta es justo lo que Manu va a mostrar el martes 15 a las 18: cómo armar una base que te compre todos los meses aunque Meta te baje la cuenta. La clase es privada, así que entrás porque estás anotada."]] },
+           { type: "call", head: "Si el dolor son los márgenes", lines: [["SDR", "Esto que te pasa con el margen es justo lo que Manu va a mostrar el martes 15 a las 18: cómo hacer que la segunda, la tercera y la cuarta compra te entren con el margen entero. La clase es privada, así que entrás porque estás anotada."]] }] },
+    { id: "nint", t: "note", r: 0, c: 4, below: true, from: "int", lab: "Personalizado o no sirve", text: "Invitar en genérico no mueve a nadie. Tiene que escuchar su propio problema en el temario." },
+    { id: "confa", t: "step", k: "sdr", r: 0, c: 5, n: "5", title: "Confirmás la asistencia", d: "Día, hora y un ok explícito. El ok es lo que sube la asistencia.",
+      ex: [{ type: "wa", head: "WhatsApp a Lucía", lines: ["¿Te cuento como confirmada para el martes 15 a las 18? Tirame un ok."] }] },
+    { id: "dconf", t: "dec", r: 1, c: 0, title: "¿Confirmó?",
+      branches: [["Sí", "Recordatorios hasta el día."], ["No", "Sigue la cadencia hasta el evento, con el recurso como excusa."]],
+      ex: [{ type: "wa", head: "Cadencia con el recurso como excusa", lines: ["Lucía, ¿pudiste ver el recurso? Contame qué te pareció, y de paso te confirmo para el martes a las 18."] }] },
+    { id: "dconfno", t: "no", r: 1, c: 0, below: true, from: "dconf", text: "Sigue en la cadencia hasta el evento: llamada, texto y audio turnándose, con el recurso como excusa.", act: "↺ Seguir la cadencia" },
+    { id: "rec", t: "step", k: "sdr", r: 1, c: 1, n: "6", title: "Recordatorios hasta el día", d: "Día anterior y día de la clase, pidiendo un ok cada vez.",
+      ex: [{ type: "wa", head: "Lunes 14", lines: ["Mañana a las 18 es la clase. Lo del CPA lo ves ahí. ¿Seguís firme? Tirame un ok."] }] },
+    { id: "m3", t: "mile", r: 1, c: 2, lab: "Milestone", title: "Confirmada para la clase", text: "Sigue en la Fase 04. Después de la clase, Genesis Lite." },
+    { id: "nm3", t: "note", r: 1, c: 2, below: true, from: "m3", lab: "Si resulta que sí califica", text: "Si en el camino aparece que invierte 100 dólares por día o más en Meta y vende un consumible químico, pasa a la ruta pre-venta y agenda con Manu. Si no, se la sostiene hasta la clase." }
+   ],
+   edges: [["s3","ns3","n"],["s3","edup","h"],["edup","nedup","n"],["edup","edus","h"],["edus","nedus","n"],["edus","sop","h"],["sop","nsop","n"],["sop","int","h"],["int","nint","n"],["int","confa","h"],["confa","dconf","w"],["dconf","dconfno","d","NO"],["dconf","rec","h","SÍ"],["rec","m3","h"],["m3","nm3","n"]] },
+
+ { id: "f4", tab: "04 Día de la clase", chip: "FASE 04", title: "Arranca la clase en vivo", meta: "Paso 1: SDR · pasos 2 a 5: Matías, Santiago y José · martes 15/12, 18 hs", color: "var(--p4)", rows: [140, 600],
+   nodes: [
+    { id: "s4", t: "start", r: 0, c: 0, title: "Arranca el vivo" },
+    { id: "recf", t: "step", k: "sdr", r: 0, c: 1, n: "1", title: "Recordatorio final y link", d: "Dos horas antes y al abrir la sala. El último empujón trae a la mitad de los que aparecen.",
+      ex: [{ type: "wa", head: "16:00", lines: ["Martín, hoy a las 18 es la clase en vivo con Manu. Te voy a pasar el link por acá cuando abra la sala. Tirame un ok así sé que lo tenés."] }, { type: "wa", head: "18:00", lines: ["Arrancó. Entrá acá: [LINK CLASE]"] }] },
+    { id: "nrecf", t: "note", r: 0, c: 1, below: true, from: "recf", lab: "Quiénes están en la lista", text: "Los que confirmaste, los que nunca te atendieron y los que se anotaron sin hablar con nadie. Los tres reciben el recordatorio." },
+    { id: "chat", t: "step", k: "team", r: 0, c: 2, n: "2", title: "Moderás el chat", d: "Contestás dudas y sostenés la conversación. Acá no se vende ni se da precio.",
+      ex: [{ type: "note", head: "Respuestas en el chat", lines: ["«¿Cuánto sale?» → Depende de cada marca. Eso lo ves en una llamada con tus números; al final Manu te dice cómo aplicar.", "«¿Queda grabada?» → Sí, los anotados reciben la repetición hasta el viernes 18 a las 23:59. Pero en vivo podés preguntar.", "«¿Cómo recibo los regalos?» → Los 3 son para todos los que están en la clase: se entregan al final.", "«¿Sirve para mi rubro?» → Contame qué vendés y te digo."] }] },
+    { id: "nchat", t: "note", r: 0, c: 2, below: true, from: "chat", lab: "Desde acá, el equipo", text: "Los pasos 2 a 5 los hacen Matías, Santiago y José. El SDR y los closers no hacen nada más en esta fase: siguen en la Fase 05." },
+    { id: "sen", t: "step", k: "team", r: 0, c: 3, n: "3", title: "Marcás señales de compra", d: "El que pregunta precio, formas de pago o cuándo empieza queda marcado como prioridad del día siguiente.",
+      ex: [{ type: "note", head: "Ejemplo en el chat", lines: ["Escribe: «¿Y esto cuándo arranca? ¿Se puede pagar en cuotas?»", "→ Etiqueta en GHL: señal de compra. Es el primero que se llama si no agenda."] }] },
+    { id: "nsen", t: "note", r: 0, c: 3, below: true, from: "sen", lab: "Vale oro", text: "Esa lista es por quién empezás a llamar al día siguiente. Sin ella, llamás por orden alfabético." },
+    { id: "cta", t: "step", k: "team", r: 0, c: 4, n: "4", title: "El llamado a la acción: aplicar", d: "Un solo CTA para todos: aplicar. Completa la aplicación y el equipo lo contacta. En la clase no se agenda ni se da precio.",
+      ex: [{ type: "wa", head: "En el chat de la clase", lines: ["Si querés que veamos tu caso, aplicá acá: [dominio]/aplication. Te contactamos nosotros.", "Los 3 regalos son para todos los que están en la clase. Y los que compran suman la revisión 1 a 1 de su producto o tienda; los primeros 10, un bonus de USD 1.000."] }],
+      rule: "Un solo link: el de la aplicación. Qué programa le toca a cada uno (OS o Lite) se define en la llamada, nunca en la clase ni en el chat." },
+    { id: "ncta", t: "note", r: 0, c: 4, below: true, from: "cta", lab: "Una sola puerta", text: "Aplica → Grupo 1. Asistió y no aplicó → Grupo 2 (primero los marcados con señal de compra). No asistió → Grupo 3." },
+    { id: "part", t: "step", k: "team", r: 1, c: 0, n: "5", title: "Partís la lista en tres grupos", d: "El mismo día, no al siguiente. La ventana cierra el viernes 18 a las 23:59.",
+      ex: [{ type: "note", head: "Cómo se arman", lines: ["Grupo 1 · aplicó", "Grupo 2 · asistió y no aplicó (primero los que mostraron señal de compra)", "Grupo 3 · no asistió"] }] },
+    { id: "nm4", t: "note", r: 1, c: 0, below: true, from: "part", lab: "Prioridad del Grupo 2", text: "Los que preguntaron precio, cuotas o cuándo arranca levantaron la mano: se llaman antes que los que asistieron y no hicieron nada." },
+    { id: "g1c", t: "route", r: 1, c: 1, lab: "Grupo 1", title: "Aplicó", text: "El equipo lo contacta: se filtra quién toma la llamada (Manu o el closer) y agenda en esa llamada." },
+    { id: "g2c", t: "route", r: 1, c: 2, lab: "Grupo 2", title: "Asistió y no aplicó", text: "Se lo llama y se resuelve su objeción en la llamada: si es para OS, agenda ahí mismo; si es para Lite, la compra en esa llamada." },
+    { id: "g3c", t: "route", r: 1, c: 3, lab: "Grupo 3", title: "No asistió", text: "Se anotó y no apareció. Hay que volver a meterlo con la repetición ([dominio]/replay) antes de pedirle nada." },
+    { id: "m4", t: "mile", r: 1, c: 4, lab: "Milestone", title: "Los tres grupos armados", text: "Sigue en la Fase 05, cada grupo con su entrada." }
+   ],
+   edges: [["s4","recf","h"],["chat","nchat","n"],["recf","nrecf","n"],["recf","chat","h"],["chat","sen","h"],["sen","nsen","n"],["sen","cta","h"],["cta","ncta","n"],["cta","part","w"],["part","nm4","n"],["part","g1c","h"],["g1c","g2c","h"],["g2c","g3c","h"],["g3c","m4","h"]] },
+
+ { id: "f5", tab: "05 Los 3 grupos", chip: "FASE 05", title: "Después de la clase: los tres grupos", meta: "SDR, Manu y closer · del 15/12 a la noche al viernes 18/12 a las 23:59", color: "var(--p5)", rows: [140, 600, 1060],
+   nodes: [
+    { id: "s51", t: "start", r: 0, c: 0, title: "Grupo 1 · Aplicó" },
+    { id: "g1f", t: "step", k: "team", r: 0, c: 1, n: "1", title: "Filtrás las aplicaciones: ¿Manu o closer?", d: "Lo hacen Matías y Santiago con lo que respondió en la aplicación. Separan los mejores leads y definen quién toma cada llamada.",
+      branches: [["Manu", "Los mejor calificados: consumible químico, más inversión en Meta, quieren resolverlo ya."], ["Closer", "El resto de los que aplicaron. Incluye a los que no son para OS: el closer les vende Genesis Lite."]],
+      ex: [{ type: "note", head: "Cómo se reparten", lines: ["Sofía · cosmética · de 500 a 1.000 dólares por día en Meta · «lo quiero resolver ya» → la toma Manu", "Lucía · limpieza ecológica · menos de 100 dólares por día → la toma el closer (Genesis Lite)"] }],
+      rule: "Las llamadas de los mejor calificados las toma Manu. [CONFIRMAR: el criterio exacto para separar los mejores de los peores.]" },
+    { id: "ng1f", t: "note", r: 0, c: 1, below: true, from: "g1f", lab: "Matías y Santiago", text: "El filtro lo hacen ellos, antes de armar ningún grupo. El SDR lo llama cuando ya está definido si la llamada es con Manu o con el closer." },
+    { id: "g1g", t: "step", k: "sdr", r: 0, c: 3, n: "3", title: "Grupo de WhatsApp", d: "Apenas agenda. Dentro de la comunidad, igual que en la pre-venta. Si la toma Manu: Manu y el lead. Si la toma el closer: Manu, el closer y el lead, y Manu le hace el traspaso.",
+      ex: [{ type: "wa", head: "Si la toma Manu · grupo «Sofía · miércoles 16, 11 hs»", lines: ["Sofía, ¿cómo va? Soy Manu. Armé este grupo para que tengamos todo a mano antes de la llamada del miércoles a las 11.", "Ya vi lo que pusiste. Antes de hablar te mando un recurso armado para tu marca."] }, { type: "wa", head: "Si la toma el closer · grupo «Lucía · miércoles 16, 16 hs»", lines: ["Lucía, ¿cómo va? Soy Manu. Te presento a [closer], que es con quien vas a hablar el miércoles a las 16.", "[closer]: Lucía tiene [marca], productos de limpieza ecológica. Lo que más le pesa es que sus clientas compran una vez y no vuelven."] }],
+      rule: "Nombre del grupo: [nombre del lead] · [día y hora que agendó]. La facturación no se dice en el grupo: está en lo que agendó y en la ficha de GHL." },
+    { id: "ng1g", t: "note", r: 0, c: 3, below: true, from: "g1g", lab: "Traspaso", text: "Si la toma el closer, el traspaso se lo hace Manu en el grupo. La ficha completa queda en GHL." },
+    { id: "g1cc", t: "step", k: "sdr", r: 0, c: 2, n: "2", title: "Lo llamás y agenda en la llamada", d: "El equipo lo contacta, como se prometió en la clase. Confirmás lo que puso en la aplicación, sacás lo que le faltó de la clase y agenda con Manu o el closer mientras sigue en el teléfono.",
+      ex: [{ type: "call", head: "Con Sofía (la toma Manu)", lines: [["SDR", "Hola Sofía, soy [tu nombre], del equipo de Manu. Te llamo porque aplicaste en la clase de ayer. Antes que nada: ¿qué fue lo que más te sirvió? ¿Y qué te quedó dando vueltas?"], ["Sofía", "Me quedó la duda de cómo convertir a las clientas que ya tengo."], ["SDR", "Eso lo ves con Manu, con tus números. Te paso el link por WhatsApp y lo agendamos ahora: ¿te queda mejor el miércoles o el jueves?"]] }, { type: "call", head: "Con Lucía (la toma el closer)", lines: [["SDR", "Hola Lucía, soy [tu nombre], del equipo de Manu. Te llamo porque aplicaste en la clase de ayer. ¿Qué fue lo que más te sirvió? ¿Y qué te quedó dando vueltas?"], ["SDR", "Buenísimo. Eso lo ves con [closer] en una llamada: te paso el link y lo agendamos ahora, así te queda el lugar."]] }],
+      rule: "Agenda en la llamada, no después de cortar. Lo que le faltó de la clase va a la ficha de GHL, para Manu o el closer." },
+    { id: "g1r", t: "step", k: "sdr", r: 0, c: 4, n: "4", title: "Recurso hecho con la IA", d: "Por el grupo, antes de la llamada. Lo arma la IA de la Skool con lo que respondió en la aplicación y en la llamada.",
+      ex: [{ type: "wa", head: "Por el grupo", lines: ["Te armé este recurso para tu marca [recurso]. Es sobre [lo que lo frena]. Miralo antes de la llamada, así llegás con todo el panorama."] }],
+      rule: "El recurso acompaña el interés por la llamada: nunca le soluciona el problema." },
+    { id: "m51", t: "mile", r: 0, c: 5, lab: "Milestone", title: "Sostenido hasta la llamada", text: "Con Manu o con el closer. Entra al núcleo." },
+
+    { id: "s52", t: "start", r: 1, c: 0, title: "Grupo 2 · Asistió y no aplicó" },
+    { id: "g2a", t: "step", k: "sdr", r: 1, c: 1, n: "1", title: "Los llamás por prioridad", d: "Primero los que mostraron señal de compra en el chat. Después el resto de los que asistieron y no aplicaron.",
+      ex: [{ type: "call", head: "Mostró señal de compra", lines: [["SDR", "Hola, soy [tu nombre], del equipo de Manu. Te vi en la clase de ayer preguntando por las cuotas. ¿Qué dudas te quedaron?"]] }, { type: "call", head: "Asistió y no aplicó", lines: [["SDR", "Hola, soy [tu nombre], del equipo de Manu. Te vi en la clase de ayer. ¿Qué te pareció? ¿Te quedó alguna duda?"]] }] },
+    { id: "ng2a", t: "note", r: 1, c: 1, below: true, from: "g2a", lab: "Prioridad", text: "1° los que mostraron señal de compra en el chat (preguntaron precio, cuotas o cuándo arranca). 2° el resto de los que asistieron sin aplicar." },
+    { id: "g2b", t: "step", k: "sdr", r: 1, c: 2, n: "2", title: "Buscás la objeción real", d: "«¿Qué te faltó para dar el paso?» y te callás.",
+      ex: [{ type: "call", head: "Llamada a un lead del Grupo 2", lines: [["Lead", "Muy bueno. Lo tengo que pensar."], ["SDR", "¿Qué es puntualmente lo que tenés que pensar?"], ["Lead", "No sé si con mi rubro funciona."]] }] },
+    { id: "ng2b", t: "note", r: 1, c: 2, below: true, from: "g2b", lab: "La primera nunca es la real", text: "La primera es «lo tengo que pensar». La verdadera aparece cuando preguntás qué le faltó." },
+    { id: "g2c2", t: "step", k: "sdr", r: 1, c: 3, n: "3", title: "La resolvés en la llamada", d: "Ahí mismo, con preguntas y con su caso. No cortás para mandarle algo: la objeción se resuelve hablando.",
+      ex: [{ type: "call", head: "«No sé si con mi rubro funciona»", lines: [["Lead", "No sé si con mi rubro funciona."], ["SDR", "¿Cada cuánto se le termina el producto a tu cliente?"], ["Lead", "Más o menos al mes."], ["SDR", "Entonces funciona: si se le termina todos los meses, te puede comprar todos los meses. Lo que viste en la clase es para marcas como la tuya. ¿Qué otra cosa te frena?"]] },
+           { type: "call", head: "«En Argentina no están acostumbrados»", lines: [["Lead", "Me encantó, pero acá la gente no está acostumbrada a suscribirse."], ["SDR", "Manu pensaba lo mismo. Hoy 3.943 personas le compran todos los meses acá. ¿Qué te hace pensar que con tus clientes sería distinto?"]] },
+           { type: "call", head: "«Lo tengo que pensar»", lines: [["Lead", "Lo tengo que pensar."], ["SDR", "Dale. ¿Qué es puntualmente lo que tenés que pensar?"], ["Lead", "Si me da la plata."], ["SDR", "Si tuvieras los fondos, ¿esto te serviría? ¿Por qué?"]] }],
+      rule: "Primero aclarás («¿a qué te referís puntualmente?»), después resolvés con preguntas, nunca discutiendo. Si no tiene un consumible propio o no tiene intención de invertir, no hay venta: queda para el próximo ciclo." },
+    { id: "ng2c2", t: "note", r: 1, c: 3, below: true, from: "g2c2", lab: "Todo en una llamada", text: "Objeción resuelta y siguiente paso cerrado sin cortar: o agenda con Manu o el closer, o compra Genesis Lite." },
+    { id: "g2q", t: "dec", r: 1, c: 4, title: "¿Es para Genesis OS?", d: "Ya vende con marca un consumible químico + 100 dólares por día o más en Meta.",
+      branches: [["Sí", "Resolvés su objeción y le agendás la llamada de venta en la misma llamada."], ["No", "Resolvés su objeción y le vendés Genesis Lite (USD 2.000) en la misma llamada."]],
+      ex: [{ type: "note", head: "Cómo se resuelve", lines: ["Martín → consumible químico ✓ · 100 dólares por día o más en Meta ✓ → agenda la llamada de Genesis OS", "Lucía → consumible químico ✓ · 100 dólares por día o más en Meta ✗ → Genesis Lite en esta llamada"] }] },
+    { id: "g2m", t: "step", k: "sdr", r: 1, c: 4, below: true, n: "4b", title: "Le vendés Genesis Lite en la llamada", d: "Con la objeción ya resuelta, le mostrás por qué Genesis OS hoy no le sirve y por qué Genesis Lite le hace más sentido. Se cierra en esta misma llamada.",
+      ex: [{ type: "call", head: "Con Lucía (no califica)", lines: [["SDR", "Te voy a ser sincero: el programa de USD 5.000 hoy no te sirve. Está pensado para marcas que ya facturan más de 30 millones con un consumible químico, porque instala la suscripción sobre una base que ya vende. Si te lo vendiera hoy, te estaría cobrando por algo que todavía no podés aprovechar."], ["SDR", "Lo que sí te sirve ahora es Genesis Lite: 3 meses, chat 1 a 1 con José, una clase grupal por semana con Manu y dos con José, todo el contenido grabado con SOPs, roadmaps, sistemas y contactos, y la comunidad. Es para que llegues a tu primer millón por día estable, con clientes que te vuelven a comprar. Cuando llegues, el paso siguiente es Genesis OS."], ["SDR", "La inversión es de USD 2.000. ¿Alguna duda de cómo funciona?"]] }],
+      rule: "Nos ponemos de su lado: le explicamos por qué la más cara no le sirve ahora. Después del precio, silencio. Las 2 cuotas de USD 1.100 aparecen solo si sale la objeción de plata. El precio no se baja. Si arranca de cero y no llega a Lite ni en cuotas, no le ofrecés nada más: lo pasás al closer, que decide si va la de USD 800." },
+    { id: "g2e", t: "step", k: "sdr", r: 1, c: 5, n: "4a", title: "Agendás la llamada en la misma llamada", d: "Con la objeción resuelta, le mandás el link de Calendly mientras sigue en el teléfono y no cortás hasta que agenda. Después sigue como el Grupo 1: filtro, grupo y cold call.",
+      ex: [{ type: "call", head: "Con Martín (califica)", lines: [["SDR", "Entonces lo que te frenaba era si con tu rubro funcionaba, y ya viste que sí. Lo que sigue es verlo con tus números en una llamada. Te paso el link por WhatsApp y lo agendamos ahora, así te queda el lugar."], ["SDR", "¿Te llegó? Elegí el día y el horario y respondé las preguntas cortitas. Te espero."]] }, { type: "wa", head: "WhatsApp, durante la llamada", lines: ["Acá elegís el horario: [link de Calendly]."] }],
+      rule: "Agenda en la llamada, no después de cortar. Ojo que hasta el viernes 18 a las 23:59 hay lugar." },
+
+    { id: "s53", t: "start", r: 2, c: 0, title: "Grupo 3 · No asistió" },
+    { id: "g3a", t: "step", k: "sdr", r: 2, c: 1, n: "1", title: "Los llamás", d: "El objetivo no es agendar: es volver a meterlo en el proceso.",
+      ex: [{ type: "call", head: "Llamada a un lead del Grupo 3", lines: [["SDR", "Soy [tu nombre], del equipo de Manu. Te llamo porque te anotaste a la clase de ayer y no te vi. ¿Qué pasó? ¿Y cómo venís con la marca?"]] }] },
+    { id: "ng3a", t: "note", r: 2, c: 1, below: true, from: "g3a", lab: "Excepción", text: "Si en la llamada aparece temperatura, agendás directo. No lo mandes a ver la repetición por respetar el orden." },
+    { id: "g3b", t: "step", k: "sdr", r: 2, c: 2, n: "2", title: "Repetición o el recurso que le sirve", d: "Uno solo, elegido por lo que te contó. Nunca los dos links en el mismo mensaje.",
+      ex: [{ type: "wa", head: "Después de la llamada", lines: ["Te paso la repetición: [dominio]/replay. Queda hasta el viernes 18 a las 23:59. Si vas con poco tiempo, arrancá en [minuto], que es donde Manu muestra el panel de sus marcas."] }] },
+    { id: "g3d", t: "dec", r: 2, c: 3, title: "¿Lo vio?",
+      branches: [["Sí", "Aplica y sigue como el Grupo 1."], ["No", "Seguís la cadencia con el recurso como excusa. Si no lo abre en la ventana, próximo ciclo."]],
+      ex: [{ type: "wa", head: "Si lo vio", lines: ["¿Qué te pareció? Si querés que veamos tu caso, aplicá acá: [dominio]/aplication y te llamo para agendar."] }] },
+    { id: "g3dno", t: "no", r: 2, c: 3, below: true, from: "g3d", text: "Seguís la cadencia con el recurso como excusa. Si no lo abre antes del viernes 18/12, queda para el próximo ciclo.", act: "↺ Próximo ciclo" },
+    { id: "g3e", t: "step", k: "sdr", r: 2, c: 4, n: "3", title: "Aplica y agenda", d: "Con la aplicación, y sigue como el Grupo 1.",
+      ex: [{ type: "wa", head: "WhatsApp", lines: ["Buenísimo. Aplicá acá: [dominio]/aplication y te llamo para elegir el horario. Ojo que hasta el viernes 18 a las 23:59 tenemos lugar."] }] }
+   ],
+   edges: [["s51","g1f","h"],["g1f","ng1f","n"],["g1f","g1cc","h"],["g1cc","g1g","h"],["g1g","ng1g","n"],["g1g","g1r","h"],["g1r","m51","h"],
+           ["s52","g2a","h"],["g2a","ng2a","n"],["g2a","g2b","h"],["g2b","ng2b","n"],["g2b","g2c2","h"],["g2c2","ng2c2","n"],["g2c2","g2q","h"],["g2q","g2e","h","SÍ"],["g2q","g2m","d","NO"],
+           ["s53","g3a","h"],["g3a","ng3a","n"],["g3a","g3b","h"],["g3b","g3d","h"],["g3d","g3dno","d","NO"],["g3d","g3e","h","SÍ"]] },
+
+ { id: "f6", tab: "06 El núcleo", chip: "NÚCLEO", title: "Del agendamiento al alumno adentro", meta: "Manu (desde su cuenta), closer y SDR · desde que agenda hasta el onboarding", color: "var(--p6)", rows: [140, 600, 1060, 1520],
+   nodes: [
+    { id: "s6", t: "start", r: 0, c: 0, title: "Agendó con el closer" },
+    { id: "ns6", t: "note", r: 0, c: 0, below: true, from: "s6", lab: "De dónde vienen", text: "Todos los que agendaron con el closer en la cold call, sea cual sea la oferta a la que calificaron." },
+    { id: "sett", t: "step", k: "manu", r: 0, c: 1, n: "1", title: "Mensaje de setteo", d: "Desde la cuenta de WhatsApp de Manu, apenas agenda. Le cuenta qué sigue y le pide que confirme fecha y hora.",
+      ex: [{ type: "wa", head: "Cuenta de Manu al lead", lines: ["Ahí vi que pudiste agendar, [nombre del lead], con [Mati/Santi]. ¡Bien ahí!", "Te cuento un poco cómo va a ser ahora: voy a armar un grupo con vos y una persona de mi equipo, que es con quien vas a tener la llamada.", "También, en base a lo que hablaste con [Santi/Mati] y lo que llenaste en el formulario, te voy a enviar un video y un documento que te van a servir para tu situación.", "Antes de enviarte las cosas, ¿me confirmás que sí vas a poder estar en la fecha que agendaste, a las [hora]?"] }],
+      rule: "El lead tiene que sentir que le escribe Manu. Antes de mandar nada, le pedís que confirme fecha y hora." },
+    { id: "sconf", t: "dec", r: 0, c: 2, title: "¿Confirma fecha y hora?",
+      branches: [["Sí", "Creás el grupo y mandás los 3 recursos."], ["No", "Esperás a que confirme. Los recursos se mandan recién después."]] },
+    { id: "confno", t: "no", r: 0, c: 2, below: true, from: "sconf", text: "Todavía no confirmó: esperás. No le mandás los recursos hasta que confirme.", act: "↺ Esperar el ok" },
+    { id: "grp", t: "step", k: "manu", r: 0, c: 3, n: "2", title: "Grupo + recursos", d: "Grupo con el lead y el closer, y los 3 recursos según la oferta a la que calificó.",
+      ex: [{ type: "note", head: "Nombre del grupo", lines: ["Nombre del lead / horario / fecha de la llamada", "Ejemplo: Santino / 19hs / 16/12"] }, { type: "note", head: "Los 3 recursos (según su oferta: Genesis OS o Genesis Lite)", lines: ["R1 · VSL de su oferta: el video de venta.", "R2 · Testimonio: un caso de alguien de su misma oferta.", "R3 · Documento a medida: con lo que habló con el SDR y lo que llenó en el formulario, un documento que soluciona su problema."] }] },
+    { id: "ngrp", t: "note", r: 0, c: 3, below: true, from: "grp", lab: "Los 3 recursos", text: "VSL de su oferta · testimonio de su misma oferta · documento a medida con lo que habló con el SDR." },
+    { id: "hand", t: "step", k: "manu", r: 0, c: 4, n: "3", title: "Audio de handoff", d: "En el grupo, después de los recursos, Manu presenta al closer como su mano derecha.",
+      ex: [{ type: "wa", head: "Audio de Manu en el grupo", lines: ["Amigo, ¿cómo estás? Te presento a [nombre del closer]. Él es mi mano derecha, es el único que tiene permiso para decidir quiénes entran y quiénes no. La llamada la vas a tener con él. Ahora te va a enviar un mensaje así ya se van conociendo."] }],
+      rule: "Inmediatamente después de este audio, el closer se presenta con el suyo." },
+    { id: "pres", t: "step", k: "closer", r: 0, c: 5, n: "4", title: "El closer se presenta", d: "Con un audio en el grupo: confirma día y hora y abre la puerta a dudas.",
+      ex: [{ type: "wa", head: "Audio del closer en el grupo", lines: ["¡Buenas, [nombre del lead]! Acá te habla [tu nombre]. Bueno, como te comentaba Manu, la llamada la vas a tener conmigo. Quería confirmar si vas a estar disponible el día que agendaste, que sería el [fecha y hora], y también comentame las dudas que tengas por acá así vamos hablando."] }] },
+    { id: "dud", t: "step", k: "closer", r: 0, c: 6, n: "5", title: "Resuelve dudas", d: "Si el lead tiene alguna duda antes de la llamada, la responde el closer en el grupo." },
+    { id: "pre3", t: "step", k: "closer", r: 1, c: 0, n: "6", title: "2 a 3 horas antes", d: "Audio recordando la llamada y avisando que el link llega 10 minutos antes.",
+      ex: [{ type: "wa", head: "Audio del closer en el grupo", lines: ["[Nombre del lead], ¿cómo estás? Hoy tenemos la llamada a las [horario]. Quería comentarte que te voy a estar pasando el link 10 minutos antes."] }],
+      rule: "Secuencia del día: 2 a 3 horas antes este audio, 30 minutos antes un mensaje corto y 10 minutos antes el link." },
+    { id: "pre30", t: "step", k: "closer", r: 1, c: 1, n: "7", title: "30 minutos antes", d: "Mensaje corto: en 20 minutos le llega el link.",
+      ex: [{ type: "wa", head: "En el grupo", lines: ["[Nombre del lead], ¿cómo va? En 20 ya te envío el link."] }],
+      rule: "El link se envía 10 minutos antes, no antes." },
+    { id: "lnk", t: "step", k: "closer", r: 1, c: 2, n: "8", title: "10 minutos antes", d: "Se envía el link de la llamada en el grupo." },
+    { id: "lv", t: "step", k: "closer", r: 1, c: 3, n: "9", title: "La llamada de venta", d: "La toma el closer. Las 7 fases, de conexión a presentación, con la oferta a la que calificó.",
+      ex: [{ type: "closer", head: "El closer con Martín (califica)", lines: [["Closer", "Genesis OS es una consultoría de 4 meses, 1 a 1 y hecha por nosotros, con el Método B.A.S.E., para que pases tu marca de pagar cada cliente de nuevo a una base de suscriptores que cobra sola todos los meses, sin frenar lo que hoy vendés."], ["Closer", "La inversión es de USD 5.000, para que puedas pagar por cada cliente más que esas siete marcas. ¿Alguna duda de cómo funciona?"]] }],
+      rule: "Después del precio, silencio. Las cuotas aparecen solo si sale la objeción de plata. El precio no se baja nunca." },
+    { id: "nlv", t: "note", r: 1, c: 3, below: true, from: "lv", lab: "Si no se presenta", text: "Tracker: «No se presentó (no show)». Lo carga el closer." },
+    { id: "cer", t: "dec", r: 1, c: 4, title: "¿Se cerró?", d: "Al terminar la llamada.",
+      branches: [["Sí", "Ves si dejó seña o pagó todo y lo cargás en el tracker."], ["No", "Tracker: «No se cerró», con la razón y el Fathom."]] },
+    { id: "cerno", t: "no", r: 1, c: 4, below: true, from: "cer", text: "Tracker: «No se cerró». Cargás la razón y el link de Fathom.", act: "↺ Actualizar tracker" },
+    { id: "sena", t: "dec", r: 1, c: 5, title: "¿Dejó seña o pagó todo?", d: "Define qué se carga en el tracker.",
+      branches: [["Seña", "Cargás cuánto señó y cuándo completa."], ["Todo", "Cargás el pago completo o las cuotas."]] },
+    { id: "trk1", t: "step", k: "closer", r: 1, c: 6, n: "10", title: "Tracker: Cliente · falta onboarding", d: "Fathom · cuánto pagó · cuotas · seña, si señó. Pasa a onboarding.",
+      ex: [{ type: "note", head: "Qué se carga", lines: ["Estado: Cliente · falta onboarding", "Fathom", "Cuánto pagó", "Cuotas", "Seña (si señó)"] }] },
+    { id: "bien", t: "step", k: "manu", r: 2, c: 0, n: "11", title: "Mensaje de bienvenida", d: "Apenas paga, Mati o Santi escriben en el grupo (lead + closer) desde la cuenta de Manu.",
+      ex: [{ type: "wa", head: "Cuenta de Manu en el grupo", lines: ["Amigo, ¡bien ahí que entraste! Te voy a dar acceso al Discord: cuando entres, ponete tu nombre y apellido.", "También te doy acceso al campus, para que ya vayas accionando.", "Fijate que en el Discord están los días y horarios de las grupales, y tenés el chat 1 a 1 para cualquier cosa. En estos días coordinamos la revisión 1 a 1 de tu producto o tu tienda."] }],
+      rule: "Después del mensaje: link al Discord, acceso al campus y canal 1 a 1. Si está entre los primeros 10, se le confirma el bonus de USD 1.000. Al terminar, el tracker pasa a «Cliente»." },
+    { id: "nbien", t: "note", r: 2, c: 0, below: true, from: "bien", lab: "Regalos de compra", text: "Revisión 1 a 1 de su producto o tienda para todos · bonus de USD 1.000 para los primeros 10. [CONFIRMAR con Manu: qué campus se da hoy, Skool o Whop.]" },
+    { id: "disc", t: "step", k: "sdr", r: 2, c: 1, n: "12", title: "Link al Discord", d: "Le mandás la invitación. Al entrar se pone nombre y apellido, y ahí ve los días y horarios de las grupales." },
+    { id: "skool", t: "step", k: "sdr", r: 2, c: 2, n: "13", title: "Acceso al campus", d: "Le das acceso al campus para que ya vaya accionando." },
+    { id: "c11", t: "step", k: "sdr", r: 2, c: 3, n: "14", title: "Canal 1 a 1", d: "Creás el canal 1 a 1 con el lead en el Discord." },
+    { id: "trk2", t: "step", k: "sdr", r: 2, c: 4, n: "15", title: "Tracker: Cliente", d: "Pasa de «Cliente · falta onboarding» a «Cliente», el estado normal después del onboarding." },
+    { id: "alum", t: "mile", r: 2, c: 5, lab: "Onboarding terminado", title: "Alumno adentro", text: "Discord, campus y canal 1 a 1 listos. En el tracker: Cliente." },
+    { id: "estados", t: "note", r: 3, c: 0, lab: "Estados del tracker", text: "No se presentó: el closer, si no se conecta a la llamada · No se cerró: el closer, con razón y Fathom · Cliente · falta onboarding: el closer, cuando paga (seña o total) · Cliente: el SDR, al terminar el onboarding." }
+   ],
+   edges: [["s6","ns6","n"],["s6","sett","h"],["sett","sconf","h"],["sconf","confno","d","NO"],["sconf","grp","h","SÍ"],["grp","ngrp","n"],["grp","hand","h"],["hand","pres","h"],["pres","dud","h"],["dud","pre3","w"],["pre3","pre30","h"],["pre30","lnk","h"],["lnk","lv","h"],["lv","nlv","n"],["lv","cer","h"],["cer","cerno","d","NO"],["cer","sena","h","SÍ"],["sena","trk1","h"],["trk1","bien","w"],["bien","nbien","n"],["bien","disc","h"],["disc","skool","h"],["skool","c11","h"],["c11","trk2","h"],["trk2","alum","h"]] }
+];
+
+/* ---------- Render ---------- */
+const world = document.getElementById("world");
+const svg = document.getElementById("edges");
+const KIND = { sdr: "SDR", closer: "Closer", form: "Form", team: "Equipo", manu: "Manu" };
+const byId = {};
+const esc = s => { const d = document.createElement("div"); d.textContent = s == null ? "" : s; return d.innerHTML; };
+const GAP = 130, TOP = 520, GX = 340, GY = 360;
+let WW = FW;
+
+// Título del tablero
+const head = document.createElement("div");
+head.className = "board-title";
+head.innerHTML = `<h1>Mapa de ventas Génesis</h1><p>Todo el proceso, del opt-in a la venta. Cada paso tiene un ejemplo con nuestro caso: hacé clic para ver el mensaje o el guion. Todo se vende por llamada. En la clase del martes 15/12 hay un solo llamado a la acción, aplicar, y el equipo contacta a cada uno. La ventana cierra el viernes 18/12 a las 23:59.</p>
+<div class="personas"><div class="persona"><span class="pt" style="color:var(--yes)">Lead de ejemplo · Genesis OS</span><b>Martín</b><p>Productos de limpieza en Tiendanube. Factura 45 millones por mes con Meta Ads, en breakeven. El CPA le sube todos los meses y depende de renovar creativos.</p></div><div class="persona"><span class="pt" style="color:var(--no-ink)">Lead de ejemplo · Genesis Lite</span><b>Lucía</b><p>Limpieza ecológica, Instagram y tienda propia. Factura 14 millones por mes. Ya testeó varios productos y sus clientas compran una vez y no vuelven.</p></div><div class="persona"><span class="pt" style="color:var(--p3)">Lead de ejemplo · arranca de cero</span><b>Tomás</b><p>Todavía no tiene marca. Tiene ahorros para arrancar con un químico y miedo de perderlos testeando. No llega a pagar Genesis Lite.</p></div></div>
+<div class="offers"><h2>Las 3 ofertas</h2><p>Se vende una sola por lead, y la elige el closer en la llamada según su situación, la plata que tiene para invertir y su perfil. En el marketing no aparece ninguna: la clase tiene un solo llamado a la acción, aplicar. El precio no se baja nunca y no hay garantía (no se ofrece ni se menciona).</p><div class="ogrid">
+<div class="offer" style="--oc:var(--yes)"><span class="pt">Oferta 1 · ya vende con marca</span><div class="on"><b>Genesis OS</b><span>USD 5.000<small>o 2 × 2.850 · 3 × 2.000</small></span></div><dl>
+<dt>Para quién</dt><dd>Ya vende con marca un consumible químico e invierte 100 dólares por día o más en Meta. Quiere escalar a $100M por mes sin depender de renovar creativos ni de que el CPA le coma el margen (landing B).</dd>
+<dt>Qué es</dt><dd>Consultoría de 4 meses, 1 a 1 y hecha por nosotros, con el Método B.A.S.E.: pasamos la marca a clientes que le compran todos los meses, sin frenar lo que hoy vende.</dd>
+<dt>Incluye</dt><dd>Chat 1 a 1 con Manu y José · La Cuenta (auditoría y roadmap) · La Instalación (variante de suscripción, tienda, conversión de la base y anuncios al CPA nuevo) · El Piso (retención, panel, bajas y recompra) · sesiones 1 a 1 con Manu a pedido · las mismas clases de Genesis Lite: 1 grupal por semana con Manu y 2 con José, y el curso grabado (SOPs, roadmaps, sistemas y contactos).</dd>
+<dt>Quién la vende</dt><dd>Manu o el closer.</dd>
+<dt>Condiciones</dt><dd>10 cupos. En cuotas, la tienda se instala después de la cuota 2. Regalos de compra: la revisión 1 a 1 de su producto o tienda (regalo 4) y el bonus de USD 1.000 para los primeros 10 que compran (regalo 5). [DECIDIR: si el bonus aplica también a OS.]</dd>
+</dl></div>
+<div class="offer" style="--oc:var(--no-ink)"><span class="pt">Oferta 2 · arranca, testeó o no le dura</span><div class="on"><b>Genesis Lite</b><span>USD 2.000<small>o 2 × 1.100</small></span></div><dl>
+<dt>Para quién</dt><dd>Arranca con un químico, ya testeó sin resultado, o vende sin marca y no le dura. Quiere su primer millón por día estable (landing A). También el que vende con marca pero hoy no puede invertir en OS.</dd>
+<dt>Qué es</dt><dd>Programa de 3 meses, grupal: el paso a paso desde el primer producto hasta tener clientes que le compran todos los meses. Lo implementa él, con nosotros al lado.</dd>
+<dt>Incluye</dt><dd>Chat 1 a 1 con José · 1 clase grupal por semana con Manu y 2 con José · curso grabado en Whop (SOPs, roadmaps, sistemas y contactos) · la comunidad · los regalos de compra (revisión 1 a 1 y bonus de USD 1.000 para los primeros 10).</dd>
+<dt>No incluye</dt><dd>Lo hecho por nosotros ni el 1 a 1 con Manu.</dd>
+<dt>Cómo se vende</dt><dd>No se comunica en ningún lado: la ofrece el closer en la llamada cuando ve que OS hoy no es para él, explicándole por qué le conviene esta: es para arrancar, y con el 1 a 1 no le sacaría tanto provecho, porque primero tiene que implementar el paso a paso y para eso con las clases grupales le alcanza. Lo ayudás a decidir; no lo presionás para que elija la que vos querés.</dd>
+<dt>Quién la vende</dt><dd>El closer, o el SDR en la llamada del Grupo 2.</dd>
+<dt>Regla</dt><dd>Nunca se presenta como «OS barato»: cuando la marca crezca, OS es el paso siguiente.</dd>
+</dl></div>
+<div class="offer" style="--oc:var(--p3)"><span class="pt">Oferta 3 · último recurso</span><div class="on"><b>Sin nombre</b><span>USD 800</span></div><dl>
+<dt>Para quién</dt><dd>Solo el que arranca de cero y no puede pagar Genesis Lite ni en cuotas.</dd>
+<dt>Qué es</dt><dd>[CONFIRMAR con Manu: qué incluye y cómo se cobra.]</dd>
+<dt>Cómo se vende</dt><dd>La ofrece solo el closer, al final, cuando el lead quiere y no llega a Lite. No tiene nombre y no aparece en ningún lugar del marketing.</dd>
+<dt>Regla</dt><dd>Nunca se ofrece primero ni a alguien que puede pagar Lite.</dd>
+</dl></div>
+</div></div>`;
+world.appendChild(head);
+
+let y = TOP;
+FRAMES.forEach((f, fi) => {
+  const fr = document.createElement("section");
+  fr.className = "frame"; fr.id = f.id;
+  fr.style.setProperty("--fc", f.color);
+  fr.style.left = "0px"; fr.style.top = y + "px"; fr.style.width = FW + "px";
+  fr.innerHTML = `<div class="fhead" data-frame="${f.id}"><span class="fchip">${f.chip}</span><span class="ftitle">${esc(f.title)}</span><span class="fmeta">${esc(f.meta)}</span></div><div class="fsep"></div><div class="bigname" aria-hidden="true"><b>${f.chip}</b><span>${esc(f.title)}</span></div>`;
+  world.appendChild(fr);
+  f.el = fr; f.y = y;
+  f.nodes.forEach(n => {
+    const hasInfo = !!(n.ex || n.branches || n.rule || n.doc);
+    const el = document.createElement(n.t === "jump" || ((n.t === "step" || n.t === "dec") && hasInfo) || n.doc ? "button" : "div");
+    if (el.tagName === "BUTTON") el.type = "button";
+    el.className = "n " + n.t + (n.doc ? " doc" : "") + ((n.t === "step" || n.t === "dec") && !hasInfo ? " plain" : "");
+    const pill = n.ex ? `<span class="ver">Ver ejemplo →</span>` : hasInfo ? `<span class="ver">Ver detalle →</span>` : ""; el.id = "n-" + n.id;
+    const top = f.rows[n.r] + (n.below ? B : 0);
+    el.style.left = COLS[n.c] + "px"; el.style.top = top + "px";
+    if (n.t === "start") el.textContent = n.title;
+    else if (n.t === "step") el.innerHTML = `<div class="tt"><span class="badge k-${n.k}">${KIND[n.k]}</span>${esc(n.n)} · ${esc(n.title)}</div><div class="dd">${esc(n.d)}</div>${pill}`;
+    else if (n.t === "dec") el.innerHTML = `<div>${esc(n.title)}</div>${n.d ? `<div class="dd">${esc(n.d)}</div>` : ""}${pill}`;
+    else if (n.t === "no") el.innerHTML = `<div>${esc(n.text)}</div><div class="act">${esc(n.act)}</div>`;
+    else if (n.t === "note") el.innerHTML = `<div class="lab">${esc(n.lab)}</div><div>${esc(n.text)}</div>`;
+    else if (n.t === "mile") el.innerHTML = `<div class="lab">${esc(n.lab)}</div><div class="tt">${esc(n.title)}</div><div class="dd">${esc(n.text)}</div>`;
+    else if (n.t === "route") el.innerHTML = `<div class="lab">${esc(n.lab)}</div><div class="tt">${esc(n.title)}</div><div class="dd">${esc(n.text)}</div>${n.doc ? `<span class="ver">Abrir documento →</span>` : ""}`;
+    else if (n.t === "jump") { const tf = FRAMES.find(x => x.id === n.go); el.style.setProperty("--fc2", tf.color); el.innerHTML = `<div class="lab">${esc(n.lab)} →</div><div class="dd" style="margin-top:4px;color:var(--ink)">${esc(n.text)}</div>`; }
+    fr.appendChild(el);
+    byId[n.id] = { ...n, frame: f, el };
+  });
+});
+
+function layout() {
+  // alto de cada marco según su contenido, y posición vertical encadenada
+  FRAMES.forEach(f => {
+    let maxB = 0;
+    f.nodes.forEach(n => { const e = byId[n.id].el; maxB = Math.max(maxB, e.offsetTop + e.offsetHeight); });
+    f.h = maxB + 56; f.el.style.height = f.h + "px";
+  });
+  // f1 a la izquierda; f2 arriba y f3 abajo; f4 y f5 siguen abajo; f6 a la derecha, al medio
+  const F = id => FRAMES.find(x => x.id === id);
+  const gaps = [560, 340, 340, 560];
+  const colX = [0]; gaps.forEach((g, i) => colX.push(colX[i] + FW + g));
+  const offEl = head.querySelector(".offers"), persEl = head.querySelector(".personas");
+  const headBottom = Math.max(head.offsetHeight, offEl ? offEl.offsetTop + offEl.offsetHeight : 0, persEl ? persEl.offsetTop + persEl.offsetHeight : 0);
+  const yTop = Math.max(TOP, headBottom + 200), yBot = TOP + F("f2").h + GY;
+  const midY = h => (yTop + yBot + F("f3").h) / 2 - h / 2;
+  const place = (id, c, yv) => { const f = F(id); f.x = colX[c]; f.y = yv; f.el.style.left = f.x + "px"; f.el.style.top = yv + "px"; };
+  place("f1", 0, midY(F("f1").h));
+  place("f2", 1, yTop);
+  place("f3", 1, yBot);
+  place("f4", 2, yBot);
+  place("f5", 3, yBot);
+  place("f6", 4, midY(F("f6").h));
+  WW = colX[4] + FW;
+  const bottom = Math.max(...FRAMES.map(f => f.y + f.h));
+  world.style.width = WW + "px"; world.style.height = (bottom + 80) + "px";
+  drawEdges();
+  if (typeof drawMini === "function") drawMini();
+}
+function box(id) { const n = byId[id]; const e = n.el; const x = n.frame.x + e.offsetLeft, yv = n.frame.y + e.offsetTop; return { x, y: yv, w: e.offsetWidth, h: e.offsetHeight, f: n.frame }; }
+function drawEdges() {
+  const ns = "http://www.w3.org/2000/svg";
+  svg.innerHTML = "";
+  svg.setAttribute("width", WW); svg.setAttribute("height", world.offsetHeight);
+  const defs = document.createElementNS(ns, "defs");
+  defs.innerHTML = `<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--edge)"/></marker>`;
+  svg.appendChild(defs);
+  const path = (d, dashed) => { const p = document.createElementNS(ns, "path"); p.setAttribute("d", d); p.setAttribute("fill", "none"); p.style.stroke = "var(--edge)"; p.setAttribute("stroke-width", dashed ? "1.6" : "1.8"); if (dashed) p.setAttribute("stroke-dasharray", "5 5"); p.setAttribute("marker-end", "url(#ah)"); svg.appendChild(p); };
+  const label = (x, yv, t, color) => { const tx = document.createElementNS(ns, "text"); tx.setAttribute("x", x); tx.setAttribute("y", yv); tx.setAttribute("class", "elab"); tx.style.fill = color; tx.setAttribute("font-family", "JetBrains Mono, monospace"); tx.setAttribute("font-size", "11"); tx.setAttribute("font-weight", "700"); tx.textContent = t; svg.appendChild(tx); };
+  FRAMES.forEach(f => f.edges.forEach(([a, b, type, lab]) => {
+    const A = box(a), Bx = box(b);
+    const isNo = lab && /NO|SIN FIT/.test(lab);
+    const col = isNo ? "var(--no-ink)" : "var(--yes)";
+    if (type === "h") {
+      const ay = A.y + Math.min(A.h / 2, 26), by = Bx.y + Math.min(Bx.h / 2, 26);
+      const x1 = A.x + A.w, x2 = Bx.x - 2, mx = (x1 + x2) / 2;
+      path(`M${x1} ${ay}H${mx}V${by}H${x2}`);
+      if (lab) label(x1 + 6, ay - 8, lab, col);
+    } else if (type === "d" || type === "n") {
+      const cx = A.x + A.w / 2;
+      path(`M${cx} ${A.y + A.h}V${Bx.y - 2}`, type === "n");
+      if (lab) label(cx + 8, A.y + A.h + 22, lab, col);
+    } else if (type === "w") {
+      const ay = A.y + Math.min(A.h / 2, 26);
+      const rx = A.f.x + FW - 26;
+      const rowTop = Bx.y - 40;
+      const cx = Bx.x + Bx.w / 2;
+      path(`M${A.x + A.w} ${ay}H${rx}V${rowTop}H${cx}V${Bx.y - 2}`);
+      if (lab) label(A.x + A.w + 8, ay - 8, lab, col);
+    }
+  }));
+  // flechas entre fases
+  const big = document.createElementNS(ns, "marker");
+  big.setAttribute("id", "ahb"); big.setAttribute("viewBox", "0 0 10 10"); big.setAttribute("refX", "8"); big.setAttribute("refY", "5");
+  big.setAttribute("markerWidth", "5"); big.setAttribute("markerHeight", "5"); big.setAttribute("orient", "auto-start-reverse");
+  big.innerHTML = `<path d="M0 0L10 5L0 10z" style="fill:var(--edge-strong)"/>`; defs.appendChild(big);
+  const bigPath = (d, color) => { const p = document.createElementNS(ns, "path"); p.setAttribute("d", d); p.setAttribute("fill", "none"); p.style.stroke = color || "var(--edge-strong)"; p.setAttribute("stroke-width", "5"); p.setAttribute("stroke-linejoin", "round"); p.setAttribute("stroke-linecap", "round"); p.setAttribute("marker-end", "url(#ahb)"); svg.appendChild(p); };
+  const bigLabel = (x, yv, t, color) => { const tx = document.createElementNS(ns, "text"); tx.setAttribute("x", x); tx.setAttribute("y", yv); tx.setAttribute("text-anchor", "middle"); tx.style.fill = color || "var(--edge-strong)"; tx.setAttribute("font-family", "JetBrains Mono, monospace"); tx.setAttribute("font-size", "24"); tx.setAttribute("font-weight", "700"); tx.setAttribute("letter-spacing", "1.5"); tx.style.stroke = "var(--board)"; tx.setAttribute("stroke-width", "10"); tx.setAttribute("paint-order", "stroke"); tx.textContent = t.toUpperCase(); svg.appendChild(tx); };
+  const F = id => FRAMES.find(x => x.id === id);
+  const H = f => f.y + 48;                       // altura del título de cada marco
+  const out = f => f.x + FW + 24, inn = f => f.x - 24;
+  const elbow = (a, b, ya, yb, t, color, mxo) => {     // sale de a, dobla en el hueco, entra en b
+    const x1 = out(a), x2 = inn(b), mx = mxo != null ? mxo : (x1 + x2) / 2;
+    bigPath(`M${x1} ${ya}H${mx}V${yb}H${x2}`, color);
+    if (t) bigLabel((mx + x2) / 2, yb - 22, t, color);
+  };
+  const f1 = F("f1"), f2 = F("f2"), f3 = F("f3"), f4 = F("f4"), f5 = F("f5"), f6 = F("f6");
+  const y1 = f1.y + f1.h / 2;
+  elbow(f1, f2, y1 - 40, H(f2), "Califica", "var(--yes)");
+  elbow(f1, f3, y1 + 40, H(f3), "Todavía no", "var(--no-ink)");
+  elbow(f3, f4, H(f3), H(f4), "Confirmado");
+  elbow(f4, f5, H(f4), H(f5), "Grupos armados");
+  const g6 = (out(f5) + inn(f6)) / 2;
+  elbow(f2, f6, H(f2), f6.y + f6.h / 2 - 40, "Agenda en la llamada", null, g6 - 70);
+  elbow(f5, f6, H(f5), f6.y + f6.h / 2 + 40, "Agendó", null, g6 + 70);
+}
+
+/* ---------- Cámara ---------- */
+const vp = document.getElementById("viewport");
+const cam = { x: 40, y: 100, s: 0.5 };
+const MIN = 0.04, MAX = 2.2;
+function apply() {
+  world.style.transform = `translate(${cam.x}px, ${cam.y}px) scale(${cam.s})`;
+  let g = 22 * cam.s; while (g < 12) g *= 2;
+  vp.style.backgroundSize = `${g}px ${g}px`;
+  vp.style.backgroundPosition = `${cam.x}px ${cam.y}px`;
+  document.getElementById("pct").textContent = Math.round(cam.s * 100) + "%";
+  world.classList.toggle("far", cam.s < 0.26);
+  markTab();
+  if (typeof updMini === "function") updMini();
+}
+function zoomAt(f, px, py) {
+  const ns = Math.min(MAX, Math.max(MIN, cam.s * f));
+  const k = ns / cam.s;
+  cam.x = px - (px - cam.x) * k; cam.y = py - (py - cam.y) * k; cam.s = ns; apply();
+}
+let anim = null;
+function flyTo(t) {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (anim) cancelAnimationFrame(anim);
+  if (reduce) { Object.assign(cam, t); apply(); return; }
+  const s0 = { ...cam }, t0 = performance.now(), D = 420;
+  const step = now => { const p = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - p, 3);
+    cam.x = s0.x + (t.x - s0.x) * e; cam.y = s0.y + (t.y - s0.y) * e; cam.s = s0.s + (t.s - s0.s) * e; apply();
+    if (p < 1) anim = requestAnimationFrame(step); };
+  anim = requestAnimationFrame(step);
+}
+function fitRect(x, yv, w, h, pad) {
+  const top = 84, W = innerWidth - (document.body.classList.contains("panel-open") ? panelW() : 0), H = innerHeight - top - 20;
+  const s = Math.min(MAX, Math.max(MIN, Math.min((W - pad * 2) / w, (H - pad) / h)));
+  return { s, x: (W - w * s) / 2 - x * s, y: top + (H - h * s) / 2 - yv * s };
+}
+function fitAll() { closePanel(); flyTo(fitRect(0, 0, WW, world.offsetHeight, 40)); }
+function goFrame(id) { const f = FRAMES.find(x => x.id === id); flyTo(fitRect(f.x, f.y, FW, f.h, 24)); }
+
+// arrastre + pinza
+const pts = new Map(); let drag = null, pinch = null;
+vp.addEventListener("pointerdown", e => {
+  if (e.button !== undefined && e.button > 0) return;
+  if (e.pointerType === "mouse") e.preventDefault();
+  const sel = getSelection(); if (sel && sel.rangeCount) sel.removeAllRanges();
+  pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (pts.size === 1) drag = { x: e.clientX, y: e.clientY, cx: cam.x, cy: cam.y, moved: false, target: e.target };
+  if (pts.size === 2) { const [p, q] = [...pts.values()]; pinch = { d: Math.hypot(p.x - q.x, p.y - q.y), s: cam.s }; drag = null; }
+});
+vp.addEventListener("pointermove", e => {
+  if (!pts.has(e.pointerId)) return;
+  pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (pinch && pts.size === 2) {
+    const [p, q] = [...pts.values()]; const d = Math.hypot(p.x - q.x, p.y - q.y);
+    zoomAt((pinch.s * d / pinch.d) / cam.s, (p.x + q.x) / 2, (p.y + q.y) / 2); return;
+  }
+  if (!drag) return;
+  const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+  if (!drag.moved && Math.hypot(dx, dy) > 4) { drag.moved = true; vp.classList.add("dragging"); try { vp.setPointerCapture(e.pointerId); } catch (_) {} }
+  if (drag.moved) { cam.x = drag.cx + dx; cam.y = drag.cy + dy; apply(); }
+});
+function endPtr(e) {
+  if (!pts.has(e.pointerId)) return;
+  pts.delete(e.pointerId);
+  if (pts.size < 2) pinch = null;
+  if (drag && !drag.moved && e.type === "pointerup") click(drag.target);
+  if (pts.size === 0) { drag = null; vp.classList.remove("dragging"); }
+}
+vp.addEventListener("pointerup", endPtr);
+vp.addEventListener("dragstart", e => e.preventDefault());
+vp.addEventListener("selectstart", e => e.preventDefault());
+vp.addEventListener("pointercancel", endPtr);
+vp.addEventListener("dblclick", e => { if (e.target.closest && e.target.closest(".n,.fhead")) return; zoomAt(1.8, e.clientX, e.clientY); });
+vp.addEventListener("wheel", e => { e.preventDefault(); zoomAt(Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0016)), e.clientX, e.clientY); }, { passive: false });
+
+function click(t) {
+  const n = t.closest && t.closest(".n");
+  if (n) {
+    const id = n.id.slice(2), d = byId[id];
+    if (d.t === "jump") { goFrame(d.go); return; }
+    if (d.ex || d.branches || d.rule || d.doc) { openPanel(id); return; }
+  }
+  const fh = t.closest && t.closest(".fhead");
+  if (fh) goFrame(fh.dataset.frame);
+}
+// teclado en los nodos
+world.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && e.target.classList.contains("n")) { e.preventDefault(); click(e.target); } });
+world.addEventListener("focusin", e => {
+  const n = e.target.closest(".n"); if (!n) return;
+  const r = n.getBoundingClientRect();
+  if (r.left < 0 || r.top < 80 || r.right > innerWidth || r.bottom > innerHeight) { const b = box(n.id.slice(2)); flyTo({ s: Math.max(cam.s, 0.8), x: innerWidth / 2 - (b.x + b.w / 2) * Math.max(cam.s, 0.8), y: innerHeight / 2 - (b.y + b.h / 2) * Math.max(cam.s, 0.8) }); }
+});
+addEventListener("keydown", e => {
+  if (e.target.closest && e.target.closest("input,textarea")) return;
+  if (e.key === "+" || e.key === "=") zoomAt(1.2, innerWidth / 2, innerHeight / 2);
+  else if (e.key === "-") zoomAt(1 / 1.2, innerWidth / 2, innerHeight / 2);
+  else if (e.key === "Escape") closePanel();
+  else if (active && (e.key === "ArrowRight" || e.key === "ArrowLeft")) { e.preventDefault(); stepBy(e.key === "ArrowRight" ? 1 : -1); }
+});
+document.getElementById("zin").onclick = () => zoomAt(1.25, innerWidth / 2, innerHeight / 2);
+document.getElementById("zout").onclick = () => zoomAt(0.8, innerWidth / 2, innerHeight / 2);
+document.getElementById("zfit").onclick = fitAll;
+
+/* ---------- Pestañas ---------- */
+const tabs = document.getElementById("tabs");
+const tm = document.createElement("button"); tm.type = "button"; tm.className = "tab mapa"; tm.textContent = "Mapa"; tm.onclick = fitAll; tabs.appendChild(tm);
+FRAMES.forEach(f => { const b = document.createElement("button"); b.type = "button"; b.className = "tab"; b.dataset.f = f.id; b.innerHTML = `<i style="background:${f.color}"></i>${esc(f.tab)}`; b.onclick = () => goFrame(f.id); tabs.appendChild(b); });
+function markTab() {
+  if (cam.s < 0.3) { tabs.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-current", b.classList.contains("mapa") ? "true" : "false")); return; }
+  const cx = (innerWidth / 2 - cam.x) / cam.s, cy = (innerHeight / 2 - cam.y) / cam.s;
+  let cur = FRAMES[0].id, best = Infinity;
+  FRAMES.forEach(f => { if (f.h == null) return; const dx = Math.max(f.x - cx, 0, cx - f.x - FW), dy = Math.max(f.y - cy, 0, cy - f.y - f.h), d = dx * dx + dy * dy; if (d < best) { best = d; cur = f.id; } });
+  tabs.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-current", b.dataset.f === cur ? "true" : "false"));
+}
+
+/* ---------- Panel ---------- */
+const panel = document.getElementById("panel");
+let active = null;
+function exHtml(ex, i) {
+  let inner;
+  if (ex.type === "wa" && ex.split) inner = `<div class="bubbles">${ex.lines.map(x => `<div class="bubble"><p>${esc(x)}</p></div>`).join("")}</div>`;
+  else if (ex.type === "wa") inner = `<div class="bubble">${ex.lines.map(x => `<p>${esc(x)}</p>`).join("")}</div>`;
+  else if (ex.type === "call" || ex.type === "closer") inner = `<div class="call${ex.type === "closer" ? " closer" : ""}">${ex.lines.map(([w, s]) => `<p><span class="w${["SDR", "Closer", "Manu"].includes(w) ? "" : " l"}">${esc(w)}:</span> ${esc(s)}</p>`).join("")}</div>`;
+  else inner = `<div class="notebox">${ex.lines.map(x => `<p>${esc(x)}</p>`).join("")}</div>`;
+  const lab = { wa: "WhatsApp", call: "Llamada", closer: "Llamada de venta", note: "Ejemplo" }[ex.type];
+  const cp = ex.type === "note" ? "" : `<button class="copy" type="button" data-i="${i}">Copiar</button>`;
+  return `<div class="ex"><div class="exh"><span>${lab} · ${esc(ex.head)}</span>${cp}</div>${inner}</div>`;
+}
+const viewable = n => ((n.t === "step" || n.t === "dec") && (n.ex || n.branches || n.rule)) || !!n.doc;
+function seqOf(f) { return f.nodes.filter(viewable).map(n => n.id); }
+function stepBy(d) { const n = byId[active]; const q = seqOf(n.frame); const i = q.indexOf(active) + d; if (i >= 0 && i < q.length) openPanel(q[i], true); }
+function reveal(id) {
+  if (innerWidth <= 720) return;
+  const b = box(id), availW = innerWidth - panelW();
+  const sx = b.x * cam.s + cam.x, sy = b.y * cam.s + cam.y, sw = b.w * cam.s, sh = b.h * cam.s;
+  if (sx < 16 || sx + sw > availW - 16 || sy < 90 || sy + sh > innerHeight - 20) {
+    const sc = Math.max(cam.s, 0.6);
+    flyTo({ s: sc, x: availW / 2 - (b.x + b.w / 2) * sc, y: innerHeight / 2 - (b.y + b.h / 2) * sc });
+  }
+}
+function wireCopy(body, n) {
+  body.querySelectorAll(".copy[data-i]").forEach(b => b.addEventListener("click", () => {
+    const ex = n.ex[+b.dataset.i];
+    const text = ex.lines.map(x => Array.isArray(x) ? `${x[0]}: ${x[1]}` : x).join("\n\n");
+    const done = ok => { b.textContent = ok ? "Copiado" : "Seleccioná y copiá"; setTimeout(() => b.textContent = "Copiar", 1600); };
+    const sel = () => { const el = b.closest(".ex").querySelector(".bubbles,.bubble,.call"); const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+    try { navigator.clipboard.writeText(text).then(() => done(true), () => { sel(); done(false); }); } catch (_) { sel(); done(false); }
+  }));
+}
+function panelW() { return innerWidth <= 720 ? 0 : (document.body.classList.contains("panel-wide") ? 682 : 442); }
+function docBlock(x) {
+  if (x.p) return `<p>${esc(x.p)}</p>`;
+  if (x.h4) return `<h4>${esc(x.h4)}</h4>`;
+  if (x.kv) return `<p class="kv"><b>${esc(x.kv[0])}:</b> ${esc(x.kv[1])}</p>`;
+  if (x.ul) return `<ul>${x.ul.map(i => `<li>${esc(i)}</li>`).join("")}</ul>`;
+  if (x.ol) return `<ol>${x.ol.map(i => `<li>${esc(i)}</li>`).join("")}</ol>`;
+  if (x.rule) return `<div class="rule">${esc(x.rule)}</div>`;
+  if (x.say) return `<div class="call closer">${x.say.map(([w, t]) => `<p><span class="w${w === "Lead" ? " l" : ""}">${esc(w)}:</span> ${esc(t)}</p>`).join("")}</div>`;
+  if (x.t) return `<div class="dtab"><table><thead><tr>${x.t.h.map(c => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${x.t.r.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  return "";
+}
+function docHtml(d) {
+  return `<p class="dsub">${esc(d.sub)}</p><div class="dtools"><span>${d.secs.length} secciones · «Closer» es Manu o el closer</span><button type="button" class="copy" id="dall">Abrir todo</button></div>` +
+    d.secs.map(s => `<details class="dsec"${s.open ? " open" : ""}><summary>${esc(s.h)}</summary><div class="db">${s.b.map(docBlock).join("")}</div></details>`).join("");
+}
+function openPanel(id, fromNav) {
+  const n = byId[id];
+  document.body.classList.toggle("panel-wide", !!n.doc && innerWidth > 720);
+  if (active) byId[active].el.classList.remove("active");
+  active = id; n.el.classList.add("active");
+  document.getElementById("pfase").textContent = `${n.frame.chip} · ${n.frame.title}`;
+  document.getElementById("pfase").style.color = n.frame.color;
+  document.getElementById("ptitle").textContent = n.t === "dec" || n.doc ? n.title : `${n.n} · ${n.title}`;
+  const kind = n.t === "dec" ? `<span class="pill no" style="background:var(--dec-bg);color:var(--dec-ico)">Decisión</span>` : `<span class="badge k-${n.k}">${KIND[n.k]}</span>`;
+  let h = `<div class="kindrow">${kind}</div>`;
+  if (n.d) h += `<section><h3>Qué se hace</h3><p>${esc(n.d)}</p></section>`;
+  if (n.branches) h += `<section><h3>Salidas</h3>${n.branches.map(([a, b], i) => `<div class="br"><span class="pill${i === 1 ? " no" : ""}">${esc(a)}</span><span>${esc(b)}</span></div>`).join("")}</section>`;
+  if (n.ex) {
+    const tabsH = n.ex.length > 1 ? `<div class="extabs" role="tablist">${n.ex.map((ex, i) => `<button type="button" class="extab" role="tab" data-t="${i}" aria-selected="${i === 0}" title="${esc(ex.head)}">${esc(ex.head)}</button>`).join("")}</div>` : "";
+    h += `<section><h3>Ejemplo con nuestro caso${n.ex.length > 1 ? ` · ${n.ex.length} variantes` : ""}</h3>${tabsH}<div id="exslot">${exHtml(n.ex[0], 0)}</div></section>`;
+  }
+  if (n.rule) h += `<section><h3>La regla</h3><div class="rule">${esc(n.rule)}</div></section>`;
+  if (n.doc) h = `<div class="kindrow"><span class="badge k-closer">${esc(n.lab)}</span></div>` + docHtml(n.doc);
+  const body = document.getElementById("pbody"); body.innerHTML = h; body.scrollTop = 0;
+  const dall = document.getElementById("dall");
+  if (dall) dall.onclick = () => { const ds = body.querySelectorAll(".dsec"), allOpen = [...ds].every(x => x.open); ds.forEach(x => x.open = !allOpen); dall.textContent = allOpen ? "Abrir todo" : "Cerrar todo"; };
+  wireCopy(body, n);
+  body.querySelectorAll(".extab").forEach(t => t.addEventListener("click", () => {
+    body.querySelectorAll(".extab").forEach(x => x.setAttribute("aria-selected", x === t ? "true" : "false"));
+    const slot = document.getElementById("exslot"); slot.innerHTML = exHtml(n.ex[+t.dataset.t], +t.dataset.t); wireCopy(slot, n);
+  }));
+  const q = seqOf(n.frame), i = q.indexOf(id);
+  document.getElementById("ppos").textContent = `${i + 1} de ${q.length} en esta fase`;
+  document.getElementById("pprev").disabled = i <= 0;
+  document.getElementById("pnext").disabled = i >= q.length - 1;
+  panel.hidden = false;
+  document.body.classList.add("panel-open");
+  reveal(id);
+}
+document.getElementById("pprev").onclick = () => stepBy(-1);
+document.getElementById("pnext").onclick = () => stepBy(1);
+
+/* ---------- Minimapa ---------- */
+const mmEl = document.getElementById("mm"); let mmSc = 1;
+function drawMini() {
+  mmSc = 216 / WW; const H = world.offsetHeight * mmSc;
+  mmEl.style.height = Math.max(40, H) + "px";
+  mmEl.innerHTML = FRAMES.map(f => `<div class="mf" style="left:${f.x * mmSc}px;top:${f.y * mmSc}px;width:${FW * mmSc}px;height:${f.h * mmSc}px;background:${f.color}"></div>`).join("") + `<div class="vw" id="mmv"></div>`;
+  updMini();
+}
+function updMini() {
+  const v = document.getElementById("mmv"); if (!v) return;
+  v.style.left = (-cam.x / cam.s) * mmSc + "px"; v.style.top = (-cam.y / cam.s) * mmSc + "px";
+  v.style.width = (innerWidth / cam.s) * mmSc + "px"; v.style.height = (innerHeight / cam.s) * mmSc + "px";
+  const cur = tabs.querySelector('.tab[aria-current="true"]'); document.getElementById("mmf").textContent = cur ? cur.textContent : "";
+}
+let mmDown = false;
+const mmMove = e => { const r = mmEl.getBoundingClientRect(); const wx = (e.clientX - r.left) / mmSc, wy = (e.clientY - r.top) / mmSc; cam.x = innerWidth / 2 - wx * cam.s; cam.y = innerHeight / 2 - wy * cam.s; apply(); };
+mmEl.addEventListener("pointerdown", e => { mmDown = true; try { mmEl.setPointerCapture(e.pointerId); } catch (_) {} mmMove(e); });
+mmEl.addEventListener("pointermove", e => { if (mmDown) mmMove(e); });
+mmEl.addEventListener("pointerup", () => { mmDown = false; });
+
+function closePanel() { panel.hidden = true; document.body.classList.remove("panel-open", "panel-wide"); if (active) { byId[active].el.classList.remove("active"); active = null; } }
+document.getElementById("pclose").onclick = closePanel;
+panel.addEventListener("pointerdown", e => e.stopPropagation());
+panel.addEventListener("wheel", e => e.stopPropagation(), { passive: true });
+
+/* ---------- Tema ---------- */
+const themeBtn = document.getElementById("themebtn");
+const isDark = () => { const t = document.documentElement.getAttribute("data-theme"); return t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches; };
+function syncThemeBtn() { const d = isDark(); document.getElementById("themelab").textContent = d ? "Modo claro" : "Modo oscuro"; themeBtn.setAttribute("aria-label", d ? "Cambiar a modo claro" : "Cambiar a modo oscuro"); }
+try { const saved = localStorage.getItem("mapa-ventas-tema"); if (saved === "dark" || saved === "light") document.documentElement.setAttribute("data-theme", saved); } catch (_) {}
+themeBtn.addEventListener("click", () => { const next = isDark() ? "light" : "dark"; document.documentElement.setAttribute("data-theme", next); try { localStorage.setItem("mapa-ventas-tema", next); } catch (_) {} syncThemeBtn(); });
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", syncThemeBtn);
+syncThemeBtn();
+
+/* ---------- Arranque ---------- */
+function boot() {
+  layout();
+  // abre en la Fase 01, con el lienzo libre
+  const f = FRAMES[0];
+  const t = innerWidth <= 720 ? { s: 0.55, x: 16 - 20 * 0.55, y: 130 - (f.y + 10) * 0.55 } : fitRect(f.x, f.y, FW, f.h, 24);
+  Object.assign(cam, t); apply();
+}
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(boot); else boot();
+{ const hintEl = document.querySelector(".hint"); let hintT = null; const hideHint = () => { if (!hintEl || hintT) return; hintT = setTimeout(() => hintEl.classList.add("gone"), 2500); }; ["wheel", "pointerdown", "keydown"].forEach(ev => addEventListener(ev, hideHint, { once: true, passive: true })); }
+addEventListener("resize", () => { layout(); apply(); });
+</script>
