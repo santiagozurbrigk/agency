@@ -405,7 +405,7 @@ def construir(carpeta, video, variante='apertura1'):
 
     pleno('claro', saltar=11, tam=44, en_titular=[0, 4],
           titular={'antes': 'lo mismo', 'clave': 'en Argentina'},
-          elementos=[{'clase': 'captura', 'en': 1, 'src': 'capturas/panel-manu.png', 'ancho': 700}])
+          elementos=[{'clase': 'captura', 'en': 1, 'src': 'capturas/panel-manu.png', 'ancho': 620}])
 
     # ====================== LOS NÚMEROS ======================
     pleno('claro', saltar=24, tam=42, en_titular=[0, 2],
@@ -428,10 +428,10 @@ def construir(carpeta, video, variante='apertura1'):
          't': {'clave': 'en Argentina sí se suscriben', 'bajada': 'al contrario de lo que se cree'}},
     ])
 
-    pleno('claro', saltar=13, tam=42, en_titular=[0, 1],
-          titular={'antes': 'suscriptos hoy', 'clave': 'y se quedan'},
-          dibujo={'clase': 'anillo', 'valor': '7,2%', 'en': 7, 'dur': 2.0},
-          elementos=[{'clase': 'cifra', 'en': 1, 'cifra': '3.943', 'bajada': 'clientes suscriptos'}])
+    pleno('claro', saltar=13, tam=42, en_titular=[0, 1, None, 6],
+          titular={'antes': 'tengo', 'clave': '3.943 suscriptos',
+                   'bajada': 'y la tasa de bajas es de'},
+          dibujo={'clase': 'anillo', 'valor': '7,2%', 'en': 7, 'dur': 2.0})
 
     pleno('claro', saltar=16, tam=44, en_titular=[0, 5],
           titular={'antes': 'un químico', 'clave': 'se termina y se repone'},
@@ -469,7 +469,7 @@ def construir(carpeta, video, variante='apertura1'):
     pleno('claro', saltar=18, tam=42, en_titular=[0, 5],
           titular={'antes': 'sin winner', 'clave': 'en un solo día'},
           dibujo={'clase': 'captura', 'en': 1, 'dur': 1.4,
-                  'src': 'capturas/10.4M-32.5.png', 'ancho': 760})
+                  'src': 'capturas/10.4M-32.5.png', 'ancho': 540})
 
     # ====================== LA CLASE ======================
     pleno('claro', saltar=11, tam=44, en_titular=[0, 3],

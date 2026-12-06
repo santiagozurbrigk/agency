@@ -240,28 +240,35 @@ export const TarjetaNum: React.FC<{
 };
 
 /** Tarjeta de cifra, la que se va acumulando mientras Manu habla. */
-export const TarjetaCifra: React.FC<{cifra: string; bajada?: string; ap: number; cuenta?: number}> = ({
+export const TarjetaCifra: React.FC<{cifra: string; bajada?: string; ap: number; cuenta?: number;
+  grande?: boolean}> = ({
   cifra,
   bajada,
   ap,
   cuenta,
+  grande,
 }) => (
   <div
     style={{
       opacity: ap,
       transform: `translateX(${interpolate(ap, [0, 1], [72, 0])}px) scale(${interpolate(ap, [0, 1], [0.84, 1])})`,
       background: 'rgba(255,255,255,.96)',
-      borderRadius: 14,
-      padding: '12px 20px',
-      boxShadow: '0 14px 36px rgba(70,30,10,.26)',
+      borderRadius: grande ? 22 : 14,
+      padding: grande ? '28px 52px' : '12px 20px',
+      boxShadow: grande ? '0 22px 54px rgba(130,70,40,.2)' : '0 14px 36px rgba(70,30,10,.26)',
+      border: grande ? `2px solid rgba(228,102,43,.2)` : 'none',
       fontFamily: TIPO,
-      textAlign: 'right',
+      textAlign: grande ? 'center' : 'right',
     }}
   >
-    <div style={{fontSize: 34, fontWeight: 800, letterSpacing: '-0.03em', color: '#15110f'}}>
+    <div style={{fontSize: grande ? 96 : 34, fontWeight: 800, letterSpacing: '-0.04em',
+                 lineHeight: 1, color: grande ? NARANJA : '#15110f'}}>
       <Contador valor={cifra} p={cuenta ?? 1} />
     </div>
-    {bajada ? <div style={{fontSize: 14, fontWeight: 500, color: '#9a928c'}}>{bajada}</div> : null}
+    {bajada ? (
+      <div style={{fontSize: grande ? 22 : 14, fontWeight: grande ? 600 : 500,
+                   marginTop: grande ? 10 : 0, color: grande ? GRIS : '#9a928c'}}>{bajada}</div>
+    ) : null}
   </div>
 );
 
@@ -729,7 +736,7 @@ export const Contraste: React.FC<{
  *  nuevos. Es el gráfico central de la VSL, así que los bloques entran uno por
  *  uno de abajo hacia arriba, mes por mes. */
 export const Bola: React.FC<{meses: number; ap: number; f: number}> = ({meses, ap, f}) => {
-  const altoBloque = 34, hueco = 5, anchoCol = 104, sep = 26;
+  const altoBloque = 42, hueco = 6, anchoCol = 124, sep = 30;
   const total = meses * (altoBloque + hueco);
   // cuantos bloques hay en total, para repartir el avance entre todos
   const bloques = (meses * (meses + 1)) / 2;
@@ -825,30 +832,46 @@ export const Piso: React.FC<{ap: number; f: number}> = ({ap, f}) => {
 /** Dos vías que corren a la vez: lo que ya tenés arriba, la suscripción abajo.
  *  Ilustra «no rompés nada, lo implementás en paralelo». */
 export const Paralelo: React.FC<{ap: number; f: number}> = ({ap, f}) => {
-  const W = 700;
   const vias = [
-    {t: 'tu compra única', sub: 'sigue corriendo igual', bueno: false},
-    {t: 'suscripción', sub: 'se suma en paralelo', bueno: true},
+    {t: 'tu compra única', sub: 'sigue corriendo igual', bueno: false, icono: 'producto'},
+    {t: 'suscripción', sub: 'se suma en paralelo', bueno: true, icono: 'suscripcion'},
   ];
+  const LARGO = 470;
   return (
-    <div style={{display: 'flex', flexDirection: 'column', gap: 30}}>
+    <div style={{display: 'flex', flexDirection: 'column', gap: 26}}>
       {vias.map((v, i) => {
         const p = Math.max(0, Math.min(1, ap * 2.2 - i * 1.1));
+        const col = v.bueno ? NARANJA : GRIS;
         return (
-          <div key={i} style={{display: 'flex', alignItems: 'center', gap: 18, opacity: p,
-                               transform: `translateX(${(1 - p) * (i ? 34 : -34)}px)`}}>
-            <div style={{...flota(f, i, 2.4, 120), width: 212, textAlign: 'right'}}>
-              <div style={{fontFamily: TIPO, fontSize: 22, fontWeight: 750, letterSpacing: '-0.02em',
-                           color: v.bueno ? NARANJA : GRIS}}>{v.t}</div>
-              <div style={{fontFamily: TIPO, fontSize: 15, fontWeight: 500, color: GRIS}}>{v.sub}</div>
+          <div key={i} style={{display: 'flex', alignItems: 'center', gap: 20, opacity: p,
+                               transform: `translateX(${(1 - p) * (i ? 40 : -40)}px)`}}>
+            <div style={{...flota(f, i, 2.4, 120), display: 'flex', alignItems: 'center', gap: 14,
+                         background: '#fff', borderRadius: 18, padding: '16px 24px', minWidth: 268,
+                         border: v.bueno ? `2px solid ${NARANJA}` : '1px solid rgba(21,17,15,.1)',
+                         boxShadow: v.bueno ? '0 16px 40px rgba(228,102,43,.2)'
+                                            : '0 12px 30px rgba(130,70,40,.1)'}}>
+              <Icono nombre={v.icono} color={col} tam={40} />
+              <div>
+                <div style={{fontFamily: TIPO, fontSize: 25, fontWeight: 780,
+                             letterSpacing: '-0.02em', color: col, lineHeight: 1.1}}>{v.t}</div>
+                <div style={{fontFamily: TIPO, fontSize: 16, fontWeight: 500, color: GRIS}}>{v.sub}</div>
+              </div>
             </div>
-            <svg width={W - 212} height={34} style={{overflow: 'visible'}}>
-              <line x1={0} y1={17} x2={(W - 250) * p} y2={17}
-                    stroke={v.bueno ? NARANJA : 'rgba(21,17,15,.2)'}
-                    strokeWidth={v.bueno ? 5 : 3} strokeLinecap="round"
-                    strokeDasharray={v.bueno ? undefined : '2 9'} />
-              <path d={`M ${(W - 250) * p} 6 l 13 11 l -13 11`} fill="none"
-                    stroke={v.bueno ? NARANJA : 'rgba(21,17,15,.2)'} strokeWidth={3.4}
+            {/* la via: una pista con su relleno, no una linea fina */}
+            <div style={{position: 'relative', width: LARGO, height: 30,
+                         borderRadius: 999, background: 'rgba(21,17,15,.06)', overflow: 'hidden'}}>
+              <div style={{position: 'absolute', inset: 0, width: `${p * 100}%`,
+                           borderRadius: 999,
+                           background: v.bueno ? NARANJA : 'rgba(21,17,15,.2)'}} />
+              {/* los tramos, para que se vea que avanza */}
+              {[0, 1, 2, 3, 4].map((j) => (
+                <div key={j} style={{position: 'absolute', top: 0, bottom: 0,
+                                     left: `${12 + j * 19}%`, width: 3,
+                                     background: 'rgba(255,255,255,.55)'}} />
+              ))}
+            </div>
+            <svg width={30} height={30} style={{flexShrink: 0}}>
+              <path d="M 6 5 l 12 10 l -12 10" fill="none" stroke={col} strokeWidth={4}
                     strokeLinecap="round" strokeLinejoin="round" opacity={p} />
             </svg>
           </div>
@@ -879,7 +902,7 @@ export const Trio: React.FC<{
             <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between'}}>
               <Icono nombre={it.icono} color={NARANJA} tam={44} />
               <div style={{fontFamily: TIPO, fontSize: 46, fontWeight: 800, letterSpacing: '-0.04em',
-                           color: 'rgba(228,102,43,.2)', lineHeight: 1}}>{i + 1}</div>
+                           color: 'rgba(228,102,43,.34)', lineHeight: 1}}>{i + 1}</div>
             </div>
             <div style={{fontFamily: TIPO, fontSize: 23, fontWeight: 750, letterSpacing: '-0.02em',
                          color: TINTA, lineHeight: 1.2}}>{it.titulo}</div>
@@ -953,7 +976,9 @@ export const Salto: React.FC<{
             <Contador valor={d.cifra} p={p} />
           </div>
           <div style={{
-            width: 150, height: (d.valor / max) * alto * p, borderRadius: '12px 12px 4px 4px',
+            // piso minimo: 5 contra 45 daba una barra de 30 px que no se veia
+            width: 150, height: Math.max(0.2, d.valor / max) * alto * p,
+            borderRadius: '12px 12px 4px 4px',
             background: bueno ? NARANJA : 'rgba(228,102,43,.18)',
             border: bueno ? 'none' : '1.5px solid rgba(228,102,43,.4)',
             boxShadow: bueno ? '0 12px 30px rgba(228,102,43,.3)' : 'none',
@@ -981,6 +1006,17 @@ export const Rueda: React.FC<{ap: number; f: number}> = ({ap, f}) => {
                   strokeLinecap="round" strokeDasharray={largo}
                   strokeDashoffset={largo * (1 - ap)}
                   transform={`rotate(-90 ${C} ${C})`} />
+          {/* la punta, que sin ella el circulo no se leia como una vuelta */}
+          {(() => {
+            const a = (-90 + 360 * ap) * Math.PI / 180;
+            const x = C + Math.cos(a) * R, y = C + Math.sin(a) * R;
+            return (
+              <path d="M -11 -11 L 0 0 L -11 11" fill="none" stroke={NARANJA}
+                    strokeWidth={9} strokeLinecap="round" strokeLinejoin="round"
+                    opacity={Math.min(1, ap * 6)}
+                    transform={`translate(${x} ${y}) rotate(${(-90 + 360 * ap) + 90})`} />
+            );
+          })()}
         </svg>
         {vueltas.map((t, i) => {
           const a = (-90 + i * 90) * Math.PI / 180;

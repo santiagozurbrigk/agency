@@ -100,10 +100,14 @@ const Pieza: React.FC<{e: Elemento; t: number; sobre: boolean; fondo: Fondo; i?:
   if (e.clase === 'cifra') {
     // la cifra no aparece hecha: cuenta desde cero en tres cuartos de segundo
     return <div style={vivo}><TarjetaCifra cifra={e.cifra} bajada={e.bajada} ap={ap(e.desde)}
+                         grande={!sobre}
                          cuenta={curvas.salida(avance(t, e.desde, 0.75))} /></div>;
   }
   if (e.clase === 'captura') {
-    return <Captura src={staticFile(e.src)} ancho={e.ancho ?? 460} ap={ap(e.desde)} f={f} i={i} />;
+    // a pantalla completa la banda del dibujo da 345 px de alto: una captura de
+    // 760 de ancho mide 550 y se comia el titular
+    return <Captura src={staticFile(e.src)} ancho={e.ancho ?? (sobre ? 460 : 520)}
+                    ap={ap(e.desde)} f={f} i={i} />;
   }
   if (e.clase === 'check') {
     return <Checklist items={e.items.map((i) => ({texto: i.texto, ap: ap(i.desde)}))} />;
@@ -206,7 +210,7 @@ const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: numb
               {d.clase === 'salto' ? <Salto de={d.de} a={d.a} ap={ap} f={f} /> : null}
               {d.clase === 'rueda' ? <Rueda ap={ap} f={f} /> : null}
               {d.clase === 'captura'
-                ? <Captura src={staticFile(d.src)} ancho={d.ancho ?? 760} ap={ap} f={f} />
+                ? <Captura src={staticFile(d.src)} ancho={d.ancho ?? 520} ap={ap} f={f} />
                 : null}
             </div>
           ) : null}
