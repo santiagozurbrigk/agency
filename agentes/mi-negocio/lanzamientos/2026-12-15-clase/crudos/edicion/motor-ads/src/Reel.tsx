@@ -9,6 +9,7 @@ import {
   Sequence,
   continueRender,
   delayRender,
+  spring,
   staticFile,
   useCurrentFrame,
   useVideoConfig,
@@ -51,6 +52,10 @@ export type ReelProps = {
   lineas: Linea[];
   hook: {texto: string; desde: number; hasta: number} | null;
   cta: {texto: string; desde: number} | null;
+  /** la placa del final: «15 de Diciembre» y la flecha al boton */
+  cierre?: {texto: string; desde: number} | null;
+  /** hasta donde habla; despues solo va la placa */
+  duracionVoz?: number;
   graficos?: Grafico[];
   estilo: Estilo;
 };
@@ -197,6 +202,58 @@ const Subtitulo: React.FC<{p: ReelProps; t: number; plano: Plano['plano']}> = ({
   );
 };
 
+/** La placa del cierre: «15 de Diciembre» en naranja y una flecha hacia el
+ *  boton. Va sobre el fondo de marca, tapando todo, porque la voz ya termino.
+ *  Entra con un golpe corto y la flecha late despacio, para empujar al tap. */
+const Cierre: React.FC<{p: ReelProps; t: number}> = ({p, t}) => {
+  const {fps} = useVideoConfig();
+  const e = p.estilo;
+  const desde = p.cierre!.desde;
+  const ap = spring({frame: (t - desde) * fps, fps, config: {damping: 16, mass: 1, stiffness: 110}});
+  // la flecha late: baja y vuelve, una vez por segundo
+  const late = Math.sin((t - desde) * Math.PI * 2) * 10;
+  return (
+    <AbsoluteFill
+      style={{
+        background: e.split.fondo,
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        justifyContent: 'center',
+        gap: 56,
+        opacity: Math.min(1, (t - desde) * 8),
+      }}
+    >
+      <div
+        style={{
+          fontFamily: e.cta.fuente,
+          fontSize: e.cta.tamano,
+          fontWeight: 800,
+          lineHeight: 1.02,
+          letterSpacing: '-0.04em',
+          color: e.cta.color,
+          textAlign: 'center',
+          padding: '0 60px',
+          textShadow: `0 0 ${60}px ${hexA(e.cta.color, 0.55)}`,
+          transform: `scale(${0.88 + 0.12 * ap})`,
+        }}
+      >
+        {p.cierre!.texto}
+      </div>
+      <svg width={150} height={190} style={{transform: `translateY(${late}px)`, opacity: ap}}>
+        <path
+          d="M75 10 V150 M22 100 L75 155 L128 100"
+          fill="none"
+          stroke={e.cta.color}
+          strokeWidth={16}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    </AbsoluteFill>
+  );
+};
+
 export const Reel: React.FC<ReelProps> = (p) => {
   const frame = useCurrentFrame();
   const {fps, width: W, height: H} = useVideoConfig();
@@ -213,7 +270,8 @@ export const Reel: React.FC<ReelProps> = (p) => {
   const z = p.zooms.find((x) => t >= x.t0 && t < x.t1);
   const zoom = z ? z.zoom : 1;
   const mitad = H / 2;
-  const enCta = p.cta && t >= p.cta.desde;
+  // el cta de texto no se mete en la placa del cierre
+  const enCta = p.cta && t >= p.cta.desde && t < (p.duracionVoz ?? Infinity);
 
   return (
     <AbsoluteFill style={{background: e.split.fondo}}>
@@ -237,6 +295,8 @@ export const Reel: React.FC<ReelProps> = (p) => {
       </AbsoluteFill>
 
       <Graficos graficos={graficos} t={t} G={G} W={W} H={H} />
+
+      {p.cierre && t >= p.cierre.desde ? <Cierre p={p} t={t} /> : null}
 
       {p.hook && t >= p.hook.desde && t < p.hook.hasta && (
         <div style={{position: 'absolute', left: 0, right: 0, top: `${e.hook.posicionY * 100}%`, display: 'flex', justifyContent: 'center'}}>

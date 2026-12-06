@@ -35,7 +35,13 @@ const segmentos = ed.segmentos.map((s) => {
   reloj += s.out - s.in;
   return seg;
 });
-const duracion = +reloj.toFixed(3);
+// La placa de cierre. El guion la pide en los 22: «15 de Diciembre» grande en
+// naranja y una flecha hacia el boton. Ademas los anuncios cortaban 0,1 s
+// despues de la ultima palabra, y en varios el audio seguia sonando en el
+// ultimo cuadro, asi que el final se sentia cortado. La placa da ese aire.
+const CIERRE = 1.8;
+const duracionVoz = +reloj.toFixed(3);
+const duracion = +(duracionVoz + CIERRE).toFixed(3);
 
 // 2. Las palabras que quedaron, en el tiempo del video editado.
 const quedan = [];
@@ -155,7 +161,8 @@ quedan.forEach((w, k) => {
 cerrar();
 for (let k = 0; k < lineas.length - 1; k++) lineas[k].t1 = Math.min(lineas[k].t1, lineas[k + 1].t0);
 
-const props = {toma: ed.toma, duracion, segmentos, planos, zooms, lineas, hook, cta, graficos, estilo};
+const cierre = {texto: ed.cierre?.texto ?? "15 de Diciembre", desde: duracionVoz};
+const props = {toma: ed.toma, duracion, duracionVoz, segmentos, planos, zooms, lineas, hook, cta, cierre, graficos, estilo};
 const dirRender = path.join(carpeta, ".render");
 fs.mkdirSync(dirRender, {recursive: true});
 const fprops = path.join(dirRender, "props.json");
