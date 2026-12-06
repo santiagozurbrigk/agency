@@ -25,6 +25,30 @@ if (!fs.existsSync(path.join(MOTOR, "node_modules", "remotion"))) fallar("El mot
 const ed = leerJson(path.join(carpeta, "edicion.json"));
 const {palabras} = leerJson(path.join(carpeta, "palabras.json"));
 const estilo = leerEstilo();
+
+// Meta se reserva la franja de abajo del 9:16 para su propia interfaz: el boton
+// («Registrarse» en los anuncios de clientes potenciales), el texto del
+// anuncio, los iconos y la atribucion del audio. Lo que caiga ahi queda tapado.
+// La guia de Meta pide dejar libre el 35% de abajo, o sea todo lo que pase de
+// los 1248 px de 1920.
+//
+// El subtitulo se posiciona por su CENTRO, asi que el limite no es 0,65: hay
+// que descontarle media altura del bloque. Con 66 px de tipografia, dos lineas
+// en el peor caso y el borde, el centro no puede pasar de ~0,59.
+const BANDA_META = 0.35;
+const MARGEN = 0.015;
+{
+  const sub = estilo.subtitulos;
+  const altoBloque = sub.tamano * 1.15 * 2 + (sub.grosorBorde || 0) * 2;
+  const yMax = +(1 - BANDA_META - altoBloque / 2 / 1920 - MARGEN).toFixed(3);
+  for (const k of ["posicionCam", "posicionSplit"]) {
+    if (sub[k] > yMax) {
+      console.error(`  subtitulos: ${k} ${sub[k]} cae en la franja de Meta, lo subo a ${yMax}`);
+      sub[k] = yMax;
+    }
+  }
+  estilo.subtitulos.yMaxMeta = yMax;
+}
 if (!fs.existsSync(path.join(carpeta, ed.toma))) fallar(`No encuentro la toma ${ed.toma} en la carpeta`);
 
 // 1. Los tramos pegados uno atrás del otro.
@@ -194,7 +218,16 @@ for (let k = 0; k < lineas.length - 1; k++) lineas[k].t1 = Math.min(lineas[k].t1
 
 const cierre = {texto: ed.cierre?.texto ?? "15 de Diciembre", desde: duracionVoz};
 const props = {toma: ed.toma, duracion, duracionVoz, segmentos, planos, zooms, lineas, hook, cta, cierre,
-  grises: ed.grises || [], subtitulosEn: ed.subtitulosEn || [], graficos, estilo};
+  grises: ed.grises || [],
+  // los corrimientos por anuncio tambien respetan la franja de Meta
+  subtitulosEn: (ed.subtitulosEn || []).map((x) => {
+    if (x.y > estilo.subtitulos.yMaxMeta) {
+      console.error(`  subtitulos: el corrimiento a ${x.y} cae en la franja de Meta, lo subo a ${estilo.subtitulos.yMaxMeta}`);
+      return {...x, y: estilo.subtitulos.yMaxMeta};
+    }
+    return x;
+  }),
+  graficos, estilo};
 const dirRender = path.join(carpeta, ".render");
 fs.mkdirSync(dirRender, {recursive: true});
 const fprops = path.join(dirRender, "props.json");
