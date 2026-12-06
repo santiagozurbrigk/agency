@@ -2,213 +2,196 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mapa de landings 15/12</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
 <style>
-/* VOICE work: un plano de referencia para el equipo de ads, denso y exacto
-   IDEA el mapa de líneas de un subte: cada avatar es una estación, cada landing una línea, cada versión un andén
-   PICTURE el recorrido avatar → anuncios → landing → 3 versiones, con las líneas dibujadas entre columnas
-   COLOUR blanco, tinta casi negra, naranja Génesis para Lite, azul para OS
-   TYPE Inter Tight 800 + Inter
-   LAYOUT laptop: 3 columnas unidas por líneas; teléfono: cada landing apilada como una lista de paradas */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#16171a,#eceef2);--mute:light-dark(#5d6470,#9aa1ad);--line:light-dark(#e3e6eb,#2a2d33);--card:light-dark(#ffffff,#181a1e);--soft:light-dark(#f5f6f8,#1a1c20);--lite:#F26A1B;--liteS:light-dark(#fff1e8,#2e1d12);--os:light-dark(#2457e6,#6b93ff);--osS:light-dark(#eaf0ff,#141d33)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
-h1{font-size:clamp(32px,4.6vw,48px);font-weight:800;text-wrap:balance;max-width:20ch}
-h2{font-size:clamp(24px,3vw,32px);font-weight:800;margin-bottom:6px}
-h3{font-size:19px;font-weight:700}
-p{margin:0}
-a{color:inherit}
-.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
-.in{max-width:1240px;margin:0 auto}
-.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end;padding-bottom:12px}
-.lead{color:var(--mute);font-size:17px;max-width:60ch;margin-top:12px}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink)}
-.facts div{padding:10px 12px 0 0}
-.facts b{display:block;font:800 30px/1.1 "Inter Tight",sans-serif}
-.facts span{color:var(--mute);font-size:14px}
-/* el mapa */
-.map{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.8fr) minmax(0,1.25fr);column-gap:clamp(36px,6vw,90px);row-gap:22px;margin-top:28px}
-.map>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
-.colh{font-size:14px;font-weight:600;color:var(--mute);padding-bottom:2px;border-bottom:1px solid var(--line)}
-.stack{display:grid;gap:12px;align-content:center;position:relative;z-index:1}
-.av{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:10px;padding:12px 14px}
-.av h3{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
-.av h3 small{font:600 13px Inter,sans-serif;color:var(--c)}
-.av p{font-size:14px;color:var(--mute);margin-top:3px}
-.ads{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
-.ads span{font:600 12.5px/1 Inter,sans-serif;padding:5px 7px;border-radius:5px;background:var(--s);color:var(--ink);white-space:nowrap}
-.hub{background:var(--c);color:#fff;border-radius:14px;padding:16px;text-align:left}
-.hub small{display:block;font-size:13px;opacity:.9}
-.hub h3{font-size:22px;margin:2px 0 6px;color:#fff}
-.hub code{display:inline-block;font:700 17px/1.2 "Inter Tight",sans-serif;background:rgba(255,255,255,.18);padding:6px 9px;border-radius:7px;overflow-wrap:anywhere}
-.hub p{font-size:13.5px;margin-top:8px;opacity:.95}
-.ver{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:start}
-.ver .id{grid-row:span 2;width:40px;height:40px;border-radius:50%;border:4px solid var(--c);display:grid;place-items:center;font:800 15px "Inter Tight",sans-serif;background:var(--bg)}
-.ver .hl{font-size:14.5px;line-height:1.4}
-.ver .hl b{color:var(--c)}
-.ver .tst{font-size:13px;color:var(--mute)}
-.main{font:600 11.5px Inter,sans-serif;background:var(--s);color:var(--c);padding:2px 6px;border-radius:4px;margin-left:4px;white-space:nowrap}
-.gap{height:8px}
-.ver{grid-template-columns:auto minmax(0,1fr) 62px}
-.ver .hl,.ver .tst{grid-column:2}
-.ver .th{grid-row:span 2;grid-column:3;width:62px;height:96px;object-fit:cover;object-position:top;border-radius:8px;border:2px solid var(--line);cursor:zoom-in;background:var(--soft)}
-.phone{display:block;width:100%;border:7px solid var(--ink);border-radius:26px;overflow:hidden;background:var(--soft);cursor:zoom-in;padding:0}
+/* Mismo lenguaje que el «Mapa de ventas Génesis»: tablero infinito punteado, un marco por sección,
+   pestañas arriba, zoom y minimapa abajo, panel con el detalle a la derecha.
+   Marcos: 01 Landing Lite · 02 Landing OS · 03 Qué cambia entre las dos · 04 Después del registro.
+   Cada versión es un nodo con su captura real en el celular; al tocarlo se abre el panel con el texto y el link. */
+:root{color-scheme:light;
+ --board:#f2f0eb;--dot:#d8d3c8;--frame:#fff;--ink:#1b1c1e;--muted:#6c6b66;--line:#e2ded4;--edge:#2a2b2d;
+ --lite:#e8590c;--os:#3b5bdb;--all:#475569;--team:#0f766e;
+ --note-bg:#fbf5e2;--note-line:#d9a72b;--note-ink:#8a6100;--note-text:#5c4a12;--note-border:#ecd9a6;
+ --surface:#fff;--soft:#f2f0eb;--on-ink:#fff;--sh1:rgba(27,28,30,.08);--sh2:rgba(27,28,30,.16);--vw-bg:rgba(27,28,30,.06);--veil:rgba(255,255,255,.92);
+ --font-display:"Bricolage Grotesque","Avenir Next","Segoe UI",sans-serif;--font-body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;--font-mono:"JetBrains Mono",Menlo,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--board:#121417;--dot:#2b2f35;--frame:#1b1e23;--ink:#ecebe7;--muted:#9d9b95;--line:#30343a;--edge:#bdbab3;--lite:#ff8f4a;--os:#7392ff;--all:#a3b1c2;--team:#2dd4bf;--note-bg:#2f2711;--note-ink:#f0c75e;--note-text:#f1e2b8;--note-border:#4a3d17;--surface:#1b1e23;--soft:#24282e;--on-ink:#121417;--sh1:rgba(0,0,0,.35);--sh2:rgba(0,0,0,.55);--vw-bg:rgba(236,235,231,.08);--veil:rgba(27,30,35,.93)}}
+:root[data-theme=dark]{color-scheme:dark;--board:#121417;--dot:#2b2f35;--frame:#1b1e23;--ink:#ecebe7;--muted:#9d9b95;--line:#30343a;--edge:#bdbab3;--lite:#ff8f4a;--os:#7392ff;--all:#a3b1c2;--team:#2dd4bf;--note-bg:#2f2711;--note-ink:#f0c75e;--note-text:#f1e2b8;--note-border:#4a3d17;--surface:#1b1e23;--soft:#24282e;--on-ink:#121417;--sh1:rgba(0,0,0,.35);--sh2:rgba(0,0,0,.55);--vw-bg:rgba(236,235,231,.08);--veil:rgba(27,30,35,.93)}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--board);color:var(--ink);font:14px/1.45 var(--font-body);overflow:hidden}
+button{font:inherit;color:inherit}
+#viewport{position:fixed;inset:0;overflow:hidden;cursor:grab;touch-action:none;background-color:var(--board);background-image:radial-gradient(var(--dot) 1.2px,transparent 1.3px);background-size:22px 22px;user-select:none;-webkit-user-select:none}
+#viewport.dragging{cursor:grabbing}
+#world{position:absolute;left:0;top:0;transform-origin:0 0}
+#edges{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;z-index:1}
+/* barra */
+.topbar{position:fixed;left:16px;right:16px;top:calc(14px + env(safe-area-inset-top,0px));display:flex;gap:10px;flex-wrap:wrap;pointer-events:none;z-index:5}
+.brand,.tabs,.legend{pointer-events:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 2px 10px var(--sh1)}
+.brand{display:flex;align-items:center;gap:10px;padding:8px 14px 8px 10px}
+.logo{width:30px;height:30px;border-radius:8px;background:var(--lite);color:#fff;display:grid;place-items:center;font:800 15px var(--font-display)}
+.brand b{display:block;font-size:14px}
+.brand small{display:block;font:9.5px var(--font-mono);letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.tabs{display:flex;align-items:center;gap:2px;padding:4px;overflow-x:auto;max-width:100%;scrollbar-width:none}
+.tab{border:0;background:transparent;border-radius:8px;padding:7px 10px;font-size:13px;font-weight:500;white-space:nowrap;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:36px}
+.tab i{width:8px;height:8px;border-radius:50%}
+.tab:hover,.tab[aria-current=true]{background:var(--soft)}
+.tab[aria-current=true]{font-weight:700}
+.tab:focus-visible,.zoom button:focus-visible,.n:focus-visible,.copy:focus-visible,.close:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.legend{margin-left:auto;display:flex;gap:14px;align-items:center;padding:0 14px;font-size:12px;color:var(--muted);min-height:44px}
+.legend span{display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
+.legend i{width:10px;height:10px;border-radius:3px}
+@media (max-width:1500px){.legend{display:none}}
+/* controles */
+.zoom{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));display:grid;gap:8px;z-index:5}
+.zoom button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-size:18px;cursor:pointer;box-shadow:0 2px 8px var(--sh1)}
+.pct{font:10.5px var(--font-mono);text-align:center;color:var(--muted)}
+.hint{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font:10.5px var(--font-mono);letter-spacing:.06em;color:var(--muted);text-transform:uppercase;z-index:5;max-width:calc(100% - 100px);transition:opacity .4s}
+.hint.gone{opacity:0;pointer-events:none}
+.minimap{position:fixed;left:16px;bottom:calc(62px + env(safe-area-inset-bottom,0px));width:236px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 2px 10px var(--sh1);z-index:5;padding:8px 10px 10px;touch-action:none}
+.ml{font:9.5px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.mm{position:relative;width:216px;overflow:hidden;cursor:pointer;border-radius:6px;background:var(--board)}
+.mf{position:absolute;border-radius:2px;opacity:.8}
+.vw{position:absolute;border:2px solid var(--ink);border-radius:3px;background:var(--vw-bg);pointer-events:none}
+/* marcos */
+.frame{position:absolute;background:var(--frame);border:1px solid var(--line);border-radius:16px;box-shadow:0 4px 24px var(--sh1)}
+.frame::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:5px;border-radius:16px 16px 0 0;background:var(--fc)}
+.fhead{position:absolute;left:28px;top:26px;right:28px;display:flex;align-items:center;gap:16px;cursor:zoom-in}
+.fchip{font:13px var(--font-mono);letter-spacing:.14em;color:var(--fc);border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--surface);white-space:nowrap}
+.ftitle{font:800 30px var(--font-display);letter-spacing:-.01em}
+.fmeta{font-size:14px;color:var(--muted);margin-left:auto;text-align:right}
+.fsep{position:absolute;left:0;right:0;top:96px;border-top:1px solid var(--line)}
+.bigname{position:absolute;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;gap:30px;background:var(--veil);border-radius:16px;z-index:3;pointer-events:none;text-align:center;padding:60px}
+.bigname b{font:96px var(--font-mono);letter-spacing:.14em;color:var(--fc)}
+.bigname span{font:800 110px/1.02 var(--font-display);letter-spacing:-.02em;text-wrap:balance}
+#world.far .bigname{display:flex}
+#world.far .fhead{visibility:hidden}
+.board-title{position:absolute;left:0;top:0;width:3350px}
+.board-title h1{font:800 56px var(--font-display);margin:0;letter-spacing:-.02em}
+.board-title>p{margin:8px 0 0;font-size:18px;color:var(--muted);max-width:1000px;line-height:1.45}
+.stats{display:flex;gap:16px;margin-top:22px}
+.stat{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--sc);border-radius:14px;padding:14px 18px;width:330px}
+.stat .pt{font:11px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--sc)}
+.stat b{display:block;font:800 30px var(--font-display);margin:2px 0}
+.stat p{margin:0;color:var(--muted);font-size:14px}
+/* nodos */
+.n{position:absolute;border-radius:10px;font-size:12.5px;line-height:1.42;text-align:left;z-index:2}
+.n.click{cursor:pointer;transition:box-shadow .15s,transform .15s}
+.n.click:hover{box-shadow:0 0 0 2px var(--ink)}
+@media (prefers-reduced-motion:no-preference){.n.click:hover{transform:translateY(-2px)}}
+.n.active{box-shadow:0 0 0 2.5px var(--ink)!important}
+.av{width:360px;background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--c);padding:13px 15px;box-shadow:0 1px 3px var(--sh1)}
+.badge{display:inline-block;font:700 9.5px var(--font-mono);letter-spacing:.08em;border:1px solid currentColor;border-radius:999px;padding:1px 6px;margin-right:6px;vertical-align:1px;text-transform:uppercase;color:var(--c)}
+.tt{font-weight:700;font-size:15px}
+.dd{color:var(--muted);margin-top:5px;font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:9px}
+.chips span{font:700 10.5px var(--font-mono);border:1px solid var(--line);border-radius:6px;padding:3px 6px;background:var(--soft)}
+.start{width:150px;background:var(--ink);color:var(--on-ink);padding:14px 16px;font:700 11px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;text-align:center;box-shadow:0 2px 8px var(--sh2)}
+.hub{width:290px;background:var(--c);color:#fff;padding:16px 18px;box-shadow:0 4px 16px var(--sh2)}
+.hub .lab{font:700 10px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;opacity:.9}
+.hub .tt{font:800 26px/1.1 var(--font-display);margin:4px 0 10px}
+.hub code{display:inline-block;font:700 15px var(--font-mono);background:rgba(255,255,255,.2);border-radius:7px;padding:6px 9px}
+.hub p{margin:10px 0 0;font-size:13px;opacity:.95}
+.split{width:200px;background:var(--surface);border:1.5px dashed var(--c);padding:10px 12px;text-align:center}
+.split .lab{font:700 9.5px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
+.split p{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+.ver{width:320px;background:var(--surface);border:1px solid var(--line);padding:12px;box-shadow:0 1px 3px var(--sh1)}
+.vh{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.vid{width:38px;height:38px;border-radius:50%;border:4px solid var(--c);display:grid;place-items:center;font:800 14px var(--font-display);flex:none}
+.vh .lab{font:700 9.5px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.vh code{font:700 12px var(--font-mono);color:var(--muted);display:block}
+.main{margin-left:auto;font:700 9.5px var(--font-mono);letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--c);color:var(--c);border-radius:999px;padding:2px 7px}
+.vhl{font-size:13.5px;line-height:1.4;font-weight:600;min-height:57px}
+.vhl b{color:var(--c)}
+.phone{margin-top:10px;border:6px solid var(--ink);border-radius:24px;overflow:hidden;background:var(--soft)}
 .phone img{display:block;width:100%;height:auto}
-.vd{display:grid;grid-template-columns:170px minmax(0,1fr);gap:18px;align-items:start}
-.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:26px}
-.cmp .land>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
-.cmp figure{margin:0}
-.cmp figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
-.cmp .shot{display:block;width:100%;border:1px solid var(--line);border-radius:10px;overflow:hidden;padding:0;cursor:zoom-in;background:var(--soft)}
-.cmp .shot img{display:block;width:100%;height:auto}
-.zoom{position:fixed;inset:0;background:rgba(10,11,13,.86);display:none;place-items:center;z-index:9;padding:16px;overflow:auto}
-.zoom.on{display:grid}
-.zoom img{max-width:min(420px,100%);height:auto;border-radius:14px;margin:auto}
-.zoom button{position:fixed;top:12px;right:12px;min-width:44px;min-height:44px;border:0;border-radius:22px;background:#fff;color:#111;font:600 15px Inter,sans-serif;padding:0 14px;cursor:pointer}
-/* detalle */
-.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
-.land{border-top:6px solid var(--c);padding-top:14px}
-.land>p{color:var(--mute);margin:4px 0 14px}
-.vd{border-bottom:1px solid var(--line);padding:14px 0}
-.vd:last-of-type{border-bottom:0}
-.vd .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
-.vd .row strong{font:800 18px "Inter Tight",sans-serif;color:var(--c)}
-.vd .h{font-weight:600;font-size:16px;line-height:1.4}
-.vd .s{color:var(--mute);font-size:15px;margin-top:4px}
-.vd .t{font-size:13.5px;margin-top:6px}
-.url{display:inline-flex;align-items:center;gap:6px;font:600 13.5px Inter,sans-serif;border:1px solid var(--line);border-radius:7px;padding:0 0 0 9px;background:var(--soft);white-space:nowrap}
-.url button{font:600 13px Inter,sans-serif;border:0;border-left:1px solid var(--line);background:transparent;color:var(--c,var(--ink));padding:0 10px;min-height:34px;cursor:pointer;border-radius:0 7px 7px 0}
-.url button:hover{background:var(--line)}
-.url button:focus-visible{outline:2px solid var(--c,var(--ink));outline-offset:2px}
-.diff{width:100%;border-collapse:collapse;font-size:15px}
-.diff th,.diff td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
-.diff th{font-size:14px;color:var(--mute);font-weight:600}
-.diff td:first-child{font-weight:600;width:16%}
-.diff ol{margin:0;padding-left:18px}
-.lite{--c:var(--lite);--s:var(--liteS)}
-.os{--c:var(--os);--s:var(--osS)}
-.all{--c:light-dark(#4b5160,#a3aab8);--s:var(--soft)}
-.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.rules h3{margin-bottom:6px}
-.rules p{color:var(--mute);font-size:15px}
-.shared{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin-top:16px}
-.shared div{background:var(--soft);border-radius:10px;padding:14px}
-.shared p{font-size:14px;color:var(--mute);margin:4px 0 10px}
-.note{font-size:13.5px;color:var(--mute);margin-top:18px}
-.scroll{overflow-x:auto}
-@media(max-width:860px){
- .cmp{grid-template-columns:minmax(0,1fr)}
- .top{grid-template-columns:minmax(0,1fr)}
- .map{grid-template-columns:minmax(0,1fr);row-gap:10px}
- .map>svg,.colh{display:none}
- .stack:empty{display:none}
- .cols,.rules{grid-template-columns:minmax(0,1fr)}
-}
-@media(max-width:600px){
- .vd{grid-template-columns:120px minmax(0,1fr);gap:12px}
- .diff thead{display:none}.diff tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.diff td{border:0;padding:4px 0;width:auto!important}
- .diff td::before{content:attr(data-l);display:block;font-size:12.5px;color:var(--mute);font-weight:600}
- .facts b{font-size:24px}
+.note{width:300px;background:var(--note-bg);border:1px solid var(--note-border);border-left:3px solid var(--note-line);padding:11px 13px;color:var(--note-text);font-size:12.5px}
+.note .lab,.shotn .lab,.step .lab{font:700 9.5px var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--note-ink);margin-bottom:4px}
+.shotn{width:300px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--c);padding:12px}
+.shotn .lab{color:var(--c)}
+.shotn .tt{margin-bottom:8px}
+.shotn img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.step{width:230px;background:var(--surface);border:1px solid var(--line);padding:12px 14px;box-shadow:0 1px 3px var(--sh1)}
+.step .lab{color:var(--team)}
+.step img{display:block;width:100%;height:auto;border:5px solid var(--ink);border-radius:20px;margin-top:10px}
+.elab{font:700 11px var(--font-mono);letter-spacing:.06em}
+/* panel */
+.panel{position:fixed;right:16px;top:calc(78px + env(safe-area-inset-top,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));width:420px;max-width:calc(100% - 32px);background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 40px var(--sh2);z-index:6;display:flex;flex-direction:column}
+.panel[hidden]{display:none}
+.ph{padding:16px 18px 12px;border-bottom:1px solid var(--line);display:grid;gap:4px;position:relative}
+.close{position:absolute;right:12px;top:12px;border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:0 12px;min-height:36px;cursor:pointer;font-size:12.5px}
+.ph .fase{font:10.5px var(--font-mono);letter-spacing:.1em;text-transform:uppercase}
+.ph h2{margin:0;font:800 22px/1.15 var(--font-display);padding-right:72px;text-wrap:balance}
+.pb{padding:14px 18px 22px;overflow-y:auto;display:grid;gap:16px;align-content:start;font-size:14.5px;line-height:1.5;user-select:text;-webkit-user-select:text}
+.pb h3{margin:0 0 6px;font:500 10.5px var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.pb p{margin:0}
+.pb .big b{color:var(--c)}
+.pb .big{font-size:17px;font-weight:600;line-height:1.35}
+.urlrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.urlrow code{font:700 13px var(--font-mono);background:var(--soft);border-radius:8px;padding:8px 10px;overflow-wrap:anywhere}
+.copy{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:0 12px;min-height:36px;cursor:pointer;font-size:12.5px}
+.pb a{color:var(--c,var(--ink));font-weight:600}
+.pb .shot{display:block;width:100%;height:auto;border:6px solid var(--ink);border-radius:24px}
+.pb .shot.flat{border:1px solid var(--line);border-radius:10px}
+.pb ul,.pb ol{margin:0;padding-left:20px;display:grid;gap:4px}
+.rule{border:1px dashed var(--note-line);background:var(--note-bg);color:var(--note-text);border-radius:10px;padding:10px 12px;font-size:13.5px}
+.pnav{border-top:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.pnav button{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:0 12px;min-height:36px;cursor:pointer;font-size:13px;font-weight:600}
+.pnav button:disabled{opacity:.35;cursor:default}
+.pnav span{font:11px var(--font-mono);color:var(--muted)}
+body.panel-open .zoom{right:452px}
+@media (max-width:720px){
+ .topbar{left:12px;right:12px;gap:8px}.brand{flex:1 1 auto;min-width:0}.brand small{display:none}.tabs{flex:1 1 100%}
+ .minimap,.hint{display:none}
+ .panel{left:0;right:0;bottom:0;top:auto;width:auto;max-width:none;max-height:72%;border-radius:16px 16px 0 0}
+ body.panel-open .zoom{right:16px;bottom:calc(72% + 12px)}
 }
 </style>
 </head>
 <body>
-<header class="band">
- <div class="in top">
-  <div>
-   <h1>Dos landings, seis versiones: a dónde manda cada anuncio</h1>
-   <p class="lead">Clase privada del martes 15/12, 18 hs. Cada avatar tiene su landing con su promesa, y dentro de cada una el tráfico se reparte en partes iguales entre tres headlines. Todo vive en <b>applygenesis.com</b>.</p>
-  </div>
-  <div class="facts">
-   <div><b>2</b><span>landings · Lite y OS</span></div>
-   <div><b>6</b><span>versiones de headline</span></div>
-   <div><b>28</b><span>anuncios repartidos</span></div>
-  </div>
- </div>
-</header>
+<div id="viewport" aria-label="Tablero de las landings. Arrastrá para moverte, usá la rueda o los botones para hacer zoom.">
+ <div id="world"><svg id="edges"></svg></div>
+</div>
 
-<section class="band" style="padding-top:0">
- <div class="in">
-  <div class="map" id="map">
-   <svg id="wires" aria-hidden="true"></svg>
-   <div class="colh">Avatar y anuncios</div><div class="colh">Landing (link del anuncio)</div><div class="colh">Versiones que reparte</div>
-   <div class="stack" id="avs"></div>
-   <div class="stack" id="hubs"></div>
-   <div class="stack" id="vers"></div>
-  </div>
-  <p class="note">El quinto perfil del board, el que vende sin marca y no le dura, no tiene anuncios propios: entra por cualquiera de las dos. La oferta (Lite u OS) se decide en la llamada, no en la landing.</p>
- </div>
-</section>
+<div class="topbar">
+ <div class="brand"><span class="logo">G</span><span><b>Mapa de landings</b><small>Génesis · clase 15/12</small></span></div>
+ <nav class="tabs" id="tabs" aria-label="Secciones"></nav>
+ <div class="legend" aria-label="Referencias"><span><i style="background:var(--lite)"></i>Lite</span><span><i style="background:var(--os)"></i>OS</span><span><i style="background:var(--all)"></i>Anuncios para todos</span><span><i style="background:var(--team)"></i>Después del registro</span><span><i style="background:var(--note-line)"></i>Nota</span></div>
+</div>
+<div class="minimap" id="minimap"><div class="ml">Vista general</div><div class="mm" id="mm"></div></div>
+<div class="zoom">
+ <button type="button" id="zin" aria-label="Acercar">+</button>
+ <button type="button" id="zout" aria-label="Alejar">−</button>
+ <button type="button" id="zfit" aria-label="Ver todo el mapa">⤢</button>
+ <div class="pct" id="pct">100%</div>
+</div>
+<div class="hint" id="hint">Rueda = zoom · arrastrá para moverte · clic en una versión = detalle y link · ← → = versiones</div>
 
-<section class="band" style="background:var(--soft)">
- <div class="in">
-  <h2>Qué dice cada versión</h2>
-  <p style="color:var(--mute);margin-bottom:18px">Primera pantalla de cada versión en el celular, como la ve alguien que llega del anuncio (capturas del sitio publicado, 06/12). Entre versiones de una misma landing cambia solo el headline y la bajada; en negrita, la parte que se pone a prueba. Tocá una captura para verla en grande.</p>
-  <div class="cols" id="detail"></div>
- </div>
-</section>
+<aside class="panel" id="panel" hidden aria-live="polite">
+ <div class="ph"><button class="close" type="button" id="pclose">Cerrar</button><span class="fase" id="pfase"></span><h2 id="ptitle"></h2></div>
+ <div class="pb" id="pbody"></div>
+ <div class="pnav"><button type="button" id="pprev">← Anterior</button><span id="ppos"></span><button type="button" id="pnext">Siguiente →</button></div>
+</aside>
 
-<section class="band">
- <div class="in">
-  <h2>Qué cambia entre la landing Lite y la OS</h2>
-  <p style="color:var(--mute);margin-bottom:14px">Además del headline. El resto de la página (testimonios, Manu, formulario, cierre) es igual en las dos.</p>
-  <div class="scroll"><table class="diff">
-   <thead><tr><th></th><th>Landing Lite · /lite</th><th>Landing OS · /os</th></tr></thead>
-   <tbody>
-    <tr><td data-l="">Promesa</td><td data-l="Lite">Tu primer millón por día estable con un ecommerce de químicos</td><td data-l="OS">Escalar tu ecommerce de químicos a $100M por mes</td></tr>
-    <tr><td data-l="">Lo que incluye la clase</td><td data-l="Lite"><ol><li>Cómo saber si un producto se puede testear antes de gastar en pauta</li><li>Por qué el winner no existe y qué hacer en lugar de buscarlo</li><li>Qué es el modelo de suscripción y por qué casi nadie lo usa en Argentina</li><li>Los 3 regalos, solo para los que estén en vivo</li></ol></td><td data-l="OS"><ol><li>Cómo vender sin depender de renovar creativos todas las semanas</li><li>Cómo tener $50.000 de CPA y seguir siendo rentable</li><li>Cómo pasar tu base de clientes al modelo de suscripción sin frenar lo que hoy vendés</li><li>Los 3 regalos, solo para los que estén en vivo</li></ol></td></tr>
-    <tr><td data-l="">Orden de los regalos</td><td data-l="Lite"><ol><li>El agente que filtra tu producto antes de testear</li><li>La estrategia para tu primer $1.000.000 por día</li><li>El sistema que renueva tus creativos en automático</li></ol></td><td data-l="OS"><ol><li>El sistema que renueva tus creativos en automático</li><li>El agente que filtra tu producto antes de testear</li><li>La estrategia para tu primer $1.000.000 por día</li></ol></td></tr>
-    <tr><td data-l="">VSL</td><td data-l="Lite">Sin video por ahora: titular y registro arriba</td><td data-l="OS">Sin video por ahora: titular y registro arriba</td></tr>
-   </tbody>
-  </table></div>
-  <div class="cmp">
-   <div class="land lite"><h3>Landing Lite</h3><p>Lo que incluye la clase y los regalos, en este orden</p><div>
-    <figure><button class="shot" data-z="capturas/a-inc.webp" aria-label="Ver en grande"><img src="capturas/a-inc.webp" alt="Sección lo que incluye la clase, landing Lite" width="780" height="1566" loading="lazy"></button><figcaption>Lo que incluye la clase</figcaption></figure>
-    <figure><button class="shot" data-z="capturas/a-reg.webp" aria-label="Ver en grande"><img src="capturas/a-reg.webp" alt="Sección de regalos, landing Lite: agente, estrategia, sistema" width="780" height="3278" loading="lazy"></button><figcaption>Regalos: agente, estrategia, sistema</figcaption></figure>
-   </div></div>
-   <div class="land os"><h3>Landing OS</h3><p>Lo que incluye la clase y los regalos, en este orden</p><div>
-    <figure><button class="shot" data-z="capturas/b-inc.webp" aria-label="Ver en grande"><img src="capturas/b-inc.webp" alt="Sección lo que incluye la clase, landing OS" width="780" height="1603" loading="lazy"></button><figcaption>Lo que incluye la clase</figcaption></figure>
-    <figure><button class="shot" data-z="capturas/b-reg.webp" aria-label="Ver en grande"><img src="capturas/b-reg.webp" alt="Sección de regalos, landing OS: sistema, agente, estrategia" width="780" height="3278" loading="lazy"></button><figcaption>Regalos: sistema, agente, estrategia</figcaption></figure>
-   </div></div>
-  </div>
- </div>
-</section>
-
-<section class="band" style="background:var(--soft)">
- <div class="in">
-  <h2>Cómo funciona el reparto</h2>
-  <div class="rules" style="margin-top:14px">
-   <div><h3>Mitad y mitad no: tercios</h3><p>El link de la landing (/lite u /os) le asigna al azar una de sus tres versiones a cada persona nueva. Con tráfico suficiente, cada versión recibe un tercio.</p></div>
-   <div><h3>La misma persona, la misma versión</h3><p>La versión queda guardada en su navegador: si vuelve desde otro anuncio de la misma landing, ve el mismo headline. Los links fijos (/a1 … /b3) ganan sobre lo guardado.</p></div>
-   <div><h3>Cada registro lleva su versión</h3><p>La visita y el registro viajan con la versión (a1 … b3) junto con las UTM. Métrica principal: registros por versión; después, asistencia y aplicaciones.</p></div>
-  </div>
-  <div class="shared">
-   <div><h3>Thank you</h3><p>La misma para las dos landings: grupo de WhatsApp (el mismo del 17/11) y los 3 regalos.</p><span class="url">applygenesis.com/thank-you<button data-u="https://applygenesis.com/thank-you">Copiar</button></span></div>
-   <div><h3>Repetición</h3><p>Arriba hasta el viernes 18/12 a las 23:59.</p><span class="url">applygenesis.com/replay<button data-u="https://applygenesis.com/replay">Copiar</button></span></div>
-   <div><h3>Link sin ruta</h3><p>applygenesis.com y /clase caen en la landing Lite y reparten entre a1, a2 y a3.</p><span class="url">applygenesis.com<button data-u="https://applygenesis.com">Copiar</button></span></div>
-  </div>
-  <p class="note">Fuente: narrativa-y-regalos.md, guiones-ads.md y la landing publicada en applygenesis.com (revisada el 06/12/2026).</p>
- </div>
-</section>
-
-<div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Captura en grande"><button type="button" id="zc">Cerrar</button><img id="zi" alt=""></div>
 <script>
 {
-const AV=[
- {cls:"lite",to:"a",tag:"Lite A",name:"El que ya testeó",who:"Tiró testeos, a veces ya pagó otra mentoría, y no vendió o no sabe por qué.",ads:["A1-pod","A1-piz","A2-piz","A3-bn","A4-piz","A5-piz","A6-piz","Q2-piz"]},
- {cls:"lite",to:"a",tag:"Lite B",name:"El que arranca con sus ahorros",who:"Todavía no arrancó, tiene miedo de perder lo que juntó y quiere dejar el sueldo.",ads:["B1-bn","B2-pod","B3-pod","B3-mesa","B4-piz","B5-piz","M4-pod"]},
- {cls:"all",to:"a",tag:"Todos",name:"Anuncios para los dos",who:"Ya nombran los químicos y el millón por día, por eso van a la landing Lite.",ads:["M1-piz","M2-note","M5-bn","Q1-pod"]},
- {cls:"os",to:"b",tag:"OS",name:"El que ya vende con su marca",who:"Factura, pero le queda poco margen y depende de sacar creativos.",ads:["O1-pod","O1-piz","O2-pod","O3-mesa","O4-piz","O5-bn","O6-piz","M3-piz","M6-piz"]}
-];
+const D="applygenesis.com";
+const AV={
+ la:{l:"a",c:"var(--lite)",tag:"Lite A",name:"El que ya testeó",who:"Tiró testeos, a veces ya pagó otra mentoría, y no vendió o no sabe por qué.",offer:"Genesis Lite · USD 2.000",ads:["A1-pod","A1-piz","A2-piz","A3-bn","A4-piz","A5-piz","A6-piz","Q2-piz"]},
+ lb:{l:"a",c:"var(--lite)",tag:"Lite B",name:"El que arranca con sus ahorros",who:"Todavía no arrancó, tiene miedo de perder lo que juntó y quiere dejar el sueldo.",offer:"Genesis Lite · USD 2.000",ads:["B1-bn","B2-pod","B3-pod","B3-mesa","B4-piz","B5-piz","M4-pod"]},
+ to:{l:"a",c:"var(--all)",tag:"Todos",name:"Anuncios para los dos",who:"Les hablan a todos y ya nombran los químicos y el millón por día: por eso van a la landing Lite.",offer:"Se decide en la llamada",ads:["M1-piz","M2-note","M5-bn","Q1-pod"]},
+ os:{l:"b",c:"var(--os)",tag:"OS",name:"El que ya vende con su marca",who:"Factura, pero le queda poco margen y depende de seguir sacando creativos.",offer:"Genesis OS · USD 5.000",ads:["O1-pod","O1-piz","O2-pod","O3-mesa","O4-piz","O5-bn","O6-piz","M3-piz","M6-piz"]}
+};
 const LAND={
- a:{cls:"lite",name:"Landing Lite",offer:"Genesis Lite",path:"/lite",core:"Cómo llegar a tu primer millón por día estable con un ecommerce de químicos"},
- b:{cls:"os",name:"Landing OS",offer:"Genesis OS",path:"/os",core:"Cómo escalar tu ecommerce de químicos a $100M por mes"}
+ a:{c:"var(--lite)",name:"Landing Lite",offer:"Genesis Lite",path:"/lite",core:"Cómo llegar a tu primer millón por día estable con un ecommerce de químicos",
+  inc:["Cómo saber si un producto se puede testear antes de gastar en pauta","Por qué el winner no existe y qué hacer en lugar de buscarlo","Qué es el modelo de suscripción y por qué casi nadie lo usa en Argentina","Los 3 regalos, solo para los que estén en vivo"],
+  reg:["El agente que filtra tu producto antes de testear","La estrategia para tu primer $1.000.000 por día","El sistema que renueva tus creativos en automático"]},
+ b:{c:"var(--os)",name:"Landing OS",offer:"Genesis OS",path:"/os",core:"Cómo escalar tu ecommerce de químicos a $100M por mes",
+  inc:["Cómo vender sin depender de renovar creativos todas las semanas","Cómo tener $50.000 de CPA y seguir siendo rentable","Cómo pasar tu base de clientes al modelo de suscripción sin frenar lo que hoy vendés","Los 3 regalos, solo para los que estén en vivo"],
+  reg:["El sistema que renueva tus creativos en automático","El agente que filtra tu producto antes de testear","La estrategia para tu primer $1.000.000 por día"]}
 };
 const V=[
  {id:"a1",l:"a",tail:"sin perder plata en testeos a ciegas",join:", ",test:"El dolor: testear a ciegas",s:"Los químicos se terminan y se vuelven a comprar. Te muestro cómo elegir el producto con criterio y hacer que cada cliente te compre todos los meses: eso se llama modelo de suscripción."},
@@ -218,47 +201,183 @@ const V=[
  {id:"b2",l:"b",tail:"sin que el CPA te coma el margen",join:" ",test:"El dolor: el CPA y el margen",s:"Yo tengo $50.000 de CPA y facturo $275M por mes con 40% de margen. Me cierra porque cada cliente me compra todos los meses: el modelo de suscripción. Te muestro cómo pasar tu marca sin frenar lo que hoy vendés."},
  {id:"b3",l:"b",tail:"con el modelo que en Argentina casi nadie usa",join:" ",test:"La oportunidad y la prueba",s:"Pasé de $60M a $275M por mes con 40% de margen, con 3.943 clientes que me compran todos los meses. Se llama modelo de suscripción, y ningún mentor en Argentina te lo muestra con sus propias marcas."}
 ];
-const D="applygenesis.com";
-const url=(p,c)=>`<span class="url">${D}${p}<button data-u="https://${D}${p}">Copiar</button></span>`;
-const hl=v=>`${LAND[v.l].core}${v.join}<b>${v.tail}</b>`;
-const total=AV.reduce((n,a)=>n+a.ads.length,0);
-document.querySelector(".facts div:nth-child(3) b").textContent=total;
+const hl=v=>LAND[v.l].core+v.join+"<b>"+v.tail+"</b>";
+const nAds=Object.values(AV).reduce((n,a)=>n+a.ads.length,0);
 
-const avs=document.getElementById("avs"),hubs=document.getElementById("hubs"),vers=document.getElementById("vers");
-avs.innerHTML=AV.map((a,i)=>`<div class="av ${a.cls}" data-to="${a.to}" style="--o:${a.to==="a"?1:4}"><h3>${a.name}<small>${a.tag} · ${a.ads.length} anuncios</small></h3><p>${a.who}</p><div class="ads">${a.ads.map(x=>`<span>${x}</span>`).join("")}</div></div>`).join("");
-hubs.innerHTML=["a","b"].map(k=>{const L=LAND[k];return `<div class="hub" id="hub-${k}" style="--c:var(--${L.cls})"><small>${L.offer}</small><h3>${L.name}</h3><code>${D}${L.path}</code><p>Reparte en tercios entre ${k}1, ${k}2 y ${k}3</p></div>`}).join('<div class="gap"></div>');
-vers.innerHTML=V.map(v=>`<div class="ver ${LAND[v.l].cls}" data-l="${v.l}"><span class="id">${v.id}</span><span class="hl">${hl(v)}</span><span class="tst">${v.test}${v.id.endsWith("1")?'<span class="main">main</span>':""}</span><img class="th" src="capturas/${v.id}.webp" alt="Primera pantalla de ${v.id} en el celular" data-z="capturas/${v.id}.webp" loading="lazy"></div>`).join("");
+/* ---------- Marcos (coordenadas del tablero) ---------- */
+const FR=[
+ {id:"f1",tab:"01 Landing Lite",chip:"LANDING A",title:"Landing Lite: tu primer millón por día",meta:"3 avatares · 19 anuncios · "+D+"/lite",color:"var(--lite)",x:0,y:330,w:1890,h:1100},
+ {id:"f2",tab:"02 Landing OS",chip:"LANDING B",title:"Landing OS: escalar a $100M por mes",meta:"1 avatar · 9 anuncios · "+D+"/os",color:"var(--os)",x:0,y:1510,w:1890,h:1100},
+ {id:"f3",tab:"03 Qué cambia",chip:"LITE VS OS",title:"Qué cambia entre las dos landings",meta:"Además del headline. El resto de la página es igual",color:"var(--ink)",x:1990,y:330,w:1360,h:1440},
+ {id:"f4",tab:"04 Después del registro",chip:"POST REGISTRO",title:"Lo que comparten las dos",meta:"Thank you, grupo, clase y repetición",color:"var(--team)",x:1990,y:1850,w:1360,h:760}
+];
+const world=document.getElementById("world"),svg=document.getElementById("edges");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let html=`<div class="board-title"><h1>Mapa de landings · clase del martes 15/12</h1><p>Cada avatar tiene su landing con su promesa, y dentro de cada landing el tráfico se reparte en tercios entre tres headlines. Las capturas son del sitio publicado en ${D}, en el celular, del 06/12. Tocá una versión para ver el texto completo y copiar su link.</p>
+<div class="stats"><div class="stat" style="--sc:var(--lite)"><span class="pt">Landings</span><b>2</b><p>Lite en /lite y OS en /os</p></div><div class="stat" style="--sc:var(--os)"><span class="pt">Versiones</span><b>6</b><p>a1 a a3 y b1 a b3, una main en cada una</p></div><div class="stat" style="--sc:var(--all)"><span class="pt">Anuncios</span><b>${nAds}</b><p>Repartidos por avatar entre las dos</p></div><div class="stat" style="--sc:var(--team)"><span class="pt">Métrica</span><b>Registros</b><p>Por versión; después asistencia y aplicaciones</p></div></div></div>`;
+FR.forEach(f=>{html+=`<div class="frame" style="left:${f.x}px;top:${f.y}px;width:${f.w}px;height:${f.h}px;--fc:${f.color}" id="${f.id}"><div class="fhead" data-fit="${f.id}"><span class="fchip">${f.chip}</span><span class="ftitle">${esc(f.title)}</span><span class="fmeta">${esc(f.meta)}</span></div><div class="fsep"></div><div class="bigname"><b>${f.chip}</b><span>${esc(f.tab.slice(3))}</span></div></div>`});
 
-/* En el celular: Lite (avatares → landing → versiones) y después OS, cada una como una lista */
-const mq=matchMedia("(max-width:860px)");
-/* En pantalla ancha no se mueve nada; en angosta se arma la lista una vez */
-let listo=false;
-const armarLista=()=>{if(listo||!mq.matches)return;listo=true;const m=document.getElementById("map");const items=[];["a","b"].forEach(k=>{avs.querySelectorAll(`.av[data-to="${k}"]`).forEach(e=>items.push(e));items.push(document.getElementById("hub-"+k));vers.querySelectorAll(`.ver[data-l="${k}"]`).forEach(e=>items.push(e))});items.forEach(e=>m.appendChild(e));};
-armarLista();
-mq.addEventListener("change",()=>{if(!mq.matches&&listo)location.reload();else armarLista();});
+const N={}; // id -> {x,y} para las flechas
+const node=(id,cls,x,y,inner,attrs="")=>{N[id]={x,y};html+=`<div class="n ${cls}" id="n-${id}" style="left:${x}px;top:${y}px;${attrs}">${inner}</div>`};
+const PANELS=[]; // orden para ← →
+const clickable=(id)=>{PANELS.push(id)};
 
-const map=document.getElementById("map"),svg=document.getElementById("wires");
-const draw=()=>{
- if(mq.matches){svg.innerHTML="";return}
- const R=map.getBoundingClientRect();
- const pos=e=>{const r=e.getBoundingClientRect();return{l:r.left-R.left,r:r.right-R.left,y:r.top-R.top+r.height/2}};
- const css=getComputedStyle(document.documentElement);
- let out="";
- const curve=(x1,y1,x2,y2,c)=>{const mx=(x1+x2)/2;out+=`<path d="M${x1} ${y1}C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}" fill="none" stroke="${c}" stroke-width="5" stroke-linecap="round"/><circle cx="${x1}" cy="${y1}" r="5" fill="${c}"/><circle cx="${x2}" cy="${y2}" r="5" fill="${c}"/>`};
- avs.querySelectorAll(".av").forEach(e=>{const a=pos(e),h=pos(document.getElementById("hub-"+e.dataset.to));curve(a.r,a.y,h.l,h.y,getComputedStyle(e).borderLeftColor)});
- vers.querySelectorAll(".ver").forEach(e=>{const v=pos(e),h=pos(document.getElementById("hub-"+e.dataset.l));curve(h.r,h.y,v.l+20,v.y,getComputedStyle(e.querySelector(".id")).borderTopColor)});
- svg.innerHTML=out;
-};
-const ro=new ResizeObserver(draw);ro.observe(map);
-document.fonts&&document.fonts.ready.then(draw);
+/* Landings: avatares → link → reparto → 3 versiones */
+const avCard=(k)=>{const a=AV[k];return `<span class="badge">${a.tag}</span><span class="tt">${a.name}</span><div class="dd">${a.who}</div><div class="chips">${a.ads.map(x=>`<span>${x}</span>`).join("")}</div>`};
+function landing(L,f,avs){
+ const top=f.y+140;
+ let y=top+(L==="b"?380:60);
+ avs.forEach(k=>{node("av-"+k,"av click",f.x+40,y,avCard(k),`--c:${AV[k].c}`);clickable("av-"+k);y+=(k==="la"?250:220)});
+ const hy=f.y+500;
+ node("hub-"+L,"hub click",f.x+470,hy,`<div class="lab">Link de los anuncios</div><div class="tt">${LAND[L].name}</div><code>${D}${LAND[L].path}</code><p>Reparte en tercios entre ${L}1, ${L}2 y ${L}3. La persona sigue viendo siempre la misma.</p>`,`--c:${LAND[L].c}`);clickable("hub-"+L);
+ node("sp-"+L,"split",f.x+1230,f.y+120,`<div class="lab">Reparto al azar</div><p>1/3 · 1/3 · 1/3</p>`,`--c:${LAND[L].c}`);
+ V.filter(v=>v.l===L).forEach((v,i)=>{
+  node("v-"+v.id,"ver click",f.x+820+i*350,f.y+230,`<div class="vh"><span class="vid">${v.id}</span><span><span class="lab">${v.test}</span><code>${D}/${v.id}</code></span>${i===0?'<span class="main">main</span>':""}</div><div class="vhl">${hl(v)}</div><div class="phone"><img src="capturas/${v.id}.webp" width="780" height="1688" alt="Primera pantalla de ${v.id} en el celular"></div>`,`--c:${LAND[L].c}`);clickable("v-"+v.id);
+ });
+}
+landing("a",FR[0],["la","lb","to"]);
+landing("b",FR[1],["os"]);
+node("n-lite","note",FR[0].x+470,FR[0].y+760,`<div class="lab">Link sin ruta</div>${D} y ${D}/clase también caen en la landing Lite y reparten entre a1, a2 y a3.`);
+node("n-os","note",FR[1].x+40,FR[1].y+820,`<div class="lab">El quinto perfil</div>El que vende sin marca y no le dura no tiene anuncios propios: entra por cualquiera de las dos. La oferta (Lite u OS) se decide en la llamada, no en la landing.`);
+node("n-fix","note",FR[1].x+470,FR[1].y+760,`<div class="lab">Links fijos para revisar</div>${D}/a1 … /b3 muestran siempre esa versión y ganan sobre lo que el navegador tenga guardado.`);
 
-document.getElementById("detail").innerHTML=["a","b"].map(k=>{const L=LAND[k];return `<div class="land ${L.cls}"><h3 style="font-size:24px">${L.name}</h3><p>Link de los anuncios: <b>${D}${L.path}</b></p>${V.filter(v=>v.l===k).map(v=>`<div class="vd"><button class="phone" data-z="capturas/${v.id}.webp" aria-label="Ver ${v.id} en grande"><img src="capturas/${v.id}.webp" alt="Primera pantalla de ${v.id} en el celular" width="780" height="1688" loading="lazy"></button><div><div class="row"><strong>${v.id}</strong>${v.id.endsWith("1")?'<span class="main">main</span>':""}${url("/"+v.id)}</div><p class="h">${hl(v)}</p><p class="s">${v.s}</p><p class="t"><span style="color:var(--mute)">Pone a prueba:</span> ${v.test}</p></div></div>`).join("")}</div>`}).join("");
+/* Qué cambia */
+const f3=FR[2];
+[["a",0],["b",1]].forEach(([L,i])=>{
+ const x0=f3.x+40+i*660;
+ node("inc-"+L,"shotn click",x0,f3.y+130,`<div class="lab">${LAND[L].name}</div><div class="tt">Lo que incluye la clase</div><img src="capturas/${L}-inc.webp" width="780" height="${L==="a"?1566:1603}" alt="Sección lo que incluye la clase, ${LAND[L].name}">`,`--c:${LAND[L].c}`);clickable("inc-"+L);
+ node("reg-"+L,"shotn click",x0+320,f3.y+130,`<div class="lab">${LAND[L].name}</div><div class="tt">Regalos: ${L==="a"?"agente primero":"sistema de creativos primero"}</div><img src="capturas/${L}-reg.webp" width="780" height="3278" alt="Sección de regalos, ${LAND[L].name}">`,`--c:${LAND[L].c}`);clickable("reg-"+L);
+});
+node("n-vsl","note",f3.x+40,f3.y+860,`<div class="lab">VSL</div>Las dos salen sin video por ahora: titular y registro arriba. Si se cargan los ids de vTurb, el video entra sin cambiar los links de los anuncios.`);
 
-const Z=document.getElementById("zoom"),ZI=document.getElementById("zi");
-const cerrar=()=>{Z.classList.remove("on");ZI.removeAttribute("src")};
-document.addEventListener("click",e=>{const t=e.target.closest("[data-z]");if(t){ZI.src=t.dataset.z;ZI.alt=(t.querySelector("img")||t).alt||"";Z.classList.add("on");Z.scrollTop=0;return}if(e.target===Z||e.target.id==="zc")cerrar()});
-document.addEventListener("keydown",e=>{if(e.key==="Escape")cerrar()});
-document.addEventListener("click",e=>{const b=e.target.closest("button[data-u]");if(!b)return;const t=b.textContent;navigator.clipboard.writeText(b.dataset.u).then(()=>{b.textContent="Copiado"},()=>{b.textContent="Copialo a mano"}).finally(()=>setTimeout(()=>b.textContent=t,1600))});
+/* Después del registro */
+const f4=FR[3];
+node("st-reg","start",f4.x+40,f4.y+150,"Se registra en /lite u /os");
+node("st-ty","step click",f4.x+240,f4.y+130,`<div class="lab">Paso 1</div><div class="tt">Thank you</div><div class="dd">${D}/thank-you, la misma para las dos landings.</div><img src="capturas/ty.webp" alt="Thank you en el celular" width="780" height="1688">`);clickable("st-ty");
+node("st-wa","step",f4.x+520,f4.y+130,`<div class="lab">Paso 2</div><div class="tt">Grupo de WhatsApp</div><div class="dd">El mismo grupo del 17/11. El link de la clase llega por ahí, 15 minutos antes.</div>`);
+node("st-cl","step",f4.x+800,f4.y+130,`<div class="lab">Paso 3</div><div class="tt">Clase en vivo</div><div class="dd">Martes 15/12, 18 hs (Argentina). Los 3 regalos son para los que estén en vivo.</div>`);
+node("st-rp","step",f4.x+1080,f4.y+130,`<div class="lab">Paso 4</div><div class="tt">Repetición</div><div class="dd">${D}/replay, arriba hasta el viernes 18/12 a las 23:59.</div>`);
+node("n-trk","note",f4.x+520,f4.y+330,`<div class="lab">Qué viaja con el registro</div>La versión (a1 … b3) en <b>variant</b> y en <b>tracking.ab</b>, junto con las UTM. Así se miden registros, asistencia y aplicaciones por versión.`);
+
+world.insertAdjacentHTML("beforeend",html);
+
+/* ---------- Flechas ---------- */
+const box=id=>{const e=document.getElementById("n-"+id);return{x:e.offsetLeft,y:e.offsetTop,w:e.offsetWidth,h:e.offsetHeight,c:getComputedStyle(e).getPropertyValue("--c").trim()}};
+function restack(){
+ ["a","b"].forEach(L=>{
+  const ks=Object.keys(AV).filter(k=>AV[k].l===L).map(k=>document.getElementById("n-av-"+k));
+  const hub=document.getElementById("n-hub-"+L);
+  const tot=ks.reduce((n,e)=>n+e.offsetHeight,0)+(ks.length-1)*22;
+  let y=hub.offsetTop+hub.offsetHeight/2-tot/2;
+  ks.forEach(e=>{e.style.top=y+"px";y+=e.offsetHeight+22});
+ });
+}
+function drawEdges(){
+ restack();
+ let s="";const col=c=>c||"var(--edge)";
+ const curve=(a,b,c)=>{const x1=a.x+a.w,y1=a.y+a.h/2,x2=b.x,y2=b.y+b.h/2,m=(x1+x2)/2;s+=`<path d="M${x1} ${y1}C${m} ${y1} ${m} ${y2} ${x2} ${y2}" fill="none" stroke="${col(c)}" stroke-width="3"/><circle cx="${x2}" cy="${y2}" r="5" fill="${col(c)}"/>`};
+ ["a","b"].forEach(L=>{
+  const hub=box("hub-"+L),sp=box("sp-"+L),c=LAND[L].c;
+  Object.keys(AV).filter(k=>AV[k].l===L).forEach(k=>curve(box("av-"+k),hub,AV[k].c));
+  const vs=V.filter(v=>v.l===L).map(v=>box("v-"+v.id));
+  const busY=sp.y+sp.h+28,hx=hub.x+hub.w,hy=hub.y+hub.h/2;
+  s+=`<path d="M${hx} ${hy}H${hx+40}V${sp.y+sp.h/2}H${sp.x}" fill="none" stroke="${c}" stroke-width="3"/>`;
+  s+=`<path d="M${sp.x+sp.w/2} ${sp.y+sp.h}V${busY}" fill="none" stroke="${c}" stroke-width="3"/>`;
+  s+=`<path d="M${vs[0].x+vs[0].w/2} ${busY}H${vs[2].x+vs[2].w/2}" fill="none" stroke="${c}" stroke-width="3"/>`;
+  vs.forEach(v=>{s+=`<path d="M${v.x+v.w/2} ${busY}V${v.y-8}" fill="none" stroke="${c}" stroke-width="3"/><circle cx="${v.x+v.w/2}" cy="${v.y-8}" r="5" fill="${c}"/>`});
+ });
+ const t=["st-reg","st-ty","st-wa","st-cl","st-rp"].map(box);
+ for(let i=0;i<t.length-1;i++){const a=t[i],b=t[i+1];s+=`<path d="M${a.x+a.w} ${a.y+40}H${b.x}" fill="none" stroke="var(--team)" stroke-width="3"/><circle cx="${b.x}" cy="${a.y+40}" r="5" fill="var(--team)"/>`}
+ svg.innerHTML=s;
+}
+
+/* ---------- Panel ---------- */
+const panel=document.getElementById("panel"),pb=document.getElementById("pbody");
+const urlRow=p=>`<div class="urlrow"><code>${D}${p}</code><button class="copy" type="button" data-u="https://${D}${p}">Copiar</button><a href="https://${D}${p}" target="_blank" rel="noopener">Abrir</a></div>`;
+const lst=a=>"<ol>"+a.map(x=>`<li>${x}</li>`).join("")+"</ol>";
+function content(id){
+ let m;
+ if(m=id.match(/^v-(.+)/)){const v=V.find(x=>x.id===m[1]),L=LAND[v.l];
+  return{c:L.c,fase:`${L.name} · ${v.id}${v.id.endsWith("1")?" · main":""}`,title:`Versión ${v.id}: ${v.test.toLowerCase()}`,body:`
+  <div><h3>Headline</h3><p class="big">${hl(v)}</p></div>
+  <div><h3>Bajada</h3><p>${v.s}</p></div>
+  <div><h3>Link fijo de esta versión</h3>${urlRow("/"+v.id)}</div>
+  <div class="rule">Para los anuncios se usa ${D}${L.path}, no este link: el de la landing reparte entre las tres versiones. Este sirve para revisarla.</div>
+  <div><h3>Primera pantalla en el celular</h3><img class="shot" src="capturas/${v.id}.webp" width="780" height="1688" alt="Primera pantalla de ${v.id}"></div>`}}
+ if(m=id.match(/^av-(.+)/)){const a=AV[m[1]],L=LAND[a.l];
+  return{c:a.c,fase:`Avatar · ${a.tag}`,title:a.name,body:`<p>${a.who}</p><div><h3>Va a</h3>${urlRow(L.path)}</div><div><h3>Sus ${a.ads.length} anuncios</h3><p>${a.ads.join(" · ")}</p></div><div><h3>Oferta que suele recibir</h3><p>${a.offer}. Se decide en la llamada, no en la landing.</p></div>`}}
+ if(m=id.match(/^hub-(.)/)){const L=LAND[m[1]],k=m[1];
+  return{c:L.c,fase:"Link de los anuncios",title:L.name,body:`${urlRow(L.path)}<div><h3>Promesa</h3><p class="big">${L.core}</p></div><div><h3>Cómo reparte</h3><p>A cada persona nueva le toca al azar ${k}1, ${k}2 o ${k}3, y la versión queda guardada en su navegador: si vuelve desde otro anuncio, ve la misma.</p></div><div><h3>Lo que incluye la clase</h3>${lst(L.inc)}</div><div><h3>Orden de los regalos</h3>${lst(L.reg)}</div>`}}
+ if(m=id.match(/^(inc|reg)-(.)/)){const L=LAND[m[2]],inc=m[1]==="inc";
+  return{c:L.c,fase:L.name,title:inc?"Lo que incluye la clase":"Los 3 regalos, en este orden",body:`${lst(inc?L.inc:L.reg)}<img class="shot flat" src="capturas/${m[2]}-${m[1]}.webp" alt="${inc?"Lo que incluye la clase":"Regalos"}, ${L.name}">`}}
+ if(id==="st-ty")return{c:"var(--team)",fase:"Después del registro",title:"Thank you",body:`${urlRow("/thank-you")}<p>La misma para las dos landings. Lleva al grupo de WhatsApp (el mismo del 17/11), con el roadmap y los 3 regalos, y avisa que el link de la clase llega por el grupo.</p><img class="shot" src="capturas/ty.webp" alt="Thank you en el celular">`};
+}
+let cur=null;
+function openPanel(id){
+ const c=content(id);if(!c)return;cur=id;
+ document.querySelectorAll(".n.active").forEach(e=>e.classList.remove("active"));
+ document.getElementById("n-"+id).classList.add("active");
+ panel.style.setProperty("--c",c.c);
+ document.getElementById("pfase").textContent=c.fase;document.getElementById("pfase").style.color=c.c;
+ document.getElementById("ptitle").textContent=c.title;
+ pb.innerHTML=c.body;pb.scrollTop=0;panel.hidden=false;document.body.classList.add("panel-open");
+ const i=PANELS.indexOf(id);document.getElementById("ppos").textContent=(i+1)+" / "+PANELS.length;
+ document.getElementById("pprev").disabled=i<=0;document.getElementById("pnext").disabled=i>=PANELS.length-1;
+}
+function closePanel(){panel.hidden=true;document.body.classList.remove("panel-open");document.querySelectorAll(".n.active").forEach(e=>e.classList.remove("active"));cur=null}
+document.getElementById("pclose").addEventListener("click",closePanel);
+const step=d=>{const i=PANELS.indexOf(cur)+d;if(i>=0&&i<PANELS.length){openPanel(PANELS[i]);focusNode(PANELS[i])}};
+document.getElementById("pprev").addEventListener("click",()=>step(-1));
+document.getElementById("pnext").addEventListener("click",()=>step(1));
+pb.addEventListener("click",e=>{const b=e.target.closest(".copy");if(!b)return;const t=b.textContent;navigator.clipboard.writeText(b.dataset.u).then(()=>b.textContent="Copiado",()=>b.textContent="Copialo a mano").finally(()=>setTimeout(()=>b.textContent=t,1600))});
+
+/* ---------- Zoom y movimiento ---------- */
+const vp=document.getElementById("viewport");
+let s=1,tx=0,ty=0;
+const W=3350,H=2620;
+const apply=()=>{world.style.transform=`translate(${tx}px,${ty}px) scale(${s})`;world.classList.toggle("far",s<.22);document.getElementById("pct").textContent=Math.round(s*100)+"%";mini()};
+const clamp=v=>Math.min(2.5,Math.max(.08,v));
+const zoomAt=(ns,cx,cy)=>{ns=clamp(ns);tx=cx-(cx-tx)*ns/s;ty=cy-(cy-ty)*ns/s;s=ns;apply()};
+const avail=()=>{const r=vp.getBoundingClientRect(),pw=panel.hidden||innerWidth<=720?0:440;return{w:r.width-pw,h:r.height,top:innerWidth<=720?120:80}};
+function fitRect(x,y,w,h,pad=40){const a=avail();const ns=clamp(Math.min((a.w-pad*2)/w,(a.h-a.top-pad*2)/h));s=ns;tx=(a.w-w*ns)/2-x*ns;ty=a.top+pad+(a.h-a.top-pad*2-h*ns)/2-y*ns;apply()}
+const fitAll=()=>fitRect(-40,-40,W+80,H+80,20);
+function focusNode(id){const e=document.getElementById("n-"+id);const a=avail();const ns=Math.max(s,.55);s=clamp(ns);tx=a.w/2-(e.offsetLeft+e.offsetWidth/2)*s;ty=a.top+(a.h-a.top)/2-(e.offsetTop+Math.min(e.offsetHeight,600)/2)*s;apply()}
+document.getElementById("zin").addEventListener("click",()=>zoomAt(s*1.25,innerWidth/2,innerHeight/2));
+document.getElementById("zout").addEventListener("click",()=>zoomAt(s/1.25,innerWidth/2,innerHeight/2));
+document.getElementById("zfit").addEventListener("click",fitAll);
+vp.addEventListener("wheel",e=>{e.preventDefault();zoomAt(s*Math.exp(-e.deltaY*(e.ctrlKey?.01:.0015)),e.clientX,e.clientY);hideHint()},{passive:false});
+const ptrs=new Map();let moved=0,last=null,pinch=null;
+vp.addEventListener("pointerdown",e=>{ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=0;last={x:e.clientX,y:e.clientY};if(ptrs.size===2){const [a,b]=[...ptrs.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),s}}});
+vp.addEventListener("pointermove",e=>{if(!ptrs.has(e.pointerId))return;ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(ptrs.size===2&&pinch){const [a,b]=[...ptrs.values()];zoomAt(pinch.s*Math.hypot(a.x-b.x,a.y-b.y)/pinch.d,(a.x+b.x)/2,(a.y+b.y)/2);moved=99;return}
+ const dx=e.clientX-last.x,dy=e.clientY-last.y;moved+=Math.abs(dx)+Math.abs(dy);if(moved>4){vp.classList.add("dragging");if(!vp.hasPointerCapture(e.pointerId))vp.setPointerCapture(e.pointerId);tx+=dx;ty+=dy;apply();hideHint()}last={x:e.clientX,y:e.clientY}});
+const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;vp.classList.remove("dragging");
+ if(e.type==="pointerup"&&moved<=4){const n=e.target.closest(".n.click"),fh=e.target.closest("[data-fit]");if(n)openPanel(n.id.slice(2));else if(fh)fitFrame(fh.dataset.fit)}};
+vp.addEventListener("pointerup",up);vp.addEventListener("pointercancel",up);
+vp.addEventListener("dblclick",e=>{if(!e.target.closest(".n"))zoomAt(s*1.6,e.clientX,e.clientY)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closePanel();if(cur&&(e.key==="ArrowRight"||e.key==="ArrowLeft"))step(e.key==="ArrowRight"?1:-1)});
+const hint=document.getElementById("hint");let hinted=false;const hideHint=()=>{if(!hinted){hinted=true;setTimeout(()=>hint.classList.add("gone"),1500)}};
+
+/* pestañas */
+const tabs=document.getElementById("tabs");
+tabs.innerHTML=`<button class="tab" type="button" data-t="all">Todo el mapa</button>`+FR.map(f=>`<button class="tab" type="button" data-t="${f.id}"><i style="background:${f.color}"></i>${f.tab}</button>`).join("");
+function fitFrame(id){const f=FR.find(x=>x.id===id);fitRect(f.x,f.y,f.w,f.h);tabs.querySelectorAll(".tab").forEach(t=>t.setAttribute("aria-current",t.dataset.t===id))}
+tabs.addEventListener("click",e=>{const t=e.target.closest(".tab");if(!t)return;if(t.dataset.t==="all"){fitAll();tabs.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-current",x===t))}else fitFrame(t.dataset.t)});
+
+/* minimapa */
+const mm=document.getElementById("mm"),K=216/W;mm.style.height=H*K+"px";
+mm.innerHTML=FR.map(f=>`<div class="mf" style="left:${f.x*K}px;top:${f.y*K}px;width:${f.w*K}px;height:${f.h*K}px;background:${f.color}"></div>`).join("")+`<div class="vw" id="vw"></div>`;
+const vw=document.getElementById("vw");
+function mini(){vw.style.left=(-tx/s)*K+"px";vw.style.top=(-ty/s)*K+"px";vw.style.width=innerWidth/s*K+"px";vw.style.height=innerHeight/s*K+"px"}
+mm.addEventListener("pointerdown",e=>{const r=mm.getBoundingClientRect(),wx=(e.clientX-r.left)/K,wy=(e.clientY-r.top)/K;tx=innerWidth/2-wx*s;ty=innerHeight/2-wy*s;apply()});
+
+/* arranque: las flechas se dibujan cuando las imágenes ya tienen su alto */
+const imgs=[...document.images];
+const redraw=()=>drawEdges();
+imgs.forEach(i=>i.addEventListener("load",redraw));
+document.fonts&&document.fonts.ready.then(redraw);
+drawEdges();fitAll();
+addEventListener("resize",()=>apply());
 }
 </script>
 </body>
