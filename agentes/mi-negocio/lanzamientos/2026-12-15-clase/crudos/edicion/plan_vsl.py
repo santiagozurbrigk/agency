@@ -200,10 +200,12 @@ def construir(carpeta, video, variante='apertura1'):
         'bajada': 'de lo que ya tenés corriendo'},
         dibujo={'clase': 'flujo', 'en': 7, 'dur': 1.8})
 
+    # Acá va la captura real del dashboard de sus marcas, que está en el repo,
+    # en vez de solo tipografía: es la prueba de lo que está diciendo.
     sobre('derecha', saltar=35, elementos=[
-        {'clase': 'cifra', 'en': 6,  'cifra': '$275.000.000', 'bajada': 'por mes'},
-        {'clase': 'cifra', 'en': 17, 'cifra': '40%',          'bajada': 'de margen'},
-        {'clase': 'cifra', 'en': 22, 'cifra': '3.943',        'bajada': 'clientes'},
+        {'clase': 'captura', 'en': 6, 'src': 'capturas/panel-flotante.png', 'ancho': 430},
+        {'clase': 'cifra', 'en': 17, 'cifra': '40%',   'bajada': 'de margen'},
+        {'clase': 'cifra', 'en': 22, 'cifra': '3.943', 'bajada': 'clientes'},
     ])
 
     # Las marcas que Manu nombra en el guion. Van como tarjetas tipográficas, no
@@ -280,8 +282,38 @@ def construir(carpeta, video, variante='apertura1'):
                     if el.get('desde') == primero:
                         el['desde'] = spec['desde']
         escenas.append(spec)
+
     ult = L.p[L.i - 1]
     escenas[-1]['hasta'] = round(ult.get('e', ult['s'] + 0.4) + COLA, 3)
+
+    # Nada puede quedar cortado a mitad de la animación. Cada cosa necesita su
+    # entrada (0,65 s), lo que tarde su dibujo, y medio segundo de lectura. Si no
+    # entra antes de que termine la escena, se adelanta; y si aun así no entra, se
+    # le acorta el dibujo. Sin esto «de Estados Unidos» tenía 0,46 s y la red del
+    # modelo de suscripción quedaba a medio trazar.
+    ENTRADA, LECTURA = 0.65, 0.5
+    for spec in escenas:
+        fin, ini = spec['hasta'], spec['desde']
+
+        def acomodar(t, extra=0.0):
+            necesita = ENTRADA + extra + LECTURA
+            return round(max(ini, min(t, fin - necesita)), 3) if fin - ini >= necesita else ini
+
+        if spec.get('titular'):
+            for k in ('tAntes', 'tClave', 'tDespues', 'tBajada'):
+                if spec['titular'].get(k) is not None:
+                    spec['titular'][k] = acomodar(spec['titular'][k])
+        d = spec.get('dibujo')
+        if d and d.get('desde') is not None:
+            dur = d.get('dur', 1.2)
+            sobra = fin - acomodar(d['desde'], dur) - ENTRADA - LECTURA
+            if sobra < dur:
+                d['dur'] = round(max(0.5, sobra), 2)
+            d['desde'] = acomodar(d['desde'], d.get('dur', dur))
+        for el in spec.get('elementos', []):
+            if el.get('desde') is not None:
+                el['desde'] = acomodar(el['desde'])
+
 
     return ({'video': video, 'duracion': escenas[-1]['hasta'], 'desde': 0,
              'anchoToma': 1920, 'escenas': escenas}, L.avisos)

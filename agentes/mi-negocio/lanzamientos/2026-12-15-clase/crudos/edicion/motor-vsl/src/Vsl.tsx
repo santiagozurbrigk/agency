@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Fondo, FondoEscena, entrada} from './fondo';
-import {Abanico, Anillo, Barras, Checklist, CifraGrande, Flujo, Marcas, Red, Semana, TarjetaCifra, TarjetaNum, Titulo, Titular, avance, entra, flota} from './piezas';
+import {Abanico, Anillo, Barras, Captura, Checklist, CifraGrande, Flujo, Marcas, Red, Semana, TarjetaCifra, TarjetaNum, Titulo, Titular, avance, entra, flota} from './piezas';
 
 export type Recorte = {x: number; y: number; ancho: number};
 
@@ -9,7 +9,8 @@ export type Elemento =
   | {clase: 'tarjeta'; n?: number; icono: string; titulo: string; bajada?: string; desde: number; chica?: boolean; tachado?: boolean}
   | {clase: 'cifra'; cifra: string; bajada?: string; desde: number}
   | {clase: 'titular'; t: Titular; desde: number; tam?: number}
-  | {clase: 'check'; items: {texto: string; desde: number}[]};
+  | {clase: 'check'; items: {texto: string; desde: number}[]}
+  | {clase: 'captura'; src: string; ancho?: number; desde: number};
 
 export type Dibujo = ({clase: 'anillo'; valor: string} | {clase: 'abanico'; n: number} | {clase: 'semana'} | {clase: 'flujo'} | {clase: 'cifraGrande'; simbolo?: string; cifra: string}
   | {clase: 'red'; nodos: string[]}
@@ -100,6 +101,9 @@ const Pieza: React.FC<{e: Elemento; t: number; sobre: boolean; fondo: Fondo; i?:
     // la cifra no aparece hecha: cuenta desde cero en tres cuartos de segundo
     return <div style={vivo}><TarjetaCifra cifra={e.cifra} bajada={e.bajada} ap={ap(e.desde)}
                          cuenta={avance(t, e.desde, 0.75)} /></div>;
+  }
+  if (e.clase === 'captura') {
+    return <Captura src={staticFile(e.src)} ancho={e.ancho ?? 460} ap={ap(e.desde)} f={f} i={i} />;
   }
   if (e.clase === 'check') {
     return <Checklist items={e.items.map((i) => ({texto: i.texto, ap: ap(i.desde)}))} />;

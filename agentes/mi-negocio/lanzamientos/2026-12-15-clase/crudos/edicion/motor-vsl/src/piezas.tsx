@@ -558,3 +558,20 @@ export const Marcas: React.FC<{marcas: {nombre: string; dato: string; logo?: str
     })}
   </div>
 );
+
+
+/** Una captura real del repo: el dashboard de Manu, un testimonio. Entra con el
+ *  mismo golpe que el resto y queda flotando. */
+export const Captura: React.FC<{src: string; ancho: number; ap: number; f: number; i?: number}> = ({
+  src, ancho, ap, f, i = 0,
+}) => (
+  <div style={{
+    opacity: Math.min(1, ap),
+    transform: `translateY(${(1 - Math.min(1, ap)) * 56}px) scale(${0.86 + 0.14 * Math.min(1, ap)})`,
+  }}>
+    <div style={{...flota(f, i, 7, 85), borderRadius: 16, overflow: 'hidden',
+                 boxShadow: '0 22px 56px rgba(130,70,40,.22), 0 2px 10px rgba(0,0,0,.06)'}}>
+      <img src={src} alt="" style={{width: ancho, height: 'auto', display: 'block'}} />
+    </div>
+  </div>
+);
