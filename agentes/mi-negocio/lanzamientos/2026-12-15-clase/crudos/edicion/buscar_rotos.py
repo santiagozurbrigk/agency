@@ -26,6 +26,11 @@ def cuadros(video):
     return np.frombuffer(crudo, dtype=np.uint8)[:n * ANCHO * ALTO].reshape(n, ALTO, ANCHO).astype(np.float32)
 
 
+# La placa de cierre arranca con un corte duro a proposito, y el detector la
+# marcaba en los 22: una por anuncio, en el segundo exacto. No es un cuadro roto.
+CIERRE = 2.2
+
+
 def rotos(video, fps=30.0):
     f = cuadros(video)
     if len(f) < 3:
@@ -39,7 +44,9 @@ def rotos(video, fps=30.0):
                      + f[2:, : int(ALTO * 0.6)].mean(axis=(1, 2))) / 2
     sospechoso = (((antes > SALTO) & (despues > SALTO) & (vecinos < PAREJA))
                   | ((vecino_arriba > 18) & (arriba < vecino_arriba * 0.45)))
-    return [(i + 1, round((i + 1) / fps, 2)) for i in np.where(sospechoso)[0]], len(f)
+    fin = len(f) / fps - CIERRE
+    return ([(i + 1, round((i + 1) / fps, 2)) for i in np.where(sospechoso)[0]
+             if (i + 1) / fps < fin], len(f))
 
 
 if __name__ == '__main__':
