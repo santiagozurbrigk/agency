@@ -253,7 +253,7 @@ if __name__ == '__main__':
         json.dump(salida, open(carp + 'edicion.json', 'w'), ensure_ascii=False, indent=1)
         # Las correcciones van siempre al final del armado: si no, rehacer los tramos
         # regenera palabras.json desde cero y se pierden.
-        pal, cambios = corregir.corregir(pal)
+        pal, cambios = corregir.corregir(pal, pref)
         json.dump({"palabras": pal}, open(carp + 'palabras.json', 'w'), ensure_ascii=False, indent=1)
         dur = sum(s['out'] - s['in'] for s in segs)
         print(f"\n### {base}   {len(segs)} tramos · {dur:.1f}s"

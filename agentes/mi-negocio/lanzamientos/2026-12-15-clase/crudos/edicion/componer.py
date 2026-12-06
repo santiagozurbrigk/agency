@@ -46,6 +46,32 @@ def cortes_de(carp):
         t += s['out'] - s['in']; out.append(round(t, 3))
     return out
 
+# A donde se normaliza: lo que Instagram y Facebook usan de referencia.
+LUFS, PICO, RANGO = -14.0, -1.0, 11.0
+
+
+def loudnorm(m=None):
+    """El filtro. Sin medicion va a ciegas; con medicion pega el numero."""
+    f = f'loudnorm=I={LUFS}:TP={PICO}:LRA={RANGO}'
+    if m:
+        f += (f":measured_I={m['input_i']}:measured_TP={m['input_tp']}"
+              f":measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}"
+              f":offset={m['target_offset']}:linear=true")
+    return f + ':print_format=summary'
+
+
+def medir_loudnorm(entrada, vel_a=''):
+    """Primera pasada: mide el audio TAL COMO VA A QUEDAR, ya acelerado."""
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', entrada, '-af',
+                        vel_a + f'loudnorm=I={LUFS}:TP={PICO}:LRA={RANGO}:print_format=json',
+                        '-f', 'null', '-'], capture_output=True, text=True).stderr
+    try:
+        return json.loads(r[r.rindex('{'):r.rindex('}') + 1])
+    except ValueError:
+        print('  (no pude medir el volumen; va en una sola pasada)')
+        return None
+
+
 def componer(carp):
     carp = os.path.abspath(carp) + '/'
     base = os.path.basename(carp.rstrip('/'))
@@ -134,18 +160,24 @@ def componer(carp):
                     '-shortest', f'{tmp}/consfx.mp4'])
             paso = f'{tmp}/consfx.mp4'
 
-        # 3. la velocidad, imagen y audio en una sola pasada
+        # 3. la velocidad y el volumen, imagen y audio en una sola pasada
+        #
+        # El volumen: Instagram y Facebook normalizan a -14 LUFS. Los 22 anuncios
+        # salian entre -25,7 y -28,2 (el 10 y el 11, en -15,4 y -16,0), o sea unos
+        # 11 dB por debajo del resto del feed. loudnorm en dos pasadas: la primera
+        # mide, la segunda corrige con esa medicion, que es la unica forma de que
+        # pegue el numero (en una sola pasada trabaja a ciegas y se queda corto).
         v = cfg.get('velocidad', 1.0)
         shutil.copy(paso, carp + 'sin-acelerar.mp4')
         salida = carp + base + '-editado.mp4'
-        if abs(v - 1.0) < 1e-6:
-            shutil.copy(paso, salida)
-        else:
-            correr(['ffmpeg','-v','error','-y','-i',paso,'-filter_complex',
-                    f'[0:v]setpts=PTS/{v}[v];[0:a]atempo={v}[a]','-map','[v]','-map','[a]',
-                    '-c:v','libx264','-preset','veryfast','-crf','19','-pix_fmt','yuv420p',
-                    '-r',fps_txt,'-fps_mode','cfr','-c:a','aac','-b:a','192k',
-                    '-movflags','+faststart', salida])
+        vel_v = '[0:v]copy[v]' if abs(v - 1.0) < 1e-6 else f'[0:v]setpts=PTS/{v}[v]'
+        vel_a = '' if abs(v - 1.0) < 1e-6 else f'atempo={v},'
+        medido = medir_loudnorm(paso, vel_a)
+        correr(['ffmpeg','-v','error','-y','-i',paso,'-filter_complex',
+                f'{vel_v};[0:a]{vel_a}{loudnorm(medido)}[a]','-map','[v]','-map','[a]',
+                '-c:v','libx264','-preset','veryfast','-crf','19','-pix_fmt','yuv420p',
+                '-r',fps_txt,'-fps_mode','cfr','-c:a','aac','-b:a','192k',
+                '-ar','48000','-movflags','+faststart', salida])
         dur = subprocess.run(['ffprobe','-v','error','-show_entries','format=duration',
                               '-of','default=nw=1:nk=1', salida], capture_output=True, text=True).stdout.strip()
         print(f"LISTO {salida}  ({float(dur):.2f}s · {fps_txt} · {len(caps)} capturas"
