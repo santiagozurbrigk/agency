@@ -211,7 +211,12 @@ console.error("  Tiempo por plano: " + Object.entries(porPlano).map(([k, v]) => 
 for (const a of avisos) console.error(`  ⚠️  ${a}`);
 
 const npx = process.platform === "win32" ? "npx.cmd" : "npx";
-const comun = [`--props=${fprops}`, `--public-dir=${path.resolve(carpeta)}`, "--log=error"];
+// Sin --concurrency, Remotion usa todos los nucleos y el decodificador de video
+// se atraganta: entrega algun cuadro a medias, partido en tiras horizontales.
+// Es el otro sintoma de cuadro roto que aparecia en los 22, distinto del hueco
+// entre tramos.
+const comun = [`--props=${fprops}`, `--public-dir=${path.resolve(carpeta)}`, "--log=error",
+               `--concurrency=${process.env.CONCURRENCIA || 2}`];
 // Si Remotion no puede bajar su Chrome (redes cerradas), se le pasa uno: REMOTION_CHROME=/ruta/al/chrome
 if (process.env.REMOTION_CHROME) comun.push(`--browser-executable=${process.env.REMOTION_CHROME}`);
 const correr = (a) => {
