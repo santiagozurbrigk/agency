@@ -65,7 +65,7 @@ export const Titulo: React.FC<{
   };
   const vestir = (a: number, dy: number) => ({
     opacity: Math.min(1, a),
-    transform: `translateY(${(1 - Math.min(1, a)) * dy}px)`,
+    transform: `translateY(${(1 - Math.min(1, a)) * dy * 3.4}px) scale(${0.88 + 0.12 * Math.min(1, a)})`,
   });
   return (
   <div style={{fontFamily: TIPO, textAlign: alinear, maxWidth: 1000}}>
@@ -118,13 +118,13 @@ export const TarjetaNum: React.FC<{
   /** cruza el ícono con una diagonal, como los «sin» de la referencia */
   tachado?: boolean;
 }> = ({n, icono, titulo, bajada, ap, chica, tachado}) => {
-  const w = chica ? 158 : 190;
+  const w = chica ? 196 : 248;
   return (
     <div
       style={{
         position: 'relative',
         opacity: ap,
-        transform: `translateY(${interpolate(ap, [0, 1], [14, 0])}px) scale(${interpolate(ap, [0, 1], [0.94, 1])})`,
+        transform: `translateY(${interpolate(ap, [0, 1], [58, 0])}px) scale(${interpolate(ap, [0, 1], [0.82, 1])})`,
       }}
     >
       {n ? (
@@ -165,9 +165,9 @@ export const TarjetaNum: React.FC<{
         }}
       >
         <div style={{position: 'relative', lineHeight: 0}}>
-          <Icono nombre={icono} color={NARANJA} tam={chica ? 40 : 48} />
+          <Icono nombre={icono} color={NARANJA} tam={chica ? 54 : 66} />
           {tachado ? (
-            <svg width={chica ? 40 : 48} height={chica ? 40 : 48} viewBox="0 0 24 24"
+            <svg width={chica ? 54 : 66} height={chica ? 54 : 66} viewBox="0 0 24 24"
                  style={{position: 'absolute', left: 0, top: 0}}>
               <path d="M3.5 20.5 20.5 3.5" fill="none" stroke={NARANJA} strokeWidth="1.7"
                     strokeLinecap="round" strokeDasharray={25}
@@ -178,7 +178,7 @@ export const TarjetaNum: React.FC<{
         <div
           style={{
             fontFamily: TIPO,
-            fontSize: chica ? 15 : 17,
+            fontSize: chica ? 18 : 21,
             fontWeight: 800,
             letterSpacing: '0.01em',
             color: '#15110f',
@@ -209,7 +209,7 @@ export const TarjetaCifra: React.FC<{cifra: string; bajada?: string; ap: number;
   <div
     style={{
       opacity: ap,
-      transform: `translateX(${interpolate(ap, [0, 1], [18, 0])}px)`,
+      transform: `translateX(${interpolate(ap, [0, 1], [72, 0])}px) scale(${interpolate(ap, [0, 1], [0.84, 1])})`,
       background: 'rgba(255,255,255,.96)',
       borderRadius: 14,
       padding: '12px 20px',
@@ -246,7 +246,7 @@ export const Checklist: React.FC<{items: {texto: string; ap: number}[]}> = ({ite
 );
 
 /** Anillo de progreso, el de «88%» de la referencia. */
-export const Anillo: React.FC<{valor: string; ap: number; tam?: number; fondo?: Fondo}> = ({valor, ap, tam = 190, fondo = 'oscuro'}) => {
+export const Anillo: React.FC<{valor: string; ap: number; tam?: number; fondo?: Fondo}> = ({valor, ap, tam = 280, fondo = 'oscuro'}) => {
   const r = tam / 2 - 10;
   const c = 2 * Math.PI * r;
   return (
@@ -288,13 +288,13 @@ export const Abanico: React.FC<{n: number; ap: number}> = ({n, ap}) => (
         <div
           key={i}
           style={{
-            width: 74,
-            height: 104,
+            width: 104,
+            height: 146,
             marginLeft: i ? -16 : 0,
             borderRadius: 10,
             background: '#fff',
             boxShadow: '0 10px 26px rgba(70,30,10,.22)',
-            transform: `rotate(${giro}deg) translateY(${interpolate(vis, [0, 1], [20, 0])}px)`,
+            transform: `rotate(${giro}deg) translateY(${interpolate(vis, [0, 1], [84, 0])}px) scale(${interpolate(vis, [0, 1], [0.7, 1])})`,
             opacity: vis,
             display: 'flex',
             alignItems: 'center',
@@ -322,8 +322,8 @@ export const Semana: React.FC<{ap: number}> = ({ap}) => {
             <div style={{fontFamily: TIPO, fontSize: 13, fontWeight: 600, color: '#9a928c'}}>{d}</div>
             <div
               style={{
-                width: 44,
-                height: 44,
+                width: 62,
+                height: 62,
                 borderRadius: 11,
                 background: vis > 0.5 ? NARANJA : '#fff',
                 boxShadow: '0 8px 20px rgba(70,30,10,.16)',
@@ -331,7 +331,7 @@ export const Semana: React.FC<{ap: number}> = ({ap}) => {
                 alignItems: 'center',
                 justifyContent: 'center',
                 opacity: interpolate(vis, [0, 0.4], [0.25, 1], {extrapolateRight: 'clamp'}),
-                transform: `scale(${interpolate(vis, [0, 1], [0.82, 1])})`,
+                transform: `scale(${interpolate(vis, [0, 1], [0.55, 1])}) translateY(${interpolate(vis, [0, 1], [34, 0])}px)`,
               }}
             >
               <svg width="16" height="16" viewBox="0 0 24 24">
@@ -372,7 +372,7 @@ export const Flujo: React.FC<{ap: number; fondo?: Fondo}> = ({ap, fondo = 'oscur
                 border: `1px solid ${vis > 0.6 ? (claro ? NARANJA : NARANJA_SUAVE) : claro ? '#ece7e3' : '#262524'}`,
                 boxShadow: claro ? '0 12px 30px rgba(120,60,30,.12)' : '0 12px 30px rgba(0,0,0,.45)',
                 opacity: interpolate(vis, [0, 0.35], [0.3, 1], {extrapolateRight: 'clamp'}),
-                transform: `translateY(${interpolate(vis, [0, 1], [10, 0])}px)`,
+                transform: `translateY(${interpolate(vis, [0, 1], [46, 0])}px) scale(${interpolate(vis, [0, 1], [0.85, 1])})`,
                 fontFamily: TIPO,
                 fontSize: 17,
                 fontWeight: 650,
@@ -400,10 +400,10 @@ export const CifraGrande: React.FC<{simbolo?: string; cifra: string; ap: number;
 }) => (
   <div style={{position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
     {/* el anillo fino que la referencia dibuja detrás */}
-    <svg width={430} height={430} style={{position: 'absolute'}}>
-      <circle cx={215} cy={215} r={205} fill="none" stroke={NARANJA} strokeWidth="2.5"
-              strokeDasharray={2 * Math.PI * 205}
-              strokeDashoffset={2 * Math.PI * 205 * (1 - Math.max(0, Math.min(1, (ap - 0.1) / 0.9)))}
+    <svg width={560} height={560} style={{position: 'absolute'}}>
+      <circle cx={280} cy={280} r={268} fill="none" stroke={NARANJA} strokeWidth="3"
+              strokeDasharray={2 * Math.PI * 268}
+              strokeDashoffset={2 * Math.PI * 268 * (1 - Math.max(0, Math.min(1, (ap - 0.1) / 0.9)))}
               opacity={0.55} />
     </svg>
     <div
@@ -422,11 +422,11 @@ export const CifraGrande: React.FC<{simbolo?: string; cifra: string; ap: number;
     >
       {simbolo ? (
         <>
-          <span style={{fontFamily: TIPO, fontSize: 62, fontWeight: 700, color: NARANJA}}>{simbolo}</span>
-          <div style={{width: 2, height: 66, background: '#e8e3df'}} />
+          <span style={{fontFamily: TIPO, fontSize: 80, fontWeight: 700, color: NARANJA}}>{simbolo}</span>
+          <div style={{width: 2, height: 88, background: '#e8e3df'}} />
         </>
       ) : null}
-      <span style={{fontFamily: TIPO, fontSize: 82, fontWeight: 700, letterSpacing: '-0.035em', color: NARANJA}}>
+      <span style={{fontFamily: TIPO, fontSize: 108, fontWeight: 700, letterSpacing: '-0.035em', color: NARANJA}}>
         <Contador valor={cifra} p={cuenta} />
       </span>
     </div>
@@ -435,7 +435,7 @@ export const CifraGrande: React.FC<{simbolo?: string; cifra: string; ap: number;
 
 /** Deriva continua: cada elemento flota con su propia fase, muy poco, pero
  *  entre muchos elementos el cuadro deja de estar quieto. */
-export const flota = (f: number, i: number, amp = 3.5, periodo = 95) => ({
+export const flota = (f: number, i: number, amp = 11, periodo = 70) => ({
   transform: `translate(${Math.sin(f / periodo + i * 1.7) * amp}px, ${
     Math.cos(f / (periodo * 1.3) + i * 2.3) * amp * 0.8}px)`,
 });
@@ -443,10 +443,10 @@ export const flota = (f: number, i: number, amp = 3.5, periodo = 95) => ({
 /** Red de nodos que se dibuja sola, como la de la referencia: las líneas se
  *  trazan, los nodos entran en orden y cada uno queda flotando. */
 export const Red: React.FC<{nodos: string[]; ap: number; f: number}> = ({nodos, ap, f}) => {
-  const W = 920, H = 300;
+  const W = 1120, H = 360;
   const pos = nodos.map((_, i) => {
     const col = i % 3, fila = Math.floor(i / 3);
-    return {x: 130 + col * 330 + (fila % 2 ? 80 : 0), y: 50 + fila * 100};
+    return {x: 150 + col * 410 + (fila % 2 ? 100 : 0), y: 58 + fila * 122};
   });
   const lineas: [number, number][] = [];
   for (let i = 0; i < nodos.length - 1; i++) {
@@ -473,14 +473,14 @@ export const Red: React.FC<{nodos: string[]; ap: number; f: number}> = ({nodos, 
           <div key={i}
                style={{
                  position: 'absolute', left: pos[i].x, top: pos[i].y,
-                 transform: `translate(-50%,-50%) scale(${0.8 + 0.2 * p})`,
+                 transform: `translate(-50%,-50%) scale(${0.45 + 0.55 * p}) translateY(${(1 - p) * 40}px)`,
                  opacity: p,
                }}>
             <div style={{...flota(f, i, 2.6)}}>
               <div style={{
-                background: '#fff', borderRadius: 999, padding: '9px 18px',
+                background: '#fff', borderRadius: 999, padding: '13px 26px',
                 boxShadow: '0 8px 22px rgba(130,70,40,.16)',
-                fontFamily: TIPO, fontSize: 16, fontWeight: 650, color: TINTA,
+                fontFamily: TIPO, fontSize: 21, fontWeight: 650, color: TINTA,
                 whiteSpace: 'nowrap', border: `1px solid rgba(228,102,43,.22)`,
               }}>
                 <span style={{color: NARANJA, marginRight: 7}}>+</span>{n}
@@ -497,20 +497,20 @@ export const Red: React.FC<{nodos: string[]; ap: number; f: number}> = ({nodos, 
 export const Barras: React.FC<{datos: {rot: string; valor: number; txt: string}[]; ap: number; f: number}> = ({
   datos, ap, f,
 }) => {
-  const alto = 230;
+  const alto = 310;
   const max = Math.max(...datos.map((d) => d.valor));
   return (
-    <div style={{display: 'flex', alignItems: 'flex-end', gap: 46, height: alto + 60}}>
+    <div style={{display: 'flex', alignItems: 'flex-end', gap: 64, height: alto + 70}}>
       {datos.map((d, i) => {
         const p = Math.max(0, Math.min(1, ap * datos.length * 1.2 - i));
         const h = (d.valor / max) * alto * p;
         const ult = i === datos.length - 1;
         return (
           <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8}}>
-            <div style={{fontFamily: TIPO, fontSize: 19, fontWeight: 750,
+            <div style={{fontFamily: TIPO, fontSize: 26, fontWeight: 750,
                          color: ult ? NARANJA : TINTA, opacity: p}}>{d.txt}</div>
             <div style={{
-              width: 84, height: h, borderRadius: '10px 10px 4px 4px',
+              width: 128, height: h, borderRadius: '12px 12px 4px 4px',
               background: ult ? NARANJA : '#efe9e5',
               boxShadow: ult ? '0 10px 26px rgba(228,102,43,.3)' : 'none',
               ...flota(f, i, 1.6, 120),
@@ -534,20 +534,20 @@ export const Marcas: React.FC<{marcas: {nombre: string; dato: string; logo?: str
         <div key={i}
              style={{
                opacity: p,
-               transform: `translateY(${(1 - p) * 22}px) scale(${0.9 + 0.1 * p})`,
+               transform: `translateY(${(1 - p) * 78}px) scale(${0.78 + 0.22 * p})`,
              }}>
           <div style={{
             ...flota(f, i, 3.2, 110),
             background: '#fff', borderRadius: 20, padding: '34px 44px 26px',
             boxShadow: '0 18px 44px rgba(130,70,40,.16)',
             display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10,
-            minWidth: 262,
+            minWidth: 318,
           }}>
             {m.logo ? (
               <img src={m.logo} alt={m.nombre}
-                   style={{height: 52, width: 'auto', objectFit: 'contain', display: 'block'}} />
+                   style={{height: 70, width: 'auto', objectFit: 'contain', display: 'block'}} />
             ) : (
-              <div style={{fontFamily: TIPO, fontSize: 46, fontWeight: 800,
+              <div style={{fontFamily: TIPO, fontSize: 60, fontWeight: 800,
                            letterSpacing: '-0.03em', color: TINTA}}>{m.nombre}</div>
             )}
             <div style={{height: 3, width: 54, background: NARANJA, opacity: 0.85}} />

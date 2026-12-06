@@ -5,7 +5,7 @@ import {Fondo, FondoEscena, NARANJA, TIPO, colorApagado, colorTexto, entrada} fr
 export type Palabra = {w: string; s: number};
 export type Linea = {tam: 'chico' | 'grande' | 'gigante'; palabras: Palabra[]};
 
-const TAMANOS = {chico: 26, grande: 56, gigante: 92} as const;
+const TAMANOS = {chico: 30, grande: 68, gigante: 108} as const;
 const PESOS = {chico: 500, grande: 800, gigante: 800} as const;
 
 /** El texto no aparece de golpe: cada palabra se enciende cuando Manu la dice.

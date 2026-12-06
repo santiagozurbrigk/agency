@@ -92,7 +92,7 @@ const Pieza: React.FC<{e: Elemento; t: number; sobre: boolean; fondo: Fondo; i?:
   const f = useCurrentFrame();
   const ap = (d: number) => entra(t, d, fps);
   // lo que ya entró no se queda clavado: deriva muy despacio, con su propia fase
-  const vivo = flota(f, i, sobre ? 2.2 : 3.2);
+  const vivo = flota(f, i, sobre ? 6 : 13);
   if (e.clase === 'tarjeta') {
     return <div style={vivo}><TarjetaNum n={e.n} icono={e.icono} titulo={e.titulo} bajada={e.bajada} ap={ap(e.desde)} chica={e.chica} tachado={e.tachado} /></div>;
   }
@@ -106,7 +106,7 @@ const Pieza: React.FC<{e: Elemento; t: number; sobre: boolean; fondo: Fondo; i?:
   }
   return (
     <div style={vivo}>
-      <Titulo t={e.t} fondo={sobre ? 'sobre' : fondo} tam={e.tam ?? (sobre ? 34 : 56)}
+      <Titulo t={e.t} fondo={sobre ? 'sobre' : fondo} tam={e.tam ?? (sobre ? 38 : 72)}
               alinear={sobre ? 'left' : 'center'} ahora={t} fps={fps} />
     </div>
   );
@@ -163,7 +163,7 @@ const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: numb
         {e.titular ? (
           <div style={{position: 'absolute', top: '9%', left: 90, right: 90,
                        display: 'flex', justifyContent: 'center'}}>
-            <Titulo t={e.titular} fondo={e.fondo} tam={e.tam ?? 56} ahora={t} fps={fps} />
+            <Titulo t={e.titular} fondo={e.fondo} tam={e.tam ?? 72} ahora={t} fps={fps} />
           </div>
         ) : null}
         <div style={{position: 'absolute', top: '34%', bottom: '18%', left: 90, right: 90,
@@ -174,7 +174,7 @@ const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: numb
             : null}
           {d ? (
             <div style={{opacity: Math.min(1, entra(t, d.desde ?? e.desde, fps)),
-                         transform: `scale(${0.94 + 0.06 * Math.min(1, entra(t, d.desde ?? e.desde, fps))})`}}>
+                         transform: `scale(${0.74 + 0.26 * Math.min(1, entra(t, d.desde ?? e.desde, fps))}) translateY(${(1 - Math.min(1, entra(t, d.desde ?? e.desde, fps))) * 50}px)`}}>
               {d.clase === 'anillo' ? <Anillo valor={d.valor} ap={ap} fondo={e.fondo} /> : null}
               {d.clase === 'abanico' ? <Abanico n={d.n} ap={ap} /> : null}
               {d.clase === 'semana' ? <Semana ap={ap} /> : null}
