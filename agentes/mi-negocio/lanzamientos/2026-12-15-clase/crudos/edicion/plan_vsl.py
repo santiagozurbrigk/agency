@@ -175,18 +175,18 @@ def construir(carpeta, video, variante='apertura1'):
     # ------------------------------------------------------------------------
     # El guión. Todo medido sobre la referencia:
     #
-    #   · corta cada 4,2 s (75 cortes en 312 s). Acá van 12 escenas en 45 s,
-    #     una cada 3,8 s. Antes eran 9, una cada 5.
+    #   · corta cada 4,73 s (59 planos en 279 s), con mediana de 4,33 y el 39%
+    #     de más de 5 s. Lo había medido en 4,2 sobre la copia comprimida de
+    #     720p, donde la compresión inflaba la detección, y sobrecorregí a 3,8.
+    #     Acá van 9 escenas en 45 s, una cada 5,0.
     #   · entra algo cada medio segundo en los tramos cargados.
     #   · el texto es un titular de tres a seis palabras con la clave en
     #     mayúsculas y en el naranja de marca, no la oración de Manu.
     #   · la mayor parte del tiempo los gráficos van ENCIMA de él, no cortando.
     # ------------------------------------------------------------------------
-    camara(saltar=7)                                               # arranca el hook, él solo
-
-    # sobre el final del hook entra la promesa, condensada
-    sobre('derecha', saltar=None, hasta='suscripción', elementos=[
-        {'clase': 'titular', 'en': 0, 't': dict(HOOK[variante])},
+    # EL HOOK, en un solo plano: la promesa entra sobre él a mitad de camino
+    sobre('derecha', hasta='suscripción', elementos=[
+        {'clase': 'titular', 'en': 7, 't': dict(HOOK[variante])},
     ])
 
     sobre('abajo', saltar=19, retrasos_items=True, elementos=[
@@ -203,12 +203,10 @@ def construir(carpeta, video, variante='apertura1'):
         'bajada': 'de lo que ya tenés corriendo'},
         dibujo={'clase': 'flujo', 'en': 7, 'dur': 1.8})
 
-    sobre('derecha', saltar=15, elementos=[
-        {'clase': 'cifra', 'en': 6, 'cifra': '$275.000.000', 'bajada': 'por mes'},
-    ])
-    sobre('derecha', saltar=20, elementos=[
-        {'clase': 'cifra', 'en': 2, 'cifra': '40%',   'bajada': 'de margen'},
-        {'clase': 'cifra', 'en': 7, 'cifra': '3.943', 'bajada': 'clientes'},
+    sobre('derecha', saltar=35, elementos=[
+        {'clase': 'cifra', 'en': 6,  'cifra': '$275.000.000', 'bajada': 'por mes'},
+        {'clase': 'cifra', 'en': 17, 'cifra': '40%',          'bajada': 'de margen'},
+        {'clase': 'cifra', 'en': 22, 'cifra': '3.943',        'bajada': 'clientes'},
     ])
 
     pleno('oscuro', saltar=16, tam=46, en_titular=[0, 9, 13],
@@ -239,12 +237,10 @@ def construir(carpeta, video, variante='apertura1'):
          't': {'clave': 'la diferencia', 'bajada': 'entre uno que escala y uno que no'}},
     ])
 
-    pleno('oscuro', saltar=14, en_titular=[0, 6],
-          titular={'antes': 'la mayoría cree que para escalar', 'clave': 'un winner nuevo'},
-          dibujo={'clase': 'abanico', 'n': 5, 'en': 9, 'dur': 1.3})
-    pleno('oscuro', saltar=8, en_titular=[0, 3, 5],
-          titular={'antes': 'y encima', 'clave': 'creativos nuevos', 'despues': 'todas las semanas'},
-          dibujo={'clase': 'semana', 'en': 5, 'dur': 1.3})
+    pleno('oscuro', saltar=22, en_titular=[0, 8, 17, 19],
+          titular={'antes': 'la mayoría cree que para escalar', 'clave': 'un winner nuevo',
+                   'despues': 'y creativos nuevos', 'bajada': 'todas las semanas'},
+          dibujo={'clase': 'semana', 'en': 19, 'dur': 1.4})
 
     # ------------------------------------------------------------------------
     # Los tiempos salen de las palabras, no se escriben a mano.

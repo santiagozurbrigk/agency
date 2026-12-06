@@ -35,26 +35,49 @@ export type VslProps = {
 
 /** La toma va abajo de todo y nunca se corta: el audio sigue corriendo aunque
  *  arriba haya una escena tapando la imagen. */
-const Toma: React.FC<{video: string; desde: number; recorte?: Recorte; anchoToma: number}> = ({
-  video, desde, recorte, anchoToma,
-}) => {
+// Medido sobre el master de la referencia: el video de la persona NUNCA está
+// quieto. En 20 s la figura pasa de 191 a 156 px de ancho, un 18%, o sea unos
+// 0,9% por segundo, más una deriva vertical. Mis planos eran el cuadro fijo, y
+// por eso nuestros planos de cámara se movían 1,03 contra sus 1,60.
+const RITMO = 0.009;
+
+const Toma: React.FC<{
+  video: string; desde: number; recorte?: Recorte; anchoToma: number;
+  mov?: {desde: number; hasta: number; idx: number}; t: number;
+}> = ({video, desde, recorte, anchoToma, mov, t}) => {
   const {width, fps} = useVideoConfig();
   const r = recorte ?? {x: 0, y: 0, ancho: anchoToma};
   const escala = width / r.ancho;
+
+  let vivo = 1;
+  let deriva = 0;
+  if (mov) {
+    const largo = Math.max(0.5, mov.hasta - mov.desde);
+    const p = Math.max(0, Math.min(1, (t - mov.desde) / largo));
+    const total = RITMO * largo;
+    // alterna el sentido plano a plano, como hace la referencia
+    const aleja = mov.idx % 2 === 0;
+    vivo = 1 + total * (aleja ? 1 - p : p);
+    deriva = (aleja ? 1 : -1) * 9 * (aleja ? 1 - p : p);
+  }
+
   return (
     <AbsoluteFill style={{overflow: 'hidden', backgroundColor: '#000'}}>
-      <OffthreadVideo
-        src={video.startsWith('http') ? video : staticFile(video)}
-        startFrom={Math.round(desde * fps)}
-        style={{
-          position: 'absolute',
-          width: anchoToma * escala,
-          height: ((anchoToma * 9) / 16) * escala,
-          left: -r.x * escala,
-          top: -r.y * escala,
-          objectFit: 'fill',
-        }}
-      />
+      <div style={{position: 'absolute', inset: 0,
+                   transform: `scale(${vivo}) translateY(${deriva}px)`}}>
+        <OffthreadVideo
+          src={video.startsWith('http') ? video : staticFile(video)}
+          startFrom={Math.round(desde * fps)}
+          style={{
+            position: 'absolute',
+            width: anchoToma * escala,
+            height: ((anchoToma * 9) / 16) * escala,
+            left: -r.x * escala,
+            top: -r.y * escala,
+            objectFit: 'fill',
+          }}
+        />
+      </div>
     </AbsoluteFill>
   );
 };
@@ -161,13 +184,25 @@ const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: numb
   );
 };
 
-/** Un whoosh por cada elemento que entra, bien por debajo de la voz. */
-const Sonidos: React.FC<{escenas: Escena[]; desde: number}> = ({escenas, desde}) => {
+/** El sonido, copiado de lo que medí restándole la voz al master:
+ *
+ *   · 202 efectos en 279 s, uno cada 1,38 s, en dos familias
+ *   · 97 impactos graves de 40 a 180 Hz, unos 50 ms
+ *   · 105 whooshes agudos de 4 a 15 kHz, unos 40 ms
+ *   · y una cama musical corriendo todo el tiempo, 11 dB bajo la voz
+ *
+ * Acá el whoosh va en cada corte de escena y el impacto en cada cosa que
+ * aterriza. Antes había un solo whoosh y nada más.
+ */
+const Sonidos: React.FC<{escenas: Escena[]; desde: number; duracion: number}> = ({
+  escenas, desde, duracion,
+}) => {
   const {fps} = useVideoConfig();
+  const cortes: number[] = [];
   const golpes: number[] = [];
   for (const e of escenas) {
+    cortes.push(e.desde);
     if (e.tipo === 'pleno') {
-      golpes.push(e.desde);
       if (e.titular?.tClave) golpes.push(e.titular.tClave);
       if (e.dibujo?.desde) golpes.push(e.dibujo.desde);
     }
@@ -177,14 +212,19 @@ const Sonidos: React.FC<{escenas: Escena[]; desde: number}> = ({escenas, desde})
       else golpes.push(el.desde);
     }
   }
-  const unicos = [...new Set(golpes.map((g) => Math.round((g - desde) * fps)))]
-    .filter((f) => f >= 0)
-    .sort((a, b) => a - b);
+  const aCuadros = (xs: number[]) =>
+    [...new Set(xs.map((g) => Math.round((g - desde) * fps)))].filter((f) => f >= 0).sort((a, b) => a - b);
   return (
     <>
-      {unicos.map((f, i) => (
-        <Sequence key={i} from={Math.max(0, f - 3)} durationInFrames={24} layout="none">
-          <Audio src={staticFile('sfx/whoosh-sube.wav')} volume={0.16} />
+      <Audio src={staticFile('sfx/musica.wav')} volume={0.07} />
+      {aCuadros(cortes).map((f, i) => (
+        <Sequence key={`w${i}`} from={Math.max(0, f - 4)} durationInFrames={26} layout="none">
+          <Audio src={staticFile('sfx/whoosh-sube.wav')} volume={0.2} />
+        </Sequence>
+      ))}
+      {aCuadros(golpes).map((f, i) => (
+        <Sequence key={`g${i}`} from={Math.max(0, f - 2)} durationInFrames={18} layout="none">
+          <Audio src={staticFile('sfx/impacto.wav')} volume={0.26} />
         </Sequence>
       ))}
     </>
@@ -199,11 +239,18 @@ export const Vsl: React.FC<VslProps> = ({video, duracion, desde = 0, anchoToma =
   const camara = escenas.find(
     (e) => e.tipo === 'camara' && t >= e.desde && t < e.hasta
   ) as Extract<Escena, {tipo: 'camara'}> | undefined;
+  // el movimiento arranca de nuevo en cada plano donde se ve la toma
+  const iMov = escenas.findIndex(
+    (e) => (e.tipo === 'camara' || e.tipo === 'sobre') && t >= e.desde && t < e.hasta
+  );
+  const mov = iMov >= 0
+    ? {desde: escenas[iMov].desde, hasta: escenas[iMov].hasta, idx: iMov}
+    : undefined;
 
   return (
     <AbsoluteFill style={{backgroundColor: '#0a0a0a'}}>
-      <Toma video={video} desde={desde} recorte={camara?.recorte} anchoToma={anchoToma} />
-      <Sonidos escenas={escenas} desde={desde} />
+      <Toma video={video} desde={desde} recorte={camara?.recorte} anchoToma={anchoToma} mov={mov} t={t} />
+      <Sonidos escenas={escenas} desde={desde} duracion={duracion} />
       {escenas.map((e, i) => {
         if (e.tipo === 'camara') return null;
         const inicio = Math.round((e.desde - desde) * fps);
