@@ -609,85 +609,53 @@ Beats:
 **Objetivo:** la oportunidad (afuera ya pasó, acá casi nadie) y la prueba (el panel).
 **Regalos:** ♻️ Los mensajes que hacen que tu cliente te vuelva a comprar solo · 🆕 Video: mi panel por dentro · Adelanto del video de Operaciones (se manda el lunes).
 
-### 12:00 · 📝 Gancho del día
+**Cómo se arma el día:** casi todo es foto o video. El texto solo pone la idea central en una línea; lo desarrolla Manu en cada video. Ningún mensaje de más de dos renglones.
 
-**Gancho de los anuncios:** O5 y M5. El día arranca entregando: nada de «a las 19 te dejo…». Un mensaje por idea.
+### 12:00 · 🎥 Nota de video (1 min)
 
-> domingo pero hay data igual jaja
+**Antes de mandarla:** «domingo pero hay data igual jaja»
 
-> «manu, en argentina nadie se suscribe»
->
-> «manu, el modelo de suscripción solo funciona en estados unidos»
+**Idea central:** «En Argentina nadie se suscribe» es lo que más le escribieron esta semana, y la respuesta no es un argumento: es su panel.
 
-> son las dos que más me escribieron esta semana
+Beats para Manu (los desarrolla él):
+- Las dos que más le escribieron: «en Argentina nadie se suscribe» y «eso solo funciona en Estados Unidos».
+- No te lo voy a discutir: te muestro mi panel.
+- Cierra: «esta noche te lo muestro por dentro».
 
-> la respuesta es un número: 3.943 personas me compran todos los meses. acá, en Argentina
->
-> se me da de baja un 7,2% por mes
+**Texto debajo:**
+
+> «manu, en Argentina nadie se suscribe» 👇
 
 🖼️ Slide p031 · «Pero Manu, en Argentina nadie se suscribe»: el panel con 3.943 activas y 7,2% de bajas
 
-### 19:00 · 🎥 Video largo (10 min): «En Argentina nadie se suscribe»
+> 3.943 personas. acá, en Argentina
 
-**Formato:** grabación de pantalla con la cara de Manu en un costado. Recorre el panel sin mostrar el nombre de la marca. Si se arma el 🆕 «video: mi panel por dentro», es este mismo video.
+### 19:00 · 🎥 Video largo (10 min): «Mi panel por dentro»
 
-**1. Apertura · SCRIPTED · 90 s**
+**Formato:** grabación de pantalla con la cara de Manu en un costado. Recorre el panel sin mostrar el nombre de la marca. Es el 🆕 «video: mi panel por dentro».
 
-> Bueno, hoy te quiero responder las dos cosas que más me dicen cuando hablo de esto.
-> La primera: «Manu, si fuera tan bueno, lo haría todo el mundo».
-> La segunda: «Manu, en Argentina nadie se suscribe».
-> Y en vez de explicarte por qué no es así, te lo voy a mostrar. Porque las dos se responden con lo mismo: mi panel. Es decir, los números de mi marca, de adentro.
+**Idea central:** no lo hace todo el mundo porque nadie lo enseña, no porque no funcione. Y con clientes que te compran todos los meses, el que llega primero se queda con ellos.
 
-**2. Promesa del día · SCRIPTED · 60 s**
-
-> Así que si mirás hasta el final, vas a ver cómo se ve por dentro una marca que vende con clientes que le compran todos los meses. En Argentina. Con números reales, no con un Excel inventado.
-> Y además te regalo absolutamente todos los mensajes que uso para que esos clientes no se vayan.
-
-**3. Historia y casos · IMPROVISADO · 3 a 4 min**
-
-Beats, con la pantalla:
-- Afuera ya pasó: AG1, Grüns e IM8 escalaron así. El mismo cliente les compra todos los meses.
-- Acá casi todas las marcas que ve Manu le siguen vendiendo una sola vez a cada cliente. Ningún mentor de ecommerce en Argentina habla de esto.
-- 🖥️ El panel: 3.943 suscripciones activas.
-- 🖥️ Las bajas: 7,2%. De cada 100, más de 92 se quedan.
+Beats para Manu (los desarrolla él, con la pantalla):
+- Abre con las dos frases: «si fuera tan bueno, lo haría todo el mundo» y «en Argentina nadie se suscribe». «En vez de explicarte, te lo muestro.»
+- 🖥️ El panel: 3.943 suscripciones activas. Las bajas: 7,2%.
 - 🖥️ Los cobros del 1 del mes: el mes arranca con ventas que ya están.
-- 🖥️ El Ads Manager: $50.000 de CPA, más que casi cualquier marca que vende lo mismo, y aun así 40% de margen.
-- «En Argentina decían lo mismo» (respuesta del grupo abierto del 16/11: Paraguay). La creencia está en todos los mercados.
-
-**4. Insight central · SCRIPTED · 90 s**
-
-> Entonces, ¿por qué no lo hace todo el mundo? Porque nadie lo enseña. No porque no funcione.
-> Los mentores te enseñan a vender una vez, porque es lo que ellos hicieron. Y lo de «en Argentina nadie se suscribe»… la realidad es que la gente no se da de baja. Lo que pasa es que se le cae la tarjeta. Y eso se arregla con un sistema, no con suerte.
-> Y acá está la oportunidad. Con un winner, el que llega último pierde: llegás cuando ya hay siete marcas vendiendo lo mismo. Con clientes que te compran todos los meses es al revés: el que llega primero se queda con ellos. Y lo que es tu base de clientes no te la puede copiar nadie. La landing te la copian en dos días. Tu base, no.
-> Hoy en día, en Argentina, todavía estás a tiempo de llegar primero.
-
-**5. Cierre · SCRIPTED · 60 s**
-
-> Así que nada, abajo te dejo los mensajes que uso en mis marcas para que el cliente que ya me compró no se vaya. Copialos y pegalos en tu marca y listo.
-> El martes 15 a las 18 horas, en la clase, te muestro cómo se arma todo esto en tu marca, paso por paso, con el Método B.A.S.E.
-> Y tengo algo más. Pero no sé si mandarlo… Ahora te cuento por el grupo.
+- 🖥️ El Ads Manager: $50.000 de CPA y aun así 40% de margen.
+- Afuera ya pasó (AG1, Grüns, IM8). Acá ningún mentor lo enseña.
+- Con un winner, el que llega último pierde. Acá el primero se queda con los clientes, y tu base no te la copia nadie.
+- Cierra: el regalo va abajo; el martes 15 a las 18 lo arma paso a paso con el Método B.A.S.E.; «y tengo algo más, pero no sé si mandarlo».
 
 **Texto que va debajo del video:**
 
-> si no tenés 10 minutos ahora 👇
->
-> «en Argentina nadie se suscribe»
->
-> tengo 3.943 personas que me compran todos los meses. se me da de baja un 7,2%
->
-> afuera así escalaron AG1, Grüns e IM8. acá casi nadie lo hace, porque ningún mentor lo enseña
->
-> el que llega primero se queda con los clientes
+> si fuera tan bueno, ¿por qué no lo hace todo el mundo? 👇
 
 ### 19:05 · 🎁 El regalo
 
 🖼️ Slide p036 · La tienda de AG1: así escalaron afuera, con suscripción
 
-> 🎁 el regalo de hoyy: los mensajes de mail y WhatsApp que hacen que tu cliente te vuelva a comprar solo. los uso en mis marcas
+> 🎁 los mensajes que hacen que tu cliente te vuelva a comprar solo
 >
 > 👉 https://claude.ai/artifact/DKfo3RdvAohQnNeRZJT1rh
->
-> un mail antes de que se le termine el producto, un WhatsApp si se le cae la tarjeta, un beneficio que solo tiene el que vuelve. si eso está armado, el cliente no tiene motivo para irse
 
 ### 20:30 · 🖼️ «No sé si debería mandar esto» (lo que más reacciones juntó el 17/11)
 
@@ -696,24 +664,21 @@ Beats, con la pantalla:
 🖼️ Fotograma del video de Operaciones (la pizarra de creativos $30M / $100M / $500M).
 
 > no sé si debería mandar esto
->
-> es un video de adentro de Génesis. lo grabamos para las marcas que trabajan conmigo y nunca lo mostré afuera
->
-> cómo se organiza por dentro una marca de $100M por mes: creativos, pedidos, atención al cliente, todo
->
-> 🎁 video de Operaciones (40 min)
->
-> si reaccionan mucho a este mensaje lo mando mañana ja
+
+> un video de adentro de Génesis que nunca mostré afuera: cómo se organiza una marca de $100M por mes
+
+> si reaccionan mucho lo mando mañana ja
 
 ### 21:30 · 📝 Cierre y adelanto de mañana
 
+🖼️ Captura de las reacciones al mensaje del video de Operaciones
+
 > bueno, parece que lo voy a tener que mandar jajaj
->
-> y a las 17hs abro el grupo para que me hagan todas las preguntas antes de la clase. vayan pensando la suya 👀
->
+
 > 🚨 faltan 2 días. martes 15, 18 hs 🚨
 
 ---
+
 
 ## DÍA 6 · Lunes 14/12 · «Ya voy a tener tiempo de probarlo» + «mañana es la clase»
 

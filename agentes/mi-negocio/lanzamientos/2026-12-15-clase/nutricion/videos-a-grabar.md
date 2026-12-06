@@ -4,7 +4,7 @@
 
 Todos los videos y audios de Manu para el grupo de WhatsApp, día por día: de qué es cada uno, cuánto dura, cómo se graba y dónde está el guion. Los guiones completos están en `whatsapp-nutricion.md` (en modo Manu) y los de las wins en `wins-discord.md`.
 
-**Obligatorios:** 9 videos grabados de antemano y 1 audio, más las respuestas en vivo del grupo abierto.
+**Obligatorios:** 10 videos grabados de antemano y 1 audio, más las respuestas en vivo del grupo abierto.
 **Opcionales:** 7 videos de wins (V1 a V7). Cada uno reemplaza a los mensajes de texto de esa win. Si Manu no los graba, la win sale igual en texto con su captura.
 
 ## Resumen
@@ -20,7 +20,8 @@ Todos los videos y audios de Manu para el grupo de WhatsApp, día por día: de q
 | Vie 11 | 20:30 | V3 · Nico: del break even al 30% de margen | Pantalla + cara | 60–90 s | Opcional |
 | Sáb 12 | 14:00 | «Facturó 60 millones con −5% de margen» | Nota de video | 1–2 min | Sí |
 | Sáb 12 | 20:30 | V4 · Julián y Lionel: «mirá la línea de abajo» | Pantalla + cara | 60–90 s | Opcional |
-| Dom 13 | 19:00 | «En Argentina nadie se suscribe» (mi panel por dentro) | Video largo, pantalla + cara | 10 min | Sí |
+| Dom 13 | 12:00 | «En Argentina nadie se suscribe» | Nota de video | 1 min | Sí |
+| Dom 13 | 19:00 | «Mi panel por dentro» | Video largo, pantalla + cara | 10 min | Sí |
 | Lun 14 | 12:30 | V5 · José: noviembre en $1.000M | Pantalla + cara | 60–90 s | Opcional |
 | Lun 14 | 17:00–18:00 | Respuestas del grupo abierto | Notas de video en vivo | 1 min c/u | Sí (en vivo) |
 | Lun 14 | 18:05 | V6 · El muro de noviembre: «¿esto me sirve a mí?» | Pantalla + cara | 60–90 s | Opcional |
@@ -109,11 +110,19 @@ Todos los videos y audios de Manu para el grupo de WhatsApp, día por día: de q
 
 ## Día 5 · Domingo 13/12 · «Lo que ningún mentor te puede mostrar»
 
-### 19:00 · Video largo: «En Argentina nadie se suscribe» · 10 min · obligatorio
+El domingo va casi todo en video: el texto del grupo solo pone la idea central en una línea y Manu la desarrolla en cada video. No hay guion palabra por palabra: hay idea central y beats.
 
-- **De qué es:** responde «si fuera tan bueno, lo haría todo el mundo» y «en Argentina nadie se suscribe» mostrando su panel. Afuera ya lo hacen AG1, Grüns e IM8; acá casi nadie. El que llega primero se queda con los clientes. Termina con el gancho «tengo algo más, pero no sé si mandarlo».
-- **Cómo se graba:** grabación de pantalla con la cara de Manu en un costado. Recorre: el panel (3.943 suscripciones), las bajas (7,2%), los cobros del 1 del mes y el Ads Manager ($50.000 de CPA con 40% de margen). Sin el nombre de la marca. Es también el «video: mi panel por dentro».
-- **Guion:** `whatsapp-nutricion.md` → Día 5 → 19:00.
+### 12:00 · Nota de video: «En Argentina nadie se suscribe» · 1 min · obligatorio
+
+- **Idea central:** es lo que más le escribieron esta semana, y la respuesta no es un argumento: es su panel.
+- **Cómo se graba:** nota de video redonda, selfie. Cierra con «esta noche te lo muestro por dentro».
+- **Beats:** `whatsapp-nutricion.md` → Día 5 → 12:00.
+
+### 19:00 · Video largo: «Mi panel por dentro» · 10 min · obligatorio
+
+- **Idea central:** no lo hace todo el mundo porque nadie lo enseña, no porque no funcione. Y con clientes que te compran todos los meses, el que llega primero se queda con ellos.
+- **Cómo se graba:** grabación de pantalla con la cara de Manu en un costado. Recorre: el panel (3.943 suscripciones), las bajas (7,2%), los cobros del 1 del mes y el Ads Manager ($50.000 de CPA con 40% de margen). Sin el nombre de la marca. Termina con el gancho «tengo algo más, pero no sé si mandarlo».
+- **Beats:** `whatsapp-nutricion.md` → Día 5 → 19:00.
 
 ## Día 6 · Lunes 14/12 · «Ya voy a tener tiempo de probarlo»
 

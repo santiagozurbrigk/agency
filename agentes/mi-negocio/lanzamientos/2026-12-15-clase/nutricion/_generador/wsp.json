@@ -606,19 +606,11 @@
     "t": "12:00"
    },
    {
-    "k": "text",
-    "text": "«manu, en argentina nadie se suscribe»\n\n«manu, el modelo de suscripción solo funciona en estados unidos»",
-    "t": "12:00"
-   },
-   {
-    "k": "text",
-    "text": "son las dos que más me escribieron esta semana",
-    "t": "12:00"
-   },
-   {
-    "k": "text",
-    "text": "la respuesta es un número: 3.943 personas me compran todos los meses. acá, en Argentina\n\nse me da de baja un 7,2% por mes",
-    "t": "12:00"
+    "k": "note",
+    "dur": "1 min",
+    "title": "",
+    "t": "12:00",
+    "caption": "«manu, en Argentina nadie se suscribe» 👇"
    },
    {
     "k": "img",
@@ -628,11 +620,16 @@
     "t": "12:00"
    },
    {
+    "k": "text",
+    "text": "3.943 personas. acá, en Argentina",
+    "t": "12:00"
+   },
+   {
     "k": "video",
     "dur": "10 min",
-    "title": "En Argentina nadie se suscribe",
+    "title": "Mi panel por dentro",
     "t": "19:00",
-    "caption": "si no tenés 10 minutos ahora 👇\n\n«en Argentina nadie se suscribe»\n\ntengo 3.943 personas que me compran todos los meses. se me da de baja un 7,2%\n\nafuera así escalaron AG1, Grüns e IM8. acá casi nadie lo hace, porque ningún mentor lo enseña\n\nel que llega primero se queda con los clientes"
+    "caption": "si fuera tan bueno, ¿por qué no lo hace todo el mundo? 👇"
    },
    {
     "k": "img",
@@ -643,7 +640,7 @@
    },
    {
     "k": "text",
-    "text": "🎁 el regalo de hoyy: los mensajes de mail y WhatsApp que hacen que tu cliente te vuelva a comprar solo. los uso en mis marcas\n\n👉 https://claude.ai/artifact/DKfo3RdvAohQnNeRZJT1rh\n\nun mail antes de que se le termine el producto, un WhatsApp si se le cae la tarjeta, un beneficio que solo tiene el que vuelve. si eso está armado, el cliente no tiene motivo para irse",
+    "text": "🎁 los mensajes que hacen que tu cliente te vuelva a comprar solo\n\n👉 https://claude.ai/artifact/DKfo3RdvAohQnNeRZJT1rh",
     "t": "19:05"
    },
    {
@@ -658,12 +655,32 @@
    },
    {
     "k": "text",
-    "text": "no sé si debería mandar esto\n\nes un video de adentro de Génesis. lo grabamos para las marcas que trabajan conmigo y nunca lo mostré afuera\n\ncómo se organiza por dentro una marca de $100M por mes: creativos, pedidos, atención al cliente, todo\n\n🎁 video de Operaciones (40 min)\n\nsi reaccionan mucho a este mensaje lo mando mañana ja",
+    "text": "no sé si debería mandar esto",
     "t": "20:30"
    },
    {
     "k": "text",
-    "text": "bueno, parece que lo voy a tener que mandar jajaj\n\ny a las 17hs abro el grupo para que me hagan todas las preguntas antes de la clase. vayan pensando la suya 👀\n\n🚨 faltan 2 días. martes 15, 18 hs 🚨",
+    "text": "un video de adentro de Génesis que nunca mostré afuera: cómo se organiza una marca de $100M por mes",
+    "t": "20:30"
+   },
+   {
+    "k": "text",
+    "text": "si reaccionan mucho lo mando mañana ja",
+    "t": "20:30"
+   },
+   {
+    "k": "img",
+    "text": "Captura de las reacciones al mensaje del video de Operaciones",
+    "t": "21:30"
+   },
+   {
+    "k": "text",
+    "text": "bueno, parece que lo voy a tener que mandar jajaj",
+    "t": "21:30"
+   },
+   {
+    "k": "text",
+    "text": "🚨 faltan 2 días. martes 15, 18 hs 🚨",
     "t": "21:30"
    }
   ]

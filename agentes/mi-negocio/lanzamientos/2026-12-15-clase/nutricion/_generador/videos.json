@@ -171,21 +171,46 @@
   ],
   "d5": [
    {
+    "hora": "12:00",
+    "titulo": "Nota de video: «En Argentina nadie se suscribe»",
+    "dura": "1 min",
+    "req": "obligatorio",
+    "fields": [
+     [
+      "Idea central",
+      "es lo que más le escribieron esta semana, y la respuesta no es un argumento: es su panel."
+     ],
+     [
+      "Cómo se graba",
+      "nota de video redonda, selfie. Cierra con «esta noche te lo muestro por dentro»."
+     ],
+     [
+      "Beats",
+      "whatsapp-nutricion.md → Día 5 → 12:00."
+     ]
+    ],
+    "guion": ""
+   },
+   {
     "hora": "19:00",
-    "titulo": "Video largo: «En Argentina nadie se suscribe»",
+    "titulo": "Video largo: «Mi panel por dentro»",
     "dura": "10 min",
     "req": "obligatorio",
     "fields": [
      [
-      "De qué es",
-      "responde «si fuera tan bueno, lo haría todo el mundo» y «en Argentina nadie se suscribe» mostrando su panel. Afuera ya lo hacen AG1, Grüns e IM8; acá casi nadie. El que llega primero se queda con los clientes. Termina con el gancho «tengo algo más, pero no sé si mandarlo»."
+      "Idea central",
+      "no lo hace todo el mundo porque nadie lo enseña, no porque no funcione. Y con clientes que te compran todos los meses, el que llega primero se queda con ellos."
      ],
      [
       "Cómo se graba",
-      "grabación de pantalla con la cara de Manu en un costado. Recorre: el panel (3.943 suscripciones), las bajas (7,2%), los cobros del 1 del mes y el Ads Manager ($50.000 de CPA con 40% de margen). Sin el nombre de la marca. Es también el «video: mi panel por dentro»."
+      "grabación de pantalla con la cara de Manu en un costado. Recorre: el panel (3.943 suscripciones), las bajas (7,2%), los cobros del 1 del mes y el Ads Manager ($50.000 de CPA con 40% de margen). Sin el nombre de la marca. Termina con el gancho «tengo algo más, pero no sé si mandarlo»."
+     ],
+     [
+      "Beats",
+      "whatsapp-nutricion.md → Día 5 → 19:00."
      ]
     ],
-    "guion": "▸ 1. Apertura · SCRIPTED · 90 s\n\nBueno, hoy te quiero responder las dos cosas que más me dicen cuando hablo de esto.\nLa primera: «Manu, si fuera tan bueno, lo haría todo el mundo».\nLa segunda: «Manu, en Argentina nadie se suscribe».\nY en vez de explicarte por qué no es así, te lo voy a mostrar. Porque las dos se responden con lo mismo: mi panel. Es decir, los números de mi marca, de adentro.\n\n▸ 2. Promesa del día · SCRIPTED · 60 s\n\nAsí que si mirás hasta el final, vas a ver cómo se ve por dentro una marca que vende con clientes que le compran todos los meses. En Argentina. Con números reales, no con un Excel inventado.\nY además te regalo absolutamente todos los mensajes que uso para que esos clientes no se vayan.\n\n▸ 3. Historia y casos · IMPROVISADO · 3 a 4 min\n\nBeats, con la pantalla:\n· Afuera ya pasó: AG1, Grüns e IM8 escalaron así. El mismo cliente les compra todos los meses.\n· Acá casi todas las marcas que ve Manu le siguen vendiendo una sola vez a cada cliente. Ningún mentor de ecommerce en Argentina habla de esto.\n· 🖥️ El panel: 3.943 suscripciones activas.\n· 🖥️ Las bajas: 7,2%. De cada 100, más de 92 se quedan.\n· 🖥️ Los cobros del 1 del mes: el mes arranca con ventas que ya están.\n· 🖥️ El Ads Manager: $50.000 de CPA, más que casi cualquier marca que vende lo mismo, y aun así 40% de margen.\n· «En Argentina decían lo mismo» (respuesta del grupo abierto del 16/11: Paraguay). La creencia está en todos los mercados.\n\n▸ 4. Insight central · SCRIPTED · 90 s\n\nEntonces, ¿por qué no lo hace todo el mundo? Porque nadie lo enseña. No porque no funcione.\nLos mentores te enseñan a vender una vez, porque es lo que ellos hicieron. Y lo de «en Argentina nadie se suscribe»… la realidad es que la gente no se da de baja. Lo que pasa es que se le cae la tarjeta. Y eso se arregla con un sistema, no con suerte.\nY acá está la oportunidad. Con un winner, el que llega último pierde: llegás cuando ya hay siete marcas vendiendo lo mismo. Con clientes que te compran todos los meses es al revés: el que llega primero se queda con ellos. Y lo que es tu base de clientes no te la puede copiar nadie. La landing te la copian en dos días. Tu base, no.\nHoy en día, en Argentina, todavía estás a tiempo de llegar primero.\n\n▸ 5. Cierre · SCRIPTED · 60 s\n\nAsí que nada, abajo te dejo los mensajes que uso en mis marcas para que el cliente que ya me compró no se vaya. Copialos y pegalos en tu marca y listo.\nEl martes 15 a las 18 horas, en la clase, te muestro cómo se arma todo esto en tu marca, paso por paso, con el Método B.A.S.E.\nY tengo algo más. Pero no sé si mandarlo… Ahora te cuento por el grupo."
+    "guion": "Idea central: no lo hace todo el mundo porque nadie lo enseña, no porque no funcione. Y con clientes que te compran todos los meses, el que llega primero se queda con ellos.\n\nBeats para Manu (los desarrolla él, con la pantalla):\n· Abre con las dos frases: «si fuera tan bueno, lo haría todo el mundo» y «en Argentina nadie se suscribe». «En vez de explicarte, te lo muestro.»\n· 🖥️ El panel: 3.943 suscripciones activas. Las bajas: 7,2%.\n· 🖥️ Los cobros del 1 del mes: el mes arranca con ventas que ya están.\n· 🖥️ El Ads Manager: $50.000 de CPA y aun así 40% de margen.\n· Afuera ya pasó (AG1, Grüns, IM8). Acá ningún mentor lo enseña.\n· Con un winner, el que llega último pierde. Acá el primero se queda con los clientes, y tu base no te la copia nadie.\n· Cierra: el regalo va abajo; el martes 15 a las 18 lo arma paso a paso con el Método B.A.S.E.; «y tengo algo más, pero no sé si mandarlo»."
    }
   ],
   "d6": [
@@ -414,8 +439,16 @@
   ],
   [
    "Dom 13",
+   "12:00",
+   "«En Argentina nadie se suscribe»",
+   "Nota de video",
+   "1 min",
+   "Sí"
+  ],
+  [
+   "Dom 13",
    "19:00",
-   "«En Argentina nadie se suscribe» (mi panel por dentro)",
+   "«Mi panel por dentro»",
    "Video largo, pantalla + cara",
    "10 min",
    "Sí"
