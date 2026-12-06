@@ -241,11 +241,20 @@ Ejemplo: un B2B que entra por un anuncio de Lite y compra OS suma a la caja **de
 **No se sabe** cómo calcula hoy el campus el gasto y el CPL (si lo hace el frontend, una función o la Edge Function que llena `meta_ads_cache`). El agente lo audita. El criterio es este:
 
 1. **El gasto se atribuye por campaña.** Cada campaña de adquisición del 15/12 es de un avatar: Lite (B2C) o OS (B2B). El gasto de una campaña cuenta entero para su avatar.
-2. **Cómo se sabe el avatar de una campaña.** Propuesta: las campañas se nombran con el prefijo «LITE |» o «OS |» (por ejemplo «OS | ABO | 15/12 | CPA») y el campus lo lee del nombre. Además, que se pueda asignar o corregir a mano desde el campus, para las campañas mal nombradas o viejas. **[DECIDIR]** la convención de nombre (sección 7).
+2. **Cómo se sabe el avatar de una campaña: por el final del nombre.** Las campañas de adquisición del 15/12 terminan en «| B2C» o «| B2B». Ya están creadas en Meta (en borrador al 06/12):
+
+   | Campaña | ID de campaña | Avatar | Landing |
+   |---|---|---|---|
+   | ADQUISICION \| ABO \| 15/12 \| B2C | `120248851659150108` | B2C · Lite | applygenesis.com/lite |
+   | ADQUISICION \| ABO \| 15/12 \| B2B | `120248851659240108` | B2B · OS | applygenesis.com/os |
+
+   Dentro de cada campaña hay un conjunto por video (USD 11 por día cada uno, del 06/12 09:00 al 15/12 16:00) con un anuncio cada uno, optimizando para el evento Lead del píxel. Puede haber muchos conjuntos y anuncios: el avatar se toma de la **campaña**, no del conjunto ni del anuncio.
+
+   Regla: nombre que termina en «| B2C» → Lite; en «| B2B» → OS; cualquier otra campaña (reminder, remarketing, campañas viejas) → «Común» o sin avatar, y se avisa. Además, que se pueda asignar o corregir a mano desde el campus, por si una campaña se nombra mal. Los IDs de arriba sirven para probar.
 3. **Control.** Los registros traen la campaña y el anuncio (`tracking`: `utm_campaign`, `utm_content`, `ad_id`) y la landing a la que llegaron. Si una campaña de Lite manda registros a `/os` (o al revés), o si hay gasto de campañas sin avatar, el tablero lo avisa arriba («USD X de gasto sin avatar asignado») con la forma de corregirlo. Ningún gasto se reparte en silencio.
 4. **Gasto común** (reminder, remarketing de registrados, campañas que mandan a las dos landings): se muestra aparte como «Común». **[DECIDIR]** si en el ROAS se prorratea por registros de cada avatar.
 
-Para que el control funcione, los anuncios tienen que llevar estos parámetros de URL en Meta (Anuncio → Seguimiento → Parámetros de URL). La landing ya guarda todos los `utm_*` y `ad_id`:
+Para que el control funcione, los anuncios llevan parámetros de URL. **No se sabe con certeza cuáles quedaron cargados** en los anuncios del 15/12: el agente del campus lo verifica con los primeros registros (qué trae `tracking`). La landing guarda todos los `utm_*` y `ad_id`. Lo ideal es:
 
 ```
 utm_source=fb&utm_medium=paid&utm_campaign={{campaign.name}}&utm_term={{adset.name}}&utm_content={{ad.name}}&ad_id={{ad.id}}
@@ -340,4 +349,4 @@ Los pasos 1 y 2 tienen que estar antes de prender los anuncios del 15/12 (la lan
 | 6 | ¿La aplicación tiene que ser distinta para B2C? | Las preguntas hoy hablan de «tu marca» y facturación |
 | 7 | Gasto común (reminder, remarketing): ¿aparte o prorrateado? | Aparte; prorrateado solo en el ROAS |
 | 8 | ¿Objetivo de caja por avatar? | — |
-| 9 | Nombre de las campañas con prefijo «LITE \|» y «OS \|» | Sí, desde la primera campaña del 15/12 |
+| 9 | ~~Cómo se nombran las campañas~~ | Resuelto: terminan en «\| B2C» o «\| B2B» (4.4) |
