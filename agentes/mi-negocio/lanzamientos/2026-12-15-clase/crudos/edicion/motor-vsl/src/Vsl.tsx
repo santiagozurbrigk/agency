@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Fondo, FondoEscena, entrada} from './fondo';
-import {Abanico, Anillo, Barras, Captura, Checklist, CifraGrande, Flujo, Marcas, Red, Semana, TarjetaCifra, TarjetaNum, Titulo, Titular, avance, entra, flota} from './piezas';
+import {Abanico, Anillo, Barras, Captura, Checklist, CifraGrande, Flujo, Marcas, Red, Semana, TarjetaCifra, TarjetaNum, Titulo, Titular, avance, entra, flota, curvas, CURVA_DE} from './piezas';
 
 export type Recorte = {x: number; y: number; ancho: number};
 
@@ -100,7 +100,7 @@ const Pieza: React.FC<{e: Elemento; t: number; sobre: boolean; fondo: Fondo; i?:
   if (e.clase === 'cifra') {
     // la cifra no aparece hecha: cuenta desde cero en tres cuartos de segundo
     return <div style={vivo}><TarjetaCifra cifra={e.cifra} bajada={e.bajada} ap={ap(e.desde)}
-                         cuenta={avance(t, e.desde, 0.75)} /></div>;
+                         cuenta={curvas.salida(avance(t, e.desde, 0.75))} /></div>;
   }
   if (e.clase === 'captura') {
     return <Captura src={staticFile(e.src)} ancho={e.ancho ?? 460} ap={ap(e.desde)} f={f} i={i} />;
@@ -153,10 +153,12 @@ const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: numb
   // el dibujo tarda segundos en completarse, no milisegundos: el anillo se
   // llena, la semana se va marcando día por día
   const d = e.dibujo;
-  const ap = d ? avance(t, d.desde ?? e.desde, d.dur ?? 1.6) : 0;
+  // cada dibujo con su curva: lineal se siente mecánico
+  const crudo = d ? avance(t, d.desde ?? e.desde, d.dur ?? 1.6) : 0;
+  const ap = d ? (curvas[CURVA_DE[d.clase] ?? 'salida'] ?? curvas.lineal)(crudo) : 0;
   // un empuje muy lento para que el cuadro nunca quede del todo quieto
   // el empuje más marcado: el cuadro nunca queda del todo quieto entre eventos
-  const empuje = interpolate(f, [0, dur], [1, 1.065], {extrapolateRight: 'clamp'});
+  const empuje = 1 + 0.065 * curvas.salida(Math.max(0, Math.min(1, f / Math.max(1, dur))));
   return (
     <AbsoluteFill>
       <FondoEscena fondo={e.fondo} />
@@ -186,7 +188,7 @@ const Pleno: React.FC<{e: Extract<Escena, {tipo: 'pleno'}>; t: number; dur: numb
               {d.clase === 'cifraGrande'
                 ? <CifraGrande simbolo={d.simbolo} cifra={d.cifra}
                                ap={entra(t, d.desde ?? e.desde, fps)}
-                               cuenta={avance(t, d.desde ?? e.desde, 0.9)} />
+                               cuenta={curvas.salida(avance(t, d.desde ?? e.desde, 0.9))} />
                 : null}
               {d.clase === 'red' ? <Red nodos={d.nodos} ap={ap} f={f} /> : null}
               {d.clase === 'barras' ? <Barras datos={d.datos} ap={ap} f={f} /> : null}
@@ -280,7 +282,13 @@ export const Vsl: React.FC<VslProps> = ({video, duracion, desde = 0, anchoToma =
       {escenas.map((e, i) => {
         if (e.tipo === 'camara') return null;
         const inicio = Math.round((e.desde - desde) * fps);
-        const largo = Math.max(1, Math.round((e.hasta - e.desde) * fps));
+        // El largo llega hasta donde arranca la escena siguiente, NO se redondea
+        // desde su propia duración: redondeando cada una por separado quedaba un
+        // cuadro sin nadie encima entre escena y escena, y por ese agujero
+        // asomaba la toma de Manu un fotograma.
+        const sig = escenas[i + 1];
+        const fin = sig ? Math.round((sig.desde - desde) * fps) : Math.round((e.hasta - desde) * fps);
+        const largo = Math.max(1, fin - inicio);
         return (
           <Sequence key={i} from={inicio} durationInFrames={largo} layout="none">
             {e.tipo === 'sobre' ? <Sobre e={e} t={t} /> : <Pleno e={e} t={t} dur={largo} />}

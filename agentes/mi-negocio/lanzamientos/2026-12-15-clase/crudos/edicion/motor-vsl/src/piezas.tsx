@@ -15,10 +15,39 @@ export const asoma = (f: number, fps: number, retraso = 0) =>
 export const entra = (t: number, desde: number, fps: number) =>
   spring({frame: (t - desde) * fps, fps, config: CURVA});
 
-/** Avance lineal para los dibujos que tienen que durar segundos: el anillo que
- *  se llena, la semana que se completa, el número que cuenta. */
+/** Avance de 0 a 1 a lo largo de los segundos que dure el dibujo. */
 export const avance = (t: number, desde: number, dur: number) =>
   Math.max(0, Math.min(1, (t - desde) / Math.max(0.01, dur)));
+
+/** Curvas de velocidad. Todo lineal se siente mecánico, así que cada dibujo
+ *  lleva la suya: el anillo frena al final, las barras pasan de largo y vuelven,
+ *  la red arranca despacio y acelera, la semana hace las dos cosas. */
+export const curvas: Record<string, (p: number) => number> = {
+  lineal: (p) => p,
+  salida: (p) => 1 - Math.pow(1 - p, 3),
+  entrada: (p) => p * p * p,
+  ambas: (p) => (p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2),
+  rebote: (p) => {
+    const c = 1.70158;
+    return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2);
+  },
+  latigo: (p) => {
+    // arranca fuerte y se va frenando de a poco
+    return 1 - Math.pow(1 - p, 5);
+  },
+};
+
+/** Qué curva usa cada dibujo. */
+export const CURVA_DE: Record<string, string> = {
+  anillo: 'salida',
+  barras: 'rebote',
+  semana: 'ambas',
+  red: 'entrada',
+  abanico: 'latigo',
+  flujo: 'salida',
+  marcas: 'rebote',
+  cifraGrande: 'salida',
+};
 
 /** El número cuenta desde cero hasta su valor, respetando los separadores. */
 export const Contador: React.FC<{valor: string; p: number}> = ({valor, p}) => {
