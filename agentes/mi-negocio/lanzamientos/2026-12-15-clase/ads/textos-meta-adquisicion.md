@@ -26,7 +26,38 @@ Cuenta: **CP - 18** (`743212988264436`). Referencia: «ADQUISICION | ABO | 17/11
 - Descripción del enlace: `Clase privada · Gratis · En vivo`.
 - Se crea todo como borrador y se publica solo cuando hay ok.
 
-## Textos B2C · Genesis Lite (11 variaciones, una por anuncio)
+## Conjuntos y videos (06/12 y 07/12)
+
+Ningún conjunto tiene fecha de inicio: arrancan cuando se publican. Todos terminan el 15/12 a las 16:00. Son 24 conjuntos (14 B2C y 10 B2B), porque los videos B2B-B2C van en las dos campañas: USD 264 por día.
+
+| Campaña | Conjunto (= nombre del anuncio) | ID del conjunto | ID del video | Texto |
+|---|---|---|---|---|
+| B2C | 10_B2B-B2C_ADQ-M2-note_Que-tu-ecom-de-quimicos-dure-AG1-Gruns-IM8 | 120248868729710108 | 1006905535338962 | B2C-01 |
+| B2C | 12_B2C_ADQ-A1-pod_Buen-CTR-buen-CPC-y-cero-ventas | 120248868717370108 | 1616825540212291 | B2C-02 |
+| B2C | 13_B2C_ADQ-B2-pod_Tus-ahorros-no-van-a-un-winner | 120248868729820108 | 2876868646039970 | B2C-03 |
+| B2C | 14_B2C_ADQ-B3-pod_Vivir-del-ecom-con-un-winner | 120248868729850108 | 2408931969878254 | B2C-04 |
+| B2C | 17_B2C_ADQ-A6-piz_Los-que-muestran-autos-toma-1 | 120248868729890108 | 3022192368132130 | B2C-05 |
+| B2C | 18_B2C_ADQ-A1-piz_Si-apagaste-mas-de-20-testeos | 120248868729970108 | 1177476684860122 | B2C-06 |
+| B2C | 19_B2C_ADQ-A2-piz_Suma-lo-que-gastaste-en-testeos | 120248868730320108 | 1685423269921219 | B2C-07 |
+| B2C | 20_B2C_ADQ-A4-piz_Ya-pago-una-mentoria | 120248868730370108 | 1640496330482330 | B2C-08 |
+| B2C | 21_B2C_ADQ-A5-piz_Que-haces-el-mes-siguiente | 120248868730500108 | 2222646028633546 | B2C-09 |
+| B2C | 22_B2C_ADQ-A6-piz-t2_Los-que-muestran-autos-toma-2 | 120248868730760108 | 29658606097106916 | B2C-10 |
+| B2C | 23_B2C_ADQ-B4-piz_Pegaste-un-winner-y-crees-que-ya-esta | 120248868730890108 | 1028340736305739 | B2C-11 |
+| B2C | 24_B2C_ADQ-B5-piz_Lo-que-tiene-tu-sueldo | 120248868730930108 | 1157701100445784 | B2C-12 |
+| B2C | 28_B2B-B2C_ADQ-M1-piz_Cada-winner-se-cae-al-segundo-mes | 120248868731020108 | 1136329719164141 | B2C-13 |
+| B2C | 31_B2C_ADQ-Q2-piz_Mentor-testea-quimicos | 120248868731520108 | 3102411910108531 | B2C-14 |
+| B2B | 10_B2B-B2C_ADQ-M2-note_Que-tu-ecom-de-quimicos-dure-AG1-Gruns-IM8 | 120248868744490108 | 1006905535338962 | B2B-01 |
+| B2B | 11_B2B_ADQ-O5-bn_Manu-en-Argentina-nadie-se-suscribe | 120248868744680108 | 1472834321637362 | B2B-02 |
+| B2B | 15_B2B_ADQ-O1-pod_10-de-profit | 120248868744900108 | 1914474843213960 | B2B-03 |
+| B2B | 16_B2B_ADQ-O2-pod_50-palos-y-sin-sueldo | 120248868745010108 | 1608269841053541 | B2B-04 |
+| B2B | 25_B2B_ADQ-O4-piz_Tu-marca-depende-de-vos | 120248868745060108 | 2074255493232785 | B2B-05 |
+| B2B | 26_B2B_ADQ-O1-piz_10-de-profit | 120248868745360108 | 2544234342755448 | B2B-06 |
+| B2B | 27_B2B_ADQ-O6-piz_50-000-de-CPA-y-40-de-margen | 120248868745400108 | 1131584043207846 | B2B-07 |
+| B2B | 28_B2B-B2C_ADQ-M1-piz_Cada-winner-se-cae-al-segundo-mes | 120248868745580108 | 1136329719164141 | B2B-08 |
+| B2B | 29_B2B_ADQ-M3-piz_El-triple-de-CPA-y-rentables | 120248868746180108 | 1162603996747645 | B2B-09 |
+| B2B | 30_B2B_ADQ-M6-piz_Con-un-producto-winner-el-ultimo-pierde | 120248868746460108 | 1146288431722418 | B2B-10 |
+
+## Textos B2C · Genesis Lite (14 variaciones, una por anuncio)
 
 ### B2C-01
 **Título:** MARTES 15/12 · 18 HS · CLASE GRATIS EN VIVO
@@ -178,6 +209,47 @@ Cupos limitados. Anotate gratis 👇
 Regalo para los que estén en vivo: el agente que filtra tu producto y la estrategia para tu primer $1.000.000 por día. Sin costo.
 
 Cupos limitados. Registrate acá 👇
+
+### B2C-12
+**Título:** MARTES 15/12 · 18 HS · GRATIS Y EN VIVO
+
+Si tu sueldo no te alcanza y querés que el ecommerce sea tu ingreso, esto es para vos. El martes 15/12 a las 18 hs (Argentina) doy una clase privada y gratuita EN VIVO: te muestro cómo llegar a tu primer millón por día estable con un ecommerce de químicos.
+
+🎁 Cómo saber si un producto se puede testear antes de gastar en pauta
+🎁 Por qué el "winner" no existe y qué hacer en lugar de buscarlo
+🎁 Cómo hacer que cada cliente te compre todos los meses: eso se llama modelo de suscripción, y en Argentina casi nadie lo usa
+
+A los que estén en vivo les regalo el agente que filtra tu producto y la estrategia para tu primer $1.000.000 por día. 100% gratis.
+
+Cupos limitados. Reservá tu lugar 👇
+
+### B2C-13
+**Título:** CLASE EN VIVO · 15/12 · 18 HS (ARG)
+
+¿Cada producto que pega se te cae al mes siguiente? El martes 15 de diciembre, a las 18 hs (Argentina), te muestro en una clase privada EN VIVO cómo llegar a tu primer millón por día estable con un ecommerce de químicos.
+
+✅ Por qué el "winner" no existe y qué hacer en lugar de buscarlo
+✅ Cómo saber si un producto se puede testear antes de gastar en pauta
+✅ Cómo tener clientes que te compran todos los meses: el modelo de suscripción, que casi nadie usa en Argentina
+
+Para los que estén en vivo: el agente que filtra tu producto antes de testear y la estrategia para tu primer $1.000.000 por día. Gratis.
+
+Cupos limitados. Anotate acá 👇
+
+### B2C-14
+**Título:** MARTES 15/12 · 18 HS · CLASE PRIVADA
+
+Martes 15/12 · 18 hs (Argentina) · Clase privada EN VIVO
+
+Si te enseñaron a testear productos sin criterio, te muestro otra forma de llegar a tu primer millón por día estable con un ecommerce de químicos:
+
+👉 Cómo filtrar un producto antes de gastar en pauta
+👉 Por qué el "winner" no existe y qué hacer en su lugar
+👉 Qué es el modelo de suscripción (clientes que te compran todos los meses) y por qué en Argentina casi nadie lo usa
+
+Los que estén en vivo se llevan gratis el agente que filtra tu producto y la estrategia para su primer $1.000.000 por día.
+
+Es gratis y los cupos son limitados. Registrate gratis 👇
 
 ## Textos B2B · Genesis OS (11 variaciones, una por anuncio)
 
