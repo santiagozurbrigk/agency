@@ -36,7 +36,7 @@ Ningún conjunto tiene fecha de inicio: arrancan cuando se publican. Todos termi
 | B2C | 12_B2C_ADQ-A1-pod_Buen-CTR-buen-CPC-y-cero-ventas | 120248868717370108 | 1616825540212291 | B2C-02 | 120248868793000108 |
 | B2C | 13_B2C_ADQ-B2-pod_Tus-ahorros-no-van-a-un-winner | 120248868729820108 | 2876868646039970 | B2C-03 | 120248868793560108 |
 | B2C | 14_B2C_ADQ-B3-pod_Vivir-del-ecom-con-un-winner | 120248868729850108 | 2408931969878254 | B2C-04 | 120248868793750108 |
-| B2C | 17_B2C_ADQ-A6-piz_Los-que-muestran-autos-toma-1 | 120248868729890108 | 3022192368132130 | B2C-05 | 120248868794380108 (rechazado, paso 02, pausado) → v2 B2C-05b: 120248872849850108 |
+| B2C | 17_B2C_ADQ-A6-piz_Los-que-muestran-autos-toma-1 | 120248868729890108 | 3022192368132130 | B2C-05 | 120248868794380108 (rechazado, paso 02, pausado) → v2 B2C-05b: 120248872849850108 (también rechazado, paso 02, pausado con su conjunto) |
 | B2C | 18_B2C_ADQ-A1-piz_Si-apagaste-mas-de-20-testeos | 120248868729970108 | 1177476684860122 | B2C-06 | 120248868794830108 |
 | B2C | 19_B2C_ADQ-A2-piz_Suma-lo-que-gastaste-en-testeos | 120248868730320108 | 1685423269921219 | B2C-07 | 120248868795290108 |
 | B2C | 20_B2C_ADQ-A4-piz_Ya-pago-una-mentoria | 120248868730370108 | 1640496330482330 | B2C-08 | 120248868795350108 |
@@ -46,7 +46,7 @@ Ningún conjunto tiene fecha de inicio: arrancan cuando se publican. Todos termi
 | B2C | 24_B2C_ADQ-B5-piz_Lo-que-tiene-tu-sueldo | 120248868730930108 | 1157701100445784 | B2C-12 | 120248868799190108 |
 | B2C | 28_B2B-B2C_ADQ-M1-piz_Cada-winner-se-cae-al-segundo-mes | 120248868731020108 | 1136329719164141 | B2C-13 | 120248868799440108 (rechazado, pausado) → v2 B2C-13b: 120248870601670108 |
 | B2C | 31_B2C_ADQ-Q2-piz_Mentor-testea-quimicos | 120248868731520108 | 3102411910108531 | B2C-14 | 120248868800040108 |
-| B2B | 10_B2B-B2C_ADQ-M2-note_Que-tu-ecom-de-quimicos-dure-AG1-Gruns-IM8 | 120248868744490108 | 1006905535338962 | B2B-01 | 120248868785140108 |
+| B2B | 10_B2B-B2C_ADQ-M2-note_Que-tu-ecom-de-quimicos-dure-AG1-Gruns-IM8 | 120248868744490108 | 1006905535338962 | B2B-01 | 120248868785140108 (rechazado, paso 02, pausado) → v2 B2B-01b: 120248873239110108 (también rechazado, paso 02) |
 | B2B | 11_B2B_ADQ-O5-bn_Manu-en-Argentina-nadie-se-suscribe | 120248868744680108 | 1472834321637362 | B2B-02 | 120248868785910108 |
 | B2B | 15_B2B_ADQ-O1-pod_10-de-profit | 120248868744900108 | 1914474843213960 | B2B-03 | 120248868786870108 |
 | B2B | 16_B2B_ADQ-O2-pod_50-palos-y-sin-sueldo | 120248868745010108 | 1608269841053541 | B2B-04 | 120248868787670108 |
@@ -285,6 +285,19 @@ Es gratis y los cupos son limitados. Registrate gratis 👇
 El martes 15/12 a las 18 hs (Argentina) doy una clase privada EN VIVO: te muestro cómo escalar tu ecommerce de químicos a $100M por mes sin depender de renovar creativos todas las semanas.
 
 🎁 Cómo pasé de $60M a $275M por mes con 40% de margen
+🎁 Cómo hacer que tus clientes te compren todos los meses: eso se llama modelo de suscripción, y ningún mentor en Argentina te lo muestra con sus propias marcas
+🎁 Cómo escalar sin que el CPA te coma el margen y sin frenar lo que hoy vendés
+
+Y te regalo el sistema de agentes de IA que renueva mis creativos en automático, todos los días. 100% gratis.
+
+Cupos limitados. Reservá tu lugar 👇
+
+### B2B-01b (reemplazo del B2B-01, rechazado por Meta el 07/12; el v2 también fue rechazado)
+**Título:** MARTES 15/12 · 18 HS · PARA MARCAS QUE YA VENDEN
+
+El martes 15/12 a las 18 hs (Argentina) doy una clase privada EN VIVO: te muestro cómo escalar tu ecommerce de químicos sin depender de renovar creativos todas las semanas.
+
+🎁 Cómo escalé mis propias marcas sin que el margen se fuera en pauta
 🎁 Cómo hacer que tus clientes te compren todos los meses: eso se llama modelo de suscripción, y ningún mentor en Argentina te lo muestra con sus propias marcas
 🎁 Cómo escalar sin que el CPA te coma el margen y sin frenar lo que hoy vendés
 
