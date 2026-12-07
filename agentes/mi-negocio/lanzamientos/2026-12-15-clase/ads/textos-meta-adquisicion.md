@@ -36,7 +36,7 @@ Ningún conjunto tiene fecha de inicio: arrancan cuando se publican. Todos termi
 | B2C | 12_B2C_ADQ-A1-pod_Buen-CTR-buen-CPC-y-cero-ventas | 120248868717370108 | 1616825540212291 | B2C-02 | 120248868793000108 |
 | B2C | 13_B2C_ADQ-B2-pod_Tus-ahorros-no-van-a-un-winner | 120248868729820108 | 2876868646039970 | B2C-03 | 120248868793560108 |
 | B2C | 14_B2C_ADQ-B3-pod_Vivir-del-ecom-con-un-winner | 120248868729850108 | 2408931969878254 | B2C-04 | 120248868793750108 |
-| B2C | 17_B2C_ADQ-A6-piz_Los-que-muestran-autos-toma-1 | 120248868729890108 | 3022192368132130 | B2C-05 | 120248868794380108 |
+| B2C | 17_B2C_ADQ-A6-piz_Los-que-muestran-autos-toma-1 | 120248868729890108 | 3022192368132130 | B2C-05 | 120248868794380108 (rechazado, paso 02, pausado) → v2 B2C-05b: 120248872849850108 |
 | B2C | 18_B2C_ADQ-A1-piz_Si-apagaste-mas-de-20-testeos | 120248868729970108 | 1177476684860122 | B2C-06 | 120248868794830108 |
 | B2C | 19_B2C_ADQ-A2-piz_Suma-lo-que-gastaste-en-testeos | 120248868730320108 | 1685423269921219 | B2C-07 | 120248868795290108 |
 | B2C | 20_B2C_ADQ-A4-piz_Ya-pago-una-mentoria | 120248868730370108 | 1640496330482330 | B2C-08 | 120248868795350108 |
@@ -124,6 +124,19 @@ Cupos limitados. Registrate gratis 👇
 ✅ Cómo tener clientes que te compran todos los meses: eso se llama modelo de suscripción, y casi nadie lo usa en Argentina
 
 Regalo para los que estén en vivo: el agente que filtra tu producto y la estrategia para llegar a tu primer $1.000.000 por día. Sin costo.
+
+Cupos limitados. Anotate gratis 👇
+
+### B2C-05b (reemplazo del B2C-05, rechazado por Meta el 07/12)
+**Título:** MARTES 15/12 · 18 HS · CLASE EN VIVO
+
+El martes 15/12 a las 18 hs (Argentina) doy una clase privada EN VIVO para mostrarte cómo llegar a tu primer palo por día estable con un ecommerce de químicos.
+
+✅ Cómo saber si un producto se puede testear antes de pautar
+✅ Por qué el "winner" no existe y qué hacer en lugar de buscarlo
+✅ Cómo tener clientes que te compran todos los meses: eso se llama modelo de suscripción, y casi nadie lo usa en Argentina
+
+Regalo para los que estén en vivo: el agente que filtra tu producto y la estrategia para llegar a tu primer palo por día. Sin costo.
 
 Cupos limitados. Anotate gratis 👇
 
