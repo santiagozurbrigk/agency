@@ -225,6 +225,11 @@ fbq('track', 'PageView');
   .campo-error { border-color: #b3261e; }
   /* Pregunta final: tocar una respuesta envía el registro (no hay botón de enviar) */
   .pregunta { border: 0; padding: 0; margin: 4px 0 0; min-width: 0; }
+  /* La pregunta aparece recién cuando nombre, email y WhatsApp están completos (ver «mostrarPregunta») */
+  .pregunta.oculta { display: none; }
+  .pregunta.aparece { animation: aparecer .35s ease-out; }
+  @keyframes aparecer { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .pregunta.aparece { animation: none; } }
   .pregunta legend { padding: 0; font-family: var(--titulos); font-size: 19px; font-weight: 700; line-height: 1.2; color: var(--tinta); }
   .pregunta .ayuda { font-size: 13px; color: #5b574f; margin: 5px 0 11px; }
   .opciones-f { display: grid; gap: 8px; }
@@ -505,7 +510,7 @@ fbq('track', 'PageView');
   .fb-h .mas1 { font-size: .75em; vertical-align: super; margin-left: 1px; }
   .bandera { width: 18px; height: 12px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.18); flex: none; }
   .form-card { margin-top: 18px; padding: 20px 18px 18px; }
-  .form-card h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 12px; }
+  .form-card h2 { font-size: 20px; letter-spacing: -.01em; line-height: 1.2; margin-bottom: 12px; }
   .form-card label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .form-card form { gap: 9px; }
   .form-card input, .form-card select { padding: 12px 13px; }
@@ -528,7 +533,7 @@ fbq('track', 'PageView');
     .fb-h { font-size: 11px; gap: 3px; }
     .fb-h b { white-space: nowrap; }
     .bandera { width: 15px; height: 10px; }
-    .form-card h2 { font-size: 13px; margin-bottom: 9px; }
+    .form-card h2 { font-size: 18px; margin-bottom: 9px; }
     .form-card form { gap: 7px; }
     .form-card input, .form-card select { padding: 10px 12px; font-size: 16px; }
     .form-card .btn { padding: 14px 18px; font-size: 15px; }
@@ -861,7 +866,7 @@ src="https://www.facebook.com/tr?id=1105986771965346&ev=PageView&noscript=1"
 <section class="form-sec" id="registro">
   <div class="wrap">
     <div class="form-card">
-      <h2>Registrate gratis</h2>
+      <h2>¿A dónde te mandamos el acceso?</h2>
       <form id="form" novalidate>
         <div>
           <label for="nombre">Nombre</label>
@@ -899,8 +904,8 @@ src="https://www.facebook.com/tr?id=1105986771965346&ev=PageView&noscript=1"
             <input id="tel" name="tel" type="tel" autocomplete="tel-national" inputmode="tel" placeholder="Tu WhatsApp" required>
           </div>
         </div>
-        <!-- Pregunta final: cambia según la landing (PREGUNTAS, abajo). Tocar una respuesta envía el registro. -->
-        <fieldset class="pregunta" id="pregunta">
+        <!-- Pregunta final: cambia según la landing (PREGUNTAS, abajo). Aparece cuando están los 3 datos. Tocar una respuesta envía el registro. -->
+        <fieldset class="pregunta oculta" id="pregunta">
           <legend id="preg-titulo"></legend>
           <p class="ayuda" id="preg-ayuda"></p>
           <div class="opciones-f" id="opciones" role="group" aria-labelledby="preg-titulo"></div>
@@ -1247,6 +1252,27 @@ document.addEventListener("DOMContentLoaded", function () {
   var estadoEnvio = document.getElementById("estado-envio");
   var respuesta = "", enviando = false;
 
+  /* La pregunta de calificación aparece recién cuando nombre, email y WhatsApp están completos.
+     Mientras escribe el teléfono espera a 8 dígitos; al salir del campo (o con Enter) alcanza con 6. */
+  var pregunta = document.getElementById("pregunta");
+  function datosOk(minTel) {
+    return form.nombre.value.trim().length >= 2 &&
+      /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(form.email.value.trim()) &&
+      form.tel.value.replace(/\D/g, "").replace(/^0+/, "").length >= minTel;
+  }
+  function mostrarPregunta() {
+    if (!pregunta.classList.contains("oculta")) return;
+    pregunta.classList.remove("oculta");
+    pregunta.classList.add("aparece");
+    var r = pregunta.getBoundingClientRect();
+    if (r.bottom > window.innerHeight) window.scrollBy({ top: Math.min(r.bottom - window.innerHeight + 16, r.top - 70), behavior: "smooth" });
+  }
+  ["nombre", "email", "tel"].forEach(function (n) {
+    form[n].addEventListener("input", function () { if (datosOk(8)) mostrarPregunta(); });
+    form[n].addEventListener("change", function () { if (datosOk(6)) mostrarPregunta(); });
+  });
+  form.tel.addEventListener("blur", function () { if (datosOk(6)) mostrarPregunta(); });
+
   cajaOpc.addEventListener("click", function (ev) {
     var b = ev.target.closest ? ev.target.closest(".opc") : null;
     if (!b || enviando) return;
@@ -1284,6 +1310,7 @@ document.addEventListener("DOMContentLoaded", function () {
       return;
     }
     if (!respuesta) {
+      mostrarPregunta();
       cajaOpc.scrollIntoView({ behavior: "smooth", block: "center" });
       var primera = cajaOpc.querySelector(".opc");
       if (primera) primera.focus({ preventScroll: true });
