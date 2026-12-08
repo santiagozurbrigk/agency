@@ -33,7 +33,7 @@ Ningún conjunto tiene fecha de inicio: arrancan cuando se publican. Todos termi
 | Campaña | Conjunto (= nombre del anuncio) | ID del conjunto | ID del video | Texto | ID del anuncio |
 |---|---|---|---|---|---|
 | B2C | 10_B2B-B2C_ADQ-M2-note_Que-tu-ecom-de-quimicos-dure-AG1-Gruns-IM8 | 120248868729710108 | 1006905535338962 | B2C-01 | 120248868755500108 (rechazado 07/12 22:34 ART, paso 02) |
-| B2C | 12_B2C_ADQ-A1-pod_Buen-CTR-buen-CPC-y-cero-ventas | 120248868717370108 | 1616825540212291 | B2C-02 | 120248868793000108 |
+| B2C | 12_B2C_ADQ-A1-pod_Buen-CTR-buen-CPC-y-cero-ventas | 120248868717370108 | 1616825540212291 | B2C-02 | 120248868793000108 (rechazado 08/12 01:13 ART, paso 02) |
 | B2C | 13_B2C_ADQ-B2-pod_Tus-ahorros-no-van-a-un-winner | 120248868729820108 | 2876868646039970 | B2C-03 | 120248868793560108 |
 | B2C | 14_B2C_ADQ-B3-pod_Vivir-del-ecom-con-un-winner | 120248868729850108 | 2408931969878254 | B2C-04 | 120248868793750108 |
 | B2C | 17_B2C_ADQ-A6-piz_Los-que-muestran-autos-toma-1 | 120248868729890108 | 3022192368132130 | B2C-05 | 120248868794380108 (rechazado, paso 02, pausado) → v2 B2C-05b: 120248872849850108 (también rechazado, paso 02, pausado con su conjunto) |
@@ -47,7 +47,7 @@ Ningún conjunto tiene fecha de inicio: arrancan cuando se publican. Todos termi
 | B2C | 28_B2B-B2C_ADQ-M1-piz_Cada-winner-se-cae-al-segundo-mes | 120248868731020108 | 1136329719164141 | B2C-13 | 120248868799440108 (rechazado, pausado) → v2 B2C-13b: 120248870601670108 (también rechazado 07/12 22:00, paso 02) |
 | B2C | 31_B2C_ADQ-Q2-piz_Mentor-testea-quimicos | 120248868731520108 | 3102411910108531 | B2C-14 | 120248868800040108 |
 | B2B | 10_B2B-B2C_ADQ-M2-note_Que-tu-ecom-de-quimicos-dure-AG1-Gruns-IM8 | 120248868744490108 | 1006905535338962 | B2B-01 | 120248868785140108 (rechazado, paso 02, pausado) → v2 B2B-01b: 120248873239110108 (también rechazado, paso 02) |
-| B2B | 11_B2B_ADQ-O5-bn_Manu-en-Argentina-nadie-se-suscribe | 120248868744680108 | 1472834321637362 | B2B-02 | 120248868785910108 |
+| B2B | 11_B2B_ADQ-O5-bn_Manu-en-Argentina-nadie-se-suscribe | 120248868744680108 | 1472834321637362 | B2B-02 | 120248868785910108 (rechazado 08/12 01:13 ART, paso 02) |
 | B2B | 15_B2B_ADQ-O1-pod_10-de-profit | 120248868744900108 | 1914474843213960 | B2B-03 | 120248868786870108 |
 | B2B | 16_B2B_ADQ-O2-pod_50-palos-y-sin-sueldo | 120248868745010108 | 1608269841053541 | B2B-04 | 120248868787670108 |
 | B2B | 25_B2B_ADQ-O4-piz_Tu-marca-depende-de-vos | 120248868745060108 | 2074255493232785 | B2B-05 | 120248868788850108 |

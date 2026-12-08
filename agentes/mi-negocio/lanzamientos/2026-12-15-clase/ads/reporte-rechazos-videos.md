@@ -15,6 +15,8 @@ Fecha: 07/12. Cuenta CP-18. Este documento es para pasárselo a Claude, o a quie
 | 21 · Qué hacés el mes siguiente | B2C | Rechazado |
 | 26 · 10% de profit (versión pizarra) | B2B | Rechazado |
 | 30 · Con un producto winner el último pierde | B2B | Rechazado |
+| 11 · Manu, en Argentina nadie se suscribe | B2B | Rechazado el 08/12 a la 01:13 (ART), después de horas aprobado |
+| 12 · Buen CTR, buen CPC y cero ventas | B2C | Rechazado el 08/12 a la 01:13 (ART), después de horas aprobado |
 | 28 · Cada winner se cae al segundo mes | B2C | Rechazado con dos textos distintos (el segundo, sin cifras). **Con el mismo video en B2B está aprobado.** |
 
 Meta no informa el motivo exacto por la API. Lo que sigue sale de transcribir los videos y compararlos con las políticas de Meta y con los anuncios aprobados.
@@ -137,6 +139,20 @@ En B2C se rechazó incluso con un texto de anuncio limpio, así que el problema 
 | 28,3 – 31,8 | «…tengo 3.943 clientes así que están suscritos a mi marca.» | Se puede dejar (no es ganancia) |
 
 En pantalla: el panel de métricas (≈29–33 s) muestra «Ingresos recurrentes 275.2M». Tapar ese recuadro o recortar el panel para que solo se vean «Suscripciones activas 3943» y «Cancelaciones 7,2%».
+
+### 11 · Manu, en Argentina nadie se suscribe (50 s)
+Meta no deja bajar este video, así que esto sale del guion (O5-bn); en el video final puede haber diferencias.
+- **Cortar** en el CTA: «…para escalar a $100M por mes». Que quede «…cómo pasar tu marca a este modelo.»
+- En pantalla: si el panel muestra «Ingresos recurrentes 275.2M», taparlo. Dejar solo 3.943 suscriptores y 7,2% de bajas.
+- La mención de AG1, Grüns e IM8 se puede dejar dicha, pero sin logos ni capturas de sus webs.
+- Texto del anuncio: sacar «$100M por mes» y «de $60M a $275M por mes con 40% de margen».
+
+### 12 · Buen CTR, buen CPC y cero ventas (67 s)
+Meta no deja bajar este video, así que esto sale del guion (A1-pod).
+- **Cortar** «Así testeó un alumno que arrancó de cero, y llegó a facturar $10,4M en un día con 32% de margen» y el panel de $10,4M.
+- **Cortar** «…para llegar a tu primer millón por día estable» y «la estrategia para tu primer millón por día».
+- Opcional: «estuviste apostando tu plata» habla de la plata del que mira (punto 3). Se puede cambiar por «no estuviste testeando, estuviste adivinando».
+- Texto del anuncio: arranca con «¿Querés llegar a tu primer millón por día…?» y lo repite en los regalos. Sacar las dos menciones.
 
 ## 5. Después de reeditar
 
