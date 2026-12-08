@@ -44,7 +44,7 @@ Ningún conjunto tiene fecha de inicio: arrancan cuando se publican. Todos termi
 | B2C | 22_B2C_ADQ-A6-piz-t2_Los-que-muestran-autos-toma-2 | 120248868730760108 | 29658606097106916 | B2C-10 | 120248868797550108 |
 | B2C | 23_B2C_ADQ-B4-piz_Pegaste-un-winner-y-crees-que-ya-esta | 120248868730890108 | 1028340736305739 | B2C-11 | 120248868798360108 |
 | B2C | 24_B2C_ADQ-B5-piz_Lo-que-tiene-tu-sueldo | 120248868730930108 | 1157701100445784 | B2C-12 | 120248868799190108 |
-| B2C | 28_B2B-B2C_ADQ-M1-piz_Cada-winner-se-cae-al-segundo-mes | 120248868731020108 | 1136329719164141 | B2C-13 | 120248868799440108 (rechazado, pausado) → v2 B2C-13b: 120248870601670108 |
+| B2C | 28_B2B-B2C_ADQ-M1-piz_Cada-winner-se-cae-al-segundo-mes | 120248868731020108 | 1136329719164141 | B2C-13 | 120248868799440108 (rechazado, pausado) → v2 B2C-13b: 120248870601670108 (también rechazado 07/12 22:00, paso 02) |
 | B2C | 31_B2C_ADQ-Q2-piz_Mentor-testea-quimicos | 120248868731520108 | 3102411910108531 | B2C-14 | 120248868800040108 |
 | B2B | 10_B2B-B2C_ADQ-M2-note_Que-tu-ecom-de-quimicos-dure-AG1-Gruns-IM8 | 120248868744490108 | 1006905535338962 | B2B-01 | 120248868785140108 (rechazado, paso 02, pausado) → v2 B2B-01b: 120248873239110108 (también rechazado, paso 02) |
 | B2B | 11_B2B_ADQ-O5-bn_Manu-en-Argentina-nadie-se-suscribe | 120248868744680108 | 1472834321637362 | B2B-02 | 120248868785910108 |

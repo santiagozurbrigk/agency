@@ -15,6 +15,7 @@ Fecha: 07/12. Cuenta CP-18. Este documento es para pasárselo a Claude, o a quie
 | 21 · Qué hacés el mes siguiente | B2C | Rechazado |
 | 26 · 10% de profit (versión pizarra) | B2B | Rechazado |
 | 30 · Con un producto winner el último pierde | B2B | Rechazado |
+| 28 · Cada winner se cae al segundo mes | B2C | Rechazado con dos textos distintos (el segundo, sin cifras). **Con el mismo video en B2B está aprobado.** |
 
 Meta no informa el motivo exacto por la API. Lo que sigue sale de transcribir los videos y compararlos con las políticas de Meta y con los anuncios aprobados.
 
@@ -126,6 +127,16 @@ En pantalla: el panel con $9.5M / $3.1M.
 | 33,6 – 36,1 | «…y escalar a más de 100 millones de pesos por mes, antes de que se llene.» | **Cortar.** Queda «…te muestro cómo llegar primero a este modelo.» |
 
 En pantalla: el panel «Ingresos recurrentes 275.2M». Puede quedar el «CPA de $50.000» de la pizarra (el 27 está aprobado con eso).
+
+### 28 · Cada winner se cae al segundo mes (49 s)
+En B2C se rechazó incluso con un texto de anuncio limpio, así que el problema está en el video.
+| Tiempo | Qué dice | Acción |
+|---|---|---|
+| 35,9 – 37,9 | «…para llegar a tu primer millón de pesos por día.» | **Cortar.** Queda «…te muestro cómo armar una forma de vender que se acumula.» |
+| 41,3 – 43,0 | «…la estrategia para tu primer millón de pesos por día y…» | **Cortar.** Queda «…antes de salir a testear, y el sistema que renueva tus creativos…» |
+| 28,3 – 31,8 | «…tengo 3.943 clientes así que están suscritos a mi marca.» | Se puede dejar (no es ganancia) |
+
+En pantalla: el panel de métricas (≈29–33 s) muestra «Ingresos recurrentes 275.2M». Tapar ese recuadro o recortar el panel para que solo se vean «Suscripciones activas 3943» y «Cancelaciones 7,2%».
 
 ## 5. Después de reeditar
 
