@@ -32,7 +32,7 @@ Ningún conjunto tiene fecha de inicio: arrancan cuando se publican. Todos termi
 
 | Campaña | Conjunto (= nombre del anuncio) | ID del conjunto | ID del video | Texto | ID del anuncio |
 |---|---|---|---|---|---|
-| B2C | 10_B2B-B2C_ADQ-M2-note_Que-tu-ecom-de-quimicos-dure-AG1-Gruns-IM8 | 120248868729710108 | 1006905535338962 | B2C-01 | 120248868755500108 |
+| B2C | 10_B2B-B2C_ADQ-M2-note_Que-tu-ecom-de-quimicos-dure-AG1-Gruns-IM8 | 120248868729710108 | 1006905535338962 | B2C-01 | 120248868755500108 (rechazado 07/12 22:34 ART, paso 02) |
 | B2C | 12_B2C_ADQ-A1-pod_Buen-CTR-buen-CPC-y-cero-ventas | 120248868717370108 | 1616825540212291 | B2C-02 | 120248868793000108 |
 | B2C | 13_B2C_ADQ-B2-pod_Tus-ahorros-no-van-a-un-winner | 120248868729820108 | 2876868646039970 | B2C-03 | 120248868793560108 |
 | B2C | 14_B2C_ADQ-B3-pod_Vivir-del-ecom-con-un-winner | 120248868729850108 | 2408931969878254 | B2C-04 | 120248868793750108 |

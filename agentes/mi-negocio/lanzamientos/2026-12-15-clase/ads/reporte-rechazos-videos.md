@@ -8,7 +8,7 @@ Fecha: 07/12. Cuenta CP-18. Este documento es para pasárselo a Claude, o a quie
 
 | Video | Campaña | Qué pasó |
 |---|---|---|
-| 10 · Que tu ecom de químicos dure (AG1, Grüns, IM8) | B2B | Rechazado con dos textos distintos. **Con el mismo video en B2C está aprobado.** |
+| 10 · Que tu ecom de químicos dure (AG1, Grüns, IM8) | B2B y B2C | En B2B se rechazó con dos textos distintos. En B2C estuvo aprobado, pero también se rechazó el 07/12 a las 22:34. |
 | 13 · Tus ahorros no van a un winner | B2C | Rechazado |
 | 15 · 10% de profit (versión pod) | B2B | Rechazado |
 | 17 · Los que muestran autos (toma 1) | B2C | Rechazado con dos textos distintos |
