@@ -69,7 +69,9 @@ La transcripción es automática y algunas palabras pueden estar mal escritas. L
 - En pantalla: el panel **275.2M**, el panel **$10.4M / $3.4M / 32.51%** y el cartel de arriba «CPA $50.000 · **margen 40%**».
 
 ### 29 · El triple de CPA y rentables (B2B)
-- Es de la misma serie que el 27 y el 30, con el panel 275.2M y el CTA de «escalar a 100 millones». **Pendiente de confirmar** con la transcripción completa.
+- «Un alumno que arrancó completamente de cero trabaja con **43% de margen**».
+- «Así **facturo 275 [millones] en un mes** solamente [de] recompras con un **40% de margen**».
+- «…cómo bancarte el triple de CPA y **escalar a 100 [millones] en un mes**».
 
 ### 30 · Con un producto winner el último pierde (B2B)
 - «…y **escalar a más de 100 [millones] por mes** antes de que se llene».
