@@ -15,7 +15,7 @@ Ya hubo tres intentos de "corregir" los videos y ninguno cambió lo que Meta cas
 |---|---|---|
 | 07/12, originales | — | Rechazados 10, 11, 12, 13, 15, 17, 21, 26, 28 y 30 |
 | 08/12, "reeditados" | Color o subtítulos. **Misma duración, mismo audio.** | 7 de 9 rechazados entre 1 y 2 minutos después de publicarlos |
-| 09/12, "editado-pip" | **Subtítulos con blur** y la cámara en PIP (cuadro chico). **Misma duración y audio idéntico** (comparado byte por byte en el 30). | En prueba con 3 videos (22, 14 y 30). Lo esperable es otro rechazo. |
+| 09/12, "editado-pip" | **Subtítulos con blur** y la cámara en PIP (cuadro chico). **Misma duración y audio idéntico** (comparado byte por byte en el 30). | Probados con 3 videos (22, 14 y 30): **los 3 rechazados**, igual que antes. |
 
 **Lo que aprendimos:**
 
