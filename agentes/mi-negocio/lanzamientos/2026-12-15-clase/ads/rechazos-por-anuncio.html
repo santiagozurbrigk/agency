@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rechazos de anuncios Meta</title>
+<meta name="claude:search" content="Informe de por qué Meta rechazó cada anuncio en video de una campaña de adquisición para una clase gratis. Muestra una grilla de los anuncios coloreada por causa, la frase exacta que generó el rechazo con su minuto, y qué cortar o regrabar. Parecido a un informe de auditoría de anuncios o un reporte de revisión de políticas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an audit write-up for the person who edits the videos
+   IDEA a policy-review sheet: each ad is a case file with the exact line that tripped the review
+   PICTURE a grid of the 9 ads of the 09/12 round, each tile coloured by cause, with the verdict on it
+   COLOUR cobalt title strip, white ground, red for rejected-by-content, amber for minor, slate for clean-but-rejected, green for approved
+   TYPE Space Grotesk 600 display + Inter text
+   LAYOUT strip with title and finding; grid full width under it; then one case per ad in two columns (quote | fix), stacking on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0b14,#e9ecf8);--mute:light-dark(#4a5068,#a3aac4);--zone:light-dark(#eef2ff,#141a30);--line:light-dark(#d5dbef,#262e4d);--cob:#1240e0;--red:light-dark(#d0263a,#ff5a6b);--amb:light-dark(#b86e00,#f2a93b);--sla:light-dark(#4b5b7c,#8b9bc0);--grn:light-dark(#0c8a4f,#3fd08a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+.band{padding-block:clamp(24px,4vw,52px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.strip{background:var(--cob);color:#fff}
+.strip h1{font-size:clamp(30px,4.6vw,48px);text-wrap:balance;max-width:20ch}
+.strip p{margin:14px 0 0;max-width:68ch;font-size:17px;color:#e6ebff}
+.note{margin-top:14px;font-size:14px;color:#c9d3ff}
+.tally{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px}
+.tally b{font:700 clamp(28px,4vw,40px)/1 "Space Grotesk",sans-serif;display:block}
+.tally span{font-size:14px;color:#d7defd}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:10px;margin-top:18px}
+.tile{border-radius:6px;padding:14px 14px 12px;color:#fff;min-height:132px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none}
+.tile:hover,.tile:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.tile .n{font:700 34px/1 "Space Grotesk",sans-serif}
+.tile .c{font-size:13px;font-weight:600;opacity:.95}
+.tile .v{font-size:13px;opacity:.9}
+.k-red{background:var(--red)}.k-amb{background:var(--amb)}.k-sla{background:var(--sla)}.k-grn{background:var(--grn)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;font-size:14px;color:var(--mute)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:8px}
+.lead{color:var(--mute);max-width:70ch;margin:0 0 18px}
+.case{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px 28px;padding:22px 0;border-top:1px solid var(--line)}
+.case h3{font-size:22px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;grid-column:1/-1}
+.tag{font:600 13px/1 Inter,sans-serif;padding:5px 8px;border-radius:4px;color:#fff;white-space:nowrap}
+.q{margin:0 0 10px;padding:10px 14px;background:var(--zone);border-left:3px solid var(--red);border-radius:0 4px 4px 0}
+.q.amb{border-color:var(--amb)}.q.sla{border-color:var(--sla)}.q.grn{border-color:var(--grn)}
+.q t{font-size:13px;color:var(--mute);white-space:nowrap;margin-right:8px;font-variant-numeric:tabular-nums}
+.why{margin:0 0 6px;font-weight:600}
+.fix{background:var(--zone);border-radius:6px;padding:14px 16px}
+.fix h4{margin:0 0 6px;font:600 15px "Space Grotesk",sans-serif}
+.fix ul{margin:0;padding-left:18px}
+.fix li{margin:4px 0}
+.zone{background:var(--zone)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:16px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+td.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+ol.steps{margin:0;padding-left:20px;max-width:75ch}
+ol.steps li{margin:8px 0}
+@media(max-width:760px){.case{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-weight:600}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="band strip">
+<div class="wrap">
+<h1>Por qué Meta rechazó cada anuncio</h1>
+<p>De los 9 anuncios subidos el 09/12 con los videos «sin cifras», Meta aprobó solo el 12. En 5 de los rechazados quedan frases sobre la plata de quien mira o sobre «vivir de esto». Los otros 3 están limpios y se rechazaron igual: son tomas que Meta ya había rechazado antes.</p>
+<div class="tally" id="tally"></div>
+<p class="note">Meta no informa el motivo exacto por la API. Esto sale de transcribir el audio de cada video, revisar sus cuadros y compararlos con el aprobado.</p>
+</div>
+</header>
+
+<section class="band">
+<div class="wrap">
+<h2>Ronda del 09/12, anuncio por anuncio</h2>
+<p class="lead">Cada recuadro es un anuncio. El color es la causa más probable del rechazo; tocá uno para ver la frase y qué hacer.</p>
+<div class="grid" id="grid"></div>
+<div class="legend">
+<span><i class="k-red"></i>Frase que Meta castiga</span>
+<span><i class="k-amb"></i>Detalle menor</span>
+<span><i class="k-sla"></i>Limpio, pero toma ya rechazada</span>
+<span><i class="k-grn"></i>Aprobado</span>
+</div>
+</div>
+</section>
+
+<section class="band" style="padding-top:0">
+<div class="wrap" id="cases"></div>
+</section>
+
+<section class="band zone">
+<div class="wrap">
+<h2>Por qué se rechazan videos limpios</h2>
+<p class="lead">El 28 y el 30 no tienen cifras, ni «vivir de esto», ni hablan de la plata de quien mira. Hay tres explicaciones, y probablemente actúan juntas.</p>
+<div class="cols">
+<div class="card"><h3>Reconoce las tomas</h3><p>Es la misma voz, el mismo pizarrón, la misma ropa y el mismo fondo que ya rechazó varias veces. La revisión automática puede marcarlas aunque se haya cortado la parte problemática.</p></div>
+<div class="card"><h3>La cuenta está bajo lupa</h3><p>Ya hay más de 40 rechazos en la cuenta, así que cada anuncio nuevo se revisa con criterio más estricto.</p></div>
+<div class="card"><h3>La revisión no es pareja</h3><p>El 12 pasó diciendo «estuviste apostando tu plata», casi lo mismo que el 19, que se rechazó. El 10 B2B y el 15 B2B pasaron antes con cifras en el video.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>Las rondas anteriores fallaron por el contenido</h2>
+<p class="lead">Las primeras tres rondas no cambiaron lo que se dice ni lo que se ve. Recién la del 09/12 sacó las cifras, y por eso se aprobó un anuncio.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Ronda</th><th>Qué se cambió</th><th>Resultado</th><th>Por qué</th></tr></thead>
+<tbody id="rounds"></tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="band zone">
+<div class="wrap">
+<h2>Qué hacer en la próxima ronda</h2>
+<ol class="steps">
+<li><b>17, 18 y 19:</b> cortar las frases marcadas arriba y tapar el «-$$$» del pizarrón del 19 con un recuadro sólido.</li>
+<li><b>13 y 14:</b> todo el video gira alrededor de los ahorros o de «vivir de esto». Regrabarlos con otro gancho o dejarlos afuera.</li>
+<li><b>28 y 30, y cualquier video rechazado dos o más veces:</b> grabar una toma nueva, otro día, con otro fondo o encuadre y otra ropa, con el mismo guion limpio. No es disfrazar el video viejo: es un anuncio nuevo sin lo que Meta castiga.</li>
+<li><b>Regla general:</b> nada sobre la plata de quien mira («tus ahorros», «tu plata», «lo que gastaste»), nada de «vivir de esto», y el modelo de suscripción como forma de vender, no como ingreso prometido.</li>
+<li>Cambiar metadatos o subirlo en un conjunto nuevo no sirve: Meta revisa el contenido y lo considera eludir la revisión.</li>
+</ol>
+<p class="note" style="color:var(--mute)">El detalle de cortes por video está en la guía de edición anti-rechazo (sección 8).</p>
+</div>
+</section>
+
+<script>
+{
+const C={red:'Frase que Meta castiga',amb:'Detalle menor',sla:'Limpio, toma ya rechazada',grn:'Aprobado'};
+const ads=[
+{n:'12',camp:'B2C',k:'grn',v:'Aprobado',title:'Buen CTR, buen CPC y cero ventas',
+ q:[['0:00','«…no estuviste testeando, estuviste apostando tu plata»'],['0:32','«…qué mirar en cada testeo sin apostar tu plata»']],
+ why:'Pasó aunque habla de «tu plata». Lo usamos como control: el tono es parecido al del 19, y aun así Meta lo aprobó.',
+ fix:['Nada. Sigue corriendo a USD 22/día.','Si se rechaza más adelante, la frase a cortar es «apostando tu plata».']},
+{n:'13',camp:'B2C',k:'red',v:'Rechazado',title:'Tus ahorros no van a un winner',
+ q:[['0:00','«Si la plata para arrancar es la que ahorraste, no la gastes…»'],['0:07','«Con ahorros contados se te termina la plata…»'],['0:14','«Con plata limitada necesitás…»'],['Gancho','Tarjeta en pantalla: «No gastes tus ahorros en un winner»']],
+ why:'Apunta a la situación financiera personal de quien mira, de punta a punta. Es de lo que Meta más rechaza.',
+ fix:['No alcanza con cortar: el ángulo entero son los ahorros.','Regrabar con otro gancho o dejarlo afuera.']},
+{n:'14',camp:'B2C',k:'red',v:'Rechazado',title:'Vivir del ecom con un winner',
+ q:[['0:00','«Si querés vivir del e-commerce…»'],['0:06','«…armar una marca a largo plazo y poder vivir de esto»'],['0:14','«…plata que entra todos los meses»'],['0:27','«…armar un ingreso que entre todos los meses para que vivas del e-commerce»']],
+ why:'Promesa de ingreso y de estilo de vida. Es el mismo problema que antes, solo que sin cifras.',
+ fix:['El título y el ángulo son «vivir del ecom»: regrabar o dejarlo afuera.']},
+{n:'17',camp:'B2C',k:'red',v:'Rechazado',title:'Los que muestran autos (toma 1)',
+ q:[['0:04','«Te muestran el auto, la ropa de marca, el viaje y toda una facturación buenísima…»'],['0:25','«…te voy a mostrar el panel de mis marcas mes por mes y cómo armar el tuyo para vivir de él»']],
+ why:'«Vivir de él» es promesa de ingreso, y prometer mostrar paneles de facturación apunta a resultados de plata. El gancho de autos y viajes también evoca riqueza.',
+ fix:['Cortar «para vivir de él» y «te voy a mostrar el panel de mis marcas».','Sacar del gancho el auto, la ropa de marca y la facturación.']},
+{n:'18',camp:'B2C',k:'amb',v:'Rechazado',title:'Si apagaste más de 20 testeos',
+ q:[['0:13','«…antes de gastar un solo peso, supo qué medir en cada paso y de ahí es cómo escaló»'],['Pizarrón','«PRODUCTO → 3 DÍAS → APAGAR»: limpio']],
+ why:'Casi limpio. «Escaló» insinúa un resultado de negocio. Lo más probable es que pese más que sea una toma ya rechazada y la presión sobre la cuenta.',
+ fix:['Cortar «y de ahí es cómo escaló».','Si se rechaza de nuevo, toma nueva.']},
+{n:'19',camp:'B2C',k:'red',v:'Rechazado',title:'Sumá lo que gastaste en testeos',
+ q:[['0:00','«Sumá todo lo que gastaste en testeos en estos últimos 3 meses»'],['0:03','«Decime qué aprendiste con toda esa plata»'],['Pizarrón','«-$$$» en rojo junto a «CERO APRENDIZAJE»']],
+ why:'Pide a quien mira que piense en la plata que perdió: es apuntar a su situación financiera. El «-$$$» lo refuerza en pantalla.',
+ fix:['Cambiar el gancho a algo como «Pensá en tus últimos testeos».','Cortar «con toda esa plata» y tapar el «-$$$» con recuadro sólido.']},
+{n:'28',camp:'B2C',k:'sla',v:'Rechazado',title:'Cada winner se cae al segundo mes',
+ q:[['Audio','Sin cifras, sin «vivir de esto», sin la plata de quien mira. Habla de CPM y del modelo de suscripción.']],
+ why:'Limpio. Es la misma toma que ya se había rechazado, con la cuenta en más de 40 rechazos.',
+ fix:['Toma nueva con el mismo guion.']},
+{n:'28',camp:'B2B',k:'sla',v:'Rechazado',title:'Cada winner se cae al segundo mes',
+ q:[['Audio','El mismo video que el 28 B2C.']],
+ why:'Igual que el 28 B2C: la toma ya estaba marcada.',
+ fix:['La misma toma nueva sirve para B2C y B2B.']},
+{n:'30',camp:'B2B',k:'sla',v:'Rechazado',title:'Con un producto winner el último pierde',
+ q:[['Audio','Sin cifras. Antes decía «escalar a más de 100 millones por mes»; ya no está.']],
+ why:'Limpio. Tiene el historial más largo de rechazos: se rechazó con cifras, con PIP y ahora sin cifras.',
+ fix:['Toma nueva con el mismo guion.']}
+];
+const rounds=[
+['08/12','9 videos «reeditados»: solo cambió el texto del anuncio','7 de 9 rechazados en 1 a 2 minutos','Los videos tenían la misma duración y el mismo audio: «275 millones por mes», «40% de margen», «tu primer millón por día», resultados de alumnos y el panel de 275.2M.'],
+['09/12 madrugada','3 videos de prueba con PIP y subtítulos desenfocados (22, 14, 30)','3 de 3 rechazados','El audio era idéntico al rechazado. Meta transcribe la voz, y el desenfoque no tapaba los paneles de $6.4M y 275.2M.'],
+['09/12 tarde','8 videos «sin cifras», cortados de verdad','1 de 9 aprobado (el 12)','Sacaron las cifras, pero quedaron frases sobre la plata de quien mira y «vivir de esto», y tomas que Meta ya conocía.']
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const id=a=>'ad-'+a.n+'-'+a.camp.toLowerCase();
+const cnt=k=>ads.filter(a=>a.k===k).length;
+document.getElementById('tally').innerHTML=[[ads.length,'anuncios subidos'],[cnt('grn'),'aprobado'],[cnt('red')+cnt('amb'),'rechazados con frases para cortar'],[cnt('sla'),'rechazados estando limpios']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+document.getElementById('grid').innerHTML=ads.map(a=>`<a class="tile k-${a.k}" href="#${id(a)}"><span class="n">${esc(a.n)} <small style="font-size:15px;font-weight:600">${esc(a.camp)}</small></span><span><span class="c">${esc(C[a.k])}</span><br><span class="v">${esc(a.v)}</span></span></a>`).join('');
+document.getElementById('cases').innerHTML=ads.map(a=>`<article class="case" id="${id(a)}"><h3>${esc(a.n)} ${esc(a.camp)} · ${esc(a.title)} <span class="tag k-${a.k}">${esc(a.v)}</span></h3><div>${a.q.map(([t,x])=>`<p class="q ${a.k==='red'?'':a.k}"><t>${esc(t)}</t>${esc(x)}</p>`).join('')}<p class="why">${esc(a.why)}</p></div><div class="fix"><h4>Qué hacer</h4><ul>${a.fix.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div></article>`).join('');
+document.getElementById('rounds').innerHTML=rounds.map(r=>`<tr><td data-l="Ronda" style="white-space:nowrap">${esc(r[0])}</td><td data-l="Qué se cambió">${esc(r[1])}</td><td data-l="Resultado">${esc(r[2])}</td><td data-l="Por qué">${esc(r[3])}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
