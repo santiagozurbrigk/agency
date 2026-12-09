@@ -724,6 +724,9 @@ src="https://www.facebook.com/tr?id=1105986771965346&ev=PageView&noscript=1"
        - VSL_ID: el id del video en vTurb (lo que va después de "vid-"), uno por landing.
          Vacío = la landing va sin video (titular + registro). */
     var AB_TEST = true;
+    /* GANADORA: landing con el test cerrado. Muestra solo esa versión, también a quien ya tenía otra
+       guardada o entra por el link fijo de otra (/a2, /a3 → a1). Lite: ganó a1 (09/12). */
+    var GANADORA = { a: "a1" };
     var VSL_ID  = { a: "6b16d06058c3d4163c52c0d4", b: "6b16d0c758c3d4163c52c11a" };  /* a = Lite · b = OS */
     var VERSIONES = {
       a1: {
@@ -775,7 +778,10 @@ src="https://www.facebook.com/tr?id=1105986771965346&ev=PageView&noscript=1"
     var LANDING = AB_FIJA ? AB_FIJA.charAt(0) : (RUTAS[(Q.get("l") || "").toLowerCase()] || RUTAS[RUTA] || "a");
     var CLAVE = "optin_v_1512_" + LANDING;
     var VERSION;
-    if (AB_FIJA) {
+    if (GANADORA[LANDING]) {
+      VERSION = GANADORA[LANDING];
+      try { localStorage.setItem(CLAVE, VERSION); } catch (e) {}
+    } else if (AB_FIJA) {
       VERSION = AB_FIJA;
       try { localStorage.setItem(CLAVE, VERSION); } catch (e) {}
     } else if (!AB_TEST) {

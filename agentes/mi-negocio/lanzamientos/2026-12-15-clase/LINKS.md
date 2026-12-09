@@ -42,7 +42,7 @@ Cómo llegan al campus los leads B2C y B2B de cada landing: [`campus-leads-b2b-b
 
 | Qué | Link | Qué muestra |
 |---|---|---|
-| Landing A · Genesis Lite | dominio + `/lite` | Reparte entre a1, a2 y a3 (también `/` y `/clase`) |
+| Landing A · Genesis Lite | dominio + `/lite` | **Desde el 09/12 solo a1** (ganó el test; `GANADORA` en `index.html`). `/a2` y `/a3` también muestran a1. También `/` y `/clase` |
 | Landing B · Genesis OS | dominio + `/os` | Reparte entre b1, b2 y b3 |
 | Cada versión sola, para revisar | dominio + `/a1` … `/b3` | Una versión fija |
 | Thank you | dominio + `/thank-you` | Grupo de WhatsApp con el roadmap y los 3 regalos |
