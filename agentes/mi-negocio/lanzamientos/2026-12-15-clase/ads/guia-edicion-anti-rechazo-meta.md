@@ -232,3 +232,28 @@ Mismas reglas que el video. Formato que viene pasando:
 1. Subir los videos corregidos a la carpeta de Drive con el mismo nombre del original y un sufijo nuevo (por ejemplo `-v3-cortado`).
 2. Avisar qué videos se cortaron y cuánto duran ahora.
 3. Antes de subirlos a Meta, se transcriben y se revisan las capturas para confirmar que pasen el checklist. Recién después se suben, cada uno en su mismo conjunto.
+
+## 8. Ronda del 09/12 (videos "_sin-cifras"): qué pasó y qué falta
+
+Resultado: de 9 anuncios, Meta aprobó solo el **12 B2C**. Rechazó 13, 14, 17, 18, 19, 28 (B2C y B2B) y 30.
+
+Los videos sí venían cortados (duran entre 36 y 50 s) y sin paneles de facturación. Pero quedaron estas cosas:
+
+| Video | Qué quedó | Qué hacer |
+|---|---|---|
+| 13 | Todo el video habla de la plata personal de quien mira: «Si la plata para arrancar es la que ahorraste», «con ahorros contados se te termina la plata», «con plata limitada». Tarjeta del gancho: «No gastes tus ahorros en un winner». | Regrabar el gancho y el desarrollo sin hablar de ahorros ni de la plata del espectador. Si no se puede, dejarlo afuera. |
+| 14 | «Si querés vivir del e-commerce», «poder vivir de esto», «plata que entra todos los meses», «armar un ingreso que entre todos los meses para que vivas del e-commerce». Tarjeta: «Un winner te deja un buen mes». | Es promesa de ingreso / estilo de vida de punta a punta. Regrabar o dejarlo afuera. |
+| 17 | «cómo armar el tuyo para vivir de él» (25-28 s). Burla a mentores que muestran autos, ropa de marca y viajes, y «facturación buenísima». Promete mostrar «el panel de mis marcas mes por mes». | Cortar «para vivir de él» y «te voy a mostrar el panel de mis marcas». Sacar autos, ropa, viajes y facturación del gancho. |
+| 19 | «Decime qué aprendiste con toda esa plata» (sobre la plata que gastó el espectador). Pizarrón: «-$$$» en rojo. | Cortar la frase de la plata y tapar el «-$$$» con recuadro sólido. |
+| 18 | Limpio en audio y pizarrón («PRODUCTO → 3 DÍAS → APAGAR»). Única frase dudosa: «antes de gastar un solo peso… de ahí es cómo escaló». | Cortar «de ahí es cómo escaló». |
+| 28 y 30 | Limpios: no hay cifras, ni «vivir de esto», ni plata del espectador. | Ver abajo. |
+
+**Por qué se rechazaron 28 y 30 si están limpios, y el 12 pasó aunque dice «apostando tu plata»:**
+- Son las mismas tomas (misma voz, mismo pizarrón, misma ropa, mismo fondo) que Meta ya rechazó varias veces. Su revisión automática puede reconocerlas y rechazarlas aunque se haya cortado lo problemático.
+- La cuenta acumula más de 40 rechazos, así que la revisión es más estricta.
+- La revisión de Meta es inconsistente: el 12 pasó con un tono parecido al del 19.
+
+**Conclusión para la próxima ronda:**
+1. Corregir 13, 14, 17, 18 y 19 como dice la tabla.
+2. Para 28 y 30 (y cualquier video que ya se haya rechazado 2 o más veces), lo más seguro es **una toma nueva**: otro día, otro fondo o encuadre, otra ropa, el mismo guion limpio. No se trata de disfrazar el video viejo; es un anuncio nuevo, hecho sin las frases que Meta castiga.
+3. Regla general: nada que hable de la plata del espectador (ahorros, «tu plata», «lo que gastaste»), ni de «vivir de esto», ni de ingresos que entran todos los meses para la persona que mira. Se puede hablar del modelo de suscripción como modelo de negocio, no como ingreso prometido.
