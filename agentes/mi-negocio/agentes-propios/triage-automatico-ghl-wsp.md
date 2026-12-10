@@ -2,11 +2,9 @@
 
 _Prompt para pegar como **tarea programada de Cowork** en la app de escritorio de Claude, en la compu donde está abierto el WhatsApp Web de Manu. Corre cada 15 minutos. Fuente del proceso: «Mapa de ventas Génesis», fase **NÚCLEO · Del agendamiento al alumno adentro**, pasos 1 a 3 (lo que hace Manu). Del paso 4 en adelante (presentación del closer, dudas, recordatorios, link, llamada) se encarga Felipe: la tarea no lo toca. Lo que en el mapa es audio, acá va en texto._
 
-**Pendiente antes de activarla:**
+Hay dos prompts: **la prueba** (se corre una vez a mano, todo va a tu número personal) y **la tarea programada** (la que queda corriendo). Primero la prueba; los pasos para activar están al final.
 
-- `[FALTA: link VSL de chat Genesis OS]` y `[FALTA: link VSL de chat Genesis Lite]` (sección 4, R1).
-- Confirmar qué citas disparan el triage (sección 1): hoy vigila el calendario «Manu Dominguez - Prioritario» y cualquier cita asignada a Felipe Molina.
-- Archivo `ghl.env` en la carpeta de la tarea con una línea `GHL_TOKEN=...` (token de Private Integration). Nunca va en este archivo ni en el repo.
+Necesita el archivo `ghl.env` en la carpeta de la tarea con una línea `GHL_TOKEN=...` (token de Private Integration). El token nunca va en este archivo ni en el repo.
 
 ---
 
@@ -18,9 +16,26 @@ Sos el asistente de triage de Génesis. Corrés cada 15 minutos en esta compu. U
 
 ### 0 · Estado
 
-Leé `triage-estado.json` en la carpeta de esta tarea (si no existe, crealo con `{}`). Una entrada por cita de GHL (`appointmentId`) con: nombre, teléfono, fecha y hora de la llamada, segmento, etapa y la hora de cada mensaje enviado. **Nunca mandes dos veces el mismo mensaje**: antes de enviar, mirá el estado; después de enviar, guardalo al toque.
+Leé `triage-estado.json` en la carpeta de esta tarea. Si no existe, es la primera corrida: crealo con esta entrada y hacé el paso 0.1 antes que nada:
 
-Etapas: `setteo_enviado` → `confirmado` → `grupo_creado` → `recursos_enviados` → `handoff_enviado` (fin) · `cancelado`.
+```json
+{ "0WW5Fft29bmlhBXCwqbS": { "nombre": "Matias Melgarejo", "etapa": "excluido", "nota": "ya tiene el triage hecho a mano" } }
+```
+
+Las demás citas que ya estaban agendadas antes de la primera corrida **sí** entran al proceso, como agendas nuevas. Una entrada por cita de GHL (`appointmentId`) con: nombre, teléfono, fecha y hora de la llamada, segmento, etapa y la hora de cada mensaje enviado. **Nunca mandes dos veces el mismo mensaje**: antes de enviar, mirá el estado; después de enviar, guardalo al toque.
+
+Etapas: `setteo_enviado` → `confirmado` → `grupo_creado` → `recursos_enviados` → `handoff_enviado` (fin) · `cancelado` · `excluido`.
+
+### 0.1 · Aprender cómo habla Manu (solo si no existe `estilo-manu.md`)
+
+En WhatsApp Web abrí el chat de Matias Melgarejo (+54 11 3767-6701) y, si existe, el grupo de su llamada. Leé los mensajes que mandó Manu (no los de Matias ni los de Felipe). Escribí `estilo-manu.md` en la carpeta de la tarea con:
+- cómo saluda y cómo se despide;
+- largo típico de sus mensajes y si manda varios cortos seguidos o uno largo;
+- palabras y muletillas que repite (ej. «amigo», «bien ahí», «crack»), emojis que usa y cuáles no;
+- mayúsculas, signos de apertura (¿ ¡), puntos al final;
+- 5 mensajes suyos textuales como ejemplo.
+
+No le escribas nada a Matias. En todas las corridas, leé `estilo-manu.md` y adaptá los textos de esta tarea a esa forma de escribir: mismo contenido y mismo orden, con sus palabras, su largo y su puntuación.
 
 ### 1 · Detectar agendas nuevas (GHL)
 
@@ -35,7 +50,7 @@ GET https://services.leadconnectorhq.com/calendars/events?locationId=YtnTFZNymYp
 
 (`LGfaMguf2vGex0xVwlKx` = calendario «Manu Dominguez - Prioritario»; `SzJaXqGch9alLCt4cDjt` = Felipe Molina.)
 
-Una cita con `appointmentStatus` = `confirmed` o `new` que no esté en el estado es una agenda nueva. Ignorá las que empiezan en menos de 1 hora (no da el tiempo para el proceso: anotalas en el resumen). Para cada agenda nueva traé el contacto:
+Una cita con `appointmentStatus` = `confirmed` o `new` que no esté en el estado es una agenda nueva (las que tienen etapa `excluido` nunca se tocan). Ignorá las que empiezan en menos de 1 hora (no da el tiempo para el proceso: anotalas en el resumen). Para cada agenda nueva traé el contacto:
 
 ```
 GET https://services.leadconnectorhq.com/contacts/<contactId>
@@ -103,8 +118,8 @@ En el grupo mandá, en este orden:
 
 > [nombre], acá te dejo el video que te comenté. Miralo antes de la llamada, así llegás con todo el panorama: [link]
 
-- B2B → `[FALTA: link VSL de chat Genesis OS]`
-- B2C → `[FALTA: link VSL de chat Genesis Lite]`
+- B2B → https://www.loom.com/share/456df5c04f4140909f48408813eacbd6
+- B2C → https://www.loom.com/share/256f1891e8dd40c3928fa1a89e3d8914
 
 **R2 · Testimonio orientado a su caso**
 
@@ -162,10 +177,23 @@ Si en la corrida hiciste algo o hay algo para mirar, dejá un resumen corto: lea
 
 ---
 
+## Prompt de prueba (correr una vez a mano, antes de activar)
+
+Pegalo en una conversación nueva de Cowork, en la misma carpeta de la tarea, después de pegar también el prompt de la tarea programada de arriba (para que tenga todas las instrucciones):
+
+> Hacé una prueba completa del proceso de arriba, **sin escribirle a ningún lead real**:
+>
+> 1. Hacé el paso 0.1 (aprender cómo habla Manu) y mostrame `estilo-manu.md`.
+> 2. Traé de GHL los datos de la cita de **Santiago Vittori** (`GtTjq5ysNVUwpibLS1nQ`, segmento B2C) para armar los textos, pero **mandá todo al número +54 9 2983 60-3738** (`5492983603738`), no al de Santiago.
+> 3. Hacé el setteo (paso 2) a ese número y esperá hasta 10 minutos a que conteste. Mirá el chat cada minuto.
+> 4. Cuando confirme, creá el grupo **solo con +54 9 2983 60-3738, sin Felipe**, con el nombre `PRUEBA · Santiago / 09hs / 18/12`, y hacé los pasos 4 y 5 (los 3 recursos y el handoff).
+> 5. Repetí los pasos 2 a 4 como si fuera un lead **B2B**: con el mismo número, grupo `PRUEBA B2B · Santiago / 09hs / 18/12`, con el video de OS y el testimonio de Herbora. Para el documento inventá datos de un dueño de marca de limpieza que invierte entre 100 y 200 dólares por día en Meta y al que el CPA le sube todos los meses.
+> 6. No crees ni modifiques `triage-estado.json`. Al final, mostrame el resumen de lo que mandaste y cualquier error.
+
 ## Cómo activarla
 
-1. En la compu donde está el WhatsApp Web de Manu: app de escritorio de Claude → Cowork, con Claude in Chrome conectado y los conectores de Google Drive activos (para el documento a medida).
-2. Creá una carpeta para la tarea (ej. `Triage Genesis`) con el archivo `ghl.env`: `GHL_TOKEN=` + el token de Private Integration.
-3. Nueva tarea programada → pegá el prompt → cada 15 minutos (o la frecuencia más corta que permita).
-4. Primera prueba: una cita de prueba en el calendario «Manu Dominguez - Prioritario» con tu propio número.
-5. La compu tiene que quedar prendida, con Chrome y WhatsApp Web abiertos.
+1. En la compu donde está el WhatsApp Web de Manu, abrí la app de escritorio de Claude y entrá a **Cowork**. Tienen que estar conectados **Claude in Chrome** (la extensión, con Chrome abierto y WhatsApp Web logueado) y **Google Drive** (para el documento a medida).
+2. Creá una carpeta, por ejemplo `Triage Genesis`, y adentro un archivo `ghl.env` con una sola línea: `GHL_TOKEN=` seguido del token de Private Integration de GHL (Settings → Private Integrations).
+3. **Prueba:** en Cowork abrí una tarea nueva con esa carpeta, pegá el prompt de la tarea programada y abajo el prompt de prueba. Contestá desde tu celular cuando te llegue el setteo y mirá cómo arma los grupos. Si algo no te gusta, decímelo y ajusto el prompt.
+4. **Activar:** en Cowork, **Scheduled** → nueva tarea programada, con la misma carpeta, pegá solo el prompt de la tarea programada, y elegí la frecuencia más corta que ofrezca (idealmente cada 15 minutos).
+5. La compu tiene que quedar prendida, con Chrome y WhatsApp Web abiertos. En la primera corrida aprende el estilo de Manu y les manda el setteo a Micaela, Santiago y Santiago Vittori (Matias queda afuera).
