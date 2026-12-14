@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ofertas de Génesis</title>
-<meta name="claude:search" content="Diagnóstico de las ofertas de una consultoría de ecommerce contra los criterios de un curso de ofertas: en qué nivel está cada oferta, sus puntos débiles y una tabla única propuesta con para quién, promesa con plazo, soluciones, precio, garantía y estado. Página tipo informe en negro, hueso y naranja, con tres ofertas, referencia de precios de la competencia, escalera de niveles, tarjetas por oferta y lista de decisiones pendientes.">
+<meta name="claude:search" content="Diagnóstico de las ofertas de una consultoría de ecommerce contra los criterios de un curso de ofertas: en qué nivel está cada oferta, sus puntos débiles y una tabla única propuesta con para quién, promesa con plazo, soluciones, precio, garantía y estado. Página tipo informe en negro, hueso y naranja, con tres ofertas, referencia de precios de la competencia, escalera de niveles, roadmaps de entrega semana a semana con fases en línea de tiempo, promesas revisadas, tarjetas por oferta y lista de decisiones pendientes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <style>
@@ -82,6 +82,51 @@ th{font-size:14px;color:var(--soft);font-weight:600}
 .strong div{padding:14px 16px;border-radius:12px;background:light-dark(#e9f4ec,#122016);border:1px solid light-dark(#cfe5d6,#1f3a27)}
 .strong b{display:block;margin-bottom:4px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}}
+.rm{margin-top:40px;padding-top:28px;border-top:2px solid var(--line)}
+.rmh{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:baseline;justify-content:space-between}
+.rmh h3{font-size:clamp(24px,3vw,32px);margin:0}
+.rmh .fin{font-size:15.5px;max-width:60ch}
+.rmh .fin b{color:var(--orx)}
+.gantt{margin-top:18px;display:grid;gap:6px}
+.gr{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:12px;align-items:center}
+.gr .lb{font-size:14.5px;font-weight:600}
+.gr .lb small{display:block;font-weight:400;color:var(--soft);font-size:13px}
+.tr{position:relative;height:30px;background:light-dark(#f1ece6,#1d1815);border-radius:7px}
+.tr div{position:absolute;top:0;bottom:0;border-radius:7px;background:var(--or)}
+.tr div.dim{background:light-dark(#f3c59f,#7a4a22)}
+.ax{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin-left:202px}
+.gates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-top:20px}
+.gates div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px}
+.gates b{display:block;color:var(--orx);font-size:14px;margin-bottom:2px}
+.wk{margin-top:20px;border-top:1px solid var(--line)}
+.wr{display:grid;grid-template-columns:62px minmax(0,1fr) minmax(0,1fr);gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.wr .wn{font-weight:700;font-size:15px;color:var(--orx)}
+.wr .wt b{display:block;font-size:15.5px}
+.wr .wt span,.wr .wd{color:var(--soft)}
+.wr .wd b{color:var(--ink);font-weight:600}
+.bd{display:inline-block;font-size:12.5px;font-weight:600;padding:1px 8px;border-radius:999px;margin:4px 4px 0 0;background:light-dark(#fbe7d8,#2a1c10);color:var(--orx)}
+.bd.m{background:var(--or);color:#170B03}
+.bd.s{background:light-dark(#e9f4ec,#122016);color:var(--ok)}
+.flag{margin-top:16px;padding:12px 14px;border-radius:10px;background:light-dark(#fff4e0,#2a2010);border:1px solid light-dark(#f2d39b,#5a4520);font-size:15px}
+.cal{margin-top:18px;display:grid;gap:10px}
+.cr{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) 62px;gap:12px;align-items:center}
+.cr .lb{font-size:14.5px;font-weight:600}
+.ctr{position:relative;height:34px;border-radius:7px;background:light-dark(#f1ece6,#1d1815)}
+.ctr .end{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.ctr .pt{position:absolute;top:50%;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;background:var(--or);color:#170B03}
+.ctr .pt.out{background:transparent;border:2px dashed var(--bad);color:var(--bad)}
+.ctr .pt.a{background:var(--ink);color:var(--bg)}
+.cr .ok{font-weight:700;font-size:14px}
+.cal .lg{font-size:13.5px;color:var(--soft);margin-left:212px}
+.cond{margin:8px 0 0;padding-left:22px;display:grid;gap:10px}
+.cond li{padding-left:4px}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;margin-top:18px}
+.qs h3{font-size:18px}
+.qs ol{margin:0;padding-left:26px;display:grid;gap:8px;font-size:15px}
+.qs li.done{color:var(--soft)}
+.qs li.done b{color:var(--ok)}
+@media(max-width:600px){.gr,.cr{grid-template-columns:minmax(0,1fr)}.gr{gap:4px}.ax,.cal .lg{margin-left:0}.cr .ok{text-align:left}.wr{grid-template-columns:44px minmax(0,1fr)}.wr .wd{grid-column:2}}
+
 @media(prefers-reduced-motion:no-preference){.bar{transition:transform .2s}.bar:hover{transform:translateX(3px)}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -112,7 +157,7 @@ th{font-size:14px;color:var(--soft);font-weight:600}
 </header>
 
 <nav class="nav" aria-label="Secciones">
-<a href="#tabla">Tabla de ofertas</a><a href="#debiles">Puntos débiles</a><a href="#puntaje">Puntaje</a><a href="#manana">Para mañana</a><a href="#decidir">Decisiones</a>
+<a href="#tabla">Tabla de ofertas</a><a href="#roadmaps">Roadmaps</a><a href="#promesas">Promesas revisadas</a><a href="#garantia">Garantía OS</a><a href="#preguntas">Preguntas para Manu</a><a href="#debiles">Puntos débiles</a><a href="#puntaje">Puntaje</a><a href="#manana">Para mañana</a><a href="#decidir">Decisiones</a>
 </nav>
 
 <section class="band" id="tabla">
@@ -126,7 +171,49 @@ th{font-size:14px;color:var(--soft);font-weight:600}
 <div class="note"><b>Referencia del mercado: Lautaro Cardozo</b>, el principal competidor, cobra USD 2.500 la mentoría grupal y USD 7.500 la 1 a 1. Lite (USD 2.000) y OS (USD 5.000) hoy están por debajo de sus dos tickets, con un mecanismo que él no tiene.</div>
 <p class="foot" style="margin-top:12px">La oferta de USD 800 (curso grabado con los SOPs y los sistemas de IA) queda en pausa y fuera de esta tabla hasta que la entrega de Lite funcione.</p>
 
-<div class="note"><b>El paso a paso técnico queda afuera de esta página.</b> El roadmap que hace el cliente adentro hasta tener la suscripción instalada (tienda, cobro recurrente, secuencias, retención) se arma en el Claude conectado al cerebro de Genesis. Acá solo va lo que el lead ve antes de comprar: para quién, qué promesa, qué problema resuelve y cuánto sale.</div>
+<div class="note"><b>Las promesas de las tarjetas ya están corregidas con los roadmaps</b> que armó el Claude del cerebro de Genesis (abajo). Lo que ese análisis marcó como dato faltante o para validar con Manu sigue abierto.</div>
+</div>
+</section>
+
+<section class="band" id="roadmaps" style="background:var(--card)">
+<div class="in">
+<h2>Los roadmaps: qué pasa adentro, semana a semana</h2>
+<p>Armados por el Claude conectado al cerebro de Genesis, a partir de este prompt, la base 15 y los 15 SOPs. El día 0 es el día que paga; en OS, el reloj del día 45 arranca cuando pasa el gate de entrada. El documento completo, con qué hace el cliente, el equipo y Manu cada semana, está en <code>mi-negocio/ventas/roadmaps-entrega-ofertas.md</code>.</p>
+<div class="key"><span><i>Vos</i>: lo hace el cliente</span><span><i>Con vos</i>: lo hacemos juntos</span><span><i>Hecho</i>: te lo damos armado; ya existe y por cliente nos cuesta casi nada</span></div>
+<div class="scroll"><table class="stack" id="comp"></table></div>
+<div id="rms"></div>
+</div>
+</section>
+
+<section class="band" id="promesas">
+<div class="in">
+<h2>La promesa del cobro 4 en OS no entra en 4 meses; el cobro 2 sí</h2>
+<p>Con un ciclo de 4 semanas, cada suscriptor paga el cobro 2 a los 28 días del alta, el 3 a los 56 y el 4 a los 84. Solo los que entran por la base antes del día 36 llegan al cobro 4 dentro de los 120 días de OS.</p>
+<div class="cal" id="cal" aria-label="Calendario de cobros contra los 120 días de OS"></div>
+<h3 style="margin-top:30px">Cada promesa, revisada</h3>
+<div class="scroll"><table class="stack" id="prom"></table></div>
+</div>
+</section>
+
+<section class="band" id="garantia" style="background:var(--card)">
+<div class="in">
+<h2>Garantía de OS: 5 conductas, un resultado que depende de lo que instalamos</h2>
+<div class="grid2" style="margin-top:10px">
+<div><h3>Si el cliente cumple las 5</h3><ol class="cond" id="cond"></ol></div>
+<div>
+<div class="mech"><b>Se garantiza:</b> al día 60 desde el gate de entrada, la suscripción cobrando en su tienda con al menos N suscriptores activos pagos y el primer cobro recurrente procesado. Si cumplió las 5 conductas y no llega, se devuelve el dinero.</div>
+<p style="margin-top:14px"><b>Por qué este resultado y no otro:</b> depende de lo que instalamos (oferta, página, flujos, lanzamiento) y no del mercado. Un porcentaje de retención o una facturación no se pueden sostener con un solo caso propio y ningún cliente con cobro recurrente documentado.</p>
+<p><b>Cómo fijar N sin inventar:</b> medir cuántos suscriptores sacan en el lanzamiento los primeros 3 a 5 clientes OS. Hasta entonces, N bajo. Va solo en la clase y en la llamada, nunca en anuncios.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="preguntas">
+<div class="in">
+<h2>30 preguntas para Manu antes de cerrar los roadmaps</h2>
+<p>Todo lo que el análisis marcó como «validar con Manu» o «dato faltante». La 13 ya la contestó Santi.</p>
+<div class="qs" id="qs"></div>
 </div>
 </section>
 
@@ -183,19 +270,19 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const offers=[
 {n:'Genesis Lite',cls:'',st:'Vigente: se ofrece solo en la llamada',price:'USD 2.000',pay:'Vigente: 2 × USD 1.100. Propuesta: sumar parte por resultado al validar',
 who:'Arranca o vende sin un producto validado (18 de 21 clientes entraron así). Le vendés al dolor: poca caja, mucha urgencia.',
-prom:'Propuesta: «Tu producto validado y rentable en 8 semanas». Criterio de Manu: vende y es rentable sosteniendo unos USD 60 por día durante 3 días.',
+prom:'Revisada: «En 8 semanas tu producto testeado con criterio: validado con la regla de Genesis o descartado con datos y el siguiente elegido». Condición: producto y stock en mano el día 0. Validado = unos USD 60 por día durante 3 días, rentable.',
 sol:['«Testeo a ciegas» → el framework de testeo por concepto','«Me bajan la cuenta» → cuenta y fanpage calientes, con cuenta de respaldo','«No sé qué producto lanzar» → el filtro de producto antes de testear','«Nadie me dice qué haría» → una grupal semanal con agenda y respuesta por escrito en menos de 24 h'],
 win:'Más rápido: 8 semanas contra meses de testeo.',
-gar:'Propuesta: condicional. Si hacés los testeos del plan y no validás en 8 semanas, seguimos con vos hasta validar.',
-next:'Al validar, se le ofrece pasar a OS.'},
-{n:'Genesis OS',cls:'main',st:'Vigente, con cambios propuestos',price:'USD 5.000',pay:'Vigente: USD 5.000 contado o 2 pagos. Propuesta a testear: USD 8.000 = 4.000 para arrancar + 4.000 al primer cobro recurrente',
+gar:'Propuesta: si hiciste los tests del plan y no validaste, seguimos con vos hasta validar, con un tope de semanas extra a definir.',
+next:'Semanas 8 a 12: con el validado, su margen, su recompra y la cuenta del techo, se le ofrece pasar a OS.'},
+{n:'Genesis OS',cls:'main',st:'Vigente, con cambios propuestos',price:'USD 5.000',pay:'Vigente: USD 5.000 contado o 2 pagos. Propuesta a testear: USD 8.000 = 4.000 para arrancar + 4.000 al primer cobro recurrente (el cobro 2 del primer suscriptor, con fecha tope a definir)',
 who:'Ya vende un consumible con recompra y tiene caja. Le vendés al deseo: «saber cuánto entra el mes que viene». Es el segmento de oro: plata y urgencia.',
-prom:'Propuesta: «Tu suscripción instalada al lado de la compra única en 45 días, sin frenar lo que hoy vendés». El «+$100M al mes» queda como el destino, no como plazo.',
-sol:['«Ya pagué a alguien que no se metió en mis números» → diagnóstico de tus números en la semana 1: margen, CPA y techo con suscripción','«No sé armarla sin romper lo que vende» → suscripción instalada con las secuencias de la marca de Manu','«Se suscriben y se dan de baja» → portal anti-baja y playbook de los cobros 1 a 3','«Decime qué harías vos» → 1 a 1 con Manu con frecuencia fija y revisión semanal de tus números'],
+prom:'Revisada: «Tu suscripción lanzada al lado de la compra única en 45 días desde que tu producto está validado y en regla, sin frenar lo que hoy vendés». Hito final: la primera cohorte con el cobro 2 procesado y medido. El «+$100M al mes» queda como destino, solo en la clase y la llamada.',
+sol:['«Ya pagué a alguien que no se metió en mis números» → diagnóstico de tus números en la semana 1: margen, CPA y techo con suscripción','«No sé armarla sin romper lo que vende» → suscripción instalada con las secuencias de la marca de Manu','«Se suscriben y se dan de baja» → portal anti-baja y playbook de los cobros 1 a 3','«Decime qué harías vos» → 9 llamadas 1 a 1 de 45 min con Manu, una cada 2 semanas, y revisión de tus números todas las semanas por video'],
 win:'Más seguro: «sin frenar lo que hoy vendés» y «si Meta te baja la cuenta, los suscriptores se siguen cobrando».',
-gar:'Propuesta: condicional. Si asistís a los 1 a 1, cargás tus números cada semana y lanzás con las plantillas antes del día 45, y no tenés tus primeros suscriptores activos, te devolvemos el dinero. Solo en la clase y en la llamada, nunca en los anuncios.',
+gar:'Propuesta: condicional, con 5 conductas. Si las cumplís y al día 60 no tenés la suscripción cobrando con N suscriptores activos y el primer cobro recurrente procesado, te devolvemos el dinero. Detalle abajo. Solo en la clase y en la llamada.',
 next:'Siguiente problema, ya incluido: la operación para cobrar todos los meses (stock, logística, tablero).'},
-{n:'Operamos tu marca',cls:'',st:'Propuesta: el escalón de arriba de OS',price:'Ticket único',pay:'Monto y duración a definir. Sin porcentaje de la ganancia: se cobra un ticket, igual que Lite y OS',
+{n:'Operamos tu marca',cls:'',st:'Propuesta: el escalón de arriba de OS',price:'Ticket único',pay:'Monto a definir. Duración propuesta: 6 meses, renovable por trimestre. Sin porcentaje de la ganancia: se cobra un ticket, igual que Lite y OS',
 who:'Marca que factura fuerte y no tiene quién opere: «quiero un socio, no un curso». Hoy aparece por accidente en las llamadas.',
 prom:'Lo hacemos por vos: Genesis pone la operación, el equipo, los sistemas y la logística; la marca pone el producto y el stock.',
 sol:['«No tengo equipo» → el equipo operativo de Genesis','«No tengo sistemas» → panel de finanzas y stock, fábrica de anuncios con IA, bandeja de atención','«No quiero aprender, quiero que funcione» → hecho por vos'],
@@ -246,6 +333,119 @@ const sc=[
 ['Escala sin Manu',['r','No'],['r','No'],['','—']]
 ];
 document.getElementById('score').innerHTML=sc.map(r=>`<tr><td>${esc(r[0])}</td>${r.slice(1).map(c=>`<td class="${c[0]}">${esc(c[1])}</td>`).join('')}</tr>`).join('');
+
+const comp=[
+['','Genesis Lite','Genesis OS','Operamos tu marca'],
+['Duración','3 meses (13 semanas)','4 meses (17 semanas)','Propuesta: 6 meses (26 semanas), renovable por trimestre'],
+['Contacto fijo','Grupal Validar semanal de 60 min con agenda · Loom del coach al cierre de cada test · respuesta escrita en menos de 24 h hábiles','Lo de Lite + 9 llamadas 1 a 1 con Manu (cada 2 semanas) · Loom semanal sobre sus números · grupal OS aparte','Reunión semanal de 45 min con el dueño · reporte diario automático · cierre mensual con Manu'],
+['Vos','Producto, stock, creativos con las skills, campañas, tienda','Tienda y pauta, stock, atención, aprobar ofertas','Producto, stock y aprobar decisiones grandes'],
+['Con vos','Elegir conceptos, leer los tests, decidir qué se apaga y qué se escala','Diagnóstico, oferta y ciclo, plan de lanzamiento, cohortes, stock','Plan trimestral, precio y oferta, compras de stock'],
+['Hecho','Calculadora de CPA de equilibrio, tracker, nomenclatura, SOPs, skills, prompt de Shopify','Lo de Lite + flujos con las secuencias de la marca de Manu, cancel flow, avisos de cobro, calculadora del techo, tablero, forecast de stock','La operación entera: pauta, creativos, atención, emails, logística, panel de finanzas y stock'],
+['Hito final','Producto validado con el criterio de Manu, o descartado con datos y el siguiente elegido','Suscripción lanzada al día 45 y primera cohorte con el cobro 2 procesado y medido','Cohortes pasando el cobro 4 y forecast de stock andando'],
+['Puente','Validó → OS','Cohorte cobrando y el cuello es el equipo → Operamos tu marca','Renovación trimestral']
+];
+document.getElementById('comp').innerHTML=`<thead><tr>${comp[0].map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${comp.slice(1).map(r=>`<tr>${r.map((c,i)=>i?`<td>${esc(c)}</td>`:`<td><b>${esc(c)}</b></td>`).join('')}</tr>`).join('')}</tbody>`;
+
+const rms=[
+{n:'Genesis Lite',tot:13,fin:'Producto validado (o descartado con datos) en la semana 8; pase a OS entre la 8 y la 12.',
+ph:[['Onboarding','Días 0 a 1',0,.3],['Preparar','Semanas 1 y 2',.3,2],['Testear','Semanas 3 a 6',2,6],['Validar','Semanas 7 y 8',6,8],['Consolidar y puente','Semanas 9 a 13',8,13,1]],
+gates:[['Gate 1 · semana 2','Cuenta calentada con unos 50 anuncios aprobados, respaldo calentando, píxel probado, checkout armado, CPA de equilibrio calculado y 3 conceptos de 4 a 6 anuncios.'],['Gate 2 · semana 6','2 rondas completas (6 conceptos o más, 4 días cada una) y al menos 1 concepto vendiendo a CPA de equilibrio o menos.'],['Gate 3 · semana 8','3 días seguidos a unos USD 60 por día y rentable. A validar con Manu: ¿margen de 10% o alcanza con break-even?']],
+wk:[['0','Onboarding','Diagnóstico de etapa en 24 h y carril asignado','Plan de 8 semanas cargado en el campus',[]],
+['1','Cuenta y tienda','Que Meta lo vea confiable y que la tienda cobre','Cuenta calentando, checkout revisado, CPA de equilibrio',[]],
+['2','Conceptos y respaldo','3 conceptos listos y cuenta de respaldo en marcha','Gate 1 en verde',['g']],
+['3','Primer test','Campaña ABO, un conjunto por concepto, 4 días sin tocar','Test 1 leído, con decisión por conjunto',[]],
+['4','Renovar y segunda ronda','Iterar lo que dio señal y sumar conceptos','Ronda 2 con 3 conceptos nuevos o renovados',[]],
+['5','Precio y oferta','Si hay carritos y no compras: oferta y página antes que creativos','Oferta y página ajustadas, ronda 3',[]],
+['6','Elegir el concepto','Cerrar el gate 2; los casos sin ganador los decide Manu en la grupal','Concepto elegido, o ronda nueva o producto nuevo por escrito',['g']],
+['7','Subir a USD 60 por día','Llevar el ganador al gasto de validación sin romperlo','Concepto corriendo a unos USD 60 por día',[]],
+['8','Validar','Sostener 3 días y verificar el margen real','Acta de validado o plan de extensión por garantía',['g','t']],
+['9','Rentabilidad real','Que el validado no sea un espejismo del panel','Margen real conciliado del último mes',[]],
+['10','Escala horizontal y respaldo','No depender de un anuncio ni de una cuenta','2 conceptos o más vendiendo, respaldo activo',[]],
+['11','Preparar la suscripción','Registro, facturación, recompra natural y stock','Ficha de pase a OS con la cuenta del techo',[]],
+['12','Puente a OS','Ofrecer el pase con datos, en 20 minutos','Decisión de pase a OS o cierre',['m']],
+['13','Cierre','Que se vaya con el sistema andando','Documento de cierre en el campus',[]]],
+flag:'Choca con el material vigente: «Genesis Lite por dentro» dice 3 grupales por semana, Done With You y suscripción instalada. Este roadmap tiene 1 grupal por semana y no instala suscripción en Lite. Hay que corregir uno antes de que lo use el closer.'},
+{n:'Genesis OS',tot:17,fin:'Suscripción lanzada al día 45 y primera cohorte con el cobro 2 procesado y medido.',
+ph:[['Onboarding y gate de entrada','Días 0 a 2',0,.4],['Diagnóstico y diseño','Semanas 1 y 2',.4,2],['Instalación','Semanas 3 y 4',2,4],['Lanzamiento','Semanas 5 a 7 · día 45',4,7],['Primeros cobros','Semanas 8 a 12',7,12],['Operación recurrente','Semanas 13 a 17',12,17,1]],
+gates:[['Gate de entrada · días 0 a 2','Validado (unos USD 60 por día rentable o más), RNE/RNPA si corresponde, ventas facturadas, cobro a nombre de la marca y stock. Si no lo cumple, fase 0 de validación: el reloj no arranca.'],['Gate 1 · semana 2','Diagnóstico firmado: margen por pedido, CPA, CAC tope de suscripción, ciclo, oferta elegida y cuenta de Puentify.'],['Gate 2 · semana 4','Checklist del SOP 8: cobro real de prueba, cancelación desde el portal, flujos, aviso de pre-cobro y recobros fuera del píxel.'],['Gate 3 · día 45','Suscripción lanzada a la base, al público caliente, al tibio y al frío, con los primeros suscriptores pagos.'],['Gate 4 · semana 12','Cobro 2 de la primera cohorte procesado: % aprobado al primer intento, % recuperado y bajas medidas.']],
+wk:[['0','Onboarding y gate de entrada','Confirmar carril y arrancar el reloj del día 45','Carril confirmado y fecha del día 45 escrita',['g']],
+['1','Diagnóstico','Meterse en sus números: costos completos y base de clientes','Diagnóstico de una página con el techo',['m']],
+['2','Diseño de la suscripción','Oferta, ciclo y CAC tope (+20% sobre el CPA de compra única)','Gate 1 en verde',['g']],
+['3','Instalación de la tienda','Puentify, sección de suscripción, compra única cara a propósito','Tienda que vende suscripción, con un cobro de prueba real',['m']],
+['4','Backend de retención','Flujos con las secuencias de la marca de Manu, portal y cancel flow','Gate 2 en verde',['g']],
+['5','Lanzamiento a la base','Campaña a los que ya compraron y carta del fundador','Primeros suscriptores activos',['m','t']],
+['6','Caliente y tibio','Retargeting bajo, abandono de carrito, pop-up','Abandono y retargeting andando',[]],
+['7','Frío · día 45','Ganadores de compra única a suscripción, sin iterar','Suscripción en los 3 públicos',['m','g']],
+['8','Take rate','Preseleccionar la suscripción y mostrar la brecha de valor','Take rate medido y un cambio lanzado',[]],
+['9','Primer cobro recurrente','Pasar el momento de mayor riesgo: pre-cobro y dunning','Primer cobro recurrente procesado y medido · 2ª mitad del pago de OS si se aprueba el 4.000 + 4.000',['m','t']],
+['10','Bajas y rescate','Una salida por cada motivo de baja','Cancel flow ajustado con motivos reales',[]],
+['11','Contracargos','Cuidar Mercado Pago antes de escalar','Techo de altas por mes con contracargos debajo de 0,5%',['m']],
+['12','Cohorte del cobro 2','Cohortes por semana de alta y por fuente','Gate 4 en verde',['g']],
+['13','Forecast de stock','No quebrar stock con suscriptores activos','Forecast de stock a 90 días',['m']],
+['14','Logística recurrente','Cobro y envío unificados, seguimiento','Plan de logística escrito',[]],
+['15','Tablero','Altas, bajas, cobros aprobados, retención por cohorte y MRR','Tablero en uso',['m','t']],
+['16','Plan de 90 días','Qué hacer cuando nos vamos (enero es el pico de suscripción)','Plan de 90 días revisado por Manu',[]],
+['17','Cierre y puente','Informe final y propuesta de lo que sigue','Decisión de renovación u Operamos tu marca',['m']]],
+flag:'Si entra sin estar validado (lo que más pasa hoy): fase 0 dentro de OS con las semanas 1 a 8 de Lite y el 1 a 1 cada 2 semanas, con un tope de 6 semanas. El reloj del día 45 y la garantía arrancan cuando pasa el gate. Si no valida en 6 semanas, falta decidir si se extiende OS o se pasa a Lite con crédito. Carga de Manu: con 10 clientes OS a la vez, son unas 4 horas de 1 a 1 por semana.'},
+{n:'Operamos tu marca',tot:26,fin:'Cohortes con el cobro 4 cerrado, forecast de stock andando y el informe del semestre con LTV y payback reales.',
+ph:[['Aplicación','Antes de pagar',0,.4],['Instalación','Semanas 1 a 4',.4,4],['Lanzamiento y estabilización','Semanas 5 a 12',4,12],['Operación y escala','Semanas 13 a 26',12,26,1]],
+gates:[['Aplicación','Producto en regla, factura, stock y facturación mínima a definir. Si no, se le ofrece OS.'],['Instalación · semana 4','Sistemas conectados (panel, bandeja, fábrica de anuncios) y suscripción probada con un cobro real.'],['Estabilización · semana 12','Cobro 2 de la primera cohorte medido y contracargos debajo de 0,5%.'],['Operación · semana 26','Cohortes con cobro 4 cerrado y forecast de stock andando.']],
+wk:[['0','Aplicación','No tomar una marca que no podamos mover','Sí o no, con el motivo por escrito',['m']],
+['1','Accesos y auditoría','Cuenta, tienda, oferta, costos y base','Auditoría con las 5 prioridades',['m']],
+['2','Sistemas','Panel de finanzas y stock, bandeja, fábrica de anuncios; diseño de la suscripción','Panel con el margen real del último mes',[]],
+['3','Instalación de la suscripción','Igual que OS, semana 3, hecho por el equipo','Tienda que vende suscripción',[]],
+['4','Backend de retención','Flujos, cancel flow, portal; el equipo toma la atención','Gate de instalación en verde',['g']],
+['5 a 7','Lanzamiento en los 3 públicos','Base, caliente y tibio, frío; reporte diario al dueño desde la 5','Suscripción en los 3 públicos',[]],
+['8 a 12','Estabilización','Take rate, creativos cada 2 días, primer cobro recurrente (9), bajas, contracargos','Gate de estabilización; Manu en la semana 12',['m','g','t']],
+['13','Forecast de stock','Forecast a 90 días y plan de compras','Plan de compras',[]],
+['16','Cohorte de la base al cobro 4','Con ciclo de 4 semanas','Cobro 4 cerrado',['t']],
+['17 a 20','Capas de escala','Ofertas en paralelo con su landing; campaña de escala por Post ID','Ofertas y campaña de escala andando',[]],
+['21','Cohorte del frío al cobro 4','','Cobro 4 cerrado en frío',[]],
+['24','Plan largo','Oferta del plan anual a los suscriptores del mes 2 y 3','Oferta lanzada',[]],
+['26','Informe del semestre','LTV y payback reales','Propuesta de renovación',['m']]],
+flag:'Por qué 6 meses y no 4: la retención se ve en el cobro 4 («cuando pasan el cuarto cobro, se quedan uno o dos años»). Con 4 meses el servicio termina justo antes de que se vea. Con un cupo de 1 o 2 marcas por trimestre, son como máximo 4 marcas a la vez. Falta definir el tamaño y el costo del equipo operativo.'}
+];
+const bdg={m:['m','Manu'],g:['','Gate'],t:['s','Testimonio']};
+document.getElementById('rms').innerHTML=rms.map(r=>`
+<div class="rm">
+<div class="rmh"><h3>${esc(r.n)}</h3><div class="fin"><b>Hito final:</b> ${esc(r.fin)}</div></div>
+<div class="gantt">${r.ph.map(p=>`<div class="gr"><div class="lb">${esc(p[0])}<small>${esc(p[1])}</small></div><div class="tr"><div class="${p[4]?'dim':''}" style="left:${p[2]/r.tot*100}%;width:${Math.max((p[3]-p[2])/r.tot*100,2)}%"></div></div></div>`).join('')}
+<div class="ax"><span>Día 0</span><span>Semana ${Math.round(r.tot/2)}</span><span>Semana ${r.tot}</span></div></div>
+<div class="gates">${r.gates.map(g=>`<div><b>${esc(g[0])}</b>${esc(g[1])}</div>`).join('')}</div>
+<div class="wk">${r.wk.map(w=>`<div class="wr"><div class="wn">${w[0]==='0'?'Inicio':'Sem '+esc(w[0])}</div><div class="wt"><b>${esc(w[1])}</b><span>${esc(w[2])}</span><div>${w[4].map(k=>`<span class="bd ${bdg[k][0]}">${bdg[k][1]}</span>`).join('')}</div></div><div class="wd"><b>Entregable:</b> ${esc(w[3])}</div></div>`).join('')}</div>
+<div class="flag">${esc(r.flag)}</div>
+</div>`).join('');
+
+const cal=[['Alta por la base · día 31',31,'Sí, con 5 días de margen'],['Alta en frío · día 45',45,'No'],['Día 45 con ciclo de 8 semanas',45,'No',56]];
+const D=220;
+document.getElementById('cal').innerHTML=cal.map(c=>{const step=c[3]||28;const pts=[['A',c[1]],['2',c[1]+step],['3',c[1]+2*step],['4',c[1]+3*step]];
+return `<div class="cr"><div class="lb">${esc(c[0])}</div><div class="ctr"><div class="end" style="left:${120/D*100}%"></div>${pts.map(p=>`<div class="pt ${p[0]==='A'?'a':''} ${p[1]>120?'out':''}" style="left:${Math.min(p[1],D-4)/D*100}%" title="${p[0]==='A'?'Alta':'Cobro '+p[0]}: día ${p[1]}">${p[0]}</div>`).join('')}</div><div class="ok ${c[2]==='No'?'r':'g'}">${c[2]==='No'?'No':'Sí'}</div></div>`}).join('')+`<div class="lg">A = alta · 2, 3 y 4 = cobros · la línea es el día 120, fin de OS · punteado = después del final</div>`;
+
+const prom=[
+['Lite: «producto validado y rentable en 8 semanas»','No como resultado; sí como proceso','No hay un solo dato de cuántos Lite validan en 8 semanas. Una cuenta nueva puede tener un límite menor a USD 60 por día y, sin producto en mano, el laboratorio tarda unos 3 meses','«En 8 semanas tu producto testeado con criterio: validado o descartado con datos y el siguiente elegido». Condición: producto y stock el día 0'],
+['Lite: «seguimos hasta validar»','Sí, con tope','Sin tope es un servicio sin fin','Hasta validar, con semanas extra a definir y solo si hizo los tests del plan'],
+['Lite: «respuesta escrita en menos de 24 h»','Sí, si hay coach','Desde el 1/1 queda un solo coach','Se promete si el coach nuevo entra antes del 1/1'],
+['OS: «suscripción instalada en 45 días»','Sí, si el día 0 es el gate de entrada','No entra si el producto no está en regla, si hay que migrar de Tiendanube o si Puentify tarda más de una semana','«Lanzada al lado de la compra única en 45 días desde que tu producto está validado y en regla»'],
+['OS: «llegar a la retención del cobro 4»','No','Solo los de la base que entran antes del día 36 llegan al cobro 4 antes del día 120','«Primera cohorte con el cobro 2 procesado y su retención medida antes del final». No se promete el porcentaje'],
+['OS: pago 4.000 + 4.000 al primer cobro recurrente','Sí, con matiz','Cae entre el día 59 y el 101 o más, según el ciclo','Definirlo como el cobro 2 del primer suscriptor, con fecha tope'],
+['OS: «1 a 1 con frecuencia fija»','Sí, si se escribe','Hoy convive con «1 a 1 a pedido»','«9 llamadas 1 a 1 con Manu, una cada 2 semanas, y revisión semanal de tus números por video»'],
+['OS: «con las secuencias de la marca de Manu»','Depende','No se sabe si están exportadas como plantillas','Se sostiene cuando estén cargadas como plantillas'],
+['OS: «si Meta te baja la cuenta, se siguen cobrando»','Sí, con riesgo','Dependen de Mercado Pago y Puentify; la portabilidad de los tokens no está garantizada','Se mantiene, y adentro se suma la pasarela de respaldo'],
+['OS: «+$100M al mes» como destino','No afuera','Es una promesa de ingresos: Meta ya bajó anuncios por eso','Solo en la clase y la llamada, con el caso propio'],
+['Operamos tu marca: «lo hacemos por vos»','Solo si existe el equipo','Hace falta atención, emails, media buyer y creativos dedicados','Con cupo de 1 o 2 por trimestre y el equipo asignado antes de vender']
+];
+const pc=s=>s.startsWith('No')?'r':(s.startsWith('Sí')&&!s.includes(',')?'g':'y');
+document.getElementById('prom').innerHTML=`<thead><tr><th>Promesa</th><th>¿Se sostiene?</th><th>Por qué</th><th>Versión corregida</th></tr></thead><tbody>${prom.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td class="${pc(r[1])}">${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('')}</tbody>`;
+
+const cond=['Entró con el gate de entrada cumplido: validado, en regla, ventas facturadas y cobro a nombre de la marca.','Asistió a 7 de los 9 1 a 1, o reprogramó con 24 h de aviso.','Cargó sus números todos los lunes, con 2 semanas salteadas como máximo.','Aprobó textos y oferta en 48 h y completó el checklist del SOP 8 en las fechas del plan.','Lanzó con nuestras plantillas antes del día 45, a la base y al frío, con el presupuesto mínimo en frío (a definir) y sin cambiar la oferta sin avisar.'];
+document.getElementById('cond').innerHTML=cond.map(c=>`<li>${esc(c)}</li>`).join('');
+
+const qs=[
+['Criterio técnico',1,['Validado: ¿«rentable» a USD 60 por día es margen de 10% o más, o alcanza con break-even?','Cuenta nueva con límite bajo: ¿CBO con todo el límite (video) o menos conceptos en ABO (ficha)?','Calentamiento: ¿duplicar la cantidad de anuncios cada día o unas 20 veces? ¿Los USD 5 van por conjunto o por campaña?','¿Cuál es la regla para entrar al carril Suscripción? La clase dice «desde el minuto 1»; en las llamadas, producto validado y registrado; en otra, «en 14 días».','Ciclo de cobro por defecto para OS: 4, 8 o 12 semanas (tu marca cobra el 2x1 cada 60 días). Decide el cobro 2, el segundo pago de OS y si se ve el cobro 4.','Punto operativo de 75.000 contra la regla «la primera orden no va a pérdida»: ¿cuál es el CAC tope que se enseña?','Pausas: ¿se saca «pausar» del portal anti-baja?','Tiendanube: ¿se migra a Shopify antes de instalar o se instala con Puentify en Tiendanube?','Precio de la página de producto: ¿queda escrita tu regla de subirlo para el coach nuevo?']],
+['Entrega y comercial',10,['Frecuencia del 1 a 1 de OS: ¿cada 2 semanas, 9 en total? El material vigente dice «a pedido» y 64 grupales.','Lite: ¿se corrige el material vigente (3 grupales por semana, suscripción instalada) al roadmap nuevo?','Cliente OS sin validar a las 6 semanas: ¿se extiende OS o pasa a Lite con crédito?','DONE','¿Se ofrece la logística propia del holding a clientes OS?','Renovación de OS al terminar los 4 meses: ¿qué se ofrece?','Llamada de pase de Lite a OS: ¿la hacés vos o el closer?','«Genesis OS por dentro» todavía dice 220M, +3.200 suscriptores y LTV 4: ¿se actualiza a 275M, 3.943 y LTV 3?']],
+['Datos que faltan',18,['Stock mínimo para arrancar Lite y días de stock para entrar a OS.','Presupuesto mínimo de pauta de un cliente Lite para las 8 semanas.','Cuántas semanas extra cubre la garantía de Lite.','Cuántos días tarda Puentify en dejar una tienda cobrando, y si sigue el bonus de instalación.','Plazo real para sacar un RNPA o RNE.','Si las secuencias de retención de tu marca están exportadas como plantillas.','N de la garantía de OS y presupuesto mínimo en frío.','Fecha tope del segundo pago de OS si el primer cobro recurrente se demora.','Cuántos clientes OS activos a la vez entran en tus horas de entrega.','Umbral de bajas antes del cobro 2 que pone a un cliente en amarillo.','Facturación mínima, precio y equipo disponible para Operamos tu marca.','Lista de editores y plantilla de flujo de caja prometidas, que no están en el campus.','Tasa de validación de Lite en 8 semanas: medirla desde los que entran el 15/12.']]
+];
+document.getElementById('qs').innerHTML=qs.map(g=>`<div><h3>${esc(g[0])}</h3><ol start="${g[1]}">${g[2].map(q=>q==='DONE'?`<li class="done"><b>Decidido por Santi:</b> Operamos tu marca es un ticket único de Génesis, sin porcentaje. Sigue abierto quién pone y paga el equipo operativo.</li>`:`<li>${esc(q)}</li>`).join('')}</ol></div>`).join('');
 
 const man=[
 ['Un solo precio por oferta en el deck y en el closer. Decidir si el bonus de USD 1.000 se suma al «−USD 3.000» que sigue en la página de oferta.','Santi, hoy'],
