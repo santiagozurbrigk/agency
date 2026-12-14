@@ -21,6 +21,7 @@ Rearmadas el 19/11/2026 siguiendo al pie de la letra los 9 SOPs de la formación
 | 13 | [Semana puente 21–28/11](13-semana-puente-21-28.md) | SOPs 03, 05, 06 | La semana sin Manu: todo sale del video de pizarra (operaciones y backend) y del de Miro (suscripciones). Reemplaza la semana 1 del plan. |
 | 14 | [Campus por funnels](14-campus-funnels.md) | — | Estrategia, modelo de datos y plan paso a paso para separar el campus por funnels (webinars, evergreen orgánico) y llevar ahí tareas, contenido y ventas. Carga de tareas: `campus-tareas-evergreen.json`. |
 | 15 | [Plan desde las llamadas](15-plan-desde-las-llamadas.md) | Doglio, Haynes, SOPs 01–09 | **12/12: plan de cambios en entrega, ventas, marketing y tiempo de Manu** a partir de 23 llamadas grabadas. Manda sobre la 12 donde choquen. Patrones y borrador de SOPs en `../investigacion/llamadas-manu-2026-11/`. |
+| 16 | [Diagnóstico de la oferta](16-diagnostico-oferta-doglio.md) | Curso de ofertas de Fran Doglio | **14/12: puntos débiles de OS, Lite y la de USD 800** contra los criterios del video (4 niveles, un cliente/un problema, garantía, prueba social, precio con parte por resultado, versión cara). Incluye lo mínimo para la clase del 15/12. |
 
 ## Lo que dicen las 9 bases juntas
 
