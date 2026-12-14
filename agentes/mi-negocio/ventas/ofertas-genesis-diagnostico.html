@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ofertas de Génesis</title>
-<meta name="claude:search" content="Diagnóstico de las ofertas de una consultoría de ecommerce contra los criterios de un curso de ofertas: en qué nivel está cada oferta, sus puntos débiles y una tabla única propuesta con para quién, promesa con plazo, soluciones, precio, garantía y estado. Página tipo informe en negro, hueso y naranja, con escalera de niveles, tarjetas por oferta y lista de decisiones pendientes.">
+<meta name="claude:search" content="Diagnóstico de las ofertas de una consultoría de ecommerce contra los criterios de un curso de ofertas: en qué nivel está cada oferta, sus puntos débiles y una tabla única propuesta con para quién, promesa con plazo, soluciones, precio, garantía y estado. Página tipo informe en negro, hueso y naranja, con tres ofertas, referencia de precios de la competencia, escalera de niveles, tarjetas por oferta y lista de decisiones pendientes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <style>
@@ -40,7 +40,7 @@ p{margin:0 0 .8em;max-width:70ch}
 .mech{margin-top:18px;padding:16px 18px;border-radius:12px;background:var(--or);color:#170B03}
 .mech b{font-size:18px}
 /* offers */
-.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:14px;margin-top:22px}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px;margin-top:22px}
 .off{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px}
 .off.main{background:var(--hero);color:var(--heroink);border-color:var(--or)}
 .off.main dt{color:#9c948d}.off.main .st{background:#2a1c10;color:#f3b27a}
@@ -118,10 +118,13 @@ th{font-size:14px;color:var(--soft);font-weight:600}
 <section class="band" id="tabla">
 <div class="in">
 <h2>Tabla única de ofertas</h2>
-<p>Una sola fuente para el closer, el deck y el campus. Hoy esto está repartido en diez archivos que se contradicen (cinco precios, 3 o 4 meses, DFY o DWY, «1 a 1 ilimitado» o «chequeo semanal»). Cada oferta: un cliente, un problema y una promesa con plazo.</p>
+<p>Tres ofertas, una sola fuente para el closer, el deck y el campus. Hoy esto está repartido en diez archivos que se contradicen (cinco precios, 3 o 4 meses, DFY o DWY, «1 a 1 ilimitado» o «chequeo semanal»). Cada oferta: un cliente, un problema y una promesa con plazo.</p>
 <div class="key"><span><i>Vigente</i>: lo que dice CONTEXTO hoy</span><span><i>Propuesta</i>: sale del diagnóstico, falta que Manu y Santi lo aprueben</span></div>
 
 <div class="offers" id="offers"></div>
+
+<div class="note"><b>Referencia del mercado: Lautaro Cardozo</b>, el principal competidor, cobra USD 2.500 la mentoría grupal y USD 7.500 la 1 a 1. Lite (USD 2.000) y OS (USD 5.000) hoy están por debajo de sus dos tickets, con un mecanismo que él no tiene.</div>
+<p class="foot" style="margin-top:12px">La oferta de USD 800 (curso grabado con los SOPs y los sistemas de IA) queda en pausa y fuera de esta tabla hasta que la entrega de Lite funcione.</p>
 
 <div class="note"><b>El paso a paso técnico queda afuera de esta página.</b> El roadmap que hace el cliente adentro hasta tener la suscripción instalada (tienda, cobro recurrente, secuencias, retención) se arma en el Claude conectado al cerebro de Genesis. Acá solo va lo que el lead ve antes de comprar: para quién, qué promesa, qué problema resuelve y cuánto sale.</div>
 </div>
@@ -192,18 +195,13 @@ sol:['«Ya pagué a alguien que no se metió en mis números» → diagnóstico 
 win:'Más seguro: «sin frenar lo que hoy vendés» y «si Meta te baja la cuenta, los suscriptores se siguen cobrando».',
 gar:'Propuesta: condicional. Si asistís a los 1 a 1, cargás tus números cada semana y lanzás con las plantillas antes del día 45, y no tenés tus primeros suscriptores activos, te devolvemos el dinero. Solo en la clase y en la llamada, nunca en los anuncios.',
 next:'Siguiente problema, ya incluido: la operación para cobrar todos los meses (stock, logística, tablero).'},
-{n:'Operamos tu marca',cls:'',st:'Propuesta: la versión 5 veces más cara',price:'Fijo + % de la ganancia',pay:'Monto y porcentaje a definir. En la primera marca, el reparto cambió entre llamadas: fijar una sola versión por escrito',
+{n:'Operamos tu marca',cls:'',st:'Propuesta: el escalón de arriba de OS',price:'Ticket único',pay:'Monto y duración a definir. Sin porcentaje de la ganancia: se cobra un ticket, igual que Lite y OS',
 who:'Marca que factura fuerte y no tiene quién opere: «quiero un socio, no un curso». Hoy aparece por accidente en las llamadas.',
-prom:'Socio, no consultor: Genesis pone la operación, el equipo, los sistemas y la logística; la marca pone el producto y el stock.',
+prom:'Lo hacemos por vos: Genesis pone la operación, el equipo, los sistemas y la logística; la marca pone el producto y el stock.',
 sol:['«No tengo equipo» → el equipo operativo de Genesis','«No tengo sistemas» → panel de finanzas y stock, fábrica de anuncios con IA, bandeja de atención','«No quiero aprender, quiero que funcione» → hecho por vos'],
 win:'Más fácil: lo hacemos nosotros.',
-gar:'A definir con la primera marca.',
-next:'Cupo de 1 o 2 por trimestre, con aplicación aparte. Solo cuando el acuerdo con la primera marca esté por escrito (base 15).'},
-{n:'Oferta USD 800',cls:'pause',st:'En pausa',price:'USD 800',pay:'Sin definir',
-who:'El que arranca de cero y no puede pagar Lite. Sin avatar ni contenido definido.',
-prom:'Sin definir. Lo que se habló: curso grabado con los SOPs más los sistemas de IA, sin llamadas.',
-sol:[],win:'—',gar:'—',
-next:'No lanzar hasta que la entrega de Lite funcione. Hoy frena al equipo de marketing.'}
+gar:'A definir.',
+next:'Cupo de 1 o 2 por trimestre, con aplicación aparte.'}
 ];
 
 document.getElementById('offers').innerHTML=offers.map(o=>`
@@ -265,7 +263,7 @@ const ord=[
 ['Garantía condicional para OS, en la clase y en la llamada.','Manu y Santi'],
 ['Testear el precio: 10 llamadas con OS a 5.000 fijo y 10 con 4.000 + 4.000 al primer cobro recurrente. Gana el que deja más cash por llamada.','Closer'],
 ['Primer caso de un cliente con suscripción, contado con detalle, y un video de caso parecido entre la aplicación y la llamada.','Manu y marketing'],
-['Ofrecer «Operamos tu marca» cuando el acuerdo con la primera marca esté escrito.','Manu'],
+['Definir el ticket y la duración de «Operamos tu marca» y ofrecerla con cupo.','Manu y Santi'],
 ['Recién después: acelerar la adquisición o lanzar la oferta de USD 800.','Manu y Santi']
 ];
 document.getElementById('orden').innerHTML=ord.map(m=>`<li><div>${esc(m[0])}<div class="who">${esc(m[1])}</div></div></li>`).join('');
