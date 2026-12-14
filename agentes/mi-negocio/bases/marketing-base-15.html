@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa de marketing Génesis</title>
+<meta name="claude:search" content="Tablero navegable estilo pizarra con el plan de marketing orgánico de Génesis: lo urgente antes de la clase, el cuello de publicación, el mensaje en dos puertas, la pieza sobre la objeción de liquidez, el sistema de contenido que sale de la entrega, los primeros 10 clips y la medición por conversaciones. Al hacer clic en un paso se abre el detalle con textos para copiar. Se mueve arrastrando y con zoom, como un mapa de procesos o un plan de contenido.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light;--board:#f2f0eb;--dot:#d8d3c8;--frame:#fff;--ink:#1b1c1e;--muted:#6c6b66;--line:#e2ded4;--edge:#2a2b2d;
+--manu:#c2410c;--team:#0f766e;--coach:#4f46e5;--closer:#be185d;--setter:#9333ea;--oper:#475569;--editor:#7048e8;
+--dec-bg:#fff3ea;--dec-line:#f2b48c;--dec-ico:#ea580c;--no-bg:#fdf1f0;--no-line:#efb4ad;--no-ink:#b42318;--no-text:#7a1f17;
+--note-bg:#fbf5e2;--note-line:#d9a72b;--note-ink:#8a6100;--note-text:#5c4a12;--note-border:#ecd9a6;--yes:#15803d;--yes-bg:#e3f4e8;
+--p1:#3b5bdb;--p2:#e8590c;--p3:#b08900;--p4:#d6336c;--p5:#7048e8;--p6:#2b8a3e;--p7:#0f766e;--p8:#475569;--p9:#be185d;
+--surface:#fff;--soft:#f2f0eb;--on-ink:#fff;--sh1:rgba(27,28,30,.08);--sh2:rgba(27,28,30,.16);--veil:rgba(255,255,255,.92);--vw-bg:rgba(27,28,30,.06);
+--fd:"Bricolage Grotesque","Avenir Next","Segoe UI",sans-serif;--fb:"Instrument Sans","Helvetica Neue",Arial,sans-serif;--fm:"JetBrains Mono",Menlo,monospace}
+:root[data-theme=dark]{color-scheme:dark;--board:#121417;--dot:#2b2f35;--frame:#1b1e23;--ink:#ecebe7;--muted:#9d9b95;--line:#30343a;--edge:#bdbab3;
+--manu:#fb8a4c;--team:#2dd4bf;--coach:#9496fb;--closer:#f472b6;--setter:#c084fc;--oper:#a3b1c2;--editor:#9b7cfa;
+--dec-bg:#352318;--dec-line:#7c4a26;--dec-ico:#fb923c;--no-bg:#34191a;--no-line:#74322d;--no-ink:#f87171;--no-text:#f1c9c4;
+--note-bg:#2f2711;--note-line:#d9a72b;--note-ink:#f0c75e;--note-text:#f1e2b8;--note-border:#4a3d17;--yes:#4ade80;--yes-bg:#173322;
+--p1:#7392ff;--p2:#ff8f4a;--p3:#e3b52b;--p4:#f06595;--p5:#9b7cfa;--p6:#5bd174;--p7:#2dd4bf;--p8:#a3b1c2;--p9:#f472b6;
+--surface:#1b1e23;--soft:#24282e;--on-ink:#121417;--sh1:rgba(0,0,0,.35);--sh2:rgba(0,0,0,.55);--veil:rgba(27,30,35,.93);--vw-bg:rgba(236,235,231,.08)}
+html,body{height:100%;margin:0}body{background:var(--board);color:var(--ink);font:14px var(--fb);overflow:hidden}*{box-sizing:border-box}button{font:inherit;color:inherit}
+#vp{position:fixed;inset:0;overflow:hidden;cursor:grab;touch-action:none;background-color:var(--board);background-image:radial-gradient(var(--dot) 1.2px,transparent 1.3px);background-size:22px 22px;user-select:none;-webkit-user-select:none}
+#vp.dragging{cursor:grabbing}#world{position:absolute;left:0;top:0;transform-origin:0 0}#edges{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;z-index:1}
+.topbar{position:fixed;left:16px;right:16px;top:14px;display:flex;gap:10px;align-items:stretch;flex-wrap:wrap;pointer-events:none;z-index:5}
+.brand,.tabs,.themebtn,.legend{pointer-events:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 2px 10px var(--sh1)}
+.brand{display:flex;align-items:center;gap:10px;padding:8px 14px 8px 10px}.brand .logo{width:30px;height:30px;border-radius:8px;background:var(--p6);color:#fff;display:grid;place-items:center;font:800 15px var(--fd)}
+.brand b{display:block;font-size:14px}.brand small{display:block;font:9.5px var(--fm);letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.tabs{display:flex;align-items:center;gap:2px;padding:4px;overflow-x:auto;max-width:100%;scrollbar-width:none}
+.tab{border:0;background:transparent;border-radius:8px;padding:7px 10px;font-size:13px;font-weight:500;white-space:nowrap;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.tab i{width:8px;height:8px;border-radius:50%;display:inline-block}.tab:hover,.tab[aria-current=true]{background:var(--soft)}.tab[aria-current=true]{font-weight:700}.tab.mapa{color:var(--p6);font-weight:700}
+.themebtn{border-radius:12px;padding:0 14px;font-size:13px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.themebtn .ico{width:16px;height:16px;border-radius:50%;border:2px solid var(--ink);background:linear-gradient(90deg,var(--ink) 50%,transparent 50%)}
+.legend{margin-left:auto;display:flex;gap:14px;align-items:center;padding:0 14px;font-size:12px;color:var(--muted);min-height:44px}
+.legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+@media(max-width:1600px){.legend{display:none}}
+.zoom{position:fixed;right:16px;bottom:16px;display:grid;gap:8px;z-index:5}
+.zoom button{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-size:18px;cursor:pointer;box-shadow:0 2px 8px var(--sh1)}
+.zoom .pct{font:10.5px var(--fm);text-align:center;color:var(--muted)}
+.hint{position:fixed;left:16px;bottom:16px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font:10.5px var(--fm);color:var(--muted);z-index:5;transition:opacity .4s}.hint.gone{opacity:0;pointer-events:none}
+.frame{position:absolute;background:var(--frame);border:1px solid var(--line);border-radius:16px;box-shadow:0 4px 24px var(--sh1)}
+.frame::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:5px;border-radius:16px 16px 0 0;background:var(--fc)}
+.fhead{position:absolute;left:28px;top:26px;right:28px;display:flex;align-items:center;gap:16px;cursor:zoom-in}
+.fchip{font:13px var(--fm);letter-spacing:.14em;color:var(--fc);border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--surface);white-space:nowrap}
+.ftitle{font:800 30px var(--fd);letter-spacing:-.01em}.fmeta{font-size:14px;color:var(--muted);margin-left:auto;text-align:right}
+.fsep{position:absolute;left:0;right:0;top:96px;border-top:1px solid var(--line)}
+.bigname{position:absolute;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;gap:36px;background:var(--veil);border-radius:16px;z-index:3;pointer-events:none;text-align:center;padding:80px}
+.bigname b{font:96px var(--fm);letter-spacing:.14em;color:var(--fc)}.bigname span{font:800 140px/1.02 var(--fd);letter-spacing:-.02em}
+#world.far .bigname{display:flex}#world.far .fhead{visibility:hidden}
+.board-title{position:absolute;left:0;top:0;width:5800px}
+.board-title h1{font:800 64px var(--fd);margin:0;letter-spacing:-.02em}.board-title>p{margin:10px 0 0;font-size:19px;color:var(--muted);max-width:1100px;line-height:1.45}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:24px}
+.card{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--oc);border-radius:14px;padding:16px 18px;font-size:15px;line-height:1.45}
+.card .pt{font:700 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--oc)}.card b{display:block;font:800 24px var(--fd);margin:4px 0 8px}
+.card p{margin:0 0 6px;color:var(--muted)}.card ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.sec{font:800 34px var(--fd);margin:34px 0 4px}.secp{margin:0;font-size:16px;color:var(--muted)}
+.n{position:absolute;width:200px;border-radius:10px;font-size:12.5px;line-height:1.42;text-align:left}
+.n.step,.n.dec,.n.jump{cursor:pointer;transition:box-shadow .15s,transform .15s}.n.plain{cursor:default}
+@media(prefers-reduced-motion:no-preference){.n.step:hover,.n.dec:hover,.n.jump:hover{transform:translateY(-2px)}.n.plain:hover{transform:none}}
+.n:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.n.step{background:var(--surface);border:1px solid var(--line);padding:12px 14px;box-shadow:0 1px 3px var(--sh1)}
+.n.step:hover,.n.dec:hover{box-shadow:0 0 0 2px var(--ink)}.n.active{box-shadow:0 0 0 2.5px var(--ink)!important}
+.badge{display:inline-block;font:700 9.5px var(--fm);letter-spacing:.08em;border:1px solid currentColor;border-radius:999px;padding:1px 6px;margin-right:6px;vertical-align:1px;text-transform:uppercase}
+.k-manu{color:var(--manu)}.k-team{color:var(--team)}.k-coach{color:var(--coach)}.k-closer{color:var(--closer)}.k-setter{color:var(--setter)}.k-oper{color:var(--oper)}.k-editor{color:var(--editor)}
+.n .tt{font-weight:700;font-size:13.5px}.n .dd{color:var(--muted);margin-top:5px}
+.n .ver{display:inline-block;margin-top:9px;font:9.5px var(--fm);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--muted)}
+.n .ver.msg{color:var(--p9);border-color:var(--p9)}
+.n.start{background:var(--ink);color:var(--on-ink);padding:14px 16px;font:700 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;text-align:center;box-shadow:0 2px 8px var(--sh2)}
+.n.dec{background:var(--dec-bg);border:1px solid var(--dec-line);padding:11px 14px 11px 34px;font-weight:700;font-size:13px}
+.n.dec::before{content:"";position:absolute;left:13px;top:15px;width:10px;height:10px;background:var(--dec-ico);transform:rotate(45deg);border-radius:2px}.n.dec .dd{font-weight:400}
+.n.no{background:var(--no-bg);border:1px solid var(--no-line);border-left:3px solid var(--no-ink);padding:11px 13px;color:var(--no-text);font-size:12px}
+.n.no .act{margin-top:8px;font:9.5px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--no-ink)}
+.n.note{background:var(--note-bg);border:1px solid var(--note-border);border-left:3px solid var(--note-line);padding:11px 13px;color:var(--note-text);font-size:12px}
+.lab{font:700 9.5px var(--fm);letter-spacing:.12em;text-transform:uppercase;color:var(--note-ink);margin-bottom:4px}
+.n.mile{background:var(--surface);border:1.5px solid var(--ink);padding:14px 16px;text-align:center;border-radius:12px}.n.mile .lab{color:var(--p6)}
+.n.mile .tt{font:800 19px/1.15 var(--fd)}
+.n.jump{background:var(--surface);border:1.5px dashed var(--fc2);padding:12px 14px}.n.jump .lab{color:var(--fc2)}.n.jump:hover{box-shadow:0 0 0 2px var(--fc2)}
+.n.alert{width:445px;background:var(--surface);border:1.5px solid var(--no-ink);border-left:6px solid var(--no-ink);padding:14px 16px;cursor:pointer;box-shadow:0 2px 8px var(--sh1)}
+.n.alert:hover{box-shadow:0 0 0 2px var(--no-ink)}
+.n.alert .pid{font:700 10.5px var(--fm);letter-spacing:.1em;color:var(--no-ink);text-transform:uppercase}
+.n.alert .big{font:800 44px/1 var(--fd);color:var(--no-ink);margin:6px 0 4px}.n.alert .tt{font:800 18px/1.2 var(--fd);margin-bottom:6px}
+.n.alert .dd{color:var(--muted)}
+.panel{position:fixed;right:16px;top:78px;bottom:16px;width:450px;max-width:calc(100% - 32px);background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 40px var(--sh2);z-index:6;display:flex;flex-direction:column;user-select:text}
+.panel[hidden]{display:none!important}
+.ph{padding:16px 18px 12px;border-bottom:1px solid var(--line);display:grid;gap:4px;position:relative}
+.ph .close{position:absolute;right:12px;top:12px;border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:4px 10px;cursor:pointer;font-size:12.5px}
+.ph .fase{font:10.5px var(--fm);letter-spacing:.1em;text-transform:uppercase}.ph h2{margin:0;font:800 22px/1.15 var(--fd);padding-right:64px}
+.pb{padding:14px 18px 22px;overflow-y:auto;display:grid;gap:16px;align-content:start;font-size:14.5px;line-height:1.5}
+.pb h3{margin:0 0 8px;font:500 10.5px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.pb p{margin:0}
+.notebox{background:var(--soft);border-radius:10px;padding:10px 12px;display:grid;gap:6px}
+.rule{border:1px dashed var(--note-line);background:var(--note-bg);border-radius:10px;padding:10px 12px}
+.br{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;margin-bottom:6px}
+.pill{font:700 10.5px var(--fm);padding:2px 8px;border-radius:999px;background:var(--yes-bg);color:var(--yes)}.pill.no{background:var(--no-bg);color:var(--no-ink)}.pill.mid{background:var(--dec-bg);color:var(--dec-ico)}
+.extabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.extab{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 11px;font-size:12.5px;cursor:pointer}
+.extab[aria-selected=true]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
+.exh{font-size:12.5px;color:var(--muted);margin-bottom:8px}
+.msgbox{border:1px solid var(--line);border-left:4px solid var(--p9);border-radius:10px;padding:10px 12px;display:grid;gap:8px;margin-bottom:10px}
+.msgbox .mh{display:flex;justify-content:space-between;align-items:center;gap:8px;font:700 10.5px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:var(--p9)}
+.msgbox .mt{white-space:pre-wrap}
+.copy{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:4px 10px;font:600 12px var(--fb);cursor:pointer;color:var(--ink);text-transform:none;letter-spacing:0;min-height:30px}
+.copy.ok{background:var(--yes-bg);color:var(--yes);border-color:var(--yes)}
+.cmp{display:grid;gap:8px}.cmp div{border:1px solid var(--line);border-radius:10px;padding:9px 11px;display:grid;gap:3px}
+.cmp s{color:var(--no-ink)}.cmp b{color:var(--yes)}.cmp span{color:var(--muted);font-size:13px}
+.pnav{border-top:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.pnav button{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:13px;font-weight:600}.pnav button:disabled{opacity:.35;cursor:default}
+.pnav span{font:11px var(--fm);color:var(--muted)}
+body.panel-open .zoom{right:482px}
+.minimap{position:fixed;left:16px;bottom:62px;width:236px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 2px 10px var(--sh1);z-index:5;padding:8px 10px 10px;touch-action:none}
+.minimap .ml{font:9.5px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.mm{position:relative;width:216px;overflow:hidden;cursor:pointer;border-radius:6px;background:var(--board)}.mf{position:absolute;border-radius:2px;opacity:.8}
+.vw{position:absolute;border:2px solid var(--ink);border-radius:3px;background:var(--vw-bg);pointer-events:none}
+@media(max-width:720px){.topbar{left:12px;right:12px;gap:8px}.brand{flex:1 1 auto}.brand small,#themelab,.hint,.minimap{display:none}.tabs{flex:1 1 100%}
+.panel{left:0;right:0;bottom:0;top:auto;width:auto;max-width:none;max-height:70%;border-radius:16px 16px 0 0}body.panel-open .zoom{right:16px;bottom:calc(70% + 12px)}}
+</style></head><body>
+<div id="vp" aria-label="Tablero de marketing. Arrastrá para moverte y usá la rueda o los botones para hacer zoom."><div id="world"><svg id="edges"></svg></div></div>
+<div class="topbar">
+ <div class="brand"><span class="logo">M</span><span><b>Mapa de marketing</b><small>Génesis · base 15 · 14/12</small></span></div>
+ <nav class="tabs" id="tabs" aria-label="Marcos"></nav>
+ <button type="button" class="themebtn" id="themebtn"><span class="ico"></span><span id="themelab">Modo oscuro</span></button>
+ <div class="legend"><span><i style="background:var(--manu)"></i>Manu</span><span><i style="background:var(--team)"></i>Santi y Mati</span><span><i style="background:var(--editor)"></i>Editor</span><span><i style="background:var(--coach)"></i>Coach</span><span><i style="background:var(--oper)"></i>Platform</span></div>
+</div>
+<div class="minimap" id="minimap"><div class="ml">Vista general</div><div class="mm" id="mm"></div></div>
+<div class="zoom"><button type="button" id="zin" aria-label="Acercar">+</button><button type="button" id="zout" aria-label="Alejar">−</button><button type="button" id="zfit" aria-label="Ver todo">⤢</button><div class="pct" id="pct">100%</div></div>
+<div class="hint">Rueda = zoom · arrastrá para moverte · clic en un paso = detalle y textos · ← → = pasos</div>
+<aside class="panel" id="panel" hidden aria-live="polite">
+ <div class="ph"><button class="close" type="button" id="pclose">Cerrar</button><span class="fase" id="pfase"></span><h2 id="ptitle"></h2></div>
+ <div class="pb" id="pbody"></div>
+ <div class="pnav"><button type="button" id="pprev">← Anterior</button><span id="ppos"></span><button type="button" id="pnext">Siguiente →</button></div>
+</aside>
+<script>
+{
+const COLS=[40,285,530,775,1020,1265,1510],FW=1760,B=220,KIND={manu:"Manu",team:"Santi y Mati",coach:"Coach",closer:"Closer",setter:"Setter o SDR",oper:"Platform",editor:"Editor"};
+const FRAMES=[
+{id:"hoy",tab:"Hoy",chip:"ANTES DE LA CLASE",title:"Hoy, lunes 14/12: lo mínimo para mañana",meta:"Perfil, anuncios y lo que dice la clase",color:"var(--no-ink)",rows:[140,600],
+nodes:[
+{id:"h0",t:"start",r:0,c:0,title:"Lunes 14/12"},
+{id:"h1",t:"alert",r:0,c:1,big:"16",title:"Guiones de anuncios con la facturación de un alumno",d:"«Un alumno que arrancó de cero llegó a $X M en un día». Meta ya bajó anuncios por «inversiones garantizadas».",ex:[{head:"Qué guiones",lines:["A1-pod, A1-piz, A2-piz, A3-bn, A4-piz, A5-piz, A6-piz","B1-bn, B2-pod, B3-pod, B3-mesa, B4-piz, B5-piz","O6-piz, M3-piz, M4-pod","Además: «escalar a $100M por mes» en O1-pod y O1-piz, «cambiar tu sueldo por tu ecommerce» en B5-piz y «facturo $275M por mes» en O6-piz y M3-piz."]}],msgs:["claim1","claim2"],rule:"La revisión es sobre los guiones. Lo que está activo hoy hay que verlo en el administrador de anuncios."},
+{id:"h2",t:"step",k:"team",r:0,c:3,n:"T2",title:"Reeditar o apagar",d:"Santi decide si los 16 se reeditan antes de la clase o se apagan los que tienen captura.",cmp:[0,1,2,3]},
+{id:"h3",t:"dec",r:0,c:4,title:"¿Las capturas de José van como «alumno»?",d:"Fue cliente, pero hoy es parte del equipo y coach.",branches:[["Sí, como hoy","Riesgo: si un prospecto lo reconoce, se cae la confianza."],["Propuesta","«Una marca que trabaja conmigo», sin la palabra alumno."]]},
+{id:"h4",t:"note",r:0,c:5,lab:"Se mantiene",text:"El ángulo ganador: «si querés vivir de e-commerce, un winner no te alcanza», ~USD 12 por lead calificado. Lo que se saca son las cifras."},
+{id:"p0",t:"start",r:1,c:0,title:"Perfil de Instagram"},
+{id:"p1",t:"step",k:"team",r:1,c:1,n:"T1",title:"Bio y link",d:"Opción 1 de la base 02. Link a la landing hasta el cierre del carrito; después, el flywheel.",msg:"bio"},
+{id:"p2",t:"step",k:"team",r:1,c:2,n:"F1",title:"Fijado 1 · el caso propio",d:"Los números de la ficha única, sin facturación.",msg:"fij1",rule:"La facturación de la marca aparece distinta según la llamada («400 palos», «1.200 millones»). En público, solo la ficha única."},
+{id:"p3",t:"step",k:"team",r:1,c:3,n:"F2",title:"Fijado 2 · un testimonio",d:"Con su resultado. Ninguno es de suscripción: se dice como lo que es."},
+{id:"p4",t:"step",k:"team",r:1,c:4,n:"F3",title:"Fijado 3 · cómo se trabaja",d:"Los dos carriles con el texto único de Ventas."},
+{id:"p5",t:"dec",r:1,c:5,title:"Dos contradicciones de la clase",d:"Manu y Santi, antes de la clase.",cmp:[4,5]},
+{id:"p6",t:"mile",r:1,c:6,lab:"Martes 15/12",title:"El que llega del webinar encuentra info",text:"Y la clase promete lo mismo que la entrega."}],
+edges:[["h0","h1","h"],["h1","h2","h"],["h2","h3","h"],["h3","h4","h"],["p0","p1","h"],["p1","p2","h"],["p2","p3","h"],["p3","p4","h"],["p4","p5","h"],["p5","p6","h"]]},
+
+{id:"dato",tab:"El cuello",chip:"DIAGNÓSTICO",title:"El cuello no es grabar: es publicar",meta:"content_pieces en Platform, leído el 14/12",color:"var(--p4)",rows:[140,560],
+nodes:[
+{id:"d0",t:"start",r:0,c:0,title:"Lo que hay en Platform"},
+{id:"d1",t:"alert",r:0,c:1,big:"10",title:"Piezas grabadas que nunca se publicaron",d:"8 reels, 1 video de YouTube y el flywheel. La última se grabó el 28/11. Ninguna pieza figura como publicada.",ex:[{head:"Lo que hay en cada estado",lines:["Grabado: 8 reels, 1 YouTube, 1 flywheel.","Guion: 15 historias, 7 reels, 4 shorts, 2 trial reels, 2 YouTube.","Idea: 14 TikToks, 5 trial reels, 2 shorts.","Publicado: ninguna cargada."]}],rule:"Confirmar · Santi: si alguna se publicó y no se cargó. Si se publicó, se carga con su URL; si no, entra primera en la cola."},
+{id:"d2",t:"step",k:"team",r:0,c:3,n:"1",title:"Publicar o descartar las 10",d:"Esta semana. Mati publica y carga la URL; lo que ya no sirve se descarta con motivo."},
+{id:"d3",t:"mile",r:0,c:4,lab:"Regla nueva",title:"Grabado se publica en 7 días o se descarta",text:"Nada queda «grabado» un mes."},
+{id:"e0",t:"start",r:1,c:0,title:"El recorrido de una pieza"},
+{id:"e1",t:"step",k:"oper",r:1,c:1,n:"1",title:"Idea",d:"Con puerta (A o B), ángulo y palabra de ManyChat."},
+{id:"e2",t:"step",k:"team",r:1,c:2,n:"2",title:"Guion",d:"Santi y Mati. Manu corrige."},
+{id:"e3",t:"step",k:"manu",r:1,c:3,n:"3",title:"Grabado",d:"En el bloque del jueves o cortado de una grupal."},
+{id:"e4",t:"step",k:"editor",r:1,c:4,n:"4",title:"Editado",d:"En 48 h. Crudo pero prolijo."},
+{id:"e5",t:"step",k:"team",r:1,c:5,n:"5",title:"Publicado",d:"Con URL y palabra cargadas en content_pieces."},
+{id:"e6",t:"note",r:1,c:6,lab:"Cada paso con dueño y fecha",text:"Si una pieza no avanza, el lunes se ve en la revisión de métricas."}],
+edges:[["d0","d1","h"],["d1","d2","h"],["d2","d3","h"],["e0","e1","h"],["e1","e2","h"],["e2","e3","h"],["e3","e4","h"],["e4","e5","h"],["e5","e6","h"]]},
+
+{id:"puertas",tab:"Dos puertas",chip:"MENSAJE",title:"Dos puertas, una marca",meta:"Cada pieza elige una puerta. La que le habla a los dos no le habla a ninguno",color:"var(--p6)",rows:[140,560,980],
+nodes:[
+{id:"a0",t:"start",r:0,c:0,title:"Puerta A · ya vende"},
+{id:"a1",t:"step",k:"team",r:0,c:1,n:"A1",title:"Quién",d:"Dueño de un e-commerce de consumibles que factura. En la llamada: Genesis OS."},
+{id:"a2",t:"step",k:"team",r:0,c:2,n:"A2",title:"Ángulos en su boca",d:"Lo que dicen los clientes que ya facturan.",ex:[{head:"Frases",lines:["«Facturé 110 palos y tengo 14 de profit que no sé dónde está.»","«Facturé muchos meses 70 palos y quedaba empatado.»","«Tu marca depende de una cuenta publicitaria.»"]}]},
+{id:"a3",t:"step",k:"manu",r:0,c:3,n:"A3",title:"Ángulos de Manu",d:"La suscripción como mecanismo.",ex:[{head:"Frases",lines:["«La suscripción no es un botón.»","«La primera venta me deja 5%; la segunda, sin CPA, 45%.»","«Con compra única pagás 30.000 por cliente; con suscripción, 90.000.»","«Si pasan el cuarto cobro, se quedan uno o dos años.»"]}]},
+{id:"a4",t:"step",k:"oper",r:0,c:4,n:"A4",title:"Palabra y prueba",d:"CUENTA y PISO. Prueba: solo el panel de Manu, la única de suscripción."},
+{id:"a5",t:"jump",r:0,c:5,go:"liq",lab:"La pieza que falta",text:"La objeción de liquidez."},
+{id:"b0",t:"start",r:1,c:0,title:"Puerta B · arranca"},
+{id:"b1",t:"step",k:"team",r:1,c:1,n:"B1",title:"Quién",d:"El seguidor ideal: testea, no tiene producto validado. En la llamada: Genesis Lite."},
+{id:"b2",t:"step",k:"team",r:1,c:2,n:"B2",title:"Ángulos en su boca",d:"Lo que dicen en el onboarding y las grupales.",ex:[{head:"Frases",lines:["«Si querés vivir de e-commerce, un winner no te alcanza.»","«Miles de testeos sin explicación de por qué apagarlo.»","«Hoy me acuesto a dormir y es cuestión de tener suerte.»","«Tengo miedo de testear.»"]}]},
+{id:"b3",t:"step",k:"manu",r:1,c:3,n:"B3",title:"Ángulos de Manu",d:"El criterio para validar como mecanismo.",ex:[{head:"Frases",lines:["«Testear sin criterio es tirar 5 fichas al 31.»","«Un winner no te deja renunciar.»","«Si solo replicás, el día que no haya qué replicar te morís.»","«Promesa antes del mecanismo.»"]}]},
+{id:"b4",t:"step",k:"oper",r:1,c:4,n:"B4",title:"Palabra y prueba",d:"Propuesta: CRITERIO, que devuelve el SOP 11. Prueba: capturas de alumnos, sin la cifra como promesa.",rule:"[PROPUESTA] La palabra CRITERIO todavía no existe en ManyChat."},
+{id:"t0",t:"start",r:2,c:0,title:"En las dos"},
+{id:"t1",t:"step",k:"manu",r:2,c:1,n:"1",title:"Técnico y sin boludeces",d:"Manu mostrando números y criterio real, no motivación.",rule:"Lo que hizo comprar: «hablabas súper natural, cero de venta… se notaba que sabías»."},
+{id:"t2",t:"step",k:"editor",r:2,c:2,n:"2",title:"Crudo pero prolijo",d:"Nada de edición recargada."},
+{id:"t3",t:"step",k:"team",r:2,c:3,n:"3",title:"Números de la ficha única",d:"3.943 suscriptores, 7,2% de bajas, CAC 18 contra 36, 77% de retención."}],
+edges:[["a0","a1","h"],["a1","a2","h"],["a2","a3","h"],["a3","a4","h"],["a4","a5","h"],["b0","b1","h"],["b1","b2","h"],["b2","b3","h"],["b3","b4","h"],["t0","t1","h"],["t1","t2","h"],["t2","t3","h"]]},
+
+{id:"liq",tab:"Liquidez",chip:"PIEZA NUEVA",title:"La objeción de liquidez",meta:"«La suscripción no deja plata, tengo que poner del bolsillo» · puerta A",color:"var(--p2)",rows:[140,420],
+nodes:[
+{id:"l0",t:"start",r:0,c:0,title:"La objeción central"},
+{id:"l1",t:"step",k:"team",r:0,c:1,n:"1",title:"Reel de 60 a 75 s",d:"Hook con la objeción, pizarra 5% y 45%, el panel del día a pérdida que cerró con margen.",msg:"reel"},
+{id:"l2",t:"step",k:"team",r:0,c:2,n:"2",title:"YouTube de 12 a 15 min",d:"Con pizarra. Siete bloques, de la objeción a los números propios.",ex:[{head:"Estructura",lines:["1 · La objeción, con sus palabras, y por qué es lógica.","2 · La cuenta de un cliente: primera venta a pérdida, segunda y tercera sin CPA.","3 · 30.000 por cliente con compra única, 90.000 con suscripción.","4 · Dónde se pierde la plata: en los cobros 1 a 3.","5 · Lo que tiene que estar antes: producto validado, caja y operación.","6 · Los números de la marca de Manu (ficha única).","7 · CTA: CUENTA."]}]},
+{id:"l3",t:"step",k:"manu",r:0,c:3,n:"3",title:"Se graba el primer jueves",d:"En el bloque de cámara, con teleprompter."},
+{id:"l4",t:"mile",r:0,c:4,lab:"Por qué primero",title:"Es lo que frena al que compra OS",text:"Y de paso responde «en Argentina nadie se suscribe»."},
+{id:"l5",t:"note",r:1,c:1,lab:"Fuentes",text:"11/12 holding @31:14 (30% de pérdida y 30% de margen) · 29/11 interna @23:01 (5% y 45%) · 28/11 interna @36:54 (30.000 y 90.000) · 02/12 socio @16:00 (cobros 1 a 3)."}],
+edges:[["l0","l1","h"],["l1","l2","h"],["l2","l3","h"],["l3","l4","h"]]},
+
+{id:"sis",tab:"Sistema",chip:"SISTEMA",title:"La entrega alimenta el orgánico",meta:"Cuatro fuentes, y Manu graba aparte solo un bloque por semana",color:"var(--p5)",rows:[140,560],
+nodes:[
+{id:"s0",t:"start",r:0,c:0,title:"Cuatro fuentes"},
+{id:"s1",t:"step",k:"editor",r:0,c:1,n:"1",title:"Grupales grabadas → clips",d:"3 a 5 por grupal: pregunta real y respuesta de Manu, sin datos del cliente.",rule:"Depende de las grupales con formato nuevo y del aviso de grabación al empezar."},
+{id:"s2",t:"step",k:"editor",r:0,c:2,n:"2",title:"SOPs → YouTube y reels",d:"Un video público por SOP y 2 o 3 reels. 2 por semana desde enero."},
+{id:"s3",t:"step",k:"team",r:0,c:3,n:"3",title:"Banco de 40 momentos",d:"Santi y Mati guionan; Manu recrea en bloque. Se agota en ~8 semanas.",go:"clips"},
+{id:"s4",t:"step",k:"manu",r:0,c:4,n:"4",title:"Bloque de cámara",d:"Propuesta: jueves de 9 a 12. 2 YouTube y 4 a 6 reels.",ex:[{head:"La semana",lines:["Miércoles: Santi y Mati dejan los guiones en el teleprompter.","Jueves: Manu graba a cámara, 2 a 3 horas.","Viernes y sábado: el editor entrega en 48 h.","Después: Mati publica y carga en Platform."]}],rule:"[DECIDIR · Manu] El día fijo. «Mirando a cámara hablo, hablo, hablo: me sale más rápido y más fácil.»"},
+{id:"s5",t:"mile",r:0,c:5,lab:"Resultado",title:"Volumen sin pedirle a Manu que grabe aparte",text:"Salvo el bloque del jueves."},
+{id:"r0",t:"start",r:1,c:0,title:"Reglas de lo grabado"},
+{id:"r1",t:"step",k:"coach",r:1,c:1,n:"1",title:"Avisar al empezar",d:"Que se graba y que puede salir en contenido. Quien no quiera, su caso se corta."},
+{id:"r2",t:"step",k:"editor",r:1,c:2,n:"2",title:"Sin datos de clientes",d:"Ni pantallas, ni números, ni nombres. Si aparece su voz o su pantalla, permiso por escrito."},
+{id:"r3",t:"step",k:"team",r:1,c:3,n:"3",title:"Nada inventado",d:"Ni reseñas ni testimonios generados con IA. No se habla de terceros."},
+{id:"r4",t:"no",r:1,c:4,text:"Sin presupuesto para un editor, este sistema no sale. Es la decisión que más bloquea.",act:"↺ Decidir · Manu (T26)"}],
+edges:[["s0","s1","h"],["s1","s2","h"],["s2","s3","h"],["s3","s4","h"],["s4","s5","h"],["r0","r1","h"],["r1","r2","h"],["r2","r3","h"],["r3","r4","h"]]},
+
+{id:"clips",tab:"10 clips",chip:"T27",title:"Los primeros 10 clips",meta:"Del banco de momentos · antes del 31/12 · primero se publican las 10 piezas ya grabadas",color:"var(--p3)",rows:[140,560],
+nodes:[
+{id:"c0",t:"start",r:0,c:0,title:"Puerta B"},
+{id:"c1",t:"step",k:"team",r:0,c:1,n:"#25",title:"Calentar la fanpage",d:"50 anuncios aprobados, la foto del cachorro. 02/12 grupal @24:06.",rule:"El más compartible. Es el SOP 2, el primero que se graba."},
+{id:"c2",t:"step",k:"team",r:0,c:2,n:"#1",title:"Cuenta de respaldo",d:"El 10% del presupuesto en otra cuenta. 11/12 1 a 1 @3:52.",rule:"Se recrea en el bloque: viene de un 1 a 1."},
+{id:"c3",t:"step",k:"team",r:0,c:3,n:"#9",title:"Los claims te bajan la cuenta",d:"09/12 grupal @2:12. Lo vivimos nosotros este mes."},
+{id:"c4",t:"step",k:"team",r:0,c:4,n:"#19",title:"¿Cuándo está validado?",d:"07/12 interna @41:04. El criterio del carril Validar.",rule:"Se recrea en el bloque: viene de una interna."},
+{id:"c5",t:"step",k:"team",r:0,c:5,n:"#34",title:"5 fichas al 31",d:"Testear sin criterio. 28/11 interna @19:39.",rule:"Se recrea en el bloque."},
+{id:"c6",t:"step",k:"team",r:0,c:6,n:"#11",title:"Meta lee tus precios",d:"Puertas A y B. 09/12 grupal @21:18."},
+{id:"k0",t:"start",r:1,c:0,title:"Puerta A"},
+{id:"k1",t:"step",k:"team",r:1,c:1,n:"#2",title:"A pérdida y 30% de margen",d:"Con el panel. 11/12 holding @31:14. Es la pieza de liquidez.",rule:"Se recrea en el bloque: viene del holding."},
+{id:"k2",t:"step",k:"team",r:1,c:2,n:"#35",title:"30.000 contra 90.000",d:"Pizarra. 28/11 interna @36:54.",rule:"Se recrea en el bloque."},
+{id:"k3",t:"step",k:"team",r:1,c:3,n:"#40",title:"Los 4 imprescindibles",d:"De una suscripción, y el pre-cobro. 11/11 1 a 1 @3:42.",rule:"Se recrea en el bloque."},
+{id:"k4",t:"step",k:"team",r:1,c:4,n:"#30",title:"La curva de bajas",d:"Carrusel: cobros 1 a 3. 02/12 socio @16:00.",rule:"Se recrea en el bloque."},
+{id:"k5",t:"note",r:1,c:5,lab:"Qué se corta y qué se recrea",text:"De las grupales se puede cortar si cumple las reglas. De internas, holding y 1 a 1 nunca: se guiona y Manu lo recrea."}],
+edges:[["c0","c1","h"],["c1","c2","h"],["c2","c3","h"],["c3","c4","h"],["c4","c5","h"],["c5","c6","h"],["k0","k1","h"],["k1","k2","h"],["k2","k3","h"],["k3","k4","h"],["k4","k5","h"]]},
+
+{id:"med",tab:"Medición",chip:"MEDICIÓN",title:"Se mide por conversaciones, no por vistas",meta:"Los lunes, con las métricas de Ventas · dueño: Santi",color:"var(--p8)",rows:[140,560],
+nodes:[
+{id:"m0",t:"start",r:0,c:0,title:"ManyChat y trials"},
+{id:"m1",t:"step",k:"team",r:0,c:1,n:"1",title:"Una palabra por pieza",d:"Devuelve el video o recurso y el WhatsApp de Manu, donde el setter califica.",ex:[{head:"Palabras",lines:["Activas: CUENTA, PISO, CICLO, TRATAMIENTO y CPA.","Propuesta: CRITERIO para la puerta B."]}]},
+{id:"m2",t:"step",k:"team",r:0,c:2,n:"2",title:"Trial con una variable",d:"La hipótesis escrita antes, sacada de las frases del setter y del reporte del closer."},
+{id:"m3",t:"dec",r:0,c:3,title:"¿Qué variante gana?",branches:[["Conversaciones calificadas","Pasa a feed, a título o miniatura y al flywheel."],["Solo vistas","No gana."]]},
+{id:"n0",t:"start",r:1,c:0,title:"Cada lunes"},
+{id:"n1",t:"step",k:"oper",r:1,c:1,n:"M1",title:"Conversaciones por palabra",d:"keyword_results.conversaciones. Medir desde la primera."},
+{id:"n2",t:"step",k:"oper",r:1,c:2,n:"M2",title:"% calificadas",d:"calificadas sobre conversaciones."},
+{id:"n3",t:"step",k:"oper",r:1,c:3,n:"M3",title:"Llamadas y ventas por pieza",d:"content_results.llamadas y ventas."},
+{id:"n4",t:"step",k:"oper",r:1,c:4,n:"M4",title:"Grabadas sin publicar a 7 días",d:"Meta: 0."},
+{id:"n5",t:"step",k:"oper",r:1,c:5,n:"M5",title:"Publicadas por semana",d:"Propuesta desde enero: 5 reels y 1 YouTube."},
+{id:"n6",t:"mile",r:1,c:6,lab:"Meta",title:"Horas de Manu grabando aparte del bloque: 0",text:"El resto sale de la entrega."}],
+edges:[["m0","m1","h"],["m1","m2","h"],["m2","m3","h"],["n0","n1","h"],["n1","n2","h"],["n2","n3","h"],["n3","n4","h"],["n4","n5","h"],["n5","n6","h"]]},
+
+{id:"tar",tab:"Tareas",chip:"TAREAS",title:"Las tareas de Marketing",meta:"Lo que sale de este mapa y su estado al 14/12",color:"var(--p9)",rows:[140,560],
+nodes:[
+{id:"x0",t:"start",r:0,c:0,title:"Hoy y esta semana"},
+{id:"x1",t:"step",k:"team",r:0,c:1,n:"T1",title:"Perfil mínimo",d:"Mati. Textos listos; falta subirlo y probar CUENTA."},
+{id:"x2",t:"step",k:"team",r:0,c:2,n:"T2",title:"Claims de los anuncios",d:"Santi. Revisión de guiones hecha; falta lo activo y decidir reeditar o apagar."},
+{id:"x3",t:"step",k:"manu",r:0,c:3,n:"D",title:"Contradicciones y capturas de José",d:"Manu y Santi. Propuestas listas."},
+{id:"x4",t:"step",k:"team",r:0,c:4,n:"Nuevo",title:"Publicar o descartar las 10 grabadas",d:"Mati. Esta semana."},
+{id:"x5",t:"step",k:"manu",r:0,c:5,n:"Nuevo",title:"Pieza de liquidez",d:"Santi guiona, Manu graba el primer jueves."},
+{id:"y0",t:"start",r:1,c:0,title:"Antes del 31/12 y enero"},
+{id:"y1",t:"step",k:"team",r:1,c:1,n:"T27",title:"Primeros 10 clips",d:"Mati. Lista lista."},
+{id:"y2",t:"step",k:"manu",r:1,c:2,n:"T26",title:"Presupuesto para un editor",d:"Manu. La decisión que más bloquea."},
+{id:"y3",t:"step",k:"manu",r:1,c:3,n:"D",title:"Día fijo del bloque",d:"Manu. Propuesta: jueves de 9 a 12."},
+{id:"y4",t:"step",k:"team",r:1,c:4,n:"T34",title:"SOPs públicos en YouTube",d:"Mati. Enero, 2 por semana."},
+{id:"y5",t:"step",k:"team",r:1,c:5,n:"T36",title:"ManyChat y trial reels",d:"Mati. Enero. Sumar CRITERIO."}],
+edges:[["x0","x1","h"],["x1","x2","h"],["x2","x3","h"],["x3","x4","h"],["x4","x5","h"],["y0","y1","h"],["y1","y2","h"],["y2","y3","h"],["y3","y4","h"],["y4","y5","h"]]}
+];
+
+const MSG={
+claim1:["Reescritura de la frase de la captura","Esto es de un alumno. No te lo muestro para que pienses en el número: te lo muestro porque llegó testeando con criterio, sin depender de un winner. Eso es lo que te enseño en la clase."],
+claim2:["Aviso para el texto del anuncio","Resultados de un alumno. No son típicos ni una promesa: dependen de tu producto, tu inversión y tu trabajo."],
+bio:["Bio (opción 1 de la base 02, 144 caracteres)","3.943 suscriptores en Argentina, 7,2% de churn\nSumo suscripción a tu ecommerce de consumibles, sin tocar lo que vende\nDM CUENTA y te paso la mía"],
+fij1:["Números del fijado 1 (ficha única)","3.943 suscriptores activos · 7,2% de bajas · CAC de USD 18 contra un CAC de equilibrio de USD 36 · retención de la cohorte de noviembre: 77%"],
+reel:["Reel de la objeción de liquidez","[Hook, a cámara] «La suscripción no deja plata, tengo que poner del bolsillo.» Me lo dicen todos los dueños de marca. Y tienen razón… el primer mes.\n\n[Pizarra] Con compra única, la primera venta te deja, digamos, 5% de margen. Con suscripción le das un precio mejor al que se suscribe, así que la primera venta te deja menos, o directamente perdés.\n\n[Señala] Pero la segunda venta no paga CPA. Esa te deja 45%. Y la tercera. Y la cuarta.\n\n[Panel] En mi marca, un día adquirimos con 30% de pérdida y el día cerró con 30% de margen. ¿Por qué? Por las renovaciones de los que ya estaban.\n\n[A cámara] El problema no es que la suscripción no deje plata. Es que la mirás desde el administrador de anuncios, venta por venta. Mirala por cliente.\n\n[CTA] Comentá CUENTA y te paso la cuenta entera de mi marca."]
+};
+const CMP=[
+["«Un alumno que arrancó de cero llegó a $18,3M en un día con 23% de margen»","«Esto es de un alumno. Te lo muestro porque llegó testeando con criterio, sin depender de un winner»","16 guiones. Resultado atípico presentado como lo que le pasa al que arranca."],
+["«Escalar a $100M por mes» (CTA de O1)","«Escalar sin salir a comprar cada cliente de nuevo»","Promesa de ingresos."],
+["«Cambiar tu sueldo por tu ecommerce» (B5)","«Arrancar cada mes con un piso de clientes»","Promesa de reemplazo de ingresos."],
+["«Facturo $275M por mes con 40% de margen» (O6, M3)","CAC de USD 18 contra 36 y 77% de retención","Número de facturación distinto de otras versiones."],
+["La clase: «suscripción desde el minuto 1»","«La suscripción multiplica lo que ya vende; si todavía no vendés, primero validás, y te muestro cómo»","En las llamadas Manu pide producto validado, registrado y operación estable antes."],
+["Un guion critica la regla de «3 días con USD 60»","Sacar la crítica","Es el criterio de validado de la entrega y del carril Validar."]
+];
+
+const world=document.getElementById("world"),svg=document.getElementById("edges"),byId={};
+const esc=s=>{const d=document.createElement("div");d.textContent=s==null?"":s;return d.innerHTML};
+const TOP=1000,GX=280,GY=300,PERROW=3;let WW=FW*PERROW+GX*(PERROW-1);
+const head=document.createElement("div");head.className="board-title";
+const card=(c,pt,b,body)=>`<div class="card" style="--oc:${c}"><span class="pt">${esc(pt)}</span><b>${esc(b)}</b>${body}</div>`;
+const ul=a=>`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+head.innerHTML=`<h1>Publicar lo que ya está grabado, y que la entrega alimente el orgánico</h1><p>El marco <b>Marketing</b> del mapa del plan, bajado a tierra. Resuelve el problema P8 (no hay orgánico: todo depende del webinar con tráfico frío). El dato que lo ordena: en Platform hay 10 piezas grabadas y ninguna publicada. El cuello no es que Manu grabe poco, es lo que pasa después. Cada texto listo tiene un botón para copiarlo.</p>
+<div class="cards">
+${card("var(--no-ink)","Hoy, antes de la clase","16 anuncios con cifras de alumnos",`<p>Meta ya bajó anuncios por «inversiones garantizadas». Y el perfil todavía no tiene bio ni fijados para el que llega.</p>`)}
+${card("var(--p4)","El cuello","10 piezas grabadas sin publicar",`<p>La última se grabó el 28/11. Regla nueva: lo grabado se publica en 7 días o se descarta.</p>`)}
+${card("var(--p6)","El mensaje","Dos puertas, una marca",`<p>El que ya vende (OS, suscripción) y el que arranca (Lite, criterio para validar). Cada pieza elige una.</p>`)}
+${card("var(--p5)","El sistema","Manu graba aparte solo los jueves",`${ul(["Grupales → clips","SOPs → YouTube y reels","Banco de 40 momentos → guiones"])}`)}
+</div>`;
+world.appendChild(head);
+
+const viewable=n=>n.t==="alert"||((n.t==="step"||n.t==="dec")&&!!(n.ex||n.branches||n.rule||n.msg||n.msgs||n.cmp));
+FRAMES.forEach(f=>{
+ const fr=document.createElement("section");fr.className="frame";fr.id=f.id;fr.style.setProperty("--fc",f.color);fr.style.width=FW+"px";
+ fr.innerHTML=`<div class="fhead" data-frame="${f.id}"><span class="fchip">${esc(f.chip)}</span><span class="ftitle">${esc(f.title)}</span><span class="fmeta">${esc(f.meta)}</span></div><div class="fsep"></div><div class="bigname" aria-hidden="true"><b>${esc(f.chip)}</b><span>${esc(f.tab)}</span></div>`;
+ world.appendChild(fr);f.el=fr;
+ f.nodes.forEach(n=>{
+  const info=viewable(n);
+  const el=document.createElement(n.t==="jump"||info?"button":"div");
+  if(el.tagName==="BUTTON")el.type="button";
+  el.className="n "+n.t+((n.t==="step"||n.t==="dec")&&!info?" plain":"");el.id="n-"+n.id;
+  el.style.left=COLS[n.c]+"px";el.style.top=(f.rows[n.r]+(n.below?B:0))+"px";
+  const pill=(n.msg||n.msgs)?`<span class="ver msg">Mensaje para copiar →</span>`:n.ex?`<span class="ver">Ver detalle →</span>`:info?`<span class="ver">Ver más →</span>`:"";
+  if(n.t==="start")el.textContent=n.title;
+  else if(n.t==="step")el.innerHTML=`<div class="tt"><span class="badge k-${n.k}">${KIND[n.k]}</span>${esc(n.n)} · ${esc(n.title)}</div><div class="dd">${esc(n.d)}</div>${pill}`;
+  else if(n.t==="alert")el.innerHTML=`<div class="pid">Alerta del harness</div><div class="big">${esc(n.big)}</div><div class="tt">${esc(n.title)}</div><div class="dd">${esc(n.d)}</div><span class="ver">Qué se hace hoy →</span>`;
+  else if(n.t==="dec")el.innerHTML=`<div>${esc(n.title)}</div>${n.d?`<div class="dd">${esc(n.d)}</div>`:""}${pill}`;
+  else if(n.t==="no")el.innerHTML=`<div>${esc(n.text)}</div><div class="act">${esc(n.act)}</div>`;
+  else if(n.t==="note")el.innerHTML=`<div class="lab">${esc(n.lab)}</div><div>${esc(n.text)}</div>`;
+  else if(n.t==="mile")el.innerHTML=`<div class="lab">${esc(n.lab)}</div><div class="tt">${esc(n.title)}</div><div class="dd">${esc(n.text)}</div>`;
+  else if(n.t==="jump"){const tf=FRAMES.find(x=>x.id===n.go);el.style.setProperty("--fc2",tf.color);el.innerHTML=`<div class="lab">${esc(n.lab)} → ${esc(tf.tab)}</div><div class="dd" style="color:var(--ink)">${esc(n.text)}</div>`}
+  fr.appendChild(el);byId[n.id]={...n,frame:f,el};
+ });
+});
+
+function layout(){
+ FRAMES.forEach(f=>{let m=0;f.nodes.forEach(n=>{const e=byId[n.id].el;m=Math.max(m,e.offsetTop+e.offsetHeight)});f.h=m+56;f.el.style.height=f.h+"px"});
+ const top=Math.max(TOP,head.offsetHeight+160);let y=top;
+ for(let i=0;i<FRAMES.length;i+=PERROW){const row=FRAMES.slice(i,i+PERROW);const rh=Math.max(...row.map(f=>f.h));
+  row.forEach((f,j)=>{f.x=j*(FW+GX);f.y=y;f.el.style.left=f.x+"px";f.el.style.top=y+"px"});y+=rh+GY}
+ world.style.width=WW+"px";world.style.height=y+"px";drawEdges();drawMini();
+}
+function box(id){const n=byId[id],e=n.el;return{x:n.frame.x+e.offsetLeft,y:n.frame.y+e.offsetTop,w:e.offsetWidth,h:e.offsetHeight,f:n.frame}}
+function drawEdges(){
+ const ns="http://www.w3.org/2000/svg";svg.innerHTML="";svg.setAttribute("width",WW);svg.setAttribute("height",world.offsetHeight);
+ const defs=document.createElementNS(ns,"defs");defs.innerHTML=`<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--edge)"/></marker>`;svg.appendChild(defs);
+ const path=(d,dash)=>{const p=document.createElementNS(ns,"path");p.setAttribute("d",d);p.setAttribute("fill","none");p.style.stroke="var(--edge)";p.setAttribute("stroke-width",dash?"1.6":"1.8");if(dash)p.setAttribute("stroke-dasharray","5 5");p.setAttribute("marker-end","url(#ah)");svg.appendChild(p)};
+ const label=(x,y,t,c)=>{const tx=document.createElementNS(ns,"text");tx.setAttribute("x",x);tx.setAttribute("y",y);tx.style.fill=c;tx.setAttribute("font-family","JetBrains Mono, monospace");tx.setAttribute("font-size","11");tx.setAttribute("font-weight","700");tx.textContent=t;svg.appendChild(tx)};
+ FRAMES.forEach(f=>f.edges.forEach(([a,b,type,lab])=>{
+  const A=box(a),Bx=box(b),col=lab&&/^NO/.test(lab)?"var(--no-ink)":"var(--yes)";
+  if(type==="h"){const ay=A.y+Math.min(A.h/2,26),by=Bx.y+Math.min(Bx.h/2,26),x1=A.x+A.w,x2=Bx.x-2,mx=(x1+x2)/2;path(`M${x1} ${ay}H${mx}V${by}H${x2}`);if(lab)label(x1+6,ay-8,lab,col)}
+  else if(type==="d"||type==="n"){const cx=A.x+A.w/2;path(`M${cx} ${A.y+A.h}V${Bx.y-2}`,type==="n");if(lab)label(cx+8,A.y+A.h+22,lab,col)}
+ }));
+}
+
+const vp=document.getElementById("vp"),cam={x:40,y:100,s:.3},MIN=.03,MAX=2.2;
+function apply(){world.style.transform=`translate(${cam.x}px,${cam.y}px) scale(${cam.s})`;let g=22*cam.s;while(g<12)g*=2;vp.style.backgroundSize=`${g}px ${g}px`;vp.style.backgroundPosition=`${cam.x}px ${cam.y}px`;document.getElementById("pct").textContent=Math.round(cam.s*100)+"%";world.classList.toggle("far",cam.s<.2);markTab();updMini()}
+function zoomAt(k,px,py){const ns=Math.min(MAX,Math.max(MIN,cam.s*k)),r=ns/cam.s;cam.x=px-(px-cam.x)*r;cam.y=py-(py-cam.y)*r;cam.s=ns;apply()}
+let anim=null;
+function flyTo(t){if(anim)cancelAnimationFrame(anim);if(matchMedia("(prefers-reduced-motion: reduce)").matches){Object.assign(cam,t);apply();return}
+ const s0={...cam},t0=performance.now();const st=now=>{const p=Math.min(1,(now-t0)/420),e=1-Math.pow(1-p,3);cam.x=s0.x+(t.x-s0.x)*e;cam.y=s0.y+(t.y-s0.y)*e;cam.s=s0.s+(t.s-s0.s)*e;apply();if(p<1)anim=requestAnimationFrame(st)};anim=requestAnimationFrame(st)}
+function panelW(){return innerWidth<=720?0:(document.body.classList.contains("panel-open")?482:0)}
+function fitRect(x,y,w,h,pad){const top=84,W=innerWidth-panelW(),H=innerHeight-top-20;const s=Math.min(MAX,Math.max(MIN,Math.min((W-pad*2)/w,(H-pad)/h)));return{s,x:(W-w*s)/2-x*s,y:top+(H-h*s)/2-y*s}}
+function fitAll(){closePanel();flyTo(fitRect(0,0,WW,world.offsetHeight,40))}
+function goFrame(id){const f=FRAMES.find(x=>x.id===id);flyTo(fitRect(f.x,f.y,FW,f.h,24))}
+
+const pts=new Map();let drag=null,pinch=null;
+vp.addEventListener("pointerdown",e=>{if(e.button>0)return;if(e.pointerType==="mouse")e.preventDefault();pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(pts.size===1)drag={x:e.clientX,y:e.clientY,cx:cam.x,cy:cam.y,moved:false,target:e.target};
+ if(pts.size===2){const[p,q]=[...pts.values()];pinch={d:Math.hypot(p.x-q.x,p.y-q.y),s:cam.s};drag=null}});
+vp.addEventListener("pointermove",e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(pinch&&pts.size===2){const[p,q]=[...pts.values()],d=Math.hypot(p.x-q.x,p.y-q.y);zoomAt((pinch.s*d/pinch.d)/cam.s,(p.x+q.x)/2,(p.y+q.y)/2);return}
+ if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+ if(!drag.moved&&Math.hypot(dx,dy)>4){drag.moved=true;vp.classList.add("dragging");try{vp.setPointerCapture(e.pointerId)}catch(_){}}
+ if(drag.moved){cam.x=drag.cx+dx;cam.y=drag.cy+dy;apply()}});
+function endPtr(e){if(!pts.has(e.pointerId))return;pts.delete(e.pointerId);if(pts.size<2)pinch=null;if(drag&&!drag.moved&&e.type==="pointerup")click(drag.target);if(pts.size===0){drag=null;vp.classList.remove("dragging")}}
+vp.addEventListener("pointerup",endPtr);vp.addEventListener("pointercancel",endPtr);
+vp.addEventListener("dblclick",e=>{if(e.target.closest(".n,.fhead"))return;zoomAt(1.8,e.clientX,e.clientY)});
+vp.addEventListener("wheel",e=>{e.preventDefault();zoomAt(Math.exp(-e.deltaY*(e.ctrlKey?.01:.0016)),e.clientX,e.clientY)},{passive:false});
+function click(t){const n=t.closest&&t.closest(".n");if(n){const d=byId[n.id.slice(2)];if(d.t==="jump"){goFrame(d.go);return}if(viewable(d)){openPanel(d.id);return}}
+ const fh=t.closest&&t.closest(".fhead");if(fh)goFrame(fh.dataset.frame)}
+world.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("n")){e.preventDefault();click(e.target)}});
+addEventListener("keydown",e=>{if(e.target.closest&&e.target.closest(".panel"))return;if(e.key==="+"||e.key==="=")zoomAt(1.2,innerWidth/2,innerHeight/2);else if(e.key==="-")zoomAt(1/1.2,innerWidth/2,innerHeight/2);else if(e.key==="Escape")closePanel();
+ else if(active&&(e.key==="ArrowRight"||e.key==="ArrowLeft")){e.preventDefault();stepBy(e.key==="ArrowRight"?1:-1)}});
+document.getElementById("zin").onclick=()=>zoomAt(1.25,innerWidth/2,innerHeight/2);
+document.getElementById("zout").onclick=()=>zoomAt(.8,innerWidth/2,innerHeight/2);
+document.getElementById("zfit").onclick=fitAll;
+
+const tabs=document.getElementById("tabs");
+const tm=document.createElement("button");tm.type="button";tm.className="tab mapa";tm.textContent="Mapa";tm.onclick=fitAll;tabs.appendChild(tm);
+FRAMES.forEach(f=>{const b=document.createElement("button");b.type="button";b.className="tab";b.dataset.f=f.id;b.innerHTML=`<i style="background:${f.color}"></i>${esc(f.tab)}`;b.onclick=()=>goFrame(f.id);tabs.appendChild(b)});
+function markTab(){if(cam.s<.22){tabs.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-current",b.classList.contains("mapa")?"true":"false"));return}
+ const cx=(innerWidth/2-cam.x)/cam.s,cy=(innerHeight/2-cam.y)/cam.s;let cur=FRAMES[0].id,best=1/0;
+ FRAMES.forEach(f=>{if(f.h==null)return;const dx=Math.max(f.x-cx,0,cx-f.x-FW),dy=Math.max(f.y-cy,0,cy-f.y-f.h),d=dx*dx+dy*dy;if(d<best){best=d;cur=f.id}});
+ tabs.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-current",b.dataset.f===cur?"true":"false"))}
+
+const panel=document.getElementById("panel");let active=null;
+const exHtml=ex=>`<div class="exh">${esc(ex.head)}</div><div class="notebox">${ex.lines.map(x=>`<p>${esc(x)}</p>`).join("")}</div>`;
+const msgHtml=k=>`<div class="msgbox"><div class="mh"><span>${esc(MSG[k][0])}</span><button type="button" class="copy" data-k="${k}">Copiar</button></div><div class="mt">${esc(MSG[k][1])}</div></div>`;
+const seqOf=f=>f.nodes.filter(viewable).map(n=>n.id);
+function stepBy(d){const n=byId[active],q=seqOf(n.frame),i=q.indexOf(active)+d;if(i>=0&&i<q.length)openPanel(q[i])}
+function reveal(id){if(innerWidth<=720)return;const b=box(id),aw=innerWidth-482,sx=b.x*cam.s+cam.x,sy=b.y*cam.s+cam.y;
+ if(sx<16||sx+b.w*cam.s>aw-16||sy<90||sy+b.h*cam.s>innerHeight-20){const sc=Math.max(cam.s,.6);flyTo({s:sc,x:aw/2-(b.x+b.w/2)*sc,y:innerHeight/2-(b.y+b.h/2)*sc})}}
+function openPanel(id){const n=byId[id];if(active)byId[active].el.classList.remove("active");active=id;n.el.classList.add("active");
+ const pf=document.getElementById("pfase");pf.textContent=`${n.frame.chip} · ${n.frame.tab}`;pf.style.color=n.frame.color;
+ document.getElementById("ptitle").textContent=n.t==="step"?`${n.n} · ${n.title}`:n.t==="alert"?`${n.big} · ${n.title}`:n.title;
+ let h=`<div>${n.t==="dec"?`<span class="pill mid">Decisión</span>`:n.t==="alert"?`<span class="pill no">Urgente</span>`:`<span class="badge k-${n.k}">${KIND[n.k]}</span>`}</div>`;
+ if(n.d)h+=`<section><h3>${n.t==="dec"?"Contexto":n.t==="alert"?"Qué pasa":"Qué se hace"}</h3><p>${esc(n.d)}</p></section>`;
+ if(n.branches)h+=`<section><h3>Salidas</h3>${n.branches.map(([a,b],i)=>`<div class="br"><span class="pill${i===1?" no":i===2?" mid":""}">${esc(a)}</span><span>${esc(b)}</span></div>`).join("")}</section>`;
+ const ms=n.msgs||(n.msg?[n.msg]:[]);if(ms.length)h+=`<section><h3>${ms.length>1?"Mensajes":"Mensaje"}</h3>${ms.map(msgHtml).join("")}</section>`;
+ if(n.cmp)h+=`<section><h3>Se decía → se dice</h3><div class="cmp">${n.cmp.map(i=>`<div><s>${esc(CMP[i][0])}</s><b>${esc(CMP[i][1])}</b><span>${esc(CMP[i][2])}</span></div>`).join("")}</div></section>`;
+ if(n.ex){const tb=n.ex.length>1?`<div class="extabs">${n.ex.map((x,i)=>`<button type="button" class="extab" data-t="${i}" aria-selected="${i===0}">${esc(x.head)}</button>`).join("")}</div>`:"";h+=`<section><h3>Detalle</h3>${tb}<div id="exslot">${exHtml(n.ex[0])}</div></section>`}
+ if(n.rule)h+=`<section><h3>Ojo</h3><div class="rule">${esc(n.rule)}</div></section>`;
+ const g=n.go||n.go2;if(g){const tf=FRAMES.find(x=>x.id===g);h+=`<section><button type="button" class="copy" data-go="${g}">Ir a ${esc(tf.tab)} →</button></section>`}
+ const body=document.getElementById("pbody");body.innerHTML=h;body.scrollTop=0;
+ body.querySelectorAll(".extab").forEach(t=>t.addEventListener("click",()=>{body.querySelectorAll(".extab").forEach(x=>x.setAttribute("aria-selected",x===t?"true":"false"));document.getElementById("exslot").innerHTML=exHtml(n.ex[+t.dataset.t])}));
+ body.querySelectorAll("[data-k]").forEach(b=>b.addEventListener("click",()=>{const txt=MSG[b.dataset.k][1];
+  const ok=()=>{b.textContent="Copiado";b.classList.add("ok");setTimeout(()=>{b.textContent="Copiar";b.classList.remove("ok")},1600)};
+  const fail=()=>{b.textContent="Seleccioná el texto";const r=document.createRange();r.selectNodeContents(b.closest(".msgbox").querySelector(".mt"));const s=getSelection();s.removeAllRanges();s.addRange(r)};
+  try{navigator.clipboard.writeText(txt).then(ok,fail)}catch(_){fail()}}));
+ body.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{closePanel();goFrame(b.dataset.go)});
+ const q=seqOf(n.frame),i=q.indexOf(id);document.getElementById("ppos").textContent=`${i+1} de ${q.length} en este marco`;
+ document.getElementById("pprev").disabled=i<=0;document.getElementById("pnext").disabled=i>=q.length-1;
+ panel.hidden=false;document.body.classList.add("panel-open");reveal(id)}
+function closePanel(){panel.hidden=true;document.body.classList.remove("panel-open");if(active){byId[active].el.classList.remove("active");active=null}}
+document.getElementById("pprev").onclick=()=>stepBy(-1);document.getElementById("pnext").onclick=()=>stepBy(1);document.getElementById("pclose").onclick=closePanel;
+panel.addEventListener("pointerdown",e=>e.stopPropagation());panel.addEventListener("wheel",e=>e.stopPropagation(),{passive:true});
+
+const mmEl=document.getElementById("mm");let mmSc=1;
+function drawMini(){mmSc=216/WW;mmEl.style.height=Math.max(40,world.offsetHeight*mmSc)+"px";mmEl.innerHTML=FRAMES.map(f=>`<div class="mf" style="left:${f.x*mmSc}px;top:${f.y*mmSc}px;width:${FW*mmSc}px;height:${f.h*mmSc}px;background:${f.color}"></div>`).join("")+`<div class="vw" id="mmv"></div>`;updMini()}
+function updMini(){const v=document.getElementById("mmv");if(!v)return;v.style.left=(-cam.x/cam.s)*mmSc+"px";v.style.top=(-cam.y/cam.s)*mmSc+"px";v.style.width=(innerWidth/cam.s)*mmSc+"px";v.style.height=(innerHeight/cam.s)*mmSc+"px"}
+let mmDown=false;const mmMove=e=>{const r=mmEl.getBoundingClientRect();cam.x=innerWidth/2-((e.clientX-r.left)/mmSc)*cam.s;cam.y=innerHeight/2-((e.clientY-r.top)/mmSc)*cam.s;apply()};
+mmEl.addEventListener("pointerdown",e=>{mmDown=true;try{mmEl.setPointerCapture(e.pointerId)}catch(_){}mmMove(e)});mmEl.addEventListener("pointermove",e=>{if(mmDown)mmMove(e)});mmEl.addEventListener("pointerup",()=>{mmDown=false});
+
+const tb=document.getElementById("themebtn");
+const isDark=()=>{const t=document.documentElement.getAttribute("data-theme");return t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches};
+function syncTheme(){if(!document.documentElement.getAttribute("data-theme")&&matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.setAttribute("data-theme","dark");document.getElementById("themelab").textContent=isDark()?"Modo claro":"Modo oscuro"}
+try{const s=localStorage.getItem("mapa-plan-tema");if(s==="dark"||s==="light")document.documentElement.setAttribute("data-theme",s)}catch(_){}
+tb.addEventListener("click",()=>{const nx=isDark()?"light":"dark";document.documentElement.setAttribute("data-theme",nx);try{localStorage.setItem("mapa-plan-tema",nx)}catch(_){}syncTheme()});
+syncTheme();
+
+function boot(){layout();const f=FRAMES[0];const t=innerWidth<=720?{s:.4,x:12,y:130}:fitRect(0,0,WW,f.y+f.h,40);Object.assign(cam,t);apply()}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(boot);else boot();
+{const h=document.querySelector(".hint");let t=null;const hide=()=>{if(t)return;t=setTimeout(()=>h.classList.add("gone"),2500)};["wheel","pointerdown","keydown"].forEach(ev=>addEventListener(ev,hide,{once:true,passive:true}))}
+addEventListener("resize",()=>{layout();apply()});
+}
+</script>
+</body></html>
