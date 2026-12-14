@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa de Manu y holding Génesis</title>
+<meta name="claude:search" content="Tablero navegable estilo pizarra con el plan para ordenar el tiempo de Manu y separar el holding de la consultoría en Génesis: el diagnóstico, la semana tipo con bloques fijos, las reglas de reuniones y pedidos, qué se delega, la limpieza de sus tareas, las decisiones pendientes, el holding y cómo se mide. Al hacer clic en un paso se abre el detalle con plantillas para copiar. Se mueve arrastrando y con zoom, como un mapa de procesos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light;--board:#f2f0eb;--dot:#d8d3c8;--frame:#fff;--ink:#1b1c1e;--muted:#6c6b66;--line:#e2ded4;--edge:#2a2b2d;
+--manu:#c2410c;--team:#0f766e;--coach:#4f46e5;--closer:#be185d;--setter:#9333ea;--oper:#475569;--editor:#7048e8;
+--dec-bg:#fff3ea;--dec-line:#f2b48c;--dec-ico:#ea580c;--no-bg:#fdf1f0;--no-line:#efb4ad;--no-ink:#b42318;--no-text:#7a1f17;
+--note-bg:#fbf5e2;--note-line:#d9a72b;--note-ink:#8a6100;--note-text:#5c4a12;--note-border:#ecd9a6;--yes:#15803d;--yes-bg:#e3f4e8;
+--p1:#3b5bdb;--p2:#e8590c;--p3:#b08900;--p4:#d6336c;--p5:#7048e8;--p6:#2b8a3e;--p7:#0f766e;--p8:#475569;--p9:#be185d;
+--surface:#fff;--soft:#f2f0eb;--on-ink:#fff;--sh1:rgba(27,28,30,.08);--sh2:rgba(27,28,30,.16);--veil:rgba(255,255,255,.92);--vw-bg:rgba(27,28,30,.06);
+--fd:"Bricolage Grotesque","Avenir Next","Segoe UI",sans-serif;--fb:"Instrument Sans","Helvetica Neue",Arial,sans-serif;--fm:"JetBrains Mono",Menlo,monospace}
+:root[data-theme=dark]{color-scheme:dark;--board:#121417;--dot:#2b2f35;--frame:#1b1e23;--ink:#ecebe7;--muted:#9d9b95;--line:#30343a;--edge:#bdbab3;
+--manu:#fb8a4c;--team:#2dd4bf;--coach:#9496fb;--closer:#f472b6;--setter:#c084fc;--oper:#a3b1c2;--editor:#9b7cfa;
+--dec-bg:#352318;--dec-line:#7c4a26;--dec-ico:#fb923c;--no-bg:#34191a;--no-line:#74322d;--no-ink:#f87171;--no-text:#f1c9c4;
+--note-bg:#2f2711;--note-line:#d9a72b;--note-ink:#f0c75e;--note-text:#f1e2b8;--note-border:#4a3d17;--yes:#4ade80;--yes-bg:#173322;
+--p1:#7392ff;--p2:#ff8f4a;--p3:#e3b52b;--p4:#f06595;--p5:#9b7cfa;--p6:#5bd174;--p7:#2dd4bf;--p8:#a3b1c2;--p9:#f472b6;
+--surface:#1b1e23;--soft:#24282e;--on-ink:#121417;--sh1:rgba(0,0,0,.35);--sh2:rgba(0,0,0,.55);--veil:rgba(27,30,35,.93);--vw-bg:rgba(236,235,231,.08)}
+html,body{height:100%;margin:0}body{background:var(--board);color:var(--ink);font:14px var(--fb);overflow:hidden}*{box-sizing:border-box}button{font:inherit;color:inherit}
+#vp{position:fixed;inset:0;overflow:hidden;cursor:grab;touch-action:none;background-color:var(--board);background-image:radial-gradient(var(--dot) 1.2px,transparent 1.3px);background-size:22px 22px;user-select:none;-webkit-user-select:none}
+#vp.dragging{cursor:grabbing}#world{position:absolute;left:0;top:0;transform-origin:0 0}#edges{position:absolute;left:0;top:0;overflow:visible;pointer-events:none;z-index:1}
+.topbar{position:fixed;left:16px;right:16px;top:14px;display:flex;gap:10px;align-items:stretch;flex-wrap:wrap;pointer-events:none;z-index:5}
+.brand,.tabs,.themebtn,.legend{pointer-events:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 2px 10px var(--sh1)}
+.brand{display:flex;align-items:center;gap:10px;padding:8px 14px 8px 10px}.brand .logo{width:30px;height:30px;border-radius:8px;background:var(--p6);color:#fff;display:grid;place-items:center;font:800 15px var(--fd)}
+.brand b{display:block;font-size:14px}.brand small{display:block;font:9.5px var(--fm);letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.tabs{display:flex;align-items:center;gap:2px;padding:4px;overflow-x:auto;max-width:100%;scrollbar-width:none}
+.tab{border:0;background:transparent;border-radius:8px;padding:7px 10px;font-size:13px;font-weight:500;white-space:nowrap;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.tab i{width:8px;height:8px;border-radius:50%;display:inline-block}.tab:hover,.tab[aria-current=true]{background:var(--soft)}.tab[aria-current=true]{font-weight:700}.tab.mapa{color:var(--p6);font-weight:700}
+.themebtn{border-radius:12px;padding:0 14px;font-size:13px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.themebtn .ico{width:16px;height:16px;border-radius:50%;border:2px solid var(--ink);background:linear-gradient(90deg,var(--ink) 50%,transparent 50%)}
+.legend{margin-left:auto;display:flex;gap:14px;align-items:center;padding:0 14px;font-size:12px;color:var(--muted);min-height:44px}
+.legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}.legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+@media(max-width:1600px){.legend{display:none}}
+.zoom{position:fixed;right:16px;bottom:16px;display:grid;gap:8px;z-index:5}
+.zoom button{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-size:18px;cursor:pointer;box-shadow:0 2px 8px var(--sh1)}
+.zoom .pct{font:10.5px var(--fm);text-align:center;color:var(--muted)}
+.hint{position:fixed;left:16px;bottom:16px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font:10.5px var(--fm);color:var(--muted);z-index:5;transition:opacity .4s}.hint.gone{opacity:0;pointer-events:none}
+.frame{position:absolute;background:var(--frame);border:1px solid var(--line);border-radius:16px;box-shadow:0 4px 24px var(--sh1)}
+.frame::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:5px;border-radius:16px 16px 0 0;background:var(--fc)}
+.fhead{position:absolute;left:28px;top:26px;right:28px;display:flex;align-items:center;gap:16px;cursor:zoom-in}
+.fchip{font:13px var(--fm);letter-spacing:.14em;color:var(--fc);border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--surface);white-space:nowrap}
+.ftitle{font:800 30px var(--fd);letter-spacing:-.01em}.fmeta{font-size:14px;color:var(--muted);margin-left:auto;text-align:right}
+.fsep{position:absolute;left:0;right:0;top:96px;border-top:1px solid var(--line)}
+.bigname{position:absolute;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;gap:36px;background:var(--veil);border-radius:16px;z-index:3;pointer-events:none;text-align:center;padding:80px}
+.bigname b{font:96px var(--fm);letter-spacing:.14em;color:var(--fc)}.bigname span{font:800 140px/1.02 var(--fd);letter-spacing:-.02em}
+#world.far .bigname{display:flex}#world.far .fhead{visibility:hidden}
+.board-title{position:absolute;left:0;top:0;width:5800px}
+.board-title h1{font:800 64px var(--fd);margin:0;letter-spacing:-.02em}.board-title>p{margin:10px 0 0;font-size:19px;color:var(--muted);max-width:1100px;line-height:1.45}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:24px}
+.card{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--oc);border-radius:14px;padding:16px 18px;font-size:15px;line-height:1.45}
+.card .pt{font:700 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--oc)}.card b{display:block;font:800 24px var(--fd);margin:4px 0 8px}
+.card p{margin:0 0 6px;color:var(--muted)}.card ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.sec{font:800 34px var(--fd);margin:34px 0 4px}.secp{margin:0;font-size:16px;color:var(--muted)}
+.n{position:absolute;width:200px;border-radius:10px;font-size:12.5px;line-height:1.42;text-align:left}
+.n.step,.n.dec,.n.jump{cursor:pointer;transition:box-shadow .15s,transform .15s}.n.plain{cursor:default}
+@media(prefers-reduced-motion:no-preference){.n.step:hover,.n.dec:hover,.n.jump:hover{transform:translateY(-2px)}.n.plain:hover{transform:none}}
+.n:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.n.step{background:var(--surface);border:1px solid var(--line);padding:12px 14px;box-shadow:0 1px 3px var(--sh1)}
+.n.step:hover,.n.dec:hover{box-shadow:0 0 0 2px var(--ink)}.n.active{box-shadow:0 0 0 2.5px var(--ink)!important}
+.badge{display:inline-block;font:700 9.5px var(--fm);letter-spacing:.08em;border:1px solid currentColor;border-radius:999px;padding:1px 6px;margin-right:6px;vertical-align:1px;text-transform:uppercase}
+.k-manu{color:var(--manu)}.k-team{color:var(--team)}.k-coach{color:var(--coach)}.k-closer{color:var(--closer)}.k-setter{color:var(--setter)}.k-oper{color:var(--oper)}.k-editor{color:var(--editor)}
+.n .tt{font-weight:700;font-size:13.5px}.n .dd{color:var(--muted);margin-top:5px}
+.n .ver{display:inline-block;margin-top:9px;font:9.5px var(--fm);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--muted)}
+.n .ver.msg{color:var(--p9);border-color:var(--p9)}
+.n.start{background:var(--ink);color:var(--on-ink);padding:14px 16px;font:700 11px var(--fm);letter-spacing:.1em;text-transform:uppercase;text-align:center;box-shadow:0 2px 8px var(--sh2)}
+.n.dec{background:var(--dec-bg);border:1px solid var(--dec-line);padding:11px 14px 11px 34px;font-weight:700;font-size:13px}
+.n.dec::before{content:"";position:absolute;left:13px;top:15px;width:10px;height:10px;background:var(--dec-ico);transform:rotate(45deg);border-radius:2px}.n.dec .dd{font-weight:400}
+.n.no{background:var(--no-bg);border:1px solid var(--no-line);border-left:3px solid var(--no-ink);padding:11px 13px;color:var(--no-text);font-size:12px}
+.n.no .act{margin-top:8px;font:9.5px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--no-ink)}
+.n.note{background:var(--note-bg);border:1px solid var(--note-border);border-left:3px solid var(--note-line);padding:11px 13px;color:var(--note-text);font-size:12px}
+.lab{font:700 9.5px var(--fm);letter-spacing:.12em;text-transform:uppercase;color:var(--note-ink);margin-bottom:4px}
+.n.mile{background:var(--surface);border:1.5px solid var(--ink);padding:14px 16px;text-align:center;border-radius:12px}.n.mile .lab{color:var(--p6)}
+.n.mile .tt{font:800 19px/1.15 var(--fd)}
+.n.jump{background:var(--surface);border:1.5px dashed var(--fc2);padding:12px 14px}.n.jump .lab{color:var(--fc2)}.n.jump:hover{box-shadow:0 0 0 2px var(--fc2)}
+.n.alert{width:445px;background:var(--surface);border:1.5px solid var(--no-ink);border-left:6px solid var(--no-ink);padding:14px 16px;cursor:pointer;box-shadow:0 2px 8px var(--sh1)}
+.n.alert:hover{box-shadow:0 0 0 2px var(--no-ink)}
+.n.alert .pid{font:700 10.5px var(--fm);letter-spacing:.1em;color:var(--no-ink);text-transform:uppercase}
+.n.alert .big{font:800 44px/1 var(--fd);color:var(--no-ink);margin:6px 0 4px}.n.alert .tt{font:800 18px/1.2 var(--fd);margin-bottom:6px}
+.n.alert .dd{color:var(--muted)}
+.panel{position:fixed;right:16px;top:78px;bottom:16px;width:450px;max-width:calc(100% - 32px);background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 40px var(--sh2);z-index:6;display:flex;flex-direction:column;user-select:text}
+.panel[hidden]{display:none!important}
+.ph{padding:16px 18px 12px;border-bottom:1px solid var(--line);display:grid;gap:4px;position:relative}
+.ph .close{position:absolute;right:12px;top:12px;border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:4px 10px;cursor:pointer;font-size:12.5px}
+.ph .fase{font:10.5px var(--fm);letter-spacing:.1em;text-transform:uppercase}.ph h2{margin:0;font:800 22px/1.15 var(--fd);padding-right:64px}
+.pb{padding:14px 18px 22px;overflow-y:auto;display:grid;gap:16px;align-content:start;font-size:14.5px;line-height:1.5}
+.pb h3{margin:0 0 8px;font:500 10.5px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.pb p{margin:0}
+.notebox{background:var(--soft);border-radius:10px;padding:10px 12px;display:grid;gap:6px}
+.rule{border:1px dashed var(--note-line);background:var(--note-bg);border-radius:10px;padding:10px 12px}
+.br{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;margin-bottom:6px}
+.pill{font:700 10.5px var(--fm);padding:2px 8px;border-radius:999px;background:var(--yes-bg);color:var(--yes)}.pill.no{background:var(--no-bg);color:var(--no-ink)}.pill.mid{background:var(--dec-bg);color:var(--dec-ico)}
+.extabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.extab{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 11px;font-size:12.5px;cursor:pointer}
+.extab[aria-selected=true]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
+.exh{font-size:12.5px;color:var(--muted);margin-bottom:8px}
+.msgbox{border:1px solid var(--line);border-left:4px solid var(--p9);border-radius:10px;padding:10px 12px;display:grid;gap:8px;margin-bottom:10px}
+.msgbox .mh{display:flex;justify-content:space-between;align-items:center;gap:8px;font:700 10.5px var(--fm);letter-spacing:.08em;text-transform:uppercase;color:var(--p9)}
+.msgbox .mt{white-space:pre-wrap}
+.copy{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:4px 10px;font:600 12px var(--fb);cursor:pointer;color:var(--ink);text-transform:none;letter-spacing:0;min-height:30px}
+.copy.ok{background:var(--yes-bg);color:var(--yes);border-color:var(--yes)}
+.cmp{display:grid;gap:8px}.cmp div{border:1px solid var(--line);border-radius:10px;padding:9px 11px;display:grid;gap:3px}
+.cmp s{color:var(--no-ink)}.cmp b{color:var(--yes)}.cmp span{color:var(--muted);font-size:13px}
+.pnav{border-top:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.pnav button{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:7px 12px;cursor:pointer;font-size:13px;font-weight:600}.pnav button:disabled{opacity:.35;cursor:default}
+.pnav span{font:11px var(--fm);color:var(--muted)}
+body.panel-open .zoom{right:482px}
+.minimap{position:fixed;left:16px;bottom:62px;width:236px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 2px 10px var(--sh1);z-index:5;padding:8px 10px 10px;touch-action:none}
+.minimap .ml{font:9.5px var(--fm);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.mm{position:relative;width:216px;overflow:hidden;cursor:pointer;border-radius:6px;background:var(--board)}.mf{position:absolute;border-radius:2px;opacity:.8}
+.vw{position:absolute;border:2px solid var(--ink);border-radius:3px;background:var(--vw-bg);pointer-events:none}
+@media(max-width:720px){.topbar{left:12px;right:12px;gap:8px}.brand{flex:1 1 auto}.brand small,#themelab,.hint,.minimap{display:none}.tabs{flex:1 1 100%}
+.panel{left:0;right:0;bottom:0;top:auto;width:auto;max-width:none;max-height:70%;border-radius:16px 16px 0 0}body.panel-open .zoom{right:16px;bottom:calc(70% + 12px)}}
+</style></head><body>
+<div id="vp" aria-label="Tablero del tiempo de Manu y el holding. Arrastrá para moverte y usá la rueda o los botones para hacer zoom."><div id="world"><svg id="edges"></svg></div></div>
+<div class="topbar">
+ <div class="brand"><span class="logo">H</span><span><b>Mapa de Manu y holding</b><small>Génesis · base 15 · 14/12</small></span></div>
+ <nav class="tabs" id="tabs" aria-label="Marcos"></nav>
+ <button type="button" class="themebtn" id="themebtn"><span class="ico"></span><span id="themelab">Modo oscuro</span></button>
+ <div class="legend"><span><i style="background:var(--manu)"></i>Manu</span><span><i style="background:var(--team)"></i>Santi y Mati</span><span><i style="background:var(--editor)"></i>Cámara</span><span><i style="background:var(--coach)"></i>Coach</span><span><i style="background:var(--oper)"></i>Platform</span></div>
+</div>
+<div class="minimap" id="minimap"><div class="ml">Vista general</div><div class="mm" id="mm"></div></div>
+<div class="zoom"><button type="button" id="zin" aria-label="Acercar">+</button><button type="button" id="zout" aria-label="Alejar">−</button><button type="button" id="zfit" aria-label="Ver todo">⤢</button><div class="pct" id="pct">100%</div></div>
+<div class="hint">Rueda = zoom · arrastrá para moverte · clic en un paso = detalle y plantillas · ← → = pasos</div>
+<aside class="panel" id="panel" hidden aria-live="polite">
+ <div class="ph"><button class="close" type="button" id="pclose">Cerrar</button><span class="fase" id="pfase"></span><h2 id="ptitle"></h2></div>
+ <div class="pb" id="pbody"></div>
+ <div class="pnav"><button type="button" id="pprev">← Anterior</button><span id="ppos"></span><button type="button" id="pnext">Siguiente →</button></div>
+</aside>
+<script>
+{
+const COLS=[40,285,530,775,1020,1265,1510],FW=1760,B=220,KIND={manu:"Manu",team:"Santi y Mati",coach:"Coach",closer:"Closer",setter:"Setter o SDR",oper:"Platform",editor:"Editor"};
+const FRAMES=[
+{id:"dato",tab:"El dato",chip:"DIAGNÓSTICO",title:"A Manu no le falta tiempo: le faltan bloques",meta:"Patrones §1 y Platform, leído el 14/12",color:"var(--no-ink)",rows:[140,520],
+nodes:[
+{id:"d0",t:"start",r:0,c:0,title:"Un mes de llamadas"},
+{id:"d1",t:"alert",r:0,c:1,big:"1/3",title:"De las horas de llamada van a los clientes",d:"~20 h grabadas: ~7 con clientes, ~6 con el equipo y ~7 en el holding y la primera marca.",ex:[{head:"Lo que se ve en las llamadas",lines:["Reuniones internas de 50 a 87 min con 10 a 15 de decisiones.","En los 1 a 1 avanzados, más de la mitad puede ser charla de negocios ajenos.","La primera marca del holding pasa a operación diaria desde diciembre, sin tope de horas."]}]},
+{id:"d2",t:"alert",r:0,c:3,big:"13",title:"Tareas vencidas a nombre de Manu",d:"De 26 abiertas en Platform. La más vieja, del 16/11. Casi todas del plan evergreen.",go:"tar"},
+{id:"d3",t:"note",r:0,c:5,lab:"Clientes activos",text:"6 de Genesis OS, 9 de Genesis Lite y 1 de Fast Subscription. 4 grupales por semana; 3 mezclan programas. Los 1 a 1 no tienen día."},
+{id:"e0",t:"start",r:1,c:0,title:"El plan"},
+{id:"e1",t:"step",k:"manu",r:1,c:1,n:"1",title:"Bloques fijos por frente",d:"Entrega, cámara, equipo, holding y marcas propias.",go:"sem"},
+{id:"e2",t:"step",k:"team",r:1,c:2,n:"2",title:"Menos llamadas internas",d:"Una reunión con agenda y acta. Lo demás, por escrito.",go:"reu"},
+{id:"e3",t:"step",k:"team",r:1,c:3,n:"3",title:"Una lista de tareas real",d:"Se limpian las 26 en 20 minutos.",go:"tar"},
+{id:"e4",t:"step",k:"manu",r:1,c:4,n:"4",title:"Todas las decisiones juntas",d:"Una sesión de 60 min esta semana.",go:"dec"},
+{id:"e5",t:"mile",r:1,c:5,lab:"Meta",title:"2 h o menos de llamadas internas por semana",text:"Y el holding dentro de su tope."}],
+edges:[["d0","d1","h"],["d1","d2","h"],["d2","d3","h"],["e0","e1","h"],["e1","e2","h"],["e2","e3","h"],["e3","e4","h"],["e4","e5","h"]]},
+
+{id:"sem",tab:"Semana tipo",chip:"PROPUESTA",title:"La semana tipo de Manu",meta:"[DECIDIR · Manu] · respeta las grupales de las 19 h y el bloque de cámara del jueves",color:"var(--p6)",rows:[140,560,940],
+nodes:[
+{id:"s0",t:"start",r:0,c:0,title:"Mañanas"},
+{id:"s1",t:"step",k:"team",r:0,c:1,n:"Lun",title:"Reunión de equipo y rojos",d:"10 a 11 reunión con agenda y acta. 11 a 11:30, los rojos del semáforo."},
+{id:"s2",t:"step",k:"oper",r:0,c:2,n:"Mar",title:"Holding · bloque 1",d:"Con tope."},
+{id:"s3",t:"step",k:"manu",r:0,c:3,n:"Mié",title:"1 a 1 de OS",d:"10 a 12:15, tres de 45 min. Cada cliente OS tiene uno cada dos semanas.",rule:"Sale del texto único de Ventas, que Manu tiene que aprobar. Con 10 clientes OS el bloque pasa a 4 h."},
+{id:"s4",t:"step",k:"editor",r:0,c:4,n:"Jue",title:"Bloque de cámara",d:"9 a 12: SOPs, YouTube y reels. Lo único que se graba aparte."},
+{id:"s5",t:"step",k:"oper",r:0,c:5,n:"Vie",title:"Holding · bloque 2",d:"Con tope."},
+{id:"g0",t:"start",r:1,c:0,title:"Grupales, 19 h"},
+{id:"g1",t:"step",k:"coach",r:1,c:1,n:"Lun",title:"Validar · coach",d:"José hasta el 1/1; después, el coach nuevo."},
+{id:"g2",t:"step",k:"manu",r:1,c:2,n:"Mar",title:"Validar · Manu",d:"Formato de 60 min con SOP en pantalla."},
+{id:"g3",t:"step",k:"coach",r:1,c:3,n:"Mié",title:"Validar · coach",d:"Casos de 8 min como máximo."},
+{id:"g4",t:"step",k:"manu",r:1,c:4,n:"Jue",title:"OS · Manu",d:"Solo OS, separada de Lite."},
+{id:"g5",t:"note",r:1,c:5,lab:"Hoy",text:"3 de las 4 grupales mezclan OS, Lite y OG. Se separan desde la primera grupal con formato nuevo."},
+{id:"h0",t:"start",r:2,c:0,title:"Horas por frente"},
+{id:"h1",t:"step",k:"manu",r:2,c:1,n:"~6,5 h",title:"Entrega Genesis",d:"2 grupales, 3 × 1 a 1 de OS, rojos."},
+{id:"h2",t:"step",k:"editor",r:2,c:2,n:"3 h",title:"Cámara",d:"El jueves."},
+{id:"h3",t:"step",k:"team",r:2,c:3,n:"1 h",title:"Equipo",d:"La reunión. Más mensajes: 12:30 y 18:30, 30 min cada bloque."},
+{id:"h4",t:"dec",r:2,c:4,title:"¿Cuántas horas para el holding?",d:"Propuesta: 6 h en 2 bloques.",branches:[["Con tope","Lo que no entra pasa a la semana siguiente o lo toma su equipo."],["Sin tope","Crece a costa de la entrega, como ahora."]]},
+{id:"h5",t:"mile",r:2,c:5,lab:"El resto",title:"Marcas propias",text:"Las tardes."}],
+edges:[["s0","s1","h"],["s1","s2","h"],["s2","s3","h"],["s3","s4","h"],["s4","s5","h"],["g0","g1","h"],["g1","g2","h"],["g2","g3","h"],["g3","g4","h"],["g4","g5","h"],["h0","h1","h"],["h1","h2","h"],["h2","h3","h"],["h3","h4","h"],["h4","h5","h"]]},
+
+{id:"reu",tab:"Reuniones",chip:"REGLAS",title:"Menos llamadas: reuniones y pedidos",meta:"Lo que se resuelve con un SOP o un mensaje no lleva llamada",color:"var(--p5)",rows:[140,560,940],
+nodes:[
+{id:"r0",t:"start",r:0,c:0,title:"Reunión del lunes"},
+{id:"r1",t:"step",k:"team",r:0,c:1,n:"1",title:"Agenda el domingo",d:"En el canal del equipo. Sin agenda no hay reunión."},
+{id:"r2",t:"step",k:"team",r:0,c:2,n:"2",title:"Cada punto dice qué necesita",d:"Decidir, informar o pedir ayuda. Lo que es para informar va por escrito."},
+{id:"r3",t:"step",k:"manu",r:0,c:3,n:"3",title:"Primero las decisiones de Manu",d:"60 min como máximo. Sin charla social dentro de la hora."},
+{id:"r4",t:"step",k:"team",r:0,c:4,n:"4",title:"Acta en el día",d:"Decisión, quién y para cuándo. La escribe Santi.",msg:"acta"},
+{id:"p0",t:"start",r:1,c:0,title:"Pedirle algo a Manu"},
+{id:"p1",t:"dec",r:1,c:1,title:"¿Qué se necesita?",branches:[["Una decisión","Plantilla B. 48 h por mensaje, o el lunes."],["Un dato","Por escrito. Lo contesta en el bloque de mensajes."],["Aprobar un texto","48 h. Si no contesta, se va con el texto y corrige después."],["Una grabación","Solo en el bloque del jueves."],["Una urgencia","Cuenta caída de un OS, un cobro, algo legal: llamada o audio."]]},
+{id:"p2",t:"step",k:"team",r:1,c:2,n:"B",title:"Pedido de decisión",d:"Contexto en 3 líneas, opciones, recomendación y para cuándo.",msg:"pedido"},
+{id:"p3",t:"no",r:1,c:3,text:"¿Pide una llamada? Primero se pregunta si alcanza con un audio.",act:"↺ Mensaje"},
+{id:"o0",t:"start",r:2,c:0,title:"1 a 1 de OS"},
+{id:"o1",t:"step",k:"coach",r:2,c:1,n:"1",title:"Agenda 24 h antes",d:"Con el formulario de llamada que ya está en Platform."},
+{id:"o2",t:"step",k:"manu",r:2,c:2,n:"2",title:"45 min",d:"Abre con los compromisos de la última llamada; cierra con los nuevos, cargados en el campus."},
+{id:"o3",t:"step",k:"manu",r:2,c:3,n:"3",title:"Se corta lo ajeno",d:"Otros negocios, competidores, terceros.",msg:"corte"},
+{id:"o4",t:"jump",r:2,c:4,go:"hol",lab:"¿Quiere ser socio?",text:"Va por el camino formal del holding, no dentro de la llamada."}],
+edges:[["r0","r1","h"],["r1","r2","h"],["r2","r3","h"],["r3","r4","h"],["p0","p1","h"],["p1","p2","h"],["p2","p3","h"],["o0","o1","h"],["o1","o2","h"],["o2","o3","h"],["o3","o4","h"]]},
+
+{id:"del",tab:"Delegar",chip:"DELEGAR",title:"Lo que Manu deja de hacer",meta:"Cada cosa con dueño y fecha",color:"var(--p3)",rows:[140,560],
+nodes:[
+{id:"x0",t:"start",r:0,c:0,title:"Entrega"},
+{id:"x1",t:"step",k:"coach",r:0,c:1,n:"1",title:"Dudas que ya tienen respuesta",d:"Se manda el link al SOP. A medida que se graban."},
+{id:"x2",t:"step",k:"coach",r:0,c:2,n:"2",title:"Casos de Validar",d:"Lunes y miércoles, el coach nuevo con la matriz de inserción. Antes del 1/1.",ex:[{head:"Matriz de inserción",lines:["Mira.","Hace con supervisión.","Hace con revisión.","Hace solo."]}]},
+{id:"x3",t:"step",k:"coach",r:0,c:3,n:"3",title:"Rojos de Lite",d:"Los llama el coach. Manu solo llama a los de OS."},
+{id:"x4",t:"step",k:"coach",r:0,c:4,n:"4",title:"Resúmenes de grupales",d:"Los escribe el coach de cada grupal."},
+{id:"y0",t:"start",r:1,c:0,title:"Resto"},
+{id:"y1",t:"step",k:"setter",r:1,c:1,n:"5",title:"DMs de prospectos",d:"Setter, cuando se elija."},
+{id:"y2",t:"step",k:"team",r:1,c:2,n:"6",title:"Guiones y edición",d:"Santi y Mati guionan; el editor edita."},
+{id:"y3",t:"step",k:"oper",r:1,c:3,n:"7",title:"Cobranzas y semáforo",d:"El operador.",rule:"[DECIDIR · Manu y Santi] Quién es el operador. Esta semana."},
+{id:"y4",t:"step",k:"team",r:1,c:4,n:"8",title:"Llamadas para informar",d:"Pasan a mensaje escrito. Ya."}],
+edges:[["x0","x1","h"],["x1","x2","h"],["x2","x3","h"],["x3","x4","h"],["y0","y1","h"],["y1","y2","h"],["y2","y3","h"],["y3","y4","h"]]},
+
+{id:"tar",tab:"Sus tareas",chip:"LIMPIEZA",title:"Las 26 tareas abiertas en Platform",meta:"Santi las limpia con Manu en 20 min, en la reunión del lunes",color:"var(--p4)",rows:[140,560],
+nodes:[
+{id:"t0",t:"start",r:0,c:0,title:"26 abiertas, 13 vencidas"},
+{id:"t1",t:"step",k:"team",r:0,c:1,n:"11",title:"Cerrar como superadas",d:"Grabaciones y piezas con fecha pasada del plan evergreen.",ex:[{head:"Cuáles",lines:["Ads del webinar y post-webinar (16 y 17/11).","Grabación extraordinaria del 23/11, «Estudio» semanas 2 y 3, grabación de la semana del 30/11.","Aprobación del texto de la semana puente, historia y hype de la semana 0.","Test del SOP 01 y reporte por fases de las llamadas del 17/11."]}]},
+{id:"t2",t:"step",k:"manu",r:0,c:2,n:"3 → 1",title:"Qué se le entrega a S3",d:"Se resuelve con el texto único de qué incluye OS."},
+{id:"t3",t:"step",k:"manu",r:0,c:3,n:"6",title:"A la lista de datos",d:"Se piden juntos, una vez.",msg:"datos"},
+{id:"t4",t:"step",k:"editor",r:0,c:4,n:"2",title:"Al bloque del jueves",d:"TikTok crudos y flywheel v2."},
+{id:"t5",t:"step",k:"team",r:0,c:5,n:"4",title:"Reasignar",d:"Onboarding retroactivo al coach, testimonios a Mati, WhatsApp al operador."},
+{id:"u0",t:"start",r:1,c:0,title:"Después"},
+{id:"u1",t:"step",k:"manu",r:1,c:1,n:"1",title:"Solo decisiones y grabaciones",d:"Es lo único que queda a su nombre."},
+{id:"u2",t:"step",k:"team",r:1,c:2,n:"2",title:"Ninguna sin fecha",d:"Y ninguna vencida más de 7 días: se cierra o se cambia la fecha el lunes."},
+{id:"u3",t:"mile",r:1,c:3,lab:"Meta",title:"0 tareas de Manu vencidas hace más de 7 días",text:"Se mira los viernes."}],
+edges:[["t0","t1","h"],["t1","t2","h"],["t2","t3","h"],["t3","t4","h"],["t4","t5","h"],["u0","u1","h"],["u1","u2","h"],["u2","u3","h"]]},
+
+{id:"dec",tab:"Decisiones",chip:"ESTA SEMANA",title:"Las decisiones que le tocan a Manu",meta:"Una sesión de 60 min con Santi, después de la clase y antes del cierre del carrito",color:"var(--p2)",rows:[140,560],
+nodes:[
+{id:"k0",t:"start",r:0,c:0,title:"Bloquean ya"},
+{id:"k1",t:"step",k:"manu",r:0,c:1,n:"1",title:"Las 2 contradicciones de la clase",d:"Antes del 15/12. Las propuestas están en Marketing.",rule:"Urgente: es mañana."},
+{id:"k2",t:"step",k:"manu",r:0,c:2,n:"2",title:"Texto de qué incluye Lite y OS",d:"Recomendación: 1 a 1 cada dos semanas, 45 min. Bloquea contrato, campus y guion."},
+{id:"k3",t:"step",k:"manu",r:0,c:3,n:"3",title:"Capturas de José",d:"Recomendación: sin la palabra «alumno»."},
+{id:"k4",t:"step",k:"manu",r:0,c:4,n:"4",title:"Semana tipo",d:"La de este mapa."},
+{id:"k5",t:"step",k:"manu",r:0,c:5,n:"5",title:"Horas del holding",d:"Recomendación: 6 h en 2 bloques."},
+{id:"m0",t:"start",r:1,c:0,title:"Antes del 31/12"},
+{id:"m1",t:"step",k:"manu",r:1,c:1,n:"6",title:"Quién es el operador",d:"Bloquea cobranzas y semáforo."},
+{id:"m2",t:"step",k:"manu",r:1,c:2,n:"7",title:"Coach nuevo",d:"Recomendación: entra antes del 21/12 para hacer la matriz con José."},
+{id:"m3",t:"step",k:"manu",r:1,c:3,n:"8",title:"Presupuesto para un editor",d:"Recomendación: sí, desde enero."},
+{id:"m4",t:"step",k:"manu",r:1,c:4,n:"9-10",title:"Renovación de OS y pausa de acceso",d:"Pausa: solo para nuevos, con aviso a los actuales."},
+{id:"m5",t:"step",k:"manu",r:1,c:5,n:"11",title:"Oferta de USD 800",d:"Recomendación: postergar hasta que la entrega esté ordenada."}],
+edges:[["k0","k1","h"],["k1","k2","h"],["k2","k3","h"],["k3","k4","h"],["k4","k5","h"],["m0","m1","h"],["m1","m2","h"],["m2","m3","h"],["m3","m4","h"],["m4","m5","h"]]},
+
+{id:"hol",tab:"Holding",chip:"HOLDING",title:"El holding, separado de la consultoría",meta:"Otro negocio, otro tiempo y otra caja",color:"var(--p8)",rows:[140,560,980],
+nodes:[
+{id:"q0",t:"start",r:0,c:0,title:"Reglas"},
+{id:"q1",t:"step",k:"manu",r:0,c:1,n:"1",title:"Tope de horas y caja propia",d:"No se pagan gastos de uno con la caja del otro."},
+{id:"q2",t:"step",k:"team",r:0,c:2,n:"2",title:"No es prueba de la consultoría",d:"Hasta que tenga resultados con números propios."},
+{id:"q3",t:"step",k:"team",r:0,c:3,n:"3",title:"El equipo de Genesis, con acuerdo",d:"Si alguien opera una marca del holding: cuántas horas y quién las paga, por escrito."},
+{id:"q4",t:"alert",r:0,c:4,big:"Hoy",title:"Accesos con cuentas propias",d:"Se compartieron contraseñas por chat y se apagó la verificación en dos pasos. Invitaciones con cuentas propias, esta semana."},
+{id:"w0",t:"start",r:1,c:0,title:"Antes de la segunda marca"},
+{id:"w1",t:"step",k:"manu",r:1,c:1,n:"1",title:"Acuerdo escrito con la primera",d:"Un solo set de números: el reparto cambió entre llamadas."},
+{id:"w2",t:"step",k:"manu",r:1,c:2,n:"2",title:"Quién paga el equipo",d:"Genesis pone equipo antes de cobrar."},
+{id:"w3",t:"step",k:"manu",r:1,c:3,n:"3",title:"Caja y stock mínimos",d:"La primera arrancó sin caja para producir."},
+{id:"w4",t:"step",k:"oper",r:1,c:4,n:"4",title:"Contador y abogado",d:"Estructura legal y fiscal del porcentaje, antes de cobrar."},
+{id:"w5",t:"step",k:"team",r:1,c:5,n:"5",title:"One-pager de capacidad",d:"Santi arma, Manu aprueba.",ex:[{head:"Qué lleva",lines:["Qué hace el holding y qué pone la marca.","Equipo por marca, con rol y horas.","Sistemas propios.","Los 7 pasos del primer mes.","Cuántas marcas se pueden operar hoy y qué falta para la siguiente.","Casos solo con números propios y permiso."]}],rule:"«¿Hay realmente capacidad para sostener una nueva marca? ¿Con cuánta gente la escalás?»"},
+{id:"z0",t:"start",r:2,c:0,title:"Cliente que quiere ser socio"},
+{id:"z1",t:"step",k:"closer",r:2,c:1,n:"1",title:"Se toma el dato",d:"Y se le responde por otro camino, con fecha."},
+{id:"z2",t:"step",k:"manu",r:2,c:2,n:"2",title:"Entra en el bloque del holding",d:"No en el de entrega."},
+{id:"z3",t:"dec",r:2,c:3,title:"¿Cumple los criterios?",d:"Escalabilidad, unit economics, caja y stock, sin claims agresivos.",branches:[["Sí","Otra llamada, otro canal, otro acuerdo."],["No","Sigue en su carril como cualquier cliente."]]},
+{id:"z4",t:"note",r:2,c:4,lab:"Mientras tanto",text:"Si es cliente, sigue en su carril de entrega como cualquier otro."}],
+edges:[["q0","q1","h"],["q1","q2","h"],["q2","q3","h"],["q3","q4","h"],["w0","w1","h"],["w1","w2","h"],["w2","w3","h"],["w3","w4","h"],["w4","w5","h"],["z0","z1","h"],["z1","z2","h"],["z2","z3","h"],["z3","z4","h"]]},
+
+{id:"med",tab:"Medición",chip:"VIERNES",title:"Cómo se mide",meta:"Los viernes, 10 min, Santi con el calendario de Manu",color:"var(--p9)",rows:[140],
+nodes:[
+{id:"n0",t:"start",r:0,c:0,title:"Cada viernes"},
+{id:"n1",t:"step",k:"oper",r:0,c:1,n:"M1",title:"Llamadas internas",d:"2 h o menos por semana."},
+{id:"n2",t:"step",k:"oper",r:0,c:2,n:"M2",title:"Holding",d:"Dentro del tope."},
+{id:"n3",t:"step",k:"oper",r:0,c:3,n:"M3",title:"Entrega Genesis",d:"Las horas de la semana tipo."},
+{id:"n4",t:"step",k:"oper",r:0,c:4,n:"M4",title:"Tareas y decisiones",d:"0 tareas vencidas hace más de 7 días. 0 decisiones con más de 2 semanas."},
+{id:"n5",t:"step",k:"oper",r:0,c:5,n:"M5",title:"Grabaciones fuera del jueves",d:"0."}],
+edges:[["n0","n1","h"],["n1","n2","h"],["n2","n3","h"],["n3","n4","h"],["n4","n5","h"]]}
+];
+const MSG={
+acta:["Acta de la reunión del lunes","Reunión de equipo · [fecha] · [quiénes]\nDecisiones:\n1. [decisión] · quién: [nombre] · para cuándo: [fecha]\n2. …\nQuedó pendiente: [tema] · se decide: [fecha]"],
+pedido:["Pedido de decisión a Manu","Decisión: [en una línea]\nContexto: [3 líneas como máximo]\nOpciones: A) … B) …\nRecomiendo: [A o B], porque [una línea]\nNecesito la respuesta para: [fecha], porque bloquea [qué]"],
+corte:["Corte de un tema ajeno en un 1 a 1","Eso me interesa, pero hoy esta hora es para tu marca. Lo anoto y lo hablamos en otro momento. Volvamos a [compromiso]."],
+datos:["Pedido único de datos a Manu","Manu, para cerrar los guiones y el VSL necesito estos datos, todos juntos. Contestalos en un bloque de mensajes cuando puedas esta semana:\n1. El monto que se cobra el 1 de cada mes (VSL).\n2. El margen real y la captura de la pauta apagada.\n3. El período y las capturas antes y después del caso del cliente.\n4. Las frases y capturas marcadas para confirmar en los guiones.\n5. El día 1 y las semanas por fase para «Por dentro».\n6. Cuando pase: el primer cliente OS con un cobro recurrente.\n7. La ficha única de números con captura: 3.943 suscriptores, 7,2% de bajas, CAC 18 contra 36, 77% de retención. Y una sola cifra de facturación, si la vamos a usar."]
+};
+const CMP=[];
+
+const world=document.getElementById("world"),svg=document.getElementById("edges"),byId={};
+const esc=s=>{const d=document.createElement("div");d.textContent=s==null?"":s;return d.innerHTML};
+const TOP=1000,GX=280,GY=300,PERROW=3;let WW=FW*PERROW+GX*(PERROW-1);
+const head=document.createElement("div");head.className="board-title";
+const card=(c,pt,b,body)=>`<div class="card" style="--oc:${c}"><span class="pt">${esc(pt)}</span><b>${esc(b)}</b>${body}</div>`;
+const ul=a=>`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+head.innerHTML=`<h1>Horas fijas por frente, y el holding con su propio tope</h1><p>El marco <b>Manu y holding</b> del mapa del plan, bajado a tierra. Resuelve P7 (el tiempo de Manu está repartido en cuatro frentes y la consultoría es el menos atendido) y P9 (el holding se mezcla con la consultoría). A Manu no le falta tiempo: le faltan bloques. Todo entra como llamada, sin agenda, y lo que más crece es lo que menos se vende.</p>
+<div class="cards">
+${card("var(--no-ink)","El dato","1/3 de las llamadas va a los clientes",`<p>~20 h en un mes: ~7 con clientes, ~6 con el equipo, ~7 en el holding. Y 13 tareas vencidas a su nombre.</p>`)}
+${card("var(--p6)","La semana","Bloques fijos por frente",`${ul(["Entrega ~6,5 h","Cámara 3 h, el jueves","Equipo 1 h y mensajes","Holding con tope"])}`)}
+${card("var(--p2)","Esta semana","Una sesión de decisiones",`<p>11 decisiones que hoy bloquean contrato, campus, anuncios, cobranzas y el 1/1. Dos son antes de la clase de mañana.</p>`)}
+${card("var(--p8)","Holding","Otro negocio, otra caja",`<p>Acuerdo escrito con la primera marca, quién paga el equipo y accesos seguros antes de la segunda.</p>`)}
+</div>`;
+world.appendChild(head);
+
+const viewable=n=>n.t==="alert"||((n.t==="step"||n.t==="dec")&&!!(n.ex||n.branches||n.rule||n.msg||n.msgs||n.cmp));
+FRAMES.forEach(f=>{
+ const fr=document.createElement("section");fr.className="frame";fr.id=f.id;fr.style.setProperty("--fc",f.color);fr.style.width=FW+"px";
+ fr.innerHTML=`<div class="fhead" data-frame="${f.id}"><span class="fchip">${esc(f.chip)}</span><span class="ftitle">${esc(f.title)}</span><span class="fmeta">${esc(f.meta)}</span></div><div class="fsep"></div><div class="bigname" aria-hidden="true"><b>${esc(f.chip)}</b><span>${esc(f.tab)}</span></div>`;
+ world.appendChild(fr);f.el=fr;
+ f.nodes.forEach(n=>{
+  const info=viewable(n);
+  const el=document.createElement(n.t==="jump"||info?"button":"div");
+  if(el.tagName==="BUTTON")el.type="button";
+  el.className="n "+n.t+((n.t==="step"||n.t==="dec")&&!info?" plain":"");el.id="n-"+n.id;
+  el.style.left=COLS[n.c]+"px";el.style.top=(f.rows[n.r]+(n.below?B:0))+"px";
+  const pill=(n.msg||n.msgs)?`<span class="ver msg">Mensaje para copiar →</span>`:n.ex?`<span class="ver">Ver detalle →</span>`:info?`<span class="ver">Ver más →</span>`:"";
+  if(n.t==="start")el.textContent=n.title;
+  else if(n.t==="step")el.innerHTML=`<div class="tt"><span class="badge k-${n.k}">${KIND[n.k]}</span>${esc(n.n)} · ${esc(n.title)}</div><div class="dd">${esc(n.d)}</div>${pill}`;
+  else if(n.t==="alert")el.innerHTML=`<div class="pid">Alerta del harness</div><div class="big">${esc(n.big)}</div><div class="tt">${esc(n.title)}</div><div class="dd">${esc(n.d)}</div><span class="ver">Qué se hace hoy →</span>`;
+  else if(n.t==="dec")el.innerHTML=`<div>${esc(n.title)}</div>${n.d?`<div class="dd">${esc(n.d)}</div>`:""}${pill}`;
+  else if(n.t==="no")el.innerHTML=`<div>${esc(n.text)}</div><div class="act">${esc(n.act)}</div>`;
+  else if(n.t==="note")el.innerHTML=`<div class="lab">${esc(n.lab)}</div><div>${esc(n.text)}</div>`;
+  else if(n.t==="mile")el.innerHTML=`<div class="lab">${esc(n.lab)}</div><div class="tt">${esc(n.title)}</div><div class="dd">${esc(n.text)}</div>`;
+  else if(n.t==="jump"){const tf=FRAMES.find(x=>x.id===n.go);el.style.setProperty("--fc2",tf.color);el.innerHTML=`<div class="lab">${esc(n.lab)} → ${esc(tf.tab)}</div><div class="dd" style="color:var(--ink)">${esc(n.text)}</div>`}
+  fr.appendChild(el);byId[n.id]={...n,frame:f,el};
+ });
+});
+
+function layout(){
+ FRAMES.forEach(f=>{let m=0;f.nodes.forEach(n=>{const e=byId[n.id].el;m=Math.max(m,e.offsetTop+e.offsetHeight)});f.h=m+56;f.el.style.height=f.h+"px"});
+ const top=Math.max(TOP,head.offsetHeight+160);let y=top;
+ for(let i=0;i<FRAMES.length;i+=PERROW){const row=FRAMES.slice(i,i+PERROW);const rh=Math.max(...row.map(f=>f.h));
+  row.forEach((f,j)=>{f.x=j*(FW+GX);f.y=y;f.el.style.left=f.x+"px";f.el.style.top=y+"px"});y+=rh+GY}
+ world.style.width=WW+"px";world.style.height=y+"px";drawEdges();drawMini();
+}
+function box(id){const n=byId[id],e=n.el;return{x:n.frame.x+e.offsetLeft,y:n.frame.y+e.offsetTop,w:e.offsetWidth,h:e.offsetHeight,f:n.frame}}
+function drawEdges(){
+ const ns="http://www.w3.org/2000/svg";svg.innerHTML="";svg.setAttribute("width",WW);svg.setAttribute("height",world.offsetHeight);
+ const defs=document.createElementNS(ns,"defs");defs.innerHTML=`<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--edge)"/></marker>`;svg.appendChild(defs);
+ const path=(d,dash)=>{const p=document.createElementNS(ns,"path");p.setAttribute("d",d);p.setAttribute("fill","none");p.style.stroke="var(--edge)";p.setAttribute("stroke-width",dash?"1.6":"1.8");if(dash)p.setAttribute("stroke-dasharray","5 5");p.setAttribute("marker-end","url(#ah)");svg.appendChild(p)};
+ const label=(x,y,t,c)=>{const tx=document.createElementNS(ns,"text");tx.setAttribute("x",x);tx.setAttribute("y",y);tx.style.fill=c;tx.setAttribute("font-family","JetBrains Mono, monospace");tx.setAttribute("font-size","11");tx.setAttribute("font-weight","700");tx.textContent=t;svg.appendChild(tx)};
+ FRAMES.forEach(f=>f.edges.forEach(([a,b,type,lab])=>{
+  const A=box(a),Bx=box(b),col=lab&&/^NO/.test(lab)?"var(--no-ink)":"var(--yes)";
+  if(type==="h"){const ay=A.y+Math.min(A.h/2,26),by=Bx.y+Math.min(Bx.h/2,26),x1=A.x+A.w,x2=Bx.x-2,mx=(x1+x2)/2;path(`M${x1} ${ay}H${mx}V${by}H${x2}`);if(lab)label(x1+6,ay-8,lab,col)}
+  else if(type==="d"||type==="n"){const cx=A.x+A.w/2;path(`M${cx} ${A.y+A.h}V${Bx.y-2}`,type==="n");if(lab)label(cx+8,A.y+A.h+22,lab,col)}
+ }));
+}
+
+const vp=document.getElementById("vp"),cam={x:40,y:100,s:.3},MIN=.03,MAX=2.2;
+function apply(){world.style.transform=`translate(${cam.x}px,${cam.y}px) scale(${cam.s})`;let g=22*cam.s;while(g<12)g*=2;vp.style.backgroundSize=`${g}px ${g}px`;vp.style.backgroundPosition=`${cam.x}px ${cam.y}px`;document.getElementById("pct").textContent=Math.round(cam.s*100)+"%";world.classList.toggle("far",cam.s<.2);markTab();updMini()}
+function zoomAt(k,px,py){const ns=Math.min(MAX,Math.max(MIN,cam.s*k)),r=ns/cam.s;cam.x=px-(px-cam.x)*r;cam.y=py-(py-cam.y)*r;cam.s=ns;apply()}
+let anim=null;
+function flyTo(t){if(anim)cancelAnimationFrame(anim);if(matchMedia("(prefers-reduced-motion: reduce)").matches){Object.assign(cam,t);apply();return}
+ const s0={...cam},t0=performance.now();const st=now=>{const p=Math.min(1,(now-t0)/420),e=1-Math.pow(1-p,3);cam.x=s0.x+(t.x-s0.x)*e;cam.y=s0.y+(t.y-s0.y)*e;cam.s=s0.s+(t.s-s0.s)*e;apply();if(p<1)anim=requestAnimationFrame(st)};anim=requestAnimationFrame(st)}
+function panelW(){return innerWidth<=720?0:(document.body.classList.contains("panel-open")?482:0)}
+function fitRect(x,y,w,h,pad){const top=84,W=innerWidth-panelW(),H=innerHeight-top-20;const s=Math.min(MAX,Math.max(MIN,Math.min((W-pad*2)/w,(H-pad)/h)));return{s,x:(W-w*s)/2-x*s,y:top+(H-h*s)/2-y*s}}
+function fitAll(){closePanel();flyTo(fitRect(0,0,WW,world.offsetHeight,40))}
+function goFrame(id){const f=FRAMES.find(x=>x.id===id);flyTo(fitRect(f.x,f.y,FW,f.h,24))}
+
+const pts=new Map();let drag=null,pinch=null;
+vp.addEventListener("pointerdown",e=>{if(e.button>0)return;if(e.pointerType==="mouse")e.preventDefault();pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(pts.size===1)drag={x:e.clientX,y:e.clientY,cx:cam.x,cy:cam.y,moved:false,target:e.target};
+ if(pts.size===2){const[p,q]=[...pts.values()];pinch={d:Math.hypot(p.x-q.x,p.y-q.y),s:cam.s};drag=null}});
+vp.addEventListener("pointermove",e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ if(pinch&&pts.size===2){const[p,q]=[...pts.values()],d=Math.hypot(p.x-q.x,p.y-q.y);zoomAt((pinch.s*d/pinch.d)/cam.s,(p.x+q.x)/2,(p.y+q.y)/2);return}
+ if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+ if(!drag.moved&&Math.hypot(dx,dy)>4){drag.moved=true;vp.classList.add("dragging");try{vp.setPointerCapture(e.pointerId)}catch(_){}}
+ if(drag.moved){cam.x=drag.cx+dx;cam.y=drag.cy+dy;apply()}});
+function endPtr(e){if(!pts.has(e.pointerId))return;pts.delete(e.pointerId);if(pts.size<2)pinch=null;if(drag&&!drag.moved&&e.type==="pointerup")click(drag.target);if(pts.size===0){drag=null;vp.classList.remove("dragging")}}
+vp.addEventListener("pointerup",endPtr);vp.addEventListener("pointercancel",endPtr);
+vp.addEventListener("dblclick",e=>{if(e.target.closest(".n,.fhead"))return;zoomAt(1.8,e.clientX,e.clientY)});
+vp.addEventListener("wheel",e=>{e.preventDefault();zoomAt(Math.exp(-e.deltaY*(e.ctrlKey?.01:.0016)),e.clientX,e.clientY)},{passive:false});
+function click(t){const n=t.closest&&t.closest(".n");if(n){const d=byId[n.id.slice(2)];if(d.t==="jump"){goFrame(d.go);return}if(viewable(d)){openPanel(d.id);return}}
+ const fh=t.closest&&t.closest(".fhead");if(fh)goFrame(fh.dataset.frame)}
+world.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("n")){e.preventDefault();click(e.target)}});
+addEventListener("keydown",e=>{if(e.target.closest&&e.target.closest(".panel"))return;if(e.key==="+"||e.key==="=")zoomAt(1.2,innerWidth/2,innerHeight/2);else if(e.key==="-")zoomAt(1/1.2,innerWidth/2,innerHeight/2);else if(e.key==="Escape")closePanel();
+ else if(active&&(e.key==="ArrowRight"||e.key==="ArrowLeft")){e.preventDefault();stepBy(e.key==="ArrowRight"?1:-1)}});
+document.getElementById("zin").onclick=()=>zoomAt(1.25,innerWidth/2,innerHeight/2);
+document.getElementById("zout").onclick=()=>zoomAt(.8,innerWidth/2,innerHeight/2);
+document.getElementById("zfit").onclick=fitAll;
+
+const tabs=document.getElementById("tabs");
+const tm=document.createElement("button");tm.type="button";tm.className="tab mapa";tm.textContent="Mapa";tm.onclick=fitAll;tabs.appendChild(tm);
+FRAMES.forEach(f=>{const b=document.createElement("button");b.type="button";b.className="tab";b.dataset.f=f.id;b.innerHTML=`<i style="background:${f.color}"></i>${esc(f.tab)}`;b.onclick=()=>goFrame(f.id);tabs.appendChild(b)});
+function markTab(){if(cam.s<.22){tabs.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-current",b.classList.contains("mapa")?"true":"false"));return}
+ const cx=(innerWidth/2-cam.x)/cam.s,cy=(innerHeight/2-cam.y)/cam.s;let cur=FRAMES[0].id,best=1/0;
+ FRAMES.forEach(f=>{if(f.h==null)return;const dx=Math.max(f.x-cx,0,cx-f.x-FW),dy=Math.max(f.y-cy,0,cy-f.y-f.h),d=dx*dx+dy*dy;if(d<best){best=d;cur=f.id}});
+ tabs.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-current",b.dataset.f===cur?"true":"false"))}
+
+const panel=document.getElementById("panel");let active=null;
+const exHtml=ex=>`<div class="exh">${esc(ex.head)}</div><div class="notebox">${ex.lines.map(x=>`<p>${esc(x)}</p>`).join("")}</div>`;
+const msgHtml=k=>`<div class="msgbox"><div class="mh"><span>${esc(MSG[k][0])}</span><button type="button" class="copy" data-k="${k}">Copiar</button></div><div class="mt">${esc(MSG[k][1])}</div></div>`;
+const seqOf=f=>f.nodes.filter(viewable).map(n=>n.id);
+function stepBy(d){const n=byId[active],q=seqOf(n.frame),i=q.indexOf(active)+d;if(i>=0&&i<q.length)openPanel(q[i])}
+function reveal(id){if(innerWidth<=720)return;const b=box(id),aw=innerWidth-482,sx=b.x*cam.s+cam.x,sy=b.y*cam.s+cam.y;
+ if(sx<16||sx+b.w*cam.s>aw-16||sy<90||sy+b.h*cam.s>innerHeight-20){const sc=Math.max(cam.s,.6);flyTo({s:sc,x:aw/2-(b.x+b.w/2)*sc,y:innerHeight/2-(b.y+b.h/2)*sc})}}
+function openPanel(id){const n=byId[id];if(active)byId[active].el.classList.remove("active");active=id;n.el.classList.add("active");
+ const pf=document.getElementById("pfase");pf.textContent=`${n.frame.chip} · ${n.frame.tab}`;pf.style.color=n.frame.color;
+ document.getElementById("ptitle").textContent=n.t==="step"?`${n.n} · ${n.title}`:n.t==="alert"?`${n.big} · ${n.title}`:n.title;
+ let h=`<div>${n.t==="dec"?`<span class="pill mid">Decisión</span>`:n.t==="alert"?`<span class="pill no">Urgente</span>`:`<span class="badge k-${n.k}">${KIND[n.k]}</span>`}</div>`;
+ if(n.d)h+=`<section><h3>${n.t==="dec"?"Contexto":n.t==="alert"?"Qué pasa":"Qué se hace"}</h3><p>${esc(n.d)}</p></section>`;
+ if(n.branches)h+=`<section><h3>Salidas</h3>${n.branches.map(([a,b],i)=>`<div class="br"><span class="pill${i===1?" no":i===2?" mid":""}">${esc(a)}</span><span>${esc(b)}</span></div>`).join("")}</section>`;
+ const ms=n.msgs||(n.msg?[n.msg]:[]);if(ms.length)h+=`<section><h3>${ms.length>1?"Mensajes":"Mensaje"}</h3>${ms.map(msgHtml).join("")}</section>`;
+ if(n.cmp)h+=`<section><h3>Se decía → se dice</h3><div class="cmp">${n.cmp.map(i=>`<div><s>${esc(CMP[i][0])}</s><b>${esc(CMP[i][1])}</b><span>${esc(CMP[i][2])}</span></div>`).join("")}</div></section>`;
+ if(n.ex){const tb=n.ex.length>1?`<div class="extabs">${n.ex.map((x,i)=>`<button type="button" class="extab" data-t="${i}" aria-selected="${i===0}">${esc(x.head)}</button>`).join("")}</div>`:"";h+=`<section><h3>Detalle</h3>${tb}<div id="exslot">${exHtml(n.ex[0])}</div></section>`}
+ if(n.rule)h+=`<section><h3>Ojo</h3><div class="rule">${esc(n.rule)}</div></section>`;
+ const g=n.go||n.go2;if(g){const tf=FRAMES.find(x=>x.id===g);h+=`<section><button type="button" class="copy" data-go="${g}">Ir a ${esc(tf.tab)} →</button></section>`}
+ const body=document.getElementById("pbody");body.innerHTML=h;body.scrollTop=0;
+ body.querySelectorAll(".extab").forEach(t=>t.addEventListener("click",()=>{body.querySelectorAll(".extab").forEach(x=>x.setAttribute("aria-selected",x===t?"true":"false"));document.getElementById("exslot").innerHTML=exHtml(n.ex[+t.dataset.t])}));
+ body.querySelectorAll("[data-k]").forEach(b=>b.addEventListener("click",()=>{const txt=MSG[b.dataset.k][1];
+  const ok=()=>{b.textContent="Copiado";b.classList.add("ok");setTimeout(()=>{b.textContent="Copiar";b.classList.remove("ok")},1600)};
+  const fail=()=>{b.textContent="Seleccioná el texto";const r=document.createRange();r.selectNodeContents(b.closest(".msgbox").querySelector(".mt"));const s=getSelection();s.removeAllRanges();s.addRange(r)};
+  try{navigator.clipboard.writeText(txt).then(ok,fail)}catch(_){fail()}}));
+ body.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{closePanel();goFrame(b.dataset.go)});
+ const q=seqOf(n.frame),i=q.indexOf(id);document.getElementById("ppos").textContent=`${i+1} de ${q.length} en este marco`;
+ document.getElementById("pprev").disabled=i<=0;document.getElementById("pnext").disabled=i>=q.length-1;
+ panel.hidden=false;document.body.classList.add("panel-open");reveal(id)}
+function closePanel(){panel.hidden=true;document.body.classList.remove("panel-open");if(active){byId[active].el.classList.remove("active");active=null}}
+document.getElementById("pprev").onclick=()=>stepBy(-1);document.getElementById("pnext").onclick=()=>stepBy(1);document.getElementById("pclose").onclick=closePanel;
+panel.addEventListener("pointerdown",e=>e.stopPropagation());panel.addEventListener("wheel",e=>e.stopPropagation(),{passive:true});
+
+const mmEl=document.getElementById("mm");let mmSc=1;
+function drawMini(){mmSc=216/WW;mmEl.style.height=Math.max(40,world.offsetHeight*mmSc)+"px";mmEl.innerHTML=FRAMES.map(f=>`<div class="mf" style="left:${f.x*mmSc}px;top:${f.y*mmSc}px;width:${FW*mmSc}px;height:${f.h*mmSc}px;background:${f.color}"></div>`).join("")+`<div class="vw" id="mmv"></div>`;updMini()}
+function updMini(){const v=document.getElementById("mmv");if(!v)return;v.style.left=(-cam.x/cam.s)*mmSc+"px";v.style.top=(-cam.y/cam.s)*mmSc+"px";v.style.width=(innerWidth/cam.s)*mmSc+"px";v.style.height=(innerHeight/cam.s)*mmSc+"px"}
+let mmDown=false;const mmMove=e=>{const r=mmEl.getBoundingClientRect();cam.x=innerWidth/2-((e.clientX-r.left)/mmSc)*cam.s;cam.y=innerHeight/2-((e.clientY-r.top)/mmSc)*cam.s;apply()};
+mmEl.addEventListener("pointerdown",e=>{mmDown=true;try{mmEl.setPointerCapture(e.pointerId)}catch(_){}mmMove(e)});mmEl.addEventListener("pointermove",e=>{if(mmDown)mmMove(e)});mmEl.addEventListener("pointerup",()=>{mmDown=false});
+
+const tb=document.getElementById("themebtn");
+const isDark=()=>{const t=document.documentElement.getAttribute("data-theme");return t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches};
+function syncTheme(){if(!document.documentElement.getAttribute("data-theme")&&matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.setAttribute("data-theme","dark");document.getElementById("themelab").textContent=isDark()?"Modo claro":"Modo oscuro"}
+try{const s=localStorage.getItem("mapa-plan-tema");if(s==="dark"||s==="light")document.documentElement.setAttribute("data-theme",s)}catch(_){}
+tb.addEventListener("click",()=>{const nx=isDark()?"light":"dark";document.documentElement.setAttribute("data-theme",nx);try{localStorage.setItem("mapa-plan-tema",nx)}catch(_){}syncTheme()});
+syncTheme();
+
+function boot(){layout();const f=FRAMES[0];const t=innerWidth<=720?{s:.4,x:12,y:130}:fitRect(0,0,WW,f.y+f.h,40);Object.assign(cam,t);apply()}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(boot);else boot();
+{const h=document.querySelector(".hint");let t=null;const hide=()=>{if(t)return;t=setTimeout(()=>h.classList.add("gone"),2500)};["wheel","pointerdown","keydown"].forEach(ev=>addEventListener(ev,hide,{once:true,passive:true}))}
+addEventListener("resize",()=>{layout();apply()});
+}
+</script>
+</body></html>
