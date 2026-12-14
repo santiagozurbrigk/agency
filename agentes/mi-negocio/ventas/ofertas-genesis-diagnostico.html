@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ofertas de Génesis</title>
+<meta name="claude:search" content="Diagnóstico de las ofertas de una consultoría de ecommerce contra los criterios de un curso de ofertas: en qué nivel está cada oferta, sus puntos débiles y una tabla única propuesta con para quién, promesa con plazo, soluciones, precio, garantía y estado. Página tipo informe en negro, hueso y naranja, con escalera de niveles, tarjetas por oferta y lista de decisiones pendientes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#F7F5F2,#0A0807);--ink:light-dark(#1A1612,#F3EEE8);--soft:light-dark(#5f5852,#B3ACA6);
+--line:light-dark(#e2dcd5,#2a2420);--card:light-dark(#fff,#15110e);--or:#E8823A;--orx:light-dark(#D9661E,#E8823A);
+--hero:#0A0807;--heroink:#F3EEE8;--ok:light-dark(#1f8a52,#4FD08A);--bad:light-dark(#c0392b,#ff7a6b);--mid:light-dark(#b26a00,#f0b44a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "DM Sans",-apple-system,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+h1,h2,h3{line-height:1.08;margin:0 0 .4em;font-weight:700;letter-spacing:-.01em}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:20px}
+p{margin:0 0 .8em;max-width:70ch}
+.hero{background:var(--hero);color:var(--heroink)}
+.hero .lede{font-size:clamp(17px,2vw,20px);color:#d8d0c8;max-width:62ch}
+.hero .meta{color:#9c948d;font-size:14px;margin-top:14px}
+.nav{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;padding:12px max(5vw,16px);background:var(--bg);border-bottom:1px solid var(--line)}
+.nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;padding:8px 14px;border-radius:999px;border:1px solid var(--line)}
+.nav a:hover,.nav a:focus-visible{border-color:var(--or);outline:none}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(20px,3vw,44px);align-items:start;margin-top:26px}
+/* ladder */
+.lad{display:grid;gap:8px}
+.step{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:center}
+.step .lv{font-size:14px;color:#9c948d;text-align:right}
+.bar{border-radius:10px;padding:12px 14px;background:#1d1815;border:1px solid #2e2723;position:relative}
+.bar b{display:block;font-size:15.5px}.bar span{font-size:14px;color:#b3aca6}
+.bar.got{background:#24331f;border-color:#3c5a33}.bar.half{background:#3a2a17;border-color:#6b4a22}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.tag{font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--or);color:#170B03}
+.tag.l{background:#F3EEE8}
+.mech{margin-top:18px;padding:16px 18px;border-radius:12px;background:var(--or);color:#170B03}
+.mech b{font-size:18px}
+/* offers */
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:14px;margin-top:22px}
+.off{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.off.main{background:var(--hero);color:var(--heroink);border-color:var(--or)}
+.off.main dt{color:#9c948d}.off.main .st{background:#2a1c10;color:#f3b27a}
+.off.pause{opacity:.82}
+.off h3{margin:0;font-size:24px}
+.off .price{font-size:30px;font-weight:700;line-height:1}
+.off .price small{font-size:14px;font-weight:500;display:block;margin-top:6px;opacity:.75;line-height:1.35}
+.off dl{margin:0;display:grid;gap:10px}
+.off dt{font-size:13px;color:var(--soft);font-weight:600}
+.off dd{margin:2px 0 0;font-size:15.5px}
+.off ul{margin:4px 0 0;padding-left:18px}.off li{margin-bottom:3px}
+.st{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:light-dark(#fbe7d8,#2a1c10);color:var(--orx)}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--soft);margin-top:10px}
+.key i{font-style:normal;font-weight:700;color:var(--orx)}
+.note{margin-top:18px;padding:14px 16px;border-left:3px solid var(--or);background:var(--card);border-radius:0 10px 10px 0;font-size:15.5px}
+/* weaknesses */
+.weak{display:grid;gap:10px;margin-top:20px}
+.w{display:grid;grid-template-columns:44px minmax(0,1fr) 120px;gap:14px;align-items:start;padding:14px 0;border-top:1px solid var(--line)}
+.w .n{font-size:28px;font-weight:700;color:var(--orx);line-height:1}
+.w h3{font-size:18px;margin-bottom:4px}.w p{font-size:15.5px;color:var(--soft);margin:0}
+.w .rule{font-size:14px;margin-top:6px;color:var(--ink)}
+.sev{font-size:13px;font-weight:700;text-align:right}
+.sev .m{height:8px;border-radius:4px;background:var(--line);margin-top:6px;overflow:hidden}
+.sev .m div{height:100%;background:var(--or)}
+@media(max-width:600px){.w{grid-template-columns:34px minmax(0,1fr)}.sev{grid-column:2;text-align:left}.sev .m{max-width:140px}.step{grid-template-columns:76px minmax(0,1fr)}}
+/* score */
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin-top:18px;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--soft);font-weight:600}
+.g{color:var(--ok);font-weight:600}.r{color:var(--bad);font-weight:600}.y{color:var(--mid);font-weight:600}
+/* lists */
+.chk{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+.chk li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.chk li::before{content:"";width:18px;height:18px;border:2px solid var(--or);border-radius:5px;margin-top:3px}
+.who{font-size:13px;font-weight:600;color:var(--orx)}
+.foot{font-size:14px;color:var(--soft)}
+.strong{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:16px}
+.strong div{padding:14px 16px;border-radius:12px;background:light-dark(#e9f4ec,#122016);border:1px solid light-dark(#cfe5d6,#1f3a27)}
+.strong b{display:block;margin-bottom:4px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.bar{transition:transform .2s}.bar:hover{transform:translateX(3px)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band hero">
+<div class="in">
+<h1>El mejor mecanismo del mercado, envuelto en una oferta de nivel&nbsp;1</h1>
+<p class="lede">Las ofertas de Génesis contrastadas con el curso de ofertas de Fran Doglio. La suscripción nos saca de la comparación por precio; todo lo que va arriba del mecanismo (plazo, garantía, prueba, precio, entrega) todavía no está al nivel de un ticket de USD 5.000.</p>
+
+<div class="grid2">
+<div>
+<div class="lad" aria-label="Los 4 niveles de una oferta según Doglio">
+<div class="step"><div class="lv">Nivel 4</div><div class="bar half"><b>+ Personalización e implicación visible</b><span>Se promete «1 a 1» y «me meto en tu tienda»; se entrega en grupales sin estructura</span></div></div>
+<div class="step"><div class="lv">Nivel 3</div><div class="bar"><b>+ Garantía</b><span>No hay: «sin garantía, no se ofrece ni se menciona»</span></div></div>
+<div class="step"><div class="lv">Nivel 2</div><div class="bar"><b>+ Plazo</b><span>No hay: «velocidad, no plazo»</span></div></div>
+<div class="step"><div class="lv">Nivel 1</div><div class="bar got"><b>Un resultado</b><span>«+$100M al mes con modelo de suscripción»</span>
+<div class="tags"><span class="tag">Genesis OS</span><span class="tag l">Genesis Lite, a medias</span></div></div></div>
+</div>
+</div>
+<div>
+<div class="mech"><b>Lo que ya está bien:</b> el mecanismo. Nadie en Argentina vende suscripción y Manu tiene su propio panel: 3.943 suscriptores, 7,2% de bajas. Es el caso de Doglio de «apps con IA en vez de PDFs»: el mismo mercado, otro mecanismo.</div>
+<p class="meta">Base 16 del repo · 14/12/2026, un día antes de la clase del 15/12. Fuentes: CONTEXTO, bases 08 y 15, análisis de 23 llamadas, narrativa de la clase del 15/12.</p>
+</div>
+</div>
+</div>
+</header>
+
+<nav class="nav" aria-label="Secciones">
+<a href="#tabla">Tabla de ofertas</a><a href="#debiles">Puntos débiles</a><a href="#puntaje">Puntaje</a><a href="#manana">Para mañana</a><a href="#decidir">Decisiones</a>
+</nav>
+
+<section class="band" id="tabla">
+<div class="in">
+<h2>Tabla única de ofertas</h2>
+<p>Una sola fuente para el closer, el deck y el campus. Hoy esto está repartido en diez archivos que se contradicen (cinco precios, 3 o 4 meses, DFY o DWY, «1 a 1 ilimitado» o «chequeo semanal»). Cada oferta: un cliente, un problema y una promesa con plazo.</p>
+<div class="key"><span><i>Vigente</i>: lo que dice CONTEXTO hoy</span><span><i>Propuesta</i>: sale del diagnóstico, falta que Manu y Santi lo aprueben</span></div>
+
+<div class="offers" id="offers"></div>
+
+<div class="note"><b>El paso a paso técnico queda afuera de esta página.</b> El roadmap que hace el cliente adentro hasta tener la suscripción instalada (tienda, cobro recurrente, secuencias, retención) se arma en el Claude conectado al cerebro de Genesis. Acá solo va lo que el lead ve antes de comprar: para quién, qué promesa, qué problema resuelve y cuánto sale.</div>
+</div>
+</section>
+
+<section class="band" id="debiles" style="background:var(--card)">
+<div class="in">
+<h2>Los 7 puntos débiles, por impacto</h2>
+<p>Cada uno con la regla del video que rompe.</p>
+<div class="weak" id="weak"></div>
+
+<h3 style="margin-top:34px">Lo que ya está fuerte y no hay que tocar</h3>
+<div class="strong">
+<div><b>Mecanismo</b>Suscripción: nadie más entra por el modelo de negocio. OS deja de ser un producto más.</div>
+<div><b>Historia del cliente</b>Qué probó, qué le falló y el enemigo en común: el mentor que dice «venís bien», el winner que se copia, renovar creativos.</div>
+<div><b>Deseo canalizado</b>La narrativa del 15/12 abre con lo que el lead cree que necesita y sale de 34 respuestas de onboarding y 23 llamadas, no de la cabeza.</div>
+<div><b>Fecha de cierre</b>Carrito real hasta el viernes 18 a las 23:59, y se cumple.</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="puntaje">
+<div class="in">
+<h2>OS tiene el mecanismo; Lite es la que más se vende y la más débil</h2>
+<p>Lite le vende lo mismo que los competidores de nivel 1 y 2 y se vende con la clase de OS. La de USD 800 no conviene lanzarla hasta que la entrega de Lite funcione.</p>
+<div class="scroll">
+<table class="stack">
+<thead><tr><th>Criterio de Doglio</th><th>Genesis OS</th><th>Genesis Lite</th><th>Oferta USD 800</th></tr></thead>
+<tbody id="score"></tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="band" id="manana" style="background:var(--card)">
+<div class="in">
+<h2>Para la clase de mañana, lo mínimo para no sumar problemas</h2>
+<p>No da para rehacer la oferta en un día. Esto sí:</p>
+<ul class="chk" id="manana-list"></ul>
+</div>
+</section>
+
+<section class="band" id="decidir">
+<div class="in">
+<h2>Qué cambiar, en orden</h2>
+<p>Primero la oferta y la entrega, después la adquisición. Doglio: «antes de acelerar, fijate que tu oferta aguante». Hoy hay una clase cada 4 semanas (19/10, 17/11, 15/12) con la entrega desbordada.</p>
+<ul class="chk" id="orden"></ul>
+<p class="foot" style="margin-top:22px">Detalle completo, con la fuente de cada dato: <code>mi-negocio/bases/16-diagnostico-oferta-doglio.md</code>.</p>
+</div>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const offers=[
+{n:'Genesis Lite',cls:'',st:'Vigente: se ofrece solo en la llamada',price:'USD 2.000',pay:'Vigente: 2 × USD 1.100. Propuesta: sumar parte por resultado al validar',
+who:'Arranca o vende sin un producto validado (18 de 21 clientes entraron así). Le vendés al dolor: poca caja, mucha urgencia.',
+prom:'Propuesta: «Tu producto validado y rentable en 8 semanas». Criterio de Manu: vende y es rentable sosteniendo unos USD 60 por día durante 3 días.',
+sol:['«Testeo a ciegas» → el framework de testeo por concepto','«Me bajan la cuenta» → cuenta y fanpage calientes, con cuenta de respaldo','«No sé qué producto lanzar» → el filtro de producto antes de testear','«Nadie me dice qué haría» → una grupal semanal con agenda y respuesta por escrito en menos de 24 h'],
+win:'Más rápido: 8 semanas contra meses de testeo.',
+gar:'Propuesta: condicional. Si hacés los testeos del plan y no validás en 8 semanas, seguimos con vos hasta validar.',
+next:'Al validar, se le ofrece pasar a OS.'},
+{n:'Genesis OS',cls:'main',st:'Vigente, con cambios propuestos',price:'USD 5.000',pay:'Vigente: USD 5.000 contado o 2 pagos. Propuesta a testear: USD 8.000 = 4.000 para arrancar + 4.000 al primer cobro recurrente',
+who:'Ya vende un consumible con recompra y tiene caja. Le vendés al deseo: «saber cuánto entra el mes que viene». Es el segmento de oro: plata y urgencia.',
+prom:'Propuesta: «Tu suscripción instalada al lado de la compra única en 45 días, sin frenar lo que hoy vendés». El «+$100M al mes» queda como el destino, no como plazo.',
+sol:['«Ya pagué a alguien que no se metió en mis números» → diagnóstico de tus números en la semana 1: margen, CPA y techo con suscripción','«No sé armarla sin romper lo que vende» → suscripción instalada con las secuencias de la marca de Manu','«Se suscriben y se dan de baja» → portal anti-baja y playbook de los cobros 1 a 3','«Decime qué harías vos» → 1 a 1 con Manu con frecuencia fija y revisión semanal de tus números'],
+win:'Más seguro: «sin frenar lo que hoy vendés» y «si Meta te baja la cuenta, los suscriptores se siguen cobrando».',
+gar:'Propuesta: condicional. Si asistís a los 1 a 1, cargás tus números cada semana y lanzás con las plantillas antes del día 45, y no tenés tus primeros suscriptores activos, te devolvemos el dinero. Solo en la clase y en la llamada, nunca en los anuncios.',
+next:'Siguiente problema, ya incluido: la operación para cobrar todos los meses (stock, logística, tablero).'},
+{n:'Operamos tu marca',cls:'',st:'Propuesta: la versión 5 veces más cara',price:'Fijo + % de la ganancia',pay:'Monto y porcentaje a definir. En la primera marca, el reparto cambió entre llamadas: fijar una sola versión por escrito',
+who:'Marca que factura fuerte y no tiene quién opere: «quiero un socio, no un curso». Hoy aparece por accidente en las llamadas.',
+prom:'Socio, no consultor: Genesis pone la operación, el equipo, los sistemas y la logística; la marca pone el producto y el stock.',
+sol:['«No tengo equipo» → el equipo operativo de Genesis','«No tengo sistemas» → panel de finanzas y stock, fábrica de anuncios con IA, bandeja de atención','«No quiero aprender, quiero que funcione» → hecho por vos'],
+win:'Más fácil: lo hacemos nosotros.',
+gar:'A definir con la primera marca.',
+next:'Cupo de 1 o 2 por trimestre, con aplicación aparte. Solo cuando el acuerdo con la primera marca esté por escrito (base 15).'},
+{n:'Oferta USD 800',cls:'pause',st:'En pausa',price:'USD 800',pay:'Sin definir',
+who:'El que arranca de cero y no puede pagar Lite. Sin avatar ni contenido definido.',
+prom:'Sin definir. Lo que se habló: curso grabado con los SOPs más los sistemas de IA, sin llamadas.',
+sol:[],win:'—',gar:'—',
+next:'No lanzar hasta que la entrega de Lite funcione. Hoy frena al equipo de marketing.'}
+];
+
+document.getElementById('offers').innerHTML=offers.map(o=>`
+<article class="off ${o.cls}">
+<div><span class="st">${esc(o.st)}</span></div>
+<h3>${esc(o.n)}</h3>
+<div class="price">${esc(o.price)}<small>${esc(o.pay)}</small></div>
+<dl>
+<div><dt>Para quién</dt><dd>${esc(o.who)}</dd></div>
+<div><dt>Promesa</dt><dd>${esc(o.prom)}</dd></div>
+${o.sol.length?`<div><dt>Problema que dice → lo que le damos</dt><dd><ul>${o.sol.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></dd></div>`:''}
+<div><dt>Le gana a la competencia por</dt><dd>${esc(o.win)}</dd></div>
+<div><dt>Garantía</dt><dd>${esc(o.gar)}</dd></div>
+<div><dt>Después</dt><dd>${esc(o.next)}</dd></div>
+</dl>
+</article>`).join('');
+
+const weak=[
+{t:'Se vende un producto y se entrega otro',p:'La clase vende suscripción, pero solo 3 de 21 tenían una marca andando al entrar. OS se entrega en grupales compartidas con Lite; un cliente OS lo reclamó y Manu le dio la razón. Dos coaches que se contradicen.',r:'«Mismo cliente, mismo problema, misma solución» · la cinta transportadora',s:'Crítica',v:100},
+{t:'Oferta de nivel 1 de 4',p:'Hay resultado, pero no plazo ni garantía, y la personalización que se promete no se cumple. El plazo ya existe en la base 15 (día 45 para OS, 8 semanas para Lite) y no se usa.',r:'Resultado + plazo + garantía + personalización',s:'Crítica',v:100},
+{t:'Sin garantía, por decisión',p:'Desde septiembre hay dos opciones sin decidir (devolución si la auditoría no cierra, o seguir sin cobrar). Doglio recomienda la condicional: si cumplís las condiciones y no llegás, te devuelvo todo.',r:'«Tu cliente no duda de vos, duda de que le funcione a él»',s:'Alta',v:75},
+{t:'Ninguna prueba social se parece al lead',p:'El único caso con suscripción es el de Manu. Herbora no usa suscripción. Los dashboards de alumnos no tienen nombre ni historia. «+$3 B generados para clientes» no tiene fuente.',r:'Casos parecidos al lead, con detalles específicos, entre que aplica y tiene la llamada',s:'Alta',v:75},
+{t:'Cinco precios, todos fijos y ninguno testeado',p:'4.000, 5.000, 6.000, «−USD 3.000 de descuento» y un «bonus de USD 1.000». Todo se paga fijo y hay USD 7.000 a 8.000 en cuotas impagas. No existe un escalón 5 veces más caro.',r:'10 llamadas por precio · parte fija + parte por resultado · versión 5 veces más cara',s:'Alta',v:75},
+{t:'Se venden entregables, no soluciones',p:'OS lista más de 12 renglones, más 4 grupales, chat, campus, agentes, CRM, Puentify y bonus. Y se contradice: «chequeo semanal» o «1 a 1 ilimitado».',r:'«Lo que no resuelve un problema, eliminalo»',s:'Media',v:50},
+{t:'No gana en rápido, seguro ni fácil',p:'OS tiene el ángulo de «más seguro» («sin frenar lo que hoy vendés») pero no lo usa como diferencial ni lo respalda. Lite no promete ninguna de las tres con un número.',r:'«Sí o sí tenés que ganar en una de estas tres»',s:'Media',v:50}
+];
+document.getElementById('weak').innerHTML=weak.map((w,i)=>`
+<div class="w"><div class="n">${i+1}</div>
+<div><h3>${esc(w.t)}</h3><p>${esc(w.p)}</p><div class="rule">Regla: ${esc(w.r)}</div></div>
+<div class="sev">${esc(w.s)}<div class="m"><div style="width:${w.v}%"></div></div></div></div>`).join('');
+
+const sc=[
+['Diferenciación por mecanismo',['g','Fuerte'],['r','Débil: es lo mismo que la competencia'],['','Sin definir']],
+['Se vende en frío',['y','Media: cierra Manu'],['y','Media: la vende la clase de OS'],['','—']],
+['Resultado + plazo',['y','Resultado sí, plazo no'],['r','Ninguno por escrito'],['','—']],
+['Garantía',['r','No'],['r','No'],['','—']],
+['Prueba social parecida al lead',['r','No: solo Manu'],['y','A medias: dashboards sin historia'],['','—']],
+['Un cliente, un problema',['r','No: entrega compartida con Lite'],['r','No: mezcla perfiles'],['','—']],
+['Soluciones, no entregables',['r','No: más de 12 renglones'],['r','No escrito'],['','—']],
+['Rápido, seguro o fácil',['y','«Seguro», sin decirlo'],['r','Ninguno'],['','—']],
+['Precio validado y con parte por resultado',['r','No y no'],['r','No y no'],['','—']],
+['Escala sin Manu',['r','No'],['r','No'],['','—']]
+];
+document.getElementById('score').innerHTML=sc.map(r=>`<tr><td>${esc(r[0])}</td>${r.slice(1).map(c=>`<td class="${c[0]}">${esc(c[1])}</td>`).join('')}</tr>`).join('');
+
+const man=[
+['Un solo precio por oferta en el deck y en el closer. Decidir si el bonus de USD 1.000 se suma al «−USD 3.000» que sigue en la página de oferta.','Santi, hoy'],
+['No prometer «suscripción desde tu primer producto». En las llamadas Manu pide la marca validada primero: decirlo como camino, «primero validamos, después la pasamos a suscripción».','Manu y Santi'],
+['No nombrar regalos que no estén confirmados: el agente filtro de productos y el sistema que renueva creativos.','Manu'],
+['No decir «personalizado» ni «1 a 1 ilimitado» sin la frecuencia escrita.','Closer'],
+['Que el closer sepa a qué carril va cada lead (Validar o Suscripción) antes de presentar el precio.','Closer']
+];
+document.getElementById('manana-list').innerHTML=man.map(m=>`<li><div>${esc(m[0])}<div class="who">${esc(m[1])}</div></div></li>`).join('');
+
+const ord=[
+['Aprobar esta tabla de ofertas como la única fuente, y pasarla a un Google Sheets para el closer.','Manu y Santi'],
+['Separar Lite y OS también en el marketing, cada una con su promesa con plazo.','Santi'],
+['Cumplir lo prometido antes de sumar nada: frecuencia del 1 a 1 de OS por escrito, SOPs grabados, contactos y documentos que se prometieron (base 15).','Manu'],
+['Garantía condicional para OS, en la clase y en la llamada.','Manu y Santi'],
+['Testear el precio: 10 llamadas con OS a 5.000 fijo y 10 con 4.000 + 4.000 al primer cobro recurrente. Gana el que deja más cash por llamada.','Closer'],
+['Primer caso de un cliente con suscripción, contado con detalle, y un video de caso parecido entre la aplicación y la llamada.','Manu y marketing'],
+['Ofrecer «Operamos tu marca» cuando el acuerdo con la primera marca esté escrito.','Manu'],
+['Recién después: acelerar la adquisición o lanzar la oferta de USD 800.','Manu y Santi']
+];
+document.getElementById('orden').innerHTML=ord.map(m=>`<li><div>${esc(m[0])}<div class="who">${esc(m[1])}</div></div></li>`).join('');
+}
+</script>
+</body>
+</html>
