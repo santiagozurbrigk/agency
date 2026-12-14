@@ -10,6 +10,8 @@ Para **el que recién arranca o quiere arrancar en e-commerce**: todavía no lar
 
 ---
 
+> **Ajuste del 14/12 (base 15).** Antes de usar este guion leé [`../ventas-base-15.md`](../ventas-base-15.md). La Mentoría hoy es **Genesis Lite, carril Validar**. Manda sobre lo de abajo en tres cosas: (1) se califica **por etapa además de por capital** (§1); (2) **qué incluye Lite se dice con el texto único de su §2** (plan de 8 semanas, SOPs en video, una grupal Validar por semana con agenda, soporte por escrito en menos de 24 h hábiles y pase a OS al validar), no con la lista de abajo; (3) **ninguna llamada termina sin fecha o sin un «no»** (§3). José deja de ser coach el 1/1: no se lo nombra como parte de la entrega.
+
 ## Antes de la llamada
 
 **Tené abierto:** el formulario, tu tablero de Scalify o de la tienda (para mostrar el día malo y el bueno), los casos de la mentoría con captura, y el link de pago o el alias para la seña.
@@ -24,12 +26,12 @@ Para **el que recién arranca o quiere arrancar en e-commerce**: todavía no lar
 
 | | |
 | --- | --- |
-| Programa | **Mentoría** · 3 meses · grupal + chat 1 a 1 · la implementás vos, con nosotros al lado |
-| Equipo | Manu y José. Nadie más |
+| Programa | **Genesis Lite** · carril Validar · plan de 8 semanas · la implementás vos, con nosotros al lado · qué incluye: el texto único de [`../ventas-base-15.md`](../ventas-base-15.md) §2 |
+| Equipo | Manu y el coach del carril Validar |
 | Precio | **USD 2.000** contado · 2 cuotas de USD 1.100 |
 | Seña | USD 200 a 400 para entrar ya: acceso inmediato al Discord y a las grupales; el resto en una fecha acordada `[CONFIRMAR monto fijo de la seña: en las llamadas se pidió 300 y 200]` |
 
-**Lo que incluye** (lo que José describió en las llamadas, `[CONFIRMAR que todo esté vigente]`):
+**Lo que incluye** (lo que José describía en las llamadas; **reemplazado por la §2 de `../ventas-base-15.md`**. Lo de abajo que no esté ahí no se promete hasta que Manu lo confirme):
 
 - **Acompañamiento:** 3 llamadas grupales por semana (con Manu y con José), chat 1 a 1 directo y Loom para resolver en el momento.
 - **Selección de producto con semáforo:** anotás los productos que encontraste y José te dice cuáles sí y cuáles no antes de que gastes en testear.
@@ -227,7 +229,7 @@ Sin detalle técnico. Todo atado a sus dolores.
 | Si te dijo… | Mostrás… | Y lo atás así |
 | --- | --- | --- |
 | «Testeé 40 productos y no pegó ninguno» / «no sé qué producto elegir» | El semáforo de producto | «Vos me dijiste que [X]. Acá antes de testear me pasás los productos y te digo cuál sí y cuál no. No volvés a quemar plata en 8 para encontrar 2.» |
-| «Mi mentor no me contestaba» / «necesito que alguien me diga qué haría» | Chat 1 a 1 + Loom + 3 grupales por semana | «Me dijiste que [X]. Si a las 11 de la mañana no sabés si apagar o renovar, me mandás un Loom y en 20 minutos tenés la respuesta.» |
+| «Mi mentor no me contestaba» / «necesito que alguien me diga qué haría» | Soporte por escrito en menos de 24 h hábiles + grupal Validar semanal + los SOPs en video | «Me dijiste que [X]. Si no sabés si apagar o renovar, tenés el SOP con el criterio de Manu para verlo en el momento, y si no alcanza, lo escribís y en menos de 24 horas hábiles tenés la respuesta.» |
 | «No entiendo Meta» / «no sé leer las métricas» | Grupales donde se muestran las cuentas reales | «Te muestro mis campañas, cómo las armo y por qué, incluido el día que me sale mal.» |
 | «Estoy solo con esto» / «no tengo con quién hablarlo» | La comunidad chica y la juntada mensual | «Somos 14. Te juntás una vez por mes con gente que empuja para el mismo lado.» |
 | «No tengo tiempo» / «estudio y laburo» | Los sistemas e IA + el depósito sin mínimo | «Con 3 horas por día y los sistemas te alcanza. Y si no podés despachar, el depósito te despacha desde la primera venta.» |

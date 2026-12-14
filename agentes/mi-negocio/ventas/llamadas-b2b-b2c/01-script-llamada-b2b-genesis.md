@@ -10,6 +10,8 @@ Para el **dueño de un e-commerce que ya vende** y quiere escalar a +100M/mes pa
 
 ---
 
+> **Ajuste del 14/12 (base 15).** Antes de usar este guion leé [`../ventas-base-15.md`](../ventas-base-15.md). Manda sobre lo de abajo en tres cosas: (1) se califica **por etapa además de por capital** con las 6 preguntas de su §1, y OS se vende solo al que ya tiene un producto validado, con recompra, caja y en regla; (2) **qué incluye OS se dice con el texto único de su §2**, las mismas palabras que el contrato y el campus (sin «personalizado», sin «chat 1 a 1 con José», sin «sesiones con Manu cuando las pidas»); (3) **ninguna llamada termina sin fecha o sin un «no»**, y no se ofrece nada que no esté escrito (§3). Lead grande (más de USD 500/día en Meta): va con Manu (§5).
+
 ## Antes de la llamada
 
 **Tené abierto:** el formulario del lead, la presentación de Génesis, el **Simulador de Suscripción** (la cuenta con sus números), su biblioteca de anuncios y el link de pago.
@@ -27,7 +29,7 @@ Si no se da ninguna de las dos (arranca de cero, está testeando, vende sin esta
 
 | | |
 | --- | --- |
-| Programa | **Génesis** · consultoría 1 a 1 · hecha por nosotros (DFY) · `[CONFIRMAR: 3 o 4 meses. CONTEXTO.md dice 3, el guion del 01/10 dice 4]` |
+| Programa | **Genesis OS** · carril Suscripción · 4 meses · qué incluye: el texto único de [`../ventas-base-15.md`](../ventas-base-15.md) §2 |
 | Método | Método B.A.S.E. |
 | Destino | Escalar tu e-commerce a +100M/mes migrando de compra única a suscripción, sin depender del CPA ni dejar de vender |
 | Precio | **USD 5.000** contado · 2 cuotas de USD 2.850 · 3 cuotas de USD 2.000 `[CONFIRMAR cuotas y cupos para la clase del 17/11]` |
@@ -159,7 +161,7 @@ No es «todo lo que incluye». Es **devolverle sus problemas mapeados a un roadm
 
 ### Apertura (30 segundos)
 
-> Génesis es una consultoría 1 a 1, hecha por nosotros, para que pases tu marca de [su hoy, con sus palabras] a una base de suscriptores que cobra sola todos los meses, sin frenar lo que hoy vendés. Lo hacemos con el Método B.A.S.E.: crecer con los clientes que ya entraron, no saliendo a comprar más.
+> Genesis OS es un programa de 4 meses, con una llamada 1 a 1 cada dos semanas y una revisión semanal de tu cuenta, para que pases tu marca de [su hoy, con sus palabras] a una base de suscriptores que cobra sola todos los meses, sin frenar lo que hoy vendés. Lo hacemos con el Método B.A.S.E.: crecer con los clientes que ya entraron, no saliendo a comprar más.
 
 ### Pilar 1 · La Cuenta (si el dolor es CPA, margen o «no sé cuánto puedo pagar»)
 
@@ -196,11 +198,11 @@ No es «todo lo que incluye». Es **devolverle sus problemas mapeados a un roadm
 
 `[CONFIRMAR con Manu el reparto real por mes]`
 
-- **Arranque:** chat directo con Manu y José, te pedimos tus números y arranca la auditoría.
+- **Arranque:** diagnóstico de suscripción en la primera semana: te pedimos tus números y arranca la auditoría.
 - **La cuenta:** techo de pauta con LTV, variante definida, validada y con precio.
 - **La instalación:** suscripción en la tienda al lado de la compra única y conversión de la base.
 - **Escalar al CPA nuevo:** anuncios recalculados, backend de retención, proyección de stock.
-- **El piso:** panel y reporte, cuenta de formalización, sesiones 1 a 1 con Manu para ajustar.
+- **El piso:** panel y reporte, cuenta de formalización, y las llamadas 1 a 1 cada dos semanas para ajustar.
 
 > Y el primer cobro recurrente cae cuando se cumple tu primer ciclo de reposición: si tu producto se termina en 30 días, a los 30.
 

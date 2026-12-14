@@ -1,5 +1,7 @@
 # Llamadas de venta B2B y B2C · scripts y banco de objeciones
 
+> **Desde el 14/12 manda [`../ventas-base-15.md`](../ventas-base-15.md):** calificación por etapa, el texto único de qué incluye Lite y OS, seguimiento a 2, 7 y 14 días, lead grande, setter y registro en Platform.
+
 Dos ofertas, dos llamadas distintas. La estructura es parecida; lo que cambia es el ADN.
 
 | | B2B · Génesis | B2C · Mentoría |
