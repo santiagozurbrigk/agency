@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Proceso de ventas orgánico</title>
-<meta name="claude:search" content="Mapa del proceso de ventas del orgánico evergreen, desde que alguien escribe una palabra en Instagram o WhatsApp hasta que paga. Es un lienzo infinito con zoom, como un tablero de Miro: cada fase es un marco con tarjetas, decisiones y notas, y al hacer clic en una tarjeta se abre el guion palabra por palabra para copiar. Incluye setting por DM, grupo y nutrición, llamada de cierre, objeciones, tracker de estados, métricas y decisiones pendientes.">
+<meta name="claude:search" content="Mapa del proceso de ventas del orgánico evergreen, desde que alguien escribe una palabra en Instagram o WhatsApp hasta que entra a la llamada de cierre. Es un lienzo infinito con zoom, como un tablero de Miro: cada fase es un marco con tarjetas, decisiones y notas, y al hacer clic en una tarjeta se abre el guion palabra por palabra para copiar. Incluye setting por chat, calificación, el divisor entre triage y grupo directo, la llamada previa de triage, grupo, handoff, nutrición, recordatorios, tracker de estados, métricas y decisiones pendientes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap">
@@ -382,57 +382,197 @@ tr:last-child td{border-bottom:0}
         <div class="note"><span class="k">Cómo se agenda</span><p>Nombre / subavatar / origen.<br><span class="mono">Lucas / S1 / PISO</span></p></div>
       </div>
       <i class="arr"></i>
-      <div class="cell"><div class="end next"><span class="k">→ FASE 05</span><p>Post-agenda y grupo.</p></div></div>
+      <div class="cell"><div class="end next"><span class="k">→ FASE 05</span><p>Divisor: triage o directo al grupo.</p></div></div>
     </div>
   </div>
   <div class="cover"><span class="ck">FASE 04</span><h2>Puente y agenda</h2></div>
 </section>
 
-<!-- 05 Post-agenda -->
+<!-- 05 Divisor -->
 <section class="frame" id="e5" data-flow style="--pc:var(--p5)">
-  <div class="fh"><span class="fk">FASE 05</span><h2>Post-agenda y grupo</h2><span class="fw">Cuenta de Manu · apenas agenda · sin llamada previa</span></div>
+  <div class="fh"><span class="fk">FASE 05</span><h2>Divisor: triage o directo al grupo</h2><span class="fw">Setter · apenas agenda o aplica</span></div>
   <div class="board">
     <div class="row">
+      <div class="cell"><div class="start">AGENDÓ EN EL CHAT</div></div>
+      <i class="arr"></i>
       <div class="cell">
-        <div class="node key"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">11-</span> Mensaje + audio</h3></div><p>En el pico de interés: confirma la reunión y cuenta lo que viene.</p><button class="ex" type="button" data-ex="postag">VER EJEMPLO →</button></div>
+        <div class="node"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">11-</span> Revisa el registro</h3></div><p>Antes de mandar nada, mira qué tiene cargado del chat.</p></div>
         <div class="stem"></div>
-        <div class="note"><span class="k">Pre-call Soft</span><p>El lead del orgánico ya pasó un setting largo: no se lo llama antes. Una llamada encima lo satura.</p></div>
+        <div class="note"><span class="k">Lo que tiene que estar</span><div class="fields"><span>Las 4 respuestas</span><span>Dolor con número</span><span>Frase textual</span><span>Vio el video</span></div></div>
       </div>
       <i class="arr"></i>
       <div class="cell">
-        <div class="node dec"><div class="nh"><h3>¿Confirma día y hora?</h3></div><p>Antes de mandar nada.</p></div>
+        <div class="node dec"><div class="nh"><h3>¿Con cuánta fricción llegó?</h3></div><div class="chips"><span class="chip">ALTA · SETTING COMPLETO</span><span class="chip">BAJA · AGENDÓ RÁPIDO</span></div><button class="ex" type="button" data-ex="div">VER CRITERIO →</button></div>
+        <div class="stem no"><b>BAJA</b></div>
+        <div class="note red"><span class="k">Va a triage</span><ul><li>Agendó sin completar las 4 preguntas.</li><li>No dio capital o lo dio vago.</li><li>No contó el dolor con un número.</li></ul><span class="loop">→ FASE 06 · TRIAGE</span></div>
+      </div>
+      <i class="arr"><b>ALTA</b></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">12-</span> Sin llamada previa</h3></div><p>Ya pasó un setting largo: una llamada encima lo satura. Salta el triage.</p></div>
+        <div class="stem"></div>
+        <div class="note ok"><span class="k">Pre-call Soft</span><p>Todo sale del número de Manu. El lead siente que sigue hablando con la misma persona.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell"><div class="end next"><span class="k">→ FASE 07</span><p>Confirmación y grupo.</p></div></div>
+    </div>
+    <div class="row">
+      <div class="cell"><div class="start">APLICÓ DIRECTO · BIO O LANDING</div></div>
+      <i class="arr"></i>
+      <div class="cell" style="width:calc(var(--w) * 2 + 44px)">
+        <div class="note red"><span class="k">Siempre triage</span><p>No pasó por el chat: llega con poca fricción y sin filtro. Se lo re-filtra con la llamada previa antes de darle la reunión.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell"><div class="end next"><span class="k">→ FASE 06</span><p>Triage.</p></div></div>
+    </div>
+  </div>
+  <div class="cover"><span class="ck">FASE 05</span><h2>Divisor</h2></div>
+</section>
+
+<!-- 06 Triage -->
+<section class="frame" id="e6" data-flow style="--pc:var(--p10)">
+  <div class="fh"><span class="fk">FASE 06</span><h2>Triage: la llamada previa</h2><span class="fw">Setter desde su número · 10–15 min como mucho · Pre-call Push</span></div>
+  <div class="board">
+    <div class="row">
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-sdr">SETTER</span><h3><span class="n">T1-</span> Aviso inmediato</h3></div><p>Texto o video selfie desde su número: hay una persona y lo va a llamar.</p><button class="ex" type="button" data-ex="d1">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Ventana de oro</span><p>El interés está en el pico justo cuando agendó. El aviso sale en minutos, no al otro día.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-sdr">SETTER</span><h3><span class="n">T2-</span> Lo llama</h3></div><p>Hasta 3 intentos seguidos. Antes, energía arriba.</p></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Quién llama</span><p>Si el setter hace triage, llama él. Con mucho volumen, un triager aparte.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Atendió?</h3></div><p>Después de los 3 intentos.</p></div>
         <div class="stem no"><b>NO</b></div>
-        <div class="note red"><span class="k">Todavía no</span><p>Se espera la confirmación. Si cambia el horario, se reagenda en el chat con dos opciones.</p></div>
+        <div class="note red"><span class="k">No atendió</span><ul><li>Audio por WhatsApp.</li><li>Otro intento al día siguiente; el segundo, en otro horario.</li><li>Si no atiende antes de la reunión: se le escribe para reprogramar.</li><li>Tracker: <b>Triage · no atendió</b>.</li></ul><button class="ex" type="button" data-ex="noatt">VER EJEMPLO →</button><span class="loop">↺ VOLVER A LLAMAR</span></div>
       </div>
       <i class="arr"><b>SÍ</b></i>
       <div class="cell">
-        <div class="node"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">12-</span> Grupo</h3></div><p>Desde el número de Manu: Manu + closer + lead.</p><button class="ex" type="button" data-ex="grupo">VER EJEMPLO →</button></div>
+        <div class="node key"><div class="nh"><span class="tag t-sdr">SETTER</span><h3><span class="n">T3-</span> Apertura + frame</h3></div><p>«¿Qué te hizo agendar?» y «esta todavía no es la reunión».</p><button class="ex" type="button" data-ex="t3">VER EJEMPLO →</button></div>
         <div class="stem"></div>
-        <div class="note"><span class="k">Nombre del grupo</span><p>Nombre / hora / fecha.<br><span class="mono">Lucas / 19hs / 22/12</span></p></div>
+        <div class="note"><span class="k">1–2 min</span><p>Re-instala el filtro que el chat corto no puso. Sin eso llega creyendo que ya está adentro.</p></div>
       </div>
       <i class="arr"></i>
       <div class="cell">
-        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">13-</span> Nutrición: 3 recursos</h3></div><p>VSL → caso → recurso del problema, espaciados y con fecha límite en la call.</p><button class="ex" type="button" data-ex="nutri">VER EJEMPLO →</button></div>
+        <div class="node"><div class="nh"><span class="tag t-sdr">SETTER</span><h3><span class="n">T4-</span> Situación y problema</h3></div><p>Cita lo que dijo en el chat o el form y lo hace hablar del dolor.</p><button class="ex" type="button" data-ex="t4">VER EJEMPLO →</button></div>
         <div class="stem"></div>
-        <div class="note"><span class="k">Cadencia</span><ul><li>Call a 24–48 h: los 3 el mismo día, separados por horas.</li><li>Call a 4–7 días: uno por día.</li><li>Nunca los 3 juntos ni lo que ya vio.</li></ul></div>
+        <div class="note"><span class="k">5 min · completa lo que falta</span><p>Las 4 preguntas que no respondió en el chat se hacen acá.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-sdr">SETTER</span><h3><span class="n">T5-</span> Consecuencia + píldora</h3></div><p>El costo de no moverse, silencio, y el método en 3 frases.</p><button class="ex" type="button" data-ex="t5">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Dejar hambre</span><p>Nunca el método completo: «el cómo te lo muestra mejor un caso real».</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-sdr">SETTER</span><h3><span class="n">T6-</span> Vende los recursos</h3></div><p>Curiosidad + tarea con razón egoísta + fecha límite.</p><button class="ex" type="button" data-ex="d3">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">El éxito del triage</span><p>No es cerrar: es que quiera ver los 3 recursos antes de la reunión.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-sdr">SETTER</span><h3><span class="n">T7-</span> Frenos + capital</h3></div><p>Frenos chicos se redirigen a la reunión. Valida el capital sin precio nuevo.</p><button class="ex" type="button" data-ex="t7">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Califica?</h3></div><p>Vende hoy + capital, mismo criterio de la fase 03.</p></div>
+        <div class="stem no"><b>NO</b></div>
+        <div class="note red"><span class="k">Se libera la reunión</span><ul><li>Cierre honesto, sin grupo ni recursos.</li><li>Se cancela en el calendario.</li><li>Solo flujo de caja con ganas reales: no se descalifica.</li><li>Tracker: <b>Triage · liberado</b>.</li></ul><button class="ex" type="button" data-ex="d4">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"><b>SÍ</b></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-sdr">SETTER</span><h3><span class="n">T8-</span> Confirma el lugar</h3></div><p>«Tiene sentido darte el lugar», confirma día y hora, y arma el grupo en la misma llamada.</p><button class="ex" type="button" data-ex="t8">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Se carga en el tracker</span><div class="fields"><span>Triage · calificado</span><span>Dolor textual</span><span>Capital validado</span></div></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell"><div class="end next"><span class="k">→ FASE 07 · PASO 15</span><p>El grupo ya está creado: sigue el handoff.</p></div></div>
+    </div>
+  </div>
+  <div class="cover"><span class="ck">FASE 06</span><h2>Triage</h2></div>
+</section>
+
+<!-- 07 Confirmación, grupo y handoff -->
+<section class="frame" id="e7" data-flow style="--pc:var(--p6)">
+  <div class="fh"><span class="fk">FASE 07</span><h2>Confirmación, grupo y handoff</h2><span class="fw">Cuenta de Manu → closer · apenas agenda</span></div>
+  <div class="board">
+    <div class="row">
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">13-</span> Mensaje + audio</h3></div><p>Solo ruta sin triage: confirma la reunión y cuenta lo que sigue.</p><button class="ex" type="button" data-ex="postag">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Confirma día y hora?</h3></div><p>Antes de crear el grupo.</p></div>
+        <div class="stem no"><b>NO</b></div>
+        <div class="note red"><span class="k">Todavía no</span><p>Se espera. Si no puede, se reagenda en el chat con dos opciones. Recursos recién después.</p></div>
+      </div>
+      <i class="arr"><b>SÍ</b></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">14-</span> Grupo + contexto</h3></div><p>Manu + closer + lead, y el contexto para el closer delante del lead.</p><button class="ex" type="button" data-ex="grupo">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Quién lo crea</span><ul><li>Sin triage: el setter, desde el número de Manu.</li><li>Con triage: el triager, en la llamada; él también queda en el grupo.</li><li>Nombre: <span class="mono">Lucas / 19hs / 22/12</span></li></ul></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">15-</span> Audio de handoff</h3></div><p>Manu presenta al closer con autoridad, no como una derivación.</p><button class="ex" type="button" data-ex="handoff">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">16-</span> Se presenta con audio</h3></div><p>Confirma día y hora y abre la puerta a dudas.</p><button class="ex" type="button" data-ex="closer">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Quién es el closer hoy</span><p>Las llamadas de S1 las toman Manu o José hasta que el closer pase el role play de leer una tienda.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">17-</span> Resuelve dudas</h3></div><p>Responde en el grupo lo que pregunte antes de la reunión. Sin precio.</p></div>
       </div>
     </div>
   </div>
-  <div class="cover"><span class="ck">FASE 05</span><h2>Post-agenda y grupo</h2></div>
+  <div class="cover"><span class="ck">FASE 07</span><h2>Grupo y handoff</h2></div>
+</section>
+
+<!-- 08 Nutrición -->
+<section class="frame" id="e8" data-flow style="--pc:var(--p8)">
+  <div class="fh"><span class="fk">FASE 08</span><h2>Nutrición: los 3 recursos</h2><span class="fw">Closer, o el setter desde su número · entre la agenda y la call</span></div>
+  <div class="board">
+    <div class="row">
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">18-</span> Recurso 1 · VSL</h3></div><p>Cómo funciona para su tipo de marca. Mata «¿esto funciona?».</p><button class="ex" type="button" data-ex="n1">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">19-</span> Recurso 2 · caso</h3></div><p>Alguien en su misma situación de partida. Mata «¿funciona para mí?».</p><button class="ex" type="button" data-ex="n2">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">20-</span> Recurso 3 · su problema</h3></div><p>Sobre el dolor textual que dijo. Mata «¿entienden mi problema?».</p><button class="ex" type="button" data-ex="n3">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell wide">
+        <div class="note"><span class="k">Cadencia</span><ul><li>Call a 24–48 h: los 3 el mismo día, separados por horas.</li><li>Call a 4–7 días: uno por día.</li><li>Siempre con fecha límite: «antes del (día)».</li><li>Nunca los 3 juntos ni lo que ya vio en el chat.</li><li>Mejor en audio o video del closer: la confianza se arma con quien va a cerrar.</li></ul></div>
+      </div>
+    </div>
+  </div>
+  <div class="cover"><span class="ck">FASE 08</span><h2>Nutrición</h2></div>
 </section>
 
 <!-- Recursos por subavatar -->
-<section class="frame" id="rec" style="--pc:var(--p5)">
-  <div class="fh"><span class="fk">RECURSOS</span><h2>Los 3 recursos, por subavatar</h2><span class="fw">Cada uno mata una duda distinta</span></div>
+<section class="frame" id="rec" style="--pc:var(--p8)">
+  <div class="fh"><span class="fk">RECURSOS</span><h2>Los 3 recursos, por subavatar</h2><span class="fw">Qué se manda en la fase 08</span></div>
   <div class="board">
     <div class="row">
-      <div class="cell"><div class="node"><div class="nh"><h3>Duda que mata</h3></div></div></div>
+      <div class="cell"><div class="node"><div class="nh"><h3>Subavatar</h3></div></div></div>
       <i class="arr"></i>
-      <div class="cell"><div class="node"><div class="nh"><h3>1 · VSL</h3></div><p>«¿Esto funciona?»</p></div></div>
+      <div class="cell"><div class="node"><div class="nh"><h3>1 · VSL</h3></div></div></div>
       <i class="arr"></i>
-      <div class="cell"><div class="node"><div class="nh"><h3>2 · Caso</h3></div><p>«¿Funciona para alguien como yo?»</p></div></div>
+      <div class="cell"><div class="node"><div class="nh"><h3>2 · Caso</h3></div></div></div>
       <i class="arr"></i>
-      <div class="cell"><div class="node"><div class="nh"><h3>3 · Recurso del problema</h3></div><p>«¿Entienden mi problema?»</p></div></div>
+      <div class="cell"><div class="node"><div class="nh"><h3>3 · Recurso del problema</h3></div></div></div>
     </div>
     <div class="row">
       <div class="cell"><div class="node"><div class="nh"><h3>S1 · breakeven</h3></div><p>CUENTA, PISO, CPA</p></div></div>
@@ -462,211 +602,56 @@ tr:last-child td{border-bottom:0}
       <div class="cell"><div class="node"><p>Recurso BASE (plan B).</p><span class="pend">PENDIENTE · Santi</span></div></div>
     </div>
     <div class="row">
-      <div class="cell" style="width:calc(var(--w) * 4 + 132px)"><div class="note"><span class="k">Regla</span><p>Si un subavatar no tiene alguno de los 3, se avisa y se produce. No se manda uno genérico en su lugar: un recurso que no le habla a su situación no mueve el interés.</p></div></div>
+      <div class="cell" style="width:calc(var(--w) * 4 + 132px)"><div class="note"><span class="k">Regla</span><p>Si a un subavatar le falta alguno de los 3, se avisa y se produce. No se manda uno genérico en su lugar: un recurso que no le habla a su situación no mueve el interés.</p></div></div>
     </div>
   </div>
   <div class="cover"><span class="ck">RECURSOS</span><h2>VSL, caso y recurso</h2></div>
 </section>
 
-<!-- 06 Handoff -->
-<section class="frame" id="e6" data-flow style="--pc:var(--p6)">
-  <div class="fh"><span class="fk">FASE 06</span><h2>Handoff al closer</h2><span class="fw">Manu → closer · en el grupo</span></div>
+<!-- 09 Que se presente -->
+<section class="frame" id="e9" data-flow style="--pc:var(--p9)">
+  <div class="fh"><span class="fk">FASE 09</span><h2>Que entre a la llamada</h2><span class="fw">Closer · el día antes y el día de la call</span></div>
   <div class="board">
     <div class="row">
       <div class="cell">
-        <div class="node"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">14-</span> Audio de handoff</h3></div><p>Presenta al closer con autoridad, no como una derivación.</p><button class="ex" type="button" data-ex="handoff">VER EJEMPLO →</button></div>
-        <div class="stem"></div>
-        <div class="note"><span class="k">Contexto para el closer</span><p>En el mismo grupo, 2–3 líneas: objetivo, dolor con su frase, qué vende, capital, subavatar.</p></div>
+        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">21-</span> 24 h antes</h3></div><p>Confirma y pregunta por el caso que le mandó.</p><button class="ex" type="button" data-ex="h24">VER EJEMPLO →</button></div>
       </div>
       <i class="arr"></i>
       <div class="cell">
-        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">15-</span> Se presenta con audio</h3></div><p>Confirma día y hora y abre la puerta a dudas.</p><button class="ex" type="button" data-ex="closer">VER EJEMPLO →</button></div>
+        <div class="node dec"><div class="nh"><h3>¿Vio los recursos?</h3></div><p>Por lo que contesta.</p></div>
+        <div class="stem no"><b>NO</b></div>
+        <div class="note red"><span class="k">Solo el que más pesa</span><ul><li>Se le pide uno solo: el caso.</li><li>El closer lo anota y arranca la call más atrás.</li></ul><button class="ex" type="button" data-ex="novio">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"><b>SÍ</b></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">22-</span> 2–3 h antes</h3></div><p>Audio corto: hoy es la llamada y qué tener abierto.</p><button class="ex" type="button" data-ex="h3">VER EJEMPLO →</button></div>
       </div>
       <i class="arr"></i>
       <div class="cell">
-        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">16-</span> Resuelve dudas</h3></div><p>Responde en el grupo lo que pregunte antes de la call. Sin precio.</p></div>
-        <div class="stem"></div>
-        <div class="note"><span class="k">Quién es el closer hoy</span><p>Las llamadas de S1 las toman Manu o José hasta que el closer pase el role play de leer una tienda.</p></div>
-      </div>
-    </div>
-  </div>
-  <div class="cover"><span class="ck">FASE 06</span><h2>Handoff al closer</h2></div>
-</section>
-
-<!-- 07 Día de la call -->
-<section class="frame" id="e7" data-flow style="--pc:var(--p7)">
-  <div class="fh"><span class="fk">FASE 07</span><h2>Que se presente</h2><span class="fw">Closer · el día antes y el día de la call</span></div>
-  <div class="board">
-    <div class="row">
-      <div class="cell">
-        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">17-</span> 24 h antes</h3></div><p>Confirma y pregunta por el caso que le mandó.</p><button class="ex" type="button" data-ex="h24">VER EJEMPLO →</button></div>
-        <div class="stem"></div>
-        <div class="note"><span class="k">Se carga en el tracker</span><div class="fields"><span>Vio VSL</span><span>Vio caso</span><span>Vio recurso</span></div></div>
+        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">23-</span> 30 min antes</h3></div><p>Mensaje corto: en 20 le llega el link.</p><button class="ex" type="button" data-ex="h30">VER EJEMPLO →</button></div>
       </div>
       <i class="arr"></i>
       <div class="cell">
-        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">18-</span> 2–3 h antes</h3></div><p>Audio corto: hoy es la llamada y qué tener abierto.</p><button class="ex" type="button" data-ex="h3">VER EJEMPLO →</button></div>
-      </div>
-      <i class="arr"></i>
-      <div class="cell">
-        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">19-</span> 10 min antes</h3></div><p>Se manda el link.</p></div>
+        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">24-</span> 10 min antes</h3></div><p>Se manda el link.</p></div>
       </div>
       <i class="arr"></i>
       <div class="cell">
         <div class="node dec"><div class="nh"><h3>¿Se conecta?</h3></div><p>A los 5 min de la hora.</p></div>
         <div class="stem no"><b>NO</b></div>
-        <div class="note red"><span class="k">No show</span><ul><li>Doble llamada desde el número de Manu (rompe el «no molestar»).</li><li>Mensaje para reprogramar.</li><li>Nunca dos dobles llamadas seguidas.</li><li>Tracker: <b>No se presentó</b>.</li></ul><button class="ex" type="button" data-ex="noshow">VER EJEMPLO →</button><span class="loop">↺ REAGENDA → FASE 07</span></div>
-      </div>
-    </div>
-  </div>
-  <div class="cover"><span class="ck">FASE 07</span><h2>Que se presente</h2></div>
-</section>
-
-<!-- 08 Llamada -->
-<section class="frame" id="e8" data-flow style="--pc:var(--p8)">
-  <div class="fh"><span class="fk">FASE 08</span><h2>Llamada de cierre</h2><span class="fw">Closer · ~1 hora · de igual a igual</span></div>
-  <div class="board">
-    <div class="row">
-      <div class="cell">
-        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">20-</span> Apertura con la tienda abierta</h3></div><p>Por qué agendó, el frame de la call y que abra la tienda y el administrador.</p><button class="ex" type="button" data-ex="callap">VER EJEMPLO →</button></div>
-      </div>
-      <i class="arr"></i>
-      <div class="cell">
-        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">21-</span> Discovery con números</h3></div><p>Situación, problema, qué probó antes, criterios y consecuencia. Pregunta mucho, presenta poco.</p><button class="ex" type="button" data-ex="calldisc">VER EJEMPLO →</button></div>
-        <div class="stem"></div>
-        <div class="note"><span class="k">Califica por etapa</span><p>Vende o no, cuánto, si tiene recompra. Define el carril: OS (suscripción) o validar.</p></div>
-      </div>
-      <i class="arr"></i>
-      <div class="cell">
-        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">22-</span> La cuenta y el roadmap</h3></div><p>Devuelve SUS problemas como pasos, con el detalle técnico del cómo y su techo con sus números.</p><button class="ex" type="button" data-ex="roadmap">VER EJEMPLO →</button></div>
-      </div>
-      <i class="arr"></i>
-      <div class="cell">
-        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">23-</span> Inversión</h3></div><p>OS USD 5.000, total, silencio. Cuotas solo dentro de la objeción de plata.</p><button class="ex" type="button" data-ex="precio">VER EJEMPLO →</button></div>
-        <div class="stem"></div>
-        <div class="note red"><span class="k">Nunca</span><p>Descuento, bonus para destrabar, Lite al lado de OS o antes de la objeción de capital.</p></div>
-      </div>
-      <i class="arr"></i>
-      <div class="cell">
-        <div class="node dec"><div class="nh"><h3>¿Hay objeción?</h3></div><p>Se clarifica antes de responder.</p></div>
-        <div class="stem no"><b>SÍ</b></div>
-        <div class="note"><span class="k">Ver frame Objeciones</span><p>Plata y socio primero, miedo al final. Todo como pregunta.</p></div>
-      </div>
-      <i class="arr"><b>NO</b></i>
-      <div class="cell">
-        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">24-</span> Compromiso</h3></div><p>«¿Sentís que es lo que buscabas?» → «¿por qué?» → próximo paso y forma de pago.</p></div>
-      </div>
-    </div>
-  </div>
-  <div class="cover"><span class="ck">FASE 08</span><h2>Llamada de cierre</h2></div>
-</section>
-
-<!-- Objeciones -->
-<section class="frame" id="obj" data-flow style="--pc:var(--p8)">
-  <div class="fh"><span class="fk">OBJECIONES</span><h2>La matriz, en tono de par</h2><span class="fw">Closer · identificar, rutear y resolver</span></div>
-  <div class="board">
-    <div class="row">
-      <div class="cell"><div class="start">OBJECIÓN</div></div>
-      <i class="arr"></i>
-      <div class="cell">
-        <div class="node dec"><div class="nh"><h3>¿Qué tipo es?</h3></div><div class="chips"><span class="chip">PLATA</span><span class="chip">SOCIO / PAREJA</span><span class="chip">«LO PIENSO»</span><span class="chip">MIEDO</span><span class="chip">HUMO</span></div></div>
-        <div class="stem"></div>
-        <div class="note"><span class="k">Primero clarificar</span><p>«Cuando decís eso, ¿a qué te referís puntualmente?». «Lo pienso» casi siempre es plata o falta de claridad.</p></div>
-      </div>
-      <i class="arr"></i>
-      <div class="cell">
-        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3>Plata</h3></div><p>Si tuvieras los fondos, ¿te funciona? → que proponga él de dónde → recién ahí el plan de pagos.</p><button class="ex" type="button" data-ex="oplata">VER EJEMPLO →</button></div>
-        <div class="stem no"><b>NO LLEGA NI EN PAGOS</b></div>
-        <div class="note"><span class="k">Recién acá, Lite</span><p>«OS hoy no es para vos y no te lo voy a forzar. Hay otra forma…». Total, silencio, cuotas al final.</p><span class="pend">PENDIENTE · D5 plan de pagos único</span></div>
-      </div>
-      <i class="arr"></i>
-      <div class="cell">
-        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3>Socio / pareja</h3></div><p>Del mismo lado de la mesa. Si no avanza sin el otro: próxima call con los dos, con fecha.</p><button class="ex" type="button" data-ex="osocio">VER EJEMPLO →</button></div>
-      </div>
-      <i class="arr"></i>
-      <div class="cell">
-        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3>Miedo</h3></div><p>Con lo logístico resuelto, cambio de perspectiva: proceso de decisión, isla, decisiones de quien ya llegó.</p><button class="ex" type="button" data-ex="omiedo">VER EJEMPLO →</button></div>
-        <div class="stem"></div>
-        <div class="note"><span class="k">Ojo con el tono</span><p>Es un dueño de negocio: analogías de su mundo (la tienda, el stock, el CPA), no de autoayuda.</p></div>
-      </div>
-      <i class="arr"></i>
-      <div class="cell">
-        <div class="node dec"><div class="nh"><h3>¿Humo?</h3></div><p>Ninguna objeción es real: no hay necesidad ni ganas.</p></div>
-        <div class="stem no"><b>SÍ</b></div>
-        <div class="note red"><span class="k">Cierre digno</span><p>Se nombra con respeto y se termina con un «no» explícito. No se persigue.</p></div>
-      </div>
-    </div>
-  </div>
-  <div class="cover"><span class="ck">OBJECIONES</span><h2>La matriz</h2></div>
-</section>
-
-<!-- 09 Después -->
-<section class="frame" id="e9" data-flow style="--pc:var(--p9)">
-  <div class="fh"><span class="fk">FASE 09</span><h2>Después de la call</h2><span class="fw">Closer · al cortar</span></div>
-  <div class="board">
-    <div class="row">
-      <div class="cell">
-        <div class="node dec"><div class="nh"><h3>¿Cerró?</h3></div><p>Toda llamada termina con fecha o con un «no» explícito.</p></div>
-        <div class="stem no"><b>NO</b></div>
-        <div class="note red"><span class="k">Seguimiento 2 · 7 · 14 días</span><ul><li>Cada uno con un caso de su mismo nicho o la cuenta que hicieron.</li><li>Al tercero sin respuesta, se cierra.</li><li>Tracker: <b>No se cerró</b> + razón + Fathom.</li></ul><button class="ex" type="button" data-ex="postno">VER EJEMPLO →</button></div>
+        <div class="note red"><span class="k">No show</span><ul><li>Doble llamada desde el número de Manu (rompe el «no molestar»).</li><li>Mensaje para reprogramar con dos opciones.</li><li>Nunca dos dobles llamadas seguidas.</li><li>Tracker: <b>No se presentó</b>.</li></ul><button class="ex" type="button" data-ex="noshow">VER EJEMPLO →</button><span class="loop">↺ REAGENDA → PASO 21</span></div>
       </div>
       <i class="arr"><b>SÍ</b></i>
-      <div class="cell">
-        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">25-</span> Tracker: falta onboarding</h3></div><div class="fields"><span>Carril</span><span>Fathom</span><span>Cuánto pagó</span><span>Cuotas</span><span>Subavatar</span><span>Video que lo trajo</span></div></div>
-      </div>
-      <i class="arr"></i>
-      <div class="cell">
-        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">26-</span> Reporte por fases</h3></div><p>El mismo día, haya cerrado o no: objeciones textuales y frase del dolor.</p></div>
-        <div class="stem"></div>
-        <div class="note"><span class="k">Para el sábado</span><p>Con estos reportes, Manu y José eligen el dolor de la semana siguiente.</p></div>
-      </div>
-      <i class="arr"></i>
-      <div class="cell"><div class="end next"><span class="k">→ ONBOARDING</span><p>Mismo proceso que en lanzamiento: bienvenida desde la cuenta de Manu, accesos y canal 1 a 1.</p></div></div>
+      <div class="cell"><div class="end"><span class="k">✓ ENTRA A LA LLAMADA</span><p>Con contexto, los recursos vistos y el closer sabiendo qué vio.</p></div></div>
     </div>
   </div>
-  <div class="cover"><span class="ck">FASE 09</span><h2>Después de la call</h2></div>
-</section>
-
-<!-- Ruta aplicación directa -->
-<section class="frame" id="dir" data-flow style="--pc:var(--p10)">
-  <div class="fh"><span class="fk">RUTA DIRECTA</span><h2>Aplica sin pasar por el chat</h2><span class="fw">Setter desde su número · Pre-call Push</span></div>
-  <div class="board">
-    <div class="row">
-      <div class="cell"><div class="start">LINK DE LA BIO · LANDING</div></div>
-      <i class="arr"></i>
-      <div class="cell">
-        <div class="node"><div class="nh"><span class="tag t-sdr">SETTER</span><h3><span class="n">D1-</span> Aviso inmediato</h3></div><p>Apenas entra la aplicación: texto o video selfie desde su número.</p><button class="ex" type="button" data-ex="d1">VER EJEMPLO →</button></div>
-        <div class="stem"></div>
-        <div class="note"><span class="k">Por qué otra ruta</span><p>Llegó con poca fricción: no pasó setting. Hay que re-filtrarlo con una llamada antes de la call de cierre.</p></div>
-      </div>
-      <i class="arr"></i>
-      <div class="cell">
-        <div class="node key"><div class="nh"><span class="tag t-sdr">SETTER</span><h3><span class="n">D2-</span> Llamada de 10–15 min</h3></div><p>«Esta no es la reunión»: motivo, form, dolor, consecuencia y la píldora del método.</p><button class="ex" type="button" data-ex="d2">VER EJEMPLO →</button></div>
-        <div class="stem"></div>
-        <div class="note"><span class="k">Reglas</span><ul><li>Nunca precio nuevo.</li><li>Nunca el método completo.</li><li>El éxito es que quiera ver los recursos.</li></ul></div>
-      </div>
-      <i class="arr"></i>
-      <div class="cell">
-        <div class="node"><div class="nh"><span class="tag t-sdr">SETTER</span><h3><span class="n">D3-</span> Vende los recursos</h3></div><p>Curiosidad + tarea con razón egoísta + fecha límite.</p><button class="ex" type="button" data-ex="d3">VER EJEMPLO →</button></div>
-      </div>
-      <i class="arr"></i>
-      <div class="cell">
-        <div class="node dec"><div class="nh"><h3>¿Califica?</h3></div><p>Vende hoy + capital, con el mismo criterio de la fase 03.</p></div>
-        <div class="stem no"><b>NO</b></div>
-        <div class="note red"><span class="k">Se libera la reunión</span><ul><li>Cierre honesto, sin grupo ni recursos.</li><li>Se cancela en el calendario.</li><li>Solo flujo de caja con ganas reales: no se descalifica.</li></ul><button class="ex" type="button" data-ex="d4">VER EJEMPLO →</button></div>
-      </div>
-      <i class="arr"><b>SÍ</b></i>
-      <div class="cell"><div class="end next"><span class="k">→ FASE 05 · PASO 12</span><p>Confirma la reunión y arma el grupo en la misma llamada.</p></div></div>
-    </div>
-  </div>
-  <div class="cover"><span class="ck">RUTA DIRECTA</span><h2>Aplica directo</h2></div>
+  <div class="cover"><span class="ck">FASE 09</span><h2>Que entre a la llamada</h2></div>
 </section>
 
 <!-- Tracker y métricas -->
 <section class="frame" id="trk" style="--pc:var(--p7)">
   <div class="fh"><span class="fk">TRACKER</span><h2>Estados, métricas y benchmarks</h2><span class="fw">Se leen el lunes, se discuten el sábado</span></div>
   <div class="board">
-    <p class="tblh">Estados del lead</p>
+    <p class="tblh">Estados del lead hasta la llamada</p>
     <table>
       <thead><tr><th>Estado</th><th>Cuándo</th><th>Quién</th><th>Qué se carga</th></tr></thead>
       <tbody>
@@ -675,11 +660,14 @@ tr:last-child td{border-bottom:0}
         <tr><td><span class="st st-n">Sin respuesta</span></td><td>Clavó el visto; se mandó el seguimiento único</td><td>Setter</td><td>Paso donde quedó, fecha del seguimiento</td></tr>
         <tr><td><span class="st st-n">No califica · recurso</span></td><td>No vende hoy o no tiene capital</td><td>Setter</td><td>Recurso enviado</td></tr>
         <tr><td><span class="st st-warn">Calificado sin agenda</span></td><td>Califica pero no aceptó la llamada</td><td>Setter</td><td>Objeción textual, fecha del seguimiento</td></tr>
-        <tr><td><span class="st st-ok">Agendado</span></td><td>Aceptó día y hora</td><td>Setter</td><td>Vende hoy, capital, carril tentativo, fecha</td></tr>
+        <tr><td><span class="st st-ok">Agendado · directo</span></td><td>Setting completo: va sin triage</td><td>Setter</td><td>Vende hoy, capital, carril tentativo, fecha</td></tr>
+        <tr><td><span class="st st-warn">Agendado · a triage</span></td><td>Agendó rápido o aplicó directo</td><td>Setter</td><td>Qué le falta del registro</td></tr>
+        <tr><td><span class="st st-no">Triage · no atendió</span></td><td>No atendió los 3 intentos</td><td>Setter</td><td>Intentos y fechas</td></tr>
+        <tr><td><span class="st st-no">Triage · liberado</span></td><td>No calificó en el triage</td><td>Setter</td><td>Motivo (sin capital / sin ganas reales)</td></tr>
+        <tr><td><span class="st st-ok">Triage · calificado</span></td><td>Calificó y se confirmó el lugar</td><td>Setter</td><td>Dolor textual, capital validado</td></tr>
         <tr><td><span class="st st-ok">Grupo · nutrición</span></td><td>Grupo creado; recursos enviados</td><td>Setter / closer</td><td>Qué vio de los 3</td></tr>
         <tr><td><span class="st st-no">No se presentó</span></td><td>No se conecta a la call</td><td>Closer</td><td>Si reagendó</td></tr>
-        <tr><td><span class="st st-no">No se cerró</span></td><td>Después de la call</td><td>Closer</td><td>Razón, Fathom, fechas 2 · 7 · 14</td></tr>
-        <tr><td><span class="st st-warn">Cliente · falta onboarding</span></td><td>Pagó (seña o total)</td><td>Closer</td><td>Carril, Fathom, cuánto pagó, cuotas</td></tr>
+        <tr><td><span class="st st-ok">En llamada</span></td><td>Se conectó</td><td>Closer</td><td>Sigue el proceso de cierre</td></tr>
       </tbody>
     </table>
     <p class="tblh">Qué se mide</p>
@@ -691,9 +679,10 @@ tr:last-child td{border-bottom:0}
         <tr><td>Respuesta a la segmentación / calificación</td><td>~43% / ~33% (benchmark Limitless)</td><td>Debajo del promedio de 4 semanas</td><td>Registro del setter</td></tr>
         <tr><td>Conversaciones calificadas por semana</td><td>KPI semanal <span class="pend">PENDIENTE · Manu y Santi</span></td><td>Debajo del KPI 2 semanas seguidas</td><td>Registro del setter</td></tr>
         <tr><td>% de calificadas que agendan</td><td>Línea de base en las 2 primeras semanas</td><td>Cae 2 semanas seguidas</td><td>Tracker</td></tr>
+        <tr><td>% que va a triage</td><td>Línea de base</td><td>Sube: el setting se está acortando</td><td>Tracker</td></tr>
+        <tr><td>Atienden el triage / califican en el triage</td><td>Línea de base</td><td>Caen 2 semanas seguidas</td><td>Tracker</td></tr>
         <tr><td>Consumo de los 3 recursos antes de la call</td><td>3 de 3</td><td>Menos de la mitad ve el caso</td><td>Chequeo de 24 h</td></tr>
-        <tr><td>Show rate a la call</td><td>Línea de base propia</td><td>Cae 2 semanas seguidas</td><td>Tracker</td></tr>
-        <tr><td>Ventas OS ÷ llamadas con precio de OS</td><td>Más de 75%</td><td>Menos de 50%: no se toca el precio</td><td>Tracker, cada 5–10 ventas</td></tr>
+        <tr><td>Show rate a la call, con y sin triage</td><td>Línea de base propia</td><td>Cae 2 semanas seguidas</td><td>Tracker</td></tr>
         <tr><td>Registro del setter completo</td><td>90% o más</td><td>Menos de 80%</td><td>Tracker</td></tr>
       </tbody>
     </table>
@@ -708,14 +697,13 @@ tr:last-child td{border-bottom:0}
     <table>
       <thead><tr><th>Tema</th><th>Qué propone este mapa</th><th>Por qué / contra qué choca</th><th>Quién</th></tr></thead>
       <tbody>
-        <tr><td>Quién es el setter y desde cuándo</td><td>Un setter fijo en el WhatsApp de Manu, todos los días</td><td>Sin esto no se cumple la respuesta en menos de 20 min</td><td>Santi y Mati</td></tr>
-        <tr><td>Cómo se presenta el setter</td><td>Escribe como Manu, desde su número, de punta a punta</td><td>SOP Pre-call Soft. La base 12 decía «soy (nombre), del equipo de Manu»: si se mantiene, solo cambia el saludo</td><td>Santi</td></tr>
-        <tr><td>Agenda o formulario</td><td>Se agenda en el chat, con dos opciones de día</td><td>SOP Setting y lo que ya se hace post-lanzamiento. La base 12 mandaba al link de aplicación (un paso más donde se pierde gente)</td><td>Santi</td></tr>
-        <tr><td>Vende, con capital debajo de OS (D9)</td><td>Pasa a llamada; el closer decide OS o Lite</td><td>Si no, Lite no tiene por dónde aparecer</td><td>Santi</td></tr>
-        <tr><td>Plan de pagos de OS (D5)</td><td>Uno solo, escrito, que el closer no cambia</td><td>Hoy hay dos versiones en las bases</td><td>Santi</td></tr>
-        <tr><td>Seguimientos</td><td>Antes de agendar: uno a las 48 h. Después de la call: 2, 7 y 14 días</td><td>Base 09 decía uno solo; base 15 (manda sobre la 12) pide 2 · 7 · 14 después de la call</td><td>Santi</td></tr>
+        <tr><td>Quién es el setter y quién hace triage</td><td>Un setter fijo en el WhatsApp de Manu, que también hace los triages mientras el volumen lo permita</td><td>Sin esto no se cumple la respuesta en menos de 20 min. SOP Setting: si el setter hace triage, llama él</td><td>Santi y Mati</td></tr>
+        <tr><td>Criterio del divisor</td><td>Va directo si completó las 4 preguntas, dio el dolor con número y vio el video; si no, triage</td><td>Es una hipótesis: se ajusta con el show rate y el cierre de cada ruta después de 4 semanas</td><td>Santi</td></tr>
+        <tr><td>Cómo se presenta el setter en el chat</td><td>Escribe como Manu, desde su número, de punta a punta</td><td>SOP Pre-call Soft. La base 12 decía «soy (nombre), del equipo de Manu»: si se mantiene, solo cambia el saludo</td><td>Santi</td></tr>
+        <tr><td>Agenda o formulario</td><td>Se agenda en el chat, con dos opciones de día</td><td>SOP Setting. La base 12 mandaba al link de aplicación: un paso más donde se pierde gente</td><td>Santi</td></tr>
+        <tr><td>Vende, con capital debajo de OS (D9)</td><td>Pasa a llamada; el closer decide OS o Lite</td><td>Si no, Lite no tiene por dónde aparecer. El setter y el triager nunca nombran Lite</td><td>Santi</td></tr>
         <tr><td>Recursos de S2 y S3</td><td>No se manda nada genérico hasta tenerlos</td><td>Caso de S2 con permiso, video del dolor 8, qué se le entrega a S3 (D10)</td><td>Manu</td></tr>
-        <tr><td>Promesa de la clase vs. la entrega</td><td>El setter y el closer no prometen «suscripción desde el minuto 1»</td><td>Base 15: en las llamadas Manu pide producto validado antes de montar la suscripción</td><td>Manu y Santi</td></tr>
+        <tr><td>Promesa de la clase vs. la entrega</td><td>El setter y el triager no prometen «suscripción desde el minuto 1»</td><td>Base 15: en las llamadas Manu pide producto validado antes de montar la suscripción</td><td>Manu y Santi</td></tr>
       </tbody>
     </table>
   </div>
@@ -726,20 +714,18 @@ tr:last-child td{border-bottom:0}
 
 <!-- UI -->
 <div class="topbar">
-  <div class="ui brand"><span class="logo">G</span><div><b>Mapa de ventas</b><small>ORGÁNICO · EVERGREEN</small></div></div>
+  <div class="ui brand"><span class="logo">G</span><div><b>Mapa de ventas</b><small>ORGÁNICO · HASTA LA LLAMADA</small></div></div>
   <nav class="ui nav" id="nav" aria-label="Fases">
     <button type="button" data-go="all" style="font-weight:800">Mapa</button>
     <button type="button" data-go="e1"><span class="dot" style="--c:var(--p1)"></span>01 Entrada</button>
     <button type="button" data-go="e2"><span class="dot" style="--c:var(--p2)"></span>02 Setting</button>
     <button type="button" data-go="e3"><span class="dot" style="--c:var(--p3)"></span>03 Califica</button>
     <button type="button" data-go="e4"><span class="dot" style="--c:var(--p4)"></span>04 Agenda</button>
-    <button type="button" data-go="dir"><span class="dot" style="--c:var(--p10)"></span>Ruta directa</button>
-    <button type="button" data-go="e5"><span class="dot" style="--c:var(--p5)"></span>05 Grupo</button>
-    <button type="button" data-go="e6"><span class="dot" style="--c:var(--p6)"></span>06 Handoff</button>
-    <button type="button" data-go="e7"><span class="dot" style="--c:var(--p7)"></span>07 Show</button>
-    <button type="button" data-go="e8"><span class="dot" style="--c:var(--p8)"></span>08 Call</button>
-    <button type="button" data-go="obj"><span class="dot" style="--c:var(--p8)"></span>Objeciones</button>
-    <button type="button" data-go="e9"><span class="dot" style="--c:var(--p9)"></span>09 Después</button>
+    <button type="button" data-go="e5"><span class="dot" style="--c:var(--p5)"></span>05 Divisor</button>
+    <button type="button" data-go="e6"><span class="dot" style="--c:var(--p10)"></span>06 Triage</button>
+    <button type="button" data-go="e7"><span class="dot" style="--c:var(--p6)"></span>07 Grupo</button>
+    <button type="button" data-go="e8"><span class="dot" style="--c:var(--p8)"></span>08 Nutrición</button>
+    <button type="button" data-go="e9"><span class="dot" style="--c:var(--p9)"></span>09 Llamada</button>
     <button type="button" data-go="dec"><span class="dot" style="--c:var(--p4)"></span>Decisiones</button>
   </nav>
   <button class="pill trk" type="button" data-go="trk"><span class="dot" style="--c:var(--p7)"></span>Tracker</button>
@@ -841,10 +827,6 @@ const EX={
     ch:"Grupo de WhatsApp · cuenta de Manu",
     rule:"El contexto usa las palabras del lead. Que el lead vea que no va a tener que contar todo de nuevo.",
     text:"(Nombre), acá estamos con (closer), que va a estar en tu reunión del (día).\n\n(Closer), te paso contexto: vende (qué vende) por (dónde), se le termina cada (ciclo), y lo que más le pesa hoy es (su frase textual). Quiere (objetivo) para (cuándo).\n\n(Nombre), en un rato te dejo acá lo primero para mirar antes de la reunión."},
-  "nutri":{what:"Los 3 recursos de su subavatar, en orden: VSL, caso, recurso del problema. Cada uno con un loop de curiosidad corto y la fecha límite en la call. Lo manda el closer, o el setter desde el número del closer.",
-    ch:"Grupo de WhatsApp · closer · audio o video suyo si puede",
-    rule:"Espaciados según la ventana hasta la call. Nunca reciclar lo que ya vio en el chat. Si falta un recurso de su subavatar, no se reemplaza por uno genérico.",
-    text:"— 1 · VSL —\nArrancá por este video: es cómo lo hacemos con marcas como la tuya. En la reunión partimos de que ya lo viste, así vamos directo a tu cuenta.\n\n— 2 · caso —\nMirá este caso: estaba igual que vos con (su problema). Fijate qué cambió primero.\n\n— 3 · recurso del problema —\nTe dejo esto sobre (su dolor textual). El (día) lo bajamos a tus números."},
   "handoff":{what:"En el grupo, Manu presenta al closer con un audio. Le da autoridad: no es una derivación.",
     ch:"Audio en el grupo · Manu",
     rule:"Inmediatamente después, el closer se presenta con el suyo.",
@@ -865,46 +847,10 @@ const EX={
     ch:"WhatsApp · cuenta de Manu",
     rule:"Acá sí se llama: es una reunión que ya esperaba. Nunca dos dobles llamadas seguidas; espaciar los horarios. Tracker: «No se presentó».",
     text:"(Nombre), te esperábamos en la reunión y no te vimos. ¿Se te cruzó algo? Te dejo el lugar por hoy: decime si estás para ahora o si lo pasamos a (día A) o (día B)."},
-  "callap":{what:"Apertura de la call: por qué agendó, qué vio que le hizo creer que lo podemos ayudar, y el frame. Pedirle que abra la tienda y el administrador antes de arrancar.",
-    ch:"Llamada · closer",
-    rule:"De igual a igual: es un dueño de negocio. Nada de tono de coach ni sobre-explicar. «Al final te digo qué haría yo, entres o no» es el peor caso que prometió el setter: se cumple.",
-    text:"Antes de arrancar: ¿te parece si abrís tu tienda y el administrador de anuncios? Quiero ver lo mismo que ves vos. Al final te digo qué haría yo, entres o no.\n\nTengo lo que hablaste con Manu, pero contame vos: ¿por qué agendaste? ¿Qué viste en el contenido que te hizo pensar que te podemos ayudar con (lo que dijo)?\n\nLa idea es ver qué estás haciendo hoy, dónde se te cae, y armar el orden de pasos para (objetivo). Si al final vemos que encajamos, decidimos si arrancamos o no. ¿Te parece?"},
-  "calldisc":{what:"El discovery de la call de cierre B2B: situación con números, problema, hace cuánto, qué probó antes, qué buscaría en un equipo y qué pasa si nada cambia.",
-    ch:"Llamada · closer",
-    rule:"Pregunta mucho, presenta poco: la venta se hace acá. Si no tiene métricas, el problema ya está: «¿cómo decidís hoy?». Definir el carril: vende y tiene recompra (OS) o todavía hay que validar.",
-    text:"¿Cuánto estás facturando hoy? ¿Cuántos clientes nuevos por mes? ¿Cuántos te vuelven a comprar?\n\n¿Y desde tu lado, de dónde creés que viene (problema)? ¿Hace cuánto lo ves?\n\nAntes de hablar con nosotros, ¿probaste algo para resolverlo? ¿Con quién? ¿Qué te frenó?\n\nSi seguís exactamente igual otros 6 meses, ¿qué pasa con la marca? ¿Te lo podés permitir?"},
-  "roadmap":{what:"La presentación: por cada problema que dio, su problema y consecuencia, cómo lo resolvemos con el detalle técnico, y qué significa para su marca. Incluye la cuenta del techo con sus números.",
-    ch:"Llamada · closer · con la tienda abierta",
-    rule:"Nada genérico: son SUS problemas en el orden lógico del cuello de botella. Chequeo de acuerdo al final de cada pilar. En B2B el detalle técnico construye autoridad.",
-    text:"Vos me dijiste que (problema), y eso te está costando (consecuencia).\n\nLo que haríamos es (mecanismo por dentro: qué, en qué orden).\n\nCon tus números: (clientes por mes) que vuelven a comprar cada (ciclo) son (resultado). Ese es tu techo hoy.\n\n¿Vas conmigo con eso? ¿Cómo ves que te ayuda esa parte?"},
-  "precio":{what:"El guion de precio de la base 08: chequeo de dudas, el total, silencio y forma de pago. Lite no aparece acá.",
-    ch:"Llamada · closer",
-    rule:"Total, silencio, pago completo. Cuotas solo dentro de la objeción de plata, con el plan de pagos único (pendiente D5). Nunca descuento ni bonus para destrabar.",
-    text:"Con esto que te mostré, ¿te queda alguna duda de cómo trabajamos, qué hacemos nosotros y qué hacés vos?\n\nBien. Te paso la inversión: Genesis OS son USD 5.000.\n\n— silencio —\n\n— si responde con interés —\nPerfecto. Lo dejamos hoy así arrancás esta semana. ¿Transferencia o tarjeta?"},
-  "oplata":{what:"Rama plata: ayudarlo a resolver cómo fondearlo sin decirle qué hacer. Si no llega ni en pagos, recién ahí aparece Lite.",
-    ch:"Llamada · closer",
-    rule:"Que la solución la proponga él. Dos intentos; si no se compromete, es miedo. Lite solo después de la objeción de capital, como otro nivel, nunca como OS barato.",
-    text:"Si tuvieras los fondos, ¿esto te funciona? ¿Por qué?\n\nHicimos la cuenta: con (sus clientes por mes) que vuelven, esto se paga en (tiempo). ¿Cuánto pusiste de tu bolsillo este año en (lo que probó)?\n\n¿De dónde podrías sacar los fondos para arrancar?\n\n— si no llega ni en pagos —\nEntonces Genesis OS hoy no es para vos y no te lo voy a forzar. Hay otra forma de trabajar con nosotros: Genesis Lite. Son 3 meses, grupal, lo implementás vos con José al lado. Son USD 2.000.\n— silencio —"},
-  "osocio":{what:"Rama socio o pareja: ponerse del mismo lado de la mesa y ver si avanza igual. Si necesita al otro de verdad, la próxima call con los dos y con fecha.",
-    ch:"Llamada · closer",
-    rule:"Primero se la trata como real. Que lo plantee por el problema y la cuenta, no por la solución. La llamada termina con fecha agendada, nunca con «te aviso».",
-    text:"Re entendible. Si (socio) estuviera acá y estuviera 100% a favor, ¿esto sería lo que buscás? ¿Por qué?\n\n¿Y cómo creés que lo ve (socio), que tengas con qué llegar a (objetivo)?\n\nHagamos así: ¿te sirve que la próxima la hagamos con los dos, con la cuenta abierta? ¿Te queda mejor (día A) o (día B)?"},
-  "omiedo":{what:"Rama miedo: con lo logístico resuelto, solo queda un cambio de perspectiva. Tres reframes en orden; si el primero alcanza, no se usan los otros.",
-    ch:"Llamada · closer",
-    rule:"Como pregunta, para que llegue solo a la conclusión. Analogías de su mundo de e-commerce, no de autoayuda: es un dueño de negocio y el tono coach le sube la guardia.",
-    text:"— 1 · proceso de decisión —\nEntiendo que es un paso grande. ¿Estás conforme con dónde está hoy la marca? ¿Y querés que la misma forma de decidir siga marcando tus resultados?\n\n— 2 · la isla —\nHoy decidís mirando lo que ves desde tu tienda: la venta de mañana, el CPA de hoy. Desde arriba se ve otra cosa: cuánto te deja cada cliente en un año. ¿Desde dónde querés decidir?\n\n— 3 · las decisiones de quien ya llegó —\nLa marca que vive de recompra toma decisiones de marca que vive de recompra. ¿Qué decisión tendrías que tomar hoy para estar ahí?"},
-  "postno":{what:"Si no cerró y quedó con próximo paso: seguimiento a los 2, 7 y 14 días, cada uno con algo concreto (la cuenta que hicieron, un caso de su nicho).",
-    ch:"WhatsApp · closer",
-    rule:"Nada de «¿lo pensaste?». Al tercero sin respuesta, se cierra con un «no» explícito. Tracker: «No se cerró» con razón y Fathom.",
-    text:"— día 2 —\n(Nombre), me quedé pensando en lo que me dijiste de (su frase). Te dejo la cuenta que hicimos: (captura). Si querés avanzar, decime y lo dejamos andando.\n\n— día 7 —\nMirá este caso de (su nicho): (caso). Me acordé de lo tuyo.\n\n— día 14 —\n(Nombre), ¿lo seguimos o lo dejamos acá? Si no es el momento, también está bien: avisame y no te escribo más por esto."},
   "d1":{what:"Apenas entra la aplicación directa, el setter avisa desde su número que lo va a llamar. Que sepa que hay una persona del otro lado.",
     ch:"WhatsApp · setter desde su número · texto o video selfie",
     rule:"En la ventana de oro: el interés está en el pico justo cuando aplicó.",
     text:"Hola (nombre), soy (setter), del equipo de Manu. Vi tu aplicación y voy a ser quien te llame antes de la reunión. En breve te contacto; cualquier cosa, escribime por acá."},
-  "d2":{what:"Llamada de 10–15 minutos. Abre con el motivo, instala que esta no es la reunión, valida el form, profundiza el dolor, toca la consecuencia y da la píldora del método.",
-    ch:"Llamada · setter",
-    rule:"Nunca precio nuevo: solo se valida lo del form. Nunca el método completo. Energía alta.",
-    text:"Hola (nombre), ¿cómo andás? Contame algo antes de arrancar: ¿qué te hizo aplicar? ¿Qué estabas buscando resolver?\n\nBuenísimo. Te aclaro algo: esta no es todavía la reunión. Es una previa cortita para conocer tu caso y ver entre los dos si tiene sentido avanzar. ¿Estás con tiempo?\n\nEn el form pusiste que (dato del form). ¿Cómo viene eso hoy?\n\nY si esto sigue así 6 meses más, ¿dónde te ves?\n\nSin meterme en todo el detalle: lo que hacemos es (mecanismo en una frase). Pero el cómo te lo va a cerrar mucho mejor un caso real que yo por teléfono."},
   "d3":{what:"El momento clave de la llamada previa: que quiera ver los recursos. Curiosidad + tarea con razón egoísta + fecha límite.",
     ch:"Llamada · setter",
     rule:"El loop de curiosidad no se cierra por teléfono. Después se valida el capital citando el form, sin precio nuevo.",
@@ -912,7 +858,55 @@ const EX={
   "d4":{what:"Si no califica: se libera la reunión con un cierre honesto. No se suma al grupo ni se mandan recursos.",
     ch:"Llamada · setter",
     rule:"Solo se descalifica si no hay plata ni forma de conseguirla, o si no hay ganas reales de cambiar. Si el único freno es flujo de caja con ganas reales, sigue.",
-    text:"(Nombre), te voy a ser 100% honesto. Para lo que hacemos y el momento en el que estás hoy, no tiene sentido que ocupes la reunión: hace falta (lo que falta) y hoy no está dado. Prefiero decírtelo de frente. La libero, y cuando sea tu momento, volvés a escribirme."}
+    text:"(Nombre), te voy a ser 100% honesto. Para lo que hacemos y el momento en el que estás hoy, no tiene sentido que ocupes la reunión: hace falta (lo que falta) y hoy no está dado. Prefiero decírtelo de frente. La libero, y cuando sea tu momento, volvés a escribirme."},
+  "div":{what:"Apenas agenda, el setter mira el registro y decide la ruta. Si el lead ya pasó un setting completo, una llamada previa lo satura: va directo al grupo. Si agendó rápido o con huecos, se lo re-filtra con el triage.",
+    ch:"Criterio interno · no se le manda al lead",
+    rule:"Directo (Soft) si tiene las 4 respuestas, el dolor con un número y vio el video. Triage (Push) si le falta alguna de las tres, si el capital quedó vago o si aplicó directo sin chat. Hipótesis: se ajusta con el show rate y el cierre de cada ruta.",
+    text:"DIRECTO AL GRUPO si tiene:\n• Qué vende y por dónde\n• Cada cuánto se le termina el producto\n• Capital para la marca\n• Para cuándo lo quiere\n• El dolor con un número\n• Vio el video que le mandó ManyChat\n\nA TRIAGE si:\n• Le falta cualquiera de lo anterior\n• El capital quedó vago («depende», «veremos»)\n• Aplicó directo desde la bio o la landing"},
+  "noatt":{what:"Si no atiende ninguno de los 3 intentos, se le deja un audio por WhatsApp desde el número del setter y se lo vuelve a llamar.",
+    ch:"Audio de WhatsApp · setter desde su número",
+    rule:"Segundo intento al día siguiente, en otro horario. Cada intento se anota. Si llega el día de la reunión sin triage, se le escribe para reprogramar: no entra a la call sin filtro.",
+    text:"(Nombre), ¿cómo estás? Soy (setter), del equipo de Manu. Te llamé por la reunión que agendaste para el (día). Antes quiero conocer un poco tu caso, son 10 minutos. Decime en qué horario te queda cómodo y te llamo."},
+  "t3":{what:"Abre con una pregunta que lo hace hablar desde el segundo uno y, en el mismo aire, instala que esta todavía no es la reunión: es una previa para ver si tiene sentido darle el lugar.",
+    ch:"Llamada · setter",
+    rule:"El lead habla en los primeros 30 segundos. El frame del filtro prepara el punto de decisión del final: si no califica, no es un rechazo brusco, es lo que se anunció.",
+    text:"Hola (nombre), ¿cómo andás? Contame algo antes de arrancar: ¿qué te hizo agendar? ¿Qué estabas buscando resolver?\n\n— lo dejás hablar —\n\nBuenísimo. Te aclaro algo para que estemos en la misma página: esta todavía no es la reunión que agendaste. Es una previa cortita, 10 o 15 minutos, para conocer tu caso y ver entre los dos si tiene sentido avanzar. ¿Estás con tiempo?"},
+  "t4":{what:"Cita lo que el lead ya dijo en el chat o en el form, confirma en qué subavatar cae y lo hace hablar del problema. Las preguntas de calificación que quedaron sin responder se hacen acá.",
+    ch:"Llamada · setter",
+    rule:"Devolver con SUS palabras, sin corregirlo. Subrayar el dolor: «es de lo más común que escucho en marcas como la tuya».",
+    text:"Vi que me contaste que (lo que dijo: vende tal cosa / está en tal situación). ¿Cómo viene eso hoy?\n\nY dijiste que lo que más te traba es (problema textual). Contame más… ¿por qué te está pasando?\n\n¿Hace cuánto venís con esto?\n\n¿Cómo te pega en el día a día? ¿En la plata, en la cabeza, en el equipo?\n\nClaro… o sea que básicamente (dolor en su idioma). Te entiendo perfecto."},
+  "t5":{what:"Proyecta el costo de no resolverlo y deja que responda. Después explica el método en 3 frases, sin el paso a paso, y abre el puente al caso.",
+    ch:"Llamada · setter",
+    rule:"No salvarlo rápido: el silencio trabaja a favor. La píldora deja hambre; el «cómo» lo muestra el caso.",
+    text:"Te hago una pregunta medio incómoda: si esto sigue como me contás y no armás una forma de resolverlo… ¿dónde te ves en 6 meses?\n\n— silencio —\n\nMirá, sin meterme en todo el detalle: lo que hacemos es que el cliente que ya te compró te vuelva a comprar, con tu producto y tus números. No es renovar creativos todos los días: es un modelo para marcas como la tuya, que ya corrimos con casos parecidos.\n\nPero el cómo exacto te lo va a cerrar mucho mejor un caso real que yo por teléfono."},
+  "t7":{what:"Los frenos chicos no se discuten: se redirigen a la reunión. Después valida el capital con lo que ya dijo, sin tirar precio.",
+    ch:"Llamada · setter",
+    rule:"Nunca precio nuevo ni Lite. Si el único freno es flujo de caja pero hay plata y ganas reales, no se descalifica: se resuelve en la reunión.",
+    text:"— «¿cuánto sale?» —\nEso lo vemos con número en mano en la reunión, cuando armemos tu plan. No te quiero tirar un precio suelto sin ver tu caso.\n\n— «lo hablo con mi socio» —\nPerfecto, ¿te sirve que en la reunión estén los dos? Así se llevan toda la info juntos.\n\n— «no sé si es para mí» —\nBuenísimo que lo digas: la reunión es justamente para ver eso con tu caso. No tenés que decidir nada hoy.\n\n— validar capital —\nY una última: me dijiste que contás con (capital) para la marca estos meses. ¿Es más o menos así? Te pregunto para llegar a la reunión con tu situación clara."},
+  "t8":{what:"Si califica, le confirma el lugar con el frame del filtro, le pide compromiso de estar y lo suma al grupo en la misma llamada.",
+    ch:"Llamada · setter",
+    rule:"El grupo se crea mientras siguen hablando, no después. El triager le dice que le pasa todo el contexto al closer y hace él mismo el handoff en el grupo.",
+    text:"Listo (nombre), te soy sincero: por todo lo que me contaste, tiene sentido darte el lugar. Te confirmo la reunión del (día) a las (hora). Ahí nos sentamos a armar el plan para (objetivo textual) y a ver si esto es para vos o no. ¿Cuento con que vas a estar, o me avisás con tiempo si algo se cruza?\n\nAhora te sumo a un grupo de WhatsApp con Manu y (closer), que es con quien vas a tener la reunión. Le paso todo lo que hablamos. Ahí te dejo los 3 materiales: miralos antes, te lo pido en serio. ¿Te llega el grupo?"},
+  "n1":{what:"Primer recurso: el VSL de su subavatar. Le muestra que hay un método, no suerte.",
+    ch:"Grupo · closer · audio o texto",
+    rule:"Es el VSL de SU tipo de marca, no el genérico. Si ya lo vio por ManyChat, se pasa al caso y se manda otro video de la misma palabra.",
+    text:"(Nombre), arrancá por este video: es cómo lo hacemos con marcas como la tuya. En la reunión partimos de que ya lo viste, así vamos directo a tu cuenta.\n\n(link del video)"},
+  "n2":{what:"Segundo recurso: un caso de alguien que estaba en su misma situación de partida. Baja el «sí, pero a mí no».",
+    ch:"Grupo · closer",
+    rule:"Misma condición de partida, no solo mismo nicho. Caso real, con permiso. Si no hay para su subavatar, no se manda uno que no le hable.",
+    text:"Mirá este caso: estaba igual que vos con (su problema). Fijate qué cambió primero. Cuando lo veas te va a cerrar por qué te digo que lo tuyo tiene salida.\n\n(link del caso)"},
+  "n3":{what:"Tercer recurso: algo de valor sobre el dolor puntual que dijo. Lo deja «debiéndote una» antes de la reunión.",
+    ch:"Grupo · closer",
+    rule:"Sobre su dolor textual del chat o del triage. Va último y con la fecha de la reunión.",
+    text:"Te dejo esto sobre (su dolor textual). El (día) lo bajamos a tus números.\n\n(link del recurso)"},
+  "novio":{what:"Si el día antes no vio nada, no se le reenvían los 3: se le pide solo el que más pesa, el caso.",
+    ch:"Grupo · closer",
+    rule:"El closer lo anota: si no consumió, la call arranca más atrás. No se reclama ni se lo hace sentir en falta.",
+    text:"Todo bien, (nombre). Si tenés 5 minutos antes de mañana, mirá solo el caso de (situación parecida): es el que más se parece a lo tuyo y nos ahorra media reunión."},
+  "h30":{what:"Media hora antes, un mensaje corto avisando que el link está por llegar.",
+    ch:"Grupo · closer",
+    rule:"El link se manda 10 minutos antes, no antes.",
+    text:"(Nombre), ¿cómo va? En 20 te paso el link."}
 };
 
 const ROLE={sdr:"t-sdr",manu:"t-manu",closer:"t-closer",bot:"t-bot"};
@@ -922,11 +916,11 @@ const $=id=>document.getElementById(id);
 const modal=$('modal');
 let current="",curStep=-1;
 
-const ORDER=['e1','e2','e3','e4','dir','e5','rec','e6','e7','e8','obj','e9','trk','dec'];
-const COLORS={e1:'--p1',e2:'--p2',e3:'--p3',e4:'--p4',dir:'--p10',e5:'--p5',rec:'--p5',e6:'--p6',e7:'--p7',e8:'--p8',obj:'--p8',e9:'--p9',trk:'--p7',dec:'--p4'};
+const ORDER=['e1','e2','e3','e4','e5','e6','e7','e8','rec','e9','trk','dec'];
+const COLORS={e1:'--p1',e2:'--p2',e3:'--p3',e4:'--p4',e5:'--p5',e6:'--p10',e7:'--p6',e8:'--p8',rec:'--p8',e9:'--p9',trk:'--p7',dec:'--p4'};
 
 /* ---------- Pasos ---------- */
-const FLOW=['e1','e2','e3','e4','dir','e5','e6','e7','e8','obj','e9'];
+const FLOW=['e1','e2','e3','e4','e5','e6','e7','e8','e9'];
 const STEPS=FLOW.flatMap(id=>[...$(id).querySelectorAll('.node')]).map((n,i)=>{
   const cell=n.closest('.cell'),notes=[...cell.querySelectorAll('.note')];
   const exEl=cell.querySelector('[data-ex]');
@@ -1019,10 +1013,9 @@ function layout(){
   for(const id of MAIN){const f=size(id);R[id]={x,y:0,w:f.w,h:f.h};x+=f.w+GAP;}
   const rowH=Math.max(...MAIN.map(id=>R[id].h));
   const below=(id,p)=>{const f=size(id),q=R[p];R[id]={x:q.x+(q.w-f.w)/2,y:rowH+DROP,w:f.w,h:f.h}};
-  below('rec','e5');below('obj','e8');below('trk','e9');
-  {const f=size('dir');R.dir={x:R.e2.x,y:rowH+DROP,w:f.w,h:f.h};}
-  {const f=size('dec');R.dec={x:R.dir.x,y:R.dir.y+R.dir.h+DROP,w:f.w,h:f.h};}
-  if(R.rec.x<R.dir.x+R.dir.w+GAP){const d=R.dir.x+R.dir.w+GAP-R.rec.x;R.rec.x+=d;}
+  below('rec','e8');
+  {const f=size('trk');R.trk={x:Math.max(R.e9.x,R.rec.x+R.rec.w+GAP),y:rowH+DROP,w:f.w,h:f.h};}
+  {const f=size('dec');R.dec={x:R.e1.x,y:rowH+DROP,w:f.w,h:f.h};}
   let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
   for(const id in R){const r=R[id],el=$(id);el.style.left=r.x+'px';el.style.top=r.y+'px';
     x0=Math.min(x0,r.x);y0=Math.min(y0,r.y);x1=Math.max(x1,r.x+r.w);y1=Math.max(y1,r.y+r.h);}
@@ -1042,9 +1035,10 @@ function drawWires(){
   };
   const h=(a,b,l)=>{const A=R[a],B=R[b],x1=A.x+A.w,x2=B.x-2;add(`M${x1} ${Y}H${x2}`,l,false,(x1+x2)/2,Y)};
   const v=(a,b,l)=>{const A=R[a],B=R[b],cx=Math.max(A.x,B.x)+Math.min(A.w,B.w)/2,cx2=Math.min(Math.max(cx,A.x+20),A.x+A.w-20),y1=A.y+A.h,y2=B.y-2;add(`M${cx2} ${y1}V${y2}`,l,true,cx2,(y1+y2)/2)};
-  const labels=['ESCRIBIÓ','RESPONDIÓ LAS 4','CALIFICA','AGENDÓ','GRUPO CREADO','LLEGA EL DÍA','SE CONECTA','TERMINA LA CALL'];
+  const labels=['ESCRIBIÓ','RESPONDIÓ LAS 4','CALIFICA','AGENDÓ','BAJA FRICCIÓN','CALIFICA','GRUPO CREADO','LLEGA EL DÍA'];
   MAIN.slice(1).forEach((id,k)=>h(MAIN[k],id,labels[k]));
-  v('e5','rec','SE ENVÍAN');v('e8','obj','SI HAY OBJECIÓN');v('e9','trk','SE CARGA EN');v('e2','dir','O APLICA DIRECTO');
+  {const A=R.e5,B=R.e7,x1=A.x+A.w*.75,x2=B.x+B.w*.25,top=-110;add(`M${x1} ${A.y}V${top}H${x2}V${B.y-2}`,'ALTA FRICCIÓN · SIN TRIAGE',true,(x1+x2)/2,top);}
+  v('e8','rec','SE ENVÍAN');v('e9','trk','SE CARGA EN');
 }
 function buildMini(){
   mm.querySelectorAll('i').forEach(i=>i.remove());
