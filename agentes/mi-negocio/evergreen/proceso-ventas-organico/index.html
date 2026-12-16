@@ -1,0 +1,1181 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Proceso de ventas orgánico</title>
+<meta name="claude:search" content="Mapa del proceso de ventas del orgánico evergreen, desde que alguien escribe una palabra en Instagram o WhatsApp hasta que paga. Es un lienzo infinito con zoom, como un tablero de Miro: cada fase es un marco con tarjetas, decisiones y notas, y al hacer clic en una tarjeta se abre el guion palabra por palabra para copiar. Incluye setting por DM, grupo y nutrición, llamada de cierre, objeciones, tracker de estados, métricas y decisiones pendientes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<style>
+:root{
+  color-scheme:dark;box-sizing:border-box;
+  --bg:#0e1015; --dot:#262a33; --ui:#15181e; --ui-line:#2a2f39; --panel:#14171d; --node:#1a1e25; --node-line:#2c323d;
+  --fg:#e7eaf0; --muted:#8f97a7; --wire:#7f8797; --accent:#5b7cfa; --accent-tx:#a9b8ff;
+  --dec:#2e1d10; --dec-line:#b0601f; --dec-fg:#f2a35c;
+  --amber:#262010; --amber-line:#cf9f2a; --amber-fg:#e8c66a; --amber-tx:#eadfbe; --amber-edge:#3d331a;
+  --red:#2a1214; --red-line:#c43c33; --red-fg:#f07a70; --red-tx:#f2d2cf; --red-edge:#47201f;
+  --ok:#4fc77a; --bubble:#173a26; --bubble-tx:#e1f4e8; --var-bg:rgba(255,255,255,.12); --ok-bg:#112319; --ok-line:#2a6b42; --field:#0f1216;
+  --sdr:#ff7a45; --manu:#e8b44a; --closer:#a98bf5; --bot:#4cc3e0;
+  --p1:#5b7cfa; --p2:#f08a3c; --p3:#d9a925; --p4:#e0577f; --p5:#9a6cf0; --p6:#3fb56b; --p7:#22a8a0; --p8:#2fb3d9; --p9:#d65fd9; --p10:#9bb83a;
+  --f-display:"Archivo","Arial Narrow",system-ui,sans-serif;
+  --f-body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --w:178px; --mid:30px;
+}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){
+  color-scheme:light;
+  --bg:#eef0f4; --dot:#c9ced8; --ui:#ffffff; --ui-line:#d8dce4; --panel:#ffffff; --node:#f7f8fa; --node-line:#d6dae2;
+  --fg:#151820; --muted:#5d6576; --wire:#7a8291; --accent:#3f5fe6; --accent-tx:#3049c4;
+  --dec:#fff1e4; --dec-line:#d9822b; --dec-fg:#b0560c;
+  --amber:#fff7dc; --amber-line:#c9971c; --amber-fg:#8a6508; --amber-tx:#4a3d14; --amber-edge:#efdfa6;
+  --red:#fdeceb; --red-line:#d0453b; --red-fg:#b4322a; --red-tx:#5a1e1a; --red-edge:#f3c9c5;
+  --ok:#1e8a46; --bubble:#dcf5e3; --bubble-tx:#12301e; --var-bg:rgba(0,0,0,.07); --ok-bg:#e3f4e9; --ok-line:#9fd3b2; --field:#eef0f4;
+  --sdr:#e0561d; --manu:#b07a0c; --closer:#7a52d9; --bot:#1186a6}}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#eef0f4; --dot:#c9ced8; --ui:#ffffff; --ui-line:#d8dce4; --panel:#ffffff; --node:#f7f8fa; --node-line:#d6dae2;
+  --fg:#151820; --muted:#5d6576; --wire:#7a8291; --accent:#3f5fe6; --accent-tx:#3049c4;
+  --dec:#fff1e4; --dec-line:#d9822b; --dec-fg:#b0560c;
+  --amber:#fff7dc; --amber-line:#c9971c; --amber-fg:#8a6508; --amber-tx:#4a3d14; --amber-edge:#efdfa6;
+  --red:#fdeceb; --red-line:#d0453b; --red-fg:#b4322a; --red-tx:#5a1e1a; --red-edge:#f3c9c5;
+  --ok:#1e8a46; --bubble:#dcf5e3; --bubble-tx:#12301e; --var-bg:rgba(0,0,0,.07); --ok-bg:#e3f4e9; --ok-line:#9fd3b2; --field:#eef0f4;
+  --sdr:#e0561d; --manu:#b07a0c; --closer:#7a52d9; --bot:#1186a6}
+:root[data-theme="dark"]{color-scheme:dark}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:13px;line-height:1.5;overflow:hidden}
+h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.15}
+p{margin:0}
+.mono{font-family:var(--f-mono)}
+button{font-family:inherit}
+
+#vp{position:fixed;inset:0;overflow:hidden;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;background-color:var(--bg);background-image:radial-gradient(var(--dot) 1.2px,transparent 1.3px)}
+#vp.dragging{cursor:grabbing}
+#world{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+#wires{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+.wire{fill:none;stroke:var(--wire);stroke-width:2}
+.wire.dash{stroke-dasharray:7 6}
+.wl-bg{fill:var(--bg);stroke:var(--ui-line)}
+.wl{font-family:var(--f-mono);font-size:11px;font-weight:700;letter-spacing:.08em;fill:var(--ok)}
+
+.frame{position:absolute;width:max-content;min-height:300px;background:var(--panel);border:1px solid var(--node-line);border-radius:12px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.18)}
+.frame::before{content:"";display:block;height:4px;background:var(--pc)}
+.fh{display:flex;align-items:center;gap:14px;padding:16px 22px;border-bottom:1px solid var(--node-line)}
+.fk{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;color:var(--pc);border:1px solid var(--pc);border-radius:5px;padding:3px 9px;font-weight:700}
+.fh h2{font-size:21px;font-weight:750;font-stretch:92%}
+.fw{margin-left:auto;padding-left:24px;font-size:12px;color:var(--muted)}
+.board{padding:24px 22px 26px;display:flex;flex-direction:column;gap:18px}
+.cover{position:absolute;inset:4px 0 0;background:var(--panel);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:16px 24px;opacity:0;pointer-events:none;transition:opacity .25s}
+.cover .ck{font-family:var(--f-mono);font-size:34px;font-weight:700;letter-spacing:.12em;color:var(--pc)}
+.cover h2{font-size:64px;font-weight:800;font-stretch:85%;max-width:12ch;letter-spacing:-.01em}
+#world.far .cover{opacity:1}
+#world.far .frame{cursor:zoom-in}
+
+.row{display:flex;align-items:flex-start}
+.cell{width:var(--w);flex:none;display:flex;flex-direction:column}
+.cell.wide{width:calc(var(--w) * 1.5)}
+.node{background:var(--node);border:1px solid var(--node-line);border-radius:8px;padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px}
+.node.key{border-color:var(--fg)}
+.nh{display:flex;gap:6px;align-items:flex-start;min-height:20px;flex-wrap:wrap}
+.nh h3{font-size:13px;font-weight:700;line-height:1.3}
+.nh .n{font-family:var(--f-mono);color:var(--muted);font-weight:500}
+.node p{color:var(--muted);font-size:12px}
+.node.dec{background:var(--dec);border-color:var(--dec-line)}
+.node.dec h3{color:var(--dec-fg)}
+.node.dec .nh::before{content:"";width:9px;height:9px;background:var(--dec-fg);transform:rotate(45deg);margin:4px 3px 0 1px;flex:none}
+.start{margin-top:calc(var(--mid) - 16px);min-height:32px;padding:6px 8px;border-radius:6px;background:var(--fg);color:var(--bg);display:grid;place-items:center;text-align:center;font-family:var(--f-mono);font-size:11px;font-weight:700;letter-spacing:.1em}
+.chips{display:flex;flex-direction:column;gap:4px}
+.chip{font-family:var(--f-mono);font-size:10px;letter-spacing:.04em;padding:3px 7px;border-radius:4px;border:1px solid var(--accent);color:var(--accent-tx);text-align:center}
+.tag{font-family:var(--f-mono);font-size:9px;font-weight:700;letter-spacing:.06em;padding:1px 6px;border-radius:999px;border:1px solid currentColor;line-height:1.5;flex:none}
+.t-sdr{color:var(--sdr)} .t-manu{color:var(--manu)} .t-closer{color:var(--closer)} .t-bot{color:var(--bot)}
+.ex{align-self:flex-start;margin-top:2px;font-family:var(--f-mono);font-size:9.5px;letter-spacing:.08em;color:var(--fg);background:transparent;border:1px solid var(--node-line);border-radius:4px;padding:3px 8px;cursor:pointer}
+.arr{flex:none;width:44px;height:calc(var(--mid) * 2);position:relative}
+.arr::before{content:"";position:absolute;left:4px;right:6px;top:var(--mid);border-top:1.5px solid var(--wire)}
+.arr::after{content:"";position:absolute;right:1px;top:calc(var(--mid) - 4.25px);border-left:7px solid var(--wire);border-top:5px solid transparent;border-bottom:5px solid transparent}
+.arr b{position:absolute;left:10px;top:calc(var(--mid) - 17px);font-family:var(--f-mono);font-size:10px;font-weight:700;color:var(--ok);letter-spacing:.06em}
+.stem{height:26px;width:0;margin-left:calc(var(--w) / 2);border-left:1.5px dashed var(--wire);position:relative}
+.cell.wide .stem{margin-left:calc(var(--w) * .75)}
+.stem b{position:absolute;left:8px;top:5px;font-family:var(--f-mono);font-size:10px;font-weight:700;color:var(--red-fg);letter-spacing:.06em;white-space:nowrap}
+.stem.no{border-left-color:var(--red-line)}
+.note{border-radius:6px;padding:10px 11px;font-size:12px;display:flex;flex-direction:column;gap:6px;background:var(--amber);border:1px solid var(--amber-edge);border-left:3px solid var(--amber-line);color:var(--amber-tx)}
+.note .k{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-fg);font-weight:700}
+.note.red{background:var(--red);border-color:var(--red-edge);border-left-color:var(--red-line);color:var(--red-tx)}
+.note.red .k,.note .loop{color:var(--red-fg)}
+.note.ok{background:var(--ok-bg);border-color:var(--ok-line);border-left-color:var(--ok);color:var(--fg)}
+.note.ok .k{color:var(--ok)}
+.note .loop{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.08em;font-weight:700}
+.note ul{margin:0;padding-left:15px;display:flex;flex-direction:column;gap:2px}
+.note .ex{color:inherit}
+.end{margin-top:calc(var(--mid) - 24px);border:1.5px dashed var(--ok);border-radius:8px;padding:9px 12px;display:flex;flex-direction:column;gap:3px}
+.end.next{border-color:var(--p8)} .end.next .k{color:var(--p8)}
+.end .k{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;color:var(--ok);font-weight:700}
+.end p{font-size:12px}
+.fields{display:flex;flex-wrap:wrap;gap:4px}
+.fields span{font-family:var(--f-mono);font-size:10px;padding:2px 6px;border-radius:3px;background:var(--field);border:1px solid var(--node-line);color:var(--fg)}
+.note .fields span{background:transparent;border-color:currentColor;color:inherit}
+.pend{font-family:var(--f-mono);font-size:10px;font-weight:700;color:var(--red-fg);border:1px dashed var(--red-line);border-radius:4px;padding:2px 6px;align-self:flex-start}
+.hip{font-family:var(--f-mono);font-size:10px;font-weight:700;color:var(--amber-fg);border:1px dashed var(--amber-line);border-radius:4px;padding:1px 6px}
+table{border-collapse:collapse;font-size:13px;width:860px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--node-line);vertical-align:top}
+th{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500}
+tr:last-child td{border-bottom:0}
+.tblh{font-family:var(--f-display);font-size:16px;font-weight:750;margin-top:6px}
+.st{font-family:var(--f-mono);font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:4px;white-space:nowrap;border:1px solid}
+.st-n{color:var(--muted);border-color:var(--node-line)}
+.st-no{color:var(--red-fg);border-color:var(--red-line);background:var(--red)}
+.st-warn{color:var(--amber-fg);border-color:var(--amber-line);background:var(--amber)}
+.st-ok{color:var(--ok);border-color:var(--ok-line);background:var(--ok-bg)}
+.sa{display:inline-block;font-family:var(--f-mono);font-size:11px;font-weight:700;padding:3px 9px;border-radius:5px;border:1px solid var(--pc);color:var(--pc);margin-top:calc(var(--mid) - 12px)}
+
+.ui{position:fixed;z-index:5;background:var(--ui);border:1px solid var(--ui-line);border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.topbar{position:fixed;z-index:5;left:calc(14px + env(safe-area-inset-left,0px));right:calc(14px + env(safe-area-inset-right,0px));top:calc(14px + env(safe-area-inset-top,0px));display:flex;gap:10px;align-items:stretch;pointer-events:none}
+.topbar > *{pointer-events:auto;position:static}
+.brand{display:flex;align-items:center;gap:10px;padding:8px 14px 8px 10px;flex:none}
+.logo{width:30px;height:30px;border-radius:7px;background:var(--p6);color:#fff;display:grid;place-items:center;font-family:var(--f-display);font-weight:800;font-size:15px}
+.brand b{display:block;font-family:var(--f-display);font-size:14px;font-weight:750;line-height:1.2}
+.brand small{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.1em;color:var(--muted)}
+.nav{display:flex;gap:2px;align-items:center;padding:5px;overflow-x:auto;min-width:0;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav button,.pill{display:flex;align-items:center;gap:7px;white-space:nowrap;background:transparent;border:0;color:var(--fg);font-size:12.5px;font-weight:600;padding:7px 10px;border-radius:7px;cursor:pointer}
+.nav button:hover,.nav button:focus-visible{background:var(--node);outline:none}
+.nav button.on{background:var(--node);color:var(--p6)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--c);flex:none}
+.pill{flex:none;padding:0 14px;border:1px solid var(--ui-line);background:var(--ui);border-radius:10px}
+.pill.trk{border-color:var(--p7)}
+.pill:hover,.pill:focus-visible{border-color:var(--accent);outline:none}
+.half{width:14px;height:14px;border-radius:50%;border:2px solid var(--fg);background:linear-gradient(90deg,var(--fg) 50%,transparent 50%)}
+.legend{right:calc(14px + env(safe-area-inset-right,0px));top:calc(74px + env(safe-area-inset-top,0px));display:flex;flex-wrap:wrap;gap:6px 14px;padding:9px 14px;font-size:11.5px;color:var(--muted);max-width:calc(100% - 28px)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sq{width:9px;height:9px;border-radius:2px;background:var(--c)}
+.dm{width:8px;height:8px;background:var(--dec-fg);transform:rotate(45deg)}
+.mini{left:calc(14px + env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));width:240px;padding:9px 10px 10px}
+.mini-h{display:flex;justify-content:space-between;font-family:var(--f-mono);font-size:9.5px;letter-spacing:.1em;color:var(--muted);margin-bottom:7px}
+#mm{position:relative;height:96px;background:var(--bg);border-radius:6px;overflow:hidden;cursor:pointer}
+#mm i{position:absolute;border-radius:2px;background:var(--c);opacity:.85}
+#mm-v{position:absolute;border:1.5px solid var(--fg);border-radius:2px;pointer-events:none}
+.stepper{left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:4px;padding:5px;border-radius:12px;max-width:calc(100% - 28px)}
+.sp-b{width:38px;height:38px;border-radius:8px;border:0;background:transparent;color:var(--fg);font-size:18px;cursor:pointer;display:grid;place-items:center;flex:none}
+.sp-b:hover,.sp-b:focus-visible{background:var(--node);outline:none}
+.sp-b:disabled{opacity:.3;cursor:default;background:transparent}
+.sp-m{display:flex;flex-direction:column;align-items:center;min-width:0;padding:0 10px;width:300px}
+.sp-m b{display:flex;align-items:center;gap:8px;font-family:var(--f-display);font-size:14px;font-weight:750;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.sp-m small{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.sp-track{display:flex;gap:3px;margin-top:5px}
+.sp-track i{width:14px;height:3px;border-radius:2px;background:var(--node-line);transition:background .2s}
+.sp-track i.on{background:var(--c)}
+.help{right:calc(66px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));width:300px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.help h4{margin:0;font-family:var(--f-display);font-size:15px;font-weight:750}
+.help dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:7px 12px;font-size:12.5px;align-items:center}
+.help dt{font-family:var(--f-mono);font-size:10px;font-weight:700;letter-spacing:.06em;padding:2px 7px;border:1px solid var(--ui-line);border-radius:4px;background:var(--node);justify-self:start}
+.help dd{margin:0;color:var(--muted)}
+.help .btn{align-self:flex-end}
+.zoom{position:fixed;z-index:5;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:8px;align-items:center}
+.zb{width:40px;height:40px;display:grid;place-items:center;font-size:18px;color:var(--fg);cursor:pointer;position:static}
+.zb:hover,.zb:focus-visible{border-color:var(--accent);outline:none}
+#zl{font-family:var(--f-mono);font-size:10px;color:var(--muted)}
+@media (max-width:1180px){.mini{display:none}}
+@media (max-width:760px){
+  .brand small,.legend,.mini,.zoom{display:none}
+  .topbar{flex-wrap:wrap;gap:8px}
+  .nav{order:5;flex:1 0 100%}
+  .pill{min-height:42px;flex:1;justify-content:center}
+  .brand{padding:6px 8px}.brand b{display:none}
+  .stepper{left:calc(14px + env(safe-area-inset-left,0px));right:calc(14px + env(safe-area-inset-right,0px));transform:none;justify-content:space-between}
+  .sp-m{width:auto;flex:1}
+  .help{right:14px;left:14px;width:auto;bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+}
+
+[hidden]{display:none!important}
+.side{position:fixed;z-index:20;right:calc(14px + env(safe-area-inset-right,0px));top:calc(78px + env(safe-area-inset-top,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));width:min(430px,calc(100% - 28px));background:var(--panel);border:1px solid var(--ui-line);border-radius:12px;box-shadow:0 18px 60px rgba(0,0,0,.35);display:flex;flex-direction:column;overflow:hidden;user-select:text;-webkit-user-select:text}
+.side-h{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:18px 20px 14px;border-bottom:1px solid var(--node-line)}
+.side-k{display:block;margin-bottom:6px;font-family:var(--f-mono);font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--pc,var(--accent))}
+.side-h h3{font-size:21px;font-weight:750;font-stretch:92%}
+.side-b{flex:1;overflow-y:auto;padding:16px 20px 22px;display:flex;flex-direction:column;gap:12px}
+.side-b > *{flex:none}
+.lbl{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.what{font-size:15px;line-height:1.6}
+.ch{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12.5px;color:var(--muted)}
+.bubble{background:var(--bubble);color:var(--bubble-tx);border-radius:10px;padding:14px 16px;font-size:15px;line-height:1.6;white-space:pre-line}
+.var{font-weight:700;background:var(--var-bg);padding:0 3px;border-radius:3px}
+.rule{border:1.5px dashed var(--amber-line);background:var(--amber);color:var(--amber-tx);border-radius:10px;padding:14px 16px;font-size:14.5px;line-height:1.6}
+.src{font-size:12px;color:var(--muted)}
+.side-f{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;border-top:1px solid var(--node-line)}
+.side-f span{font-family:var(--f-mono);font-size:11px;color:var(--muted);text-align:center}
+.btn{font:700 12.5px var(--f-body);color:var(--fg);background:var(--node);border:1px solid var(--node-line);border-radius:7px;padding:8px 14px;cursor:pointer;white-space:nowrap}
+.btn:hover{border-color:var(--accent)}
+.btn:disabled{opacity:.4;cursor:default;border-color:var(--node-line)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn.sm{font-size:11.5px;padding:5px 10px}
+.side-prog{height:3px;background:var(--node-line)}
+.side-prog i{display:block;height:100%;background:var(--pc,var(--accent));transition:width .3s}
+.side-h .tags{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.side-h .tags .tag{font-size:10px;padding:2px 9px}
+.tag.t-dec{color:var(--dec-fg)} .tag.t-ex{color:var(--accent-tx)}
+.xtra{display:flex;flex-direction:column;gap:8px}
+.xtra .chips{flex-direction:row;flex-wrap:wrap}
+.pnote{border-radius:10px;padding:13px 15px;font-size:14px;line-height:1.55;background:var(--amber);border:1px solid var(--amber-edge);border-left:3px solid var(--amber-line);color:var(--amber-tx);display:flex;flex-direction:column;gap:6px}
+.pnote .k{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-fg);font-weight:700}
+.pnote.red{background:var(--red);border-color:var(--red-edge);border-left-color:var(--red-line);color:var(--red-tx)}
+.pnote.red .k,.pnote .loop{color:var(--red-fg)}
+.pnote.ok{background:var(--ok-bg);border-color:var(--ok-line);border-left-color:var(--ok);color:var(--fg)}
+.pnote.ok .k{color:var(--ok)}
+.pnote .loop{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;font-weight:700}
+.pnote ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px}
+.pnote .fields span{font-size:11px;background:transparent;border-color:currentColor;color:inherit}
+.yes{font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:center}
+.yes b{font-family:var(--f-mono);font-size:10px;color:var(--ok);border:1px solid var(--ok-line);background:var(--ok-bg);padding:1px 7px;border-radius:4px}
+[data-step]{cursor:pointer;transition:transform .15s,box-shadow .15s,border-color .15s}
+.node[data-step]:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.22);border-color:var(--accent)}
+.note[data-step]:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.22)}
+[data-step]:hover .ex{border-color:var(--accent);color:var(--accent-tx)}
+.node[data-step]:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.node.active,.note.active{outline:2px solid var(--accent);outline-offset:3px}
+#world.far [data-step]{transform:none!important;pointer-events:none}
+#world.far .frame:hover{box-shadow:0 0 0 14px var(--pc)}
+.cover .cm{font-family:var(--f-mono);font-size:26px;letter-spacing:.06em;color:var(--muted)}
+.cover .cr{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cover .cr .tag{font-size:22px;padding:4px 16px;border-width:2px}
+@media (prefers-reduced-motion:reduce){[data-step],.side-prog i,.cover{transition:none!important}}
+@media (max-width:760px){.side{left:0;right:0;top:auto;bottom:0;width:auto;max-height:68vh;border-radius:16px 16px 0 0;padding-bottom:env(safe-area-inset-bottom,0px)}}
+</style>
+</head>
+<body>
+
+<div id="vp">
+<div id="world">
+<svg id="wires" width="1" height="1" aria-hidden="true">
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" style="fill:var(--wire)"/></marker></defs>
+</svg>
+
+<!-- 01 Entrada -->
+<section class="frame" id="e1" data-flow style="--pc:var(--p1)">
+  <div class="fh"><span class="fk">FASE 01</span><h2>Entrada por palabra</h2><span class="fw">ManyChat + setter · el mismo día</span></div>
+  <div class="board">
+    <div class="row">
+      <div class="cell"><div class="start">REEL · HISTORIA · YOUTUBE</div></div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">1-</span> Pieza con palabra</h3></div><p>Cada pieza cierra pidiendo una palabra: comentario, respuesta a historia o WhatsApp.</p></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Palabras vigentes</span><div class="fields"><span>CUENTA</span><span>PISO</span><span>CICLO</span><span>TRATAMIENTO</span><span>CPA</span><span>MARCA</span><span>OPERACIONES</span></div><p>La palabra dice de qué video viene y, casi siempre, el subavatar.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-bot">MANYCHAT</span><h3><span class="n">2-</span> Respuesta automática</h3></div><p>Manda el video de esa palabra y el link al WhatsApp de Manu.</p><button class="ex" type="button" data-ex="mc">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Probado</span><p>Cada palabra se prueba desde una cuenta ajena cuando se carga. Si no responde, el setter contesta a mano.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Escribe al WhatsApp?</h3></div><p>O responde por DM de Instagram.</p></div>
+        <div class="stem no"><b>NO, SOLO MIRA</b></div>
+        <div class="note red"><span class="k">Queda en Instagram</span><ul><li>El setter lo abre por DM a las 24 h con la apertura de su subavatar.</li><li>Si no contesta, no se insiste: sigue recibiendo contenido.</li></ul></div>
+      </div>
+      <i class="arr"><b>SÍ</b></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">3-</span> Apertura por subavatar</h3></div><p>El setter responde desde la cuenta de Manu con una sola pregunta según la palabra.</p><button class="ex" type="button" data-ex="apertura">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Velocidad</span><p>Meta: menos de 20 min desde que escribe. Pasado eso la respuesta se desploma. Tope: el mismo día.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="cover"><span class="ck">FASE 01</span><h2>Entrada por palabra</h2></div>
+</section>
+
+<!-- 02 Setting -->
+<section class="frame" id="e2" data-flow style="--pc:var(--p2)">
+  <div class="fh"><span class="fk">FASE 02</span><h2>Setting por chat</h2><span class="fw">Setter desde la cuenta de Manu · como charla</span></div>
+  <div class="board">
+    <div class="row">
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">4-</span> Discovery corto</h3></div><p>Las 4 preguntas de calificación, de a una y como charla, no como formulario.</p><button class="ex" type="button" data-ex="disc">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Las 4, en orden</span><ul><li>Qué vendés hoy y por dónde.</li><li>Cada cuánto se le termina el producto a tu cliente.</li><li>Con cuánto capital contás para la marca.</li><li>Para cuándo lo querés.</li></ul></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">5-</span> Dolor + consecuencia</h3></div><p>Cuantifica el gap con su número y le pone el costo de quedarse igual.</p><button class="ex" type="button" data-ex="cons">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Se afirma, se cierra con pregunta</span><p>La consecuencia no se pregunta: se dice con su número. El mensaje termina en pregunta para no regalar la dirección.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">6-</span> Registro del setter</h3></div><p>Mientras charla, carga la fila del lead.</p></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Se carga en el tracker</span><div class="fields"><span>Palabra</span><span>Video</span><span>Subavatar</span><span>Dolor</span><span>Frase textual</span><span>Vende hoy</span><span>Capital</span><span>Para cuándo</span></div></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Responde?</h3></div><p>En cualquier paso del chat.</p></div>
+        <div class="stem no"><b>CLAVÓ EL VISTO</b></div>
+        <div class="note red"><span class="k">Un seguimiento, con valor</span><ul><li>A las 48 h, uno solo.</li><li>Si ya hubo valor: un caso. Si no: un recurso o una historia.</li><li>Nunca «ahí va» ni «¿lo viste?».</li><li>Tracker: <b>Sin respuesta</b>.</li></ul><button class="ex" type="button" data-ex="seg48">VER EJEMPLO →</button><span class="loop">↺ VUELVE AL PASO DONDE QUEDÓ</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="cover"><span class="ck">FASE 02</span><h2>Setting por chat</h2></div>
+</section>
+
+<!-- 03 Calificación -->
+<section class="frame" id="e3" data-flow style="--pc:var(--p3)">
+  <div class="fh"><span class="fk">FASE 03</span><h2>Calificación</h2><span class="fw">Setter · con las 4 respuestas</span></div>
+  <div class="board">
+    <div class="row">
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Vende hoy?</h3></div><p>Algo online, aunque no sea su marca.</p></div>
+        <div class="stem no"><b>NO VENDE</b></div>
+        <div class="note red"><span class="k">Todavía no</span><ul><li>Recurso + video de YouTube del dolor.</li><li>Sin llamada y sin nombrar Lite.</li><li>Tracker: <b>No califica · recurso</b>.</li></ul><button class="ex" type="button" data-ex="nocal">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"><b>SÍ</b></i>
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Capital para OS?</h3></div><div class="chips"><span class="chip">USD 5.000 O MÁS</span></div></div>
+        <div class="stem no"><b>MENOS</b></div>
+        <div class="note"><span class="k">Vende, pero con menos capital</span><p>Pasa a llamada igual y el closer decide OS o Lite. El setter nunca nombra Lite.</p><span class="hip">HIP · D9 sin cerrar</span></div>
+      </div>
+      <i class="arr"><b>SÍ</b></i>
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Es un B2B grande?</h3></div><div class="chips"><span class="chip">+USD 500/DÍA EN META</span><span class="chip">DECENAS DE MILLONES</span></div></div>
+        <div class="stem no"><b>SÍ</b></div>
+        <div class="note"><span class="k">Pasa por Manu</span><p>La llamada la toma Manu. Algunos no quieren consultoría sino un socio: van al holding, con criterio.</p></div>
+      </div>
+      <i class="arr"><b>NO</b></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">7-</span> Carril tentativo</h3></div><p>El setter anota a qué carril apunta para que el closer llegue sabiendo.</p></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Se carga en el tracker</span><div class="fields"><span>Carril: OS / a decidir</span><span>Etapa: vende cuánto</span><span>Tiene recompra</span></div></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell"><div class="end next"><span class="k">→ FASE 04</span><p>Puente a la llamada.</p></div></div>
+    </div>
+  </div>
+  <div class="cover"><span class="ck">FASE 03</span><h2>Calificación</h2></div>
+</section>
+
+<!-- 04 Puente y agenda -->
+<section class="frame" id="e4" data-flow style="--pc:var(--p4)">
+  <div class="fh"><span class="fk">FASE 04</span><h2>Puente y agenda</h2><span class="fw">Setter desde la cuenta de Manu · en el mismo chat</span></div>
+  <div class="board">
+    <div class="row">
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">8-</span> Solución</h3></div><p>Caso del mismo cuello de botella + un consejo concreto + pregunta de chequeo.</p><button class="ex" type="button" data-ex="puente">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Recién después del dolor</span><p>Que se lleve algo útil del chat. El «qué», nunca el paso a paso.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">9-</span> Propuesta como favor</h3></div><p>«Si le ves sentido…», mejor caso y peor caso, y dos opciones de día.</p><button class="ex" type="button" data-ex="pitch">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Peor caso que se cumple</span><p>«Te llevás la cuenta con tus números y lo que haría yo». Lo hace el closer en la llamada. Nunca «auditoría gratis».</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Acepta la llamada?</h3></div><p>Si duda, se clarifica la duda antes de insistir.</p></div>
+        <div class="stem no"><b>NO / DUDA</b></div>
+        <div class="note red"><span class="k">Objeción por chat</span><ul><li>Se clarifica: «¿qué es puntualmente lo que…?».</li><li>Banco de objeciones por chat en el guion.</li><li>Si igual no: seguimiento único a las 48 h.</li><li>Tracker: <b>Calificado sin agenda</b>.</li></ul><button class="ex" type="button" data-ex="objchat">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"><b>SÍ</b></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">10-</span> Agenda en el chat</h3></div><p>Se agenda ahí mismo con el closer. No queda para después.</p></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Cómo se agenda</span><p>Nombre / subavatar / origen.<br><span class="mono">Lucas / S1 / PISO</span></p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell"><div class="end next"><span class="k">→ FASE 05</span><p>Post-agenda y grupo.</p></div></div>
+    </div>
+  </div>
+  <div class="cover"><span class="ck">FASE 04</span><h2>Puente y agenda</h2></div>
+</section>
+
+<!-- 05 Post-agenda -->
+<section class="frame" id="e5" data-flow style="--pc:var(--p5)">
+  <div class="fh"><span class="fk">FASE 05</span><h2>Post-agenda y grupo</h2><span class="fw">Cuenta de Manu · apenas agenda · sin llamada previa</span></div>
+  <div class="board">
+    <div class="row">
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">11-</span> Mensaje + audio</h3></div><p>En el pico de interés: confirma la reunión y cuenta lo que viene.</p><button class="ex" type="button" data-ex="postag">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Pre-call Soft</span><p>El lead del orgánico ya pasó un setting largo: no se lo llama antes. Una llamada encima lo satura.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Confirma día y hora?</h3></div><p>Antes de mandar nada.</p></div>
+        <div class="stem no"><b>NO</b></div>
+        <div class="note red"><span class="k">Todavía no</span><p>Se espera la confirmación. Si cambia el horario, se reagenda en el chat con dos opciones.</p></div>
+      </div>
+      <i class="arr"><b>SÍ</b></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">12-</span> Grupo</h3></div><p>Desde el número de Manu: Manu + closer + lead.</p><button class="ex" type="button" data-ex="grupo">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Nombre del grupo</span><p>Nombre / hora / fecha.<br><span class="mono">Lucas / 19hs / 22/12</span></p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">13-</span> Nutrición: 3 recursos</h3></div><p>VSL → caso → recurso del problema, espaciados y con fecha límite en la call.</p><button class="ex" type="button" data-ex="nutri">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Cadencia</span><ul><li>Call a 24–48 h: los 3 el mismo día, separados por horas.</li><li>Call a 4–7 días: uno por día.</li><li>Nunca los 3 juntos ni lo que ya vio.</li></ul></div>
+      </div>
+    </div>
+  </div>
+  <div class="cover"><span class="ck">FASE 05</span><h2>Post-agenda y grupo</h2></div>
+</section>
+
+<!-- Recursos por subavatar -->
+<section class="frame" id="rec" style="--pc:var(--p5)">
+  <div class="fh"><span class="fk">RECURSOS</span><h2>Los 3 recursos, por subavatar</h2><span class="fw">Cada uno mata una duda distinta</span></div>
+  <div class="board">
+    <div class="row">
+      <div class="cell"><div class="node"><div class="nh"><h3>Duda que mata</h3></div></div></div>
+      <i class="arr"></i>
+      <div class="cell"><div class="node"><div class="nh"><h3>1 · VSL</h3></div><p>«¿Esto funciona?»</p></div></div>
+      <i class="arr"></i>
+      <div class="cell"><div class="node"><div class="nh"><h3>2 · Caso</h3></div><p>«¿Funciona para alguien como yo?»</p></div></div>
+      <i class="arr"></i>
+      <div class="cell"><div class="node"><div class="nh"><h3>3 · Recurso del problema</h3></div><p>«¿Entienden mi problema?»</p></div></div>
+    </div>
+    <div class="row">
+      <div class="cell"><div class="node"><div class="nh"><h3>S1 · breakeven</h3></div><p>CUENTA, PISO, CPA</p></div></div>
+      <i class="arr"></i>
+      <div class="cell"><div class="node"><p>Video del dolor 1 o 2 (VSL-01, el de PISO).</p></div></div>
+      <i class="arr"></i>
+      <div class="cell"><div class="node"><p>Caso de una marca en breakeven con su antes y después.</p><span class="pend">PENDIENTE · período y capturas</span></div></div>
+      <i class="arr"></i>
+      <div class="cell"><div class="node"><p>La Cuenta del CPA.</p></div></div>
+    </div>
+    <div class="row">
+      <div class="cell"><div class="node"><div class="nh"><h3>S2 · tratamiento</h3></div><p>CICLO, TRATAMIENTO</p></div></div>
+      <i class="arr"></i>
+      <div class="cell"><div class="node"><p>Video del dolor 9: «mi producto no es para suscripción».</p></div></div>
+      <i class="arr"></i>
+      <div class="cell"><div class="node"><p>Caso de un producto de tratamiento que recompra.</p><span class="pend">PENDIENTE · caso con permiso</span></div></div>
+      <i class="arr"></i>
+      <div class="cell"><div class="node"><p>La cuenta de las 3 unidades.</p></div></div>
+    </div>
+    <div class="row">
+      <div class="cell"><div class="node"><div class="nh"><h3>S3 · vende pero no construye</h3></div><p>MARCA</p></div></div>
+      <i class="arr"></i>
+      <div class="cell"><div class="node"><p>Video del dolor 8.</p><span class="pend">PENDIENTE · grabar</span></div></div>
+      <i class="arr"></i>
+      <div class="cell"><div class="node"><p>Sin caso hasta definir qué se le entrega.</p><span class="pend">PENDIENTE · D10 Manu</span></div></div>
+      <i class="arr"></i>
+      <div class="cell"><div class="node"><p>Recurso BASE (plan B).</p><span class="pend">PENDIENTE · Santi</span></div></div>
+    </div>
+    <div class="row">
+      <div class="cell" style="width:calc(var(--w) * 4 + 132px)"><div class="note"><span class="k">Regla</span><p>Si un subavatar no tiene alguno de los 3, se avisa y se produce. No se manda uno genérico en su lugar: un recurso que no le habla a su situación no mueve el interés.</p></div></div>
+    </div>
+  </div>
+  <div class="cover"><span class="ck">RECURSOS</span><h2>VSL, caso y recurso</h2></div>
+</section>
+
+<!-- 06 Handoff -->
+<section class="frame" id="e6" data-flow style="--pc:var(--p6)">
+  <div class="fh"><span class="fk">FASE 06</span><h2>Handoff al closer</h2><span class="fw">Manu → closer · en el grupo</span></div>
+  <div class="board">
+    <div class="row">
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-manu">MANU</span><h3><span class="n">14-</span> Audio de handoff</h3></div><p>Presenta al closer con autoridad, no como una derivación.</p><button class="ex" type="button" data-ex="handoff">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Contexto para el closer</span><p>En el mismo grupo, 2–3 líneas: objetivo, dolor con su frase, qué vende, capital, subavatar.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">15-</span> Se presenta con audio</h3></div><p>Confirma día y hora y abre la puerta a dudas.</p><button class="ex" type="button" data-ex="closer">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">16-</span> Resuelve dudas</h3></div><p>Responde en el grupo lo que pregunte antes de la call. Sin precio.</p></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Quién es el closer hoy</span><p>Las llamadas de S1 las toman Manu o José hasta que el closer pase el role play de leer una tienda.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="cover"><span class="ck">FASE 06</span><h2>Handoff al closer</h2></div>
+</section>
+
+<!-- 07 Día de la call -->
+<section class="frame" id="e7" data-flow style="--pc:var(--p7)">
+  <div class="fh"><span class="fk">FASE 07</span><h2>Que se presente</h2><span class="fw">Closer · el día antes y el día de la call</span></div>
+  <div class="board">
+    <div class="row">
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">17-</span> 24 h antes</h3></div><p>Confirma y pregunta por el caso que le mandó.</p><button class="ex" type="button" data-ex="h24">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Se carga en el tracker</span><div class="fields"><span>Vio VSL</span><span>Vio caso</span><span>Vio recurso</span></div></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">18-</span> 2–3 h antes</h3></div><p>Audio corto: hoy es la llamada y qué tener abierto.</p><button class="ex" type="button" data-ex="h3">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">19-</span> 10 min antes</h3></div><p>Se manda el link.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Se conecta?</h3></div><p>A los 5 min de la hora.</p></div>
+        <div class="stem no"><b>NO</b></div>
+        <div class="note red"><span class="k">No show</span><ul><li>Doble llamada desde el número de Manu (rompe el «no molestar»).</li><li>Mensaje para reprogramar.</li><li>Nunca dos dobles llamadas seguidas.</li><li>Tracker: <b>No se presentó</b>.</li></ul><button class="ex" type="button" data-ex="noshow">VER EJEMPLO →</button><span class="loop">↺ REAGENDA → FASE 07</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="cover"><span class="ck">FASE 07</span><h2>Que se presente</h2></div>
+</section>
+
+<!-- 08 Llamada -->
+<section class="frame" id="e8" data-flow style="--pc:var(--p8)">
+  <div class="fh"><span class="fk">FASE 08</span><h2>Llamada de cierre</h2><span class="fw">Closer · ~1 hora · de igual a igual</span></div>
+  <div class="board">
+    <div class="row">
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">20-</span> Apertura con la tienda abierta</h3></div><p>Por qué agendó, el frame de la call y que abra la tienda y el administrador.</p><button class="ex" type="button" data-ex="callap">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">21-</span> Discovery con números</h3></div><p>Situación, problema, qué probó antes, criterios y consecuencia. Pregunta mucho, presenta poco.</p><button class="ex" type="button" data-ex="calldisc">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Califica por etapa</span><p>Vende o no, cuánto, si tiene recompra. Define el carril: OS (suscripción) o validar.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">22-</span> La cuenta y el roadmap</h3></div><p>Devuelve SUS problemas como pasos, con el detalle técnico del cómo y su techo con sus números.</p><button class="ex" type="button" data-ex="roadmap">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">23-</span> Inversión</h3></div><p>OS USD 5.000, total, silencio. Cuotas solo dentro de la objeción de plata.</p><button class="ex" type="button" data-ex="precio">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note red"><span class="k">Nunca</span><p>Descuento, bonus para destrabar, Lite al lado de OS o antes de la objeción de capital.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Hay objeción?</h3></div><p>Se clarifica antes de responder.</p></div>
+        <div class="stem no"><b>SÍ</b></div>
+        <div class="note"><span class="k">Ver frame Objeciones</span><p>Plata y socio primero, miedo al final. Todo como pregunta.</p></div>
+      </div>
+      <i class="arr"><b>NO</b></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">24-</span> Compromiso</h3></div><p>«¿Sentís que es lo que buscabas?» → «¿por qué?» → próximo paso y forma de pago.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="cover"><span class="ck">FASE 08</span><h2>Llamada de cierre</h2></div>
+</section>
+
+<!-- Objeciones -->
+<section class="frame" id="obj" data-flow style="--pc:var(--p8)">
+  <div class="fh"><span class="fk">OBJECIONES</span><h2>La matriz, en tono de par</h2><span class="fw">Closer · identificar, rutear y resolver</span></div>
+  <div class="board">
+    <div class="row">
+      <div class="cell"><div class="start">OBJECIÓN</div></div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Qué tipo es?</h3></div><div class="chips"><span class="chip">PLATA</span><span class="chip">SOCIO / PAREJA</span><span class="chip">«LO PIENSO»</span><span class="chip">MIEDO</span><span class="chip">HUMO</span></div></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Primero clarificar</span><p>«Cuando decís eso, ¿a qué te referís puntualmente?». «Lo pienso» casi siempre es plata o falta de claridad.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-closer">CLOSER</span><h3>Plata</h3></div><p>Si tuvieras los fondos, ¿te funciona? → que proponga él de dónde → recién ahí el plan de pagos.</p><button class="ex" type="button" data-ex="oplata">VER EJEMPLO →</button></div>
+        <div class="stem no"><b>NO LLEGA NI EN PAGOS</b></div>
+        <div class="note"><span class="k">Recién acá, Lite</span><p>«OS hoy no es para vos y no te lo voy a forzar. Hay otra forma…». Total, silencio, cuotas al final.</p><span class="pend">PENDIENTE · D5 plan de pagos único</span></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3>Socio / pareja</h3></div><p>Del mismo lado de la mesa. Si no avanza sin el otro: próxima call con los dos, con fecha.</p><button class="ex" type="button" data-ex="osocio">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3>Miedo</h3></div><p>Con lo logístico resuelto, cambio de perspectiva: proceso de decisión, isla, decisiones de quien ya llegó.</p><button class="ex" type="button" data-ex="omiedo">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Ojo con el tono</span><p>Es un dueño de negocio: analogías de su mundo (la tienda, el stock, el CPA), no de autoayuda.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Humo?</h3></div><p>Ninguna objeción es real: no hay necesidad ni ganas.</p></div>
+        <div class="stem no"><b>SÍ</b></div>
+        <div class="note red"><span class="k">Cierre digno</span><p>Se nombra con respeto y se termina con un «no» explícito. No se persigue.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="cover"><span class="ck">OBJECIONES</span><h2>La matriz</h2></div>
+</section>
+
+<!-- 09 Después -->
+<section class="frame" id="e9" data-flow style="--pc:var(--p9)">
+  <div class="fh"><span class="fk">FASE 09</span><h2>Después de la call</h2><span class="fw">Closer · al cortar</span></div>
+  <div class="board">
+    <div class="row">
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Cerró?</h3></div><p>Toda llamada termina con fecha o con un «no» explícito.</p></div>
+        <div class="stem no"><b>NO</b></div>
+        <div class="note red"><span class="k">Seguimiento 2 · 7 · 14 días</span><ul><li>Cada uno con un caso de su mismo nicho o la cuenta que hicieron.</li><li>Al tercero sin respuesta, se cierra.</li><li>Tracker: <b>No se cerró</b> + razón + Fathom.</li></ul><button class="ex" type="button" data-ex="postno">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"><b>SÍ</b></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">25-</span> Tracker: falta onboarding</h3></div><div class="fields"><span>Carril</span><span>Fathom</span><span>Cuánto pagó</span><span>Cuotas</span><span>Subavatar</span><span>Video que lo trajo</span></div></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-closer">CLOSER</span><h3><span class="n">26-</span> Reporte por fases</h3></div><p>El mismo día, haya cerrado o no: objeciones textuales y frase del dolor.</p></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Para el sábado</span><p>Con estos reportes, Manu y José eligen el dolor de la semana siguiente.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell"><div class="end next"><span class="k">→ ONBOARDING</span><p>Mismo proceso que en lanzamiento: bienvenida desde la cuenta de Manu, accesos y canal 1 a 1.</p></div></div>
+    </div>
+  </div>
+  <div class="cover"><span class="ck">FASE 09</span><h2>Después de la call</h2></div>
+</section>
+
+<!-- Ruta aplicación directa -->
+<section class="frame" id="dir" data-flow style="--pc:var(--p10)">
+  <div class="fh"><span class="fk">RUTA DIRECTA</span><h2>Aplica sin pasar por el chat</h2><span class="fw">Setter desde su número · Pre-call Push</span></div>
+  <div class="board">
+    <div class="row">
+      <div class="cell"><div class="start">LINK DE LA BIO · LANDING</div></div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-sdr">SETTER</span><h3><span class="n">D1-</span> Aviso inmediato</h3></div><p>Apenas entra la aplicación: texto o video selfie desde su número.</p><button class="ex" type="button" data-ex="d1">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Por qué otra ruta</span><p>Llegó con poca fricción: no pasó setting. Hay que re-filtrarlo con una llamada antes de la call de cierre.</p></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node key"><div class="nh"><span class="tag t-sdr">SETTER</span><h3><span class="n">D2-</span> Llamada de 10–15 min</h3></div><p>«Esta no es la reunión»: motivo, form, dolor, consecuencia y la píldora del método.</p><button class="ex" type="button" data-ex="d2">VER EJEMPLO →</button></div>
+        <div class="stem"></div>
+        <div class="note"><span class="k">Reglas</span><ul><li>Nunca precio nuevo.</li><li>Nunca el método completo.</li><li>El éxito es que quiera ver los recursos.</li></ul></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node"><div class="nh"><span class="tag t-sdr">SETTER</span><h3><span class="n">D3-</span> Vende los recursos</h3></div><p>Curiosidad + tarea con razón egoísta + fecha límite.</p><button class="ex" type="button" data-ex="d3">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"></i>
+      <div class="cell">
+        <div class="node dec"><div class="nh"><h3>¿Califica?</h3></div><p>Vende hoy + capital, con el mismo criterio de la fase 03.</p></div>
+        <div class="stem no"><b>NO</b></div>
+        <div class="note red"><span class="k">Se libera la reunión</span><ul><li>Cierre honesto, sin grupo ni recursos.</li><li>Se cancela en el calendario.</li><li>Solo flujo de caja con ganas reales: no se descalifica.</li></ul><button class="ex" type="button" data-ex="d4">VER EJEMPLO →</button></div>
+      </div>
+      <i class="arr"><b>SÍ</b></i>
+      <div class="cell"><div class="end next"><span class="k">→ FASE 05 · PASO 12</span><p>Confirma la reunión y arma el grupo en la misma llamada.</p></div></div>
+    </div>
+  </div>
+  <div class="cover"><span class="ck">RUTA DIRECTA</span><h2>Aplica directo</h2></div>
+</section>
+
+<!-- Tracker y métricas -->
+<section class="frame" id="trk" style="--pc:var(--p7)">
+  <div class="fh"><span class="fk">TRACKER</span><h2>Estados, métricas y benchmarks</h2><span class="fw">Se leen el lunes, se discuten el sábado</span></div>
+  <div class="board">
+    <p class="tblh">Estados del lead</p>
+    <table>
+      <thead><tr><th>Estado</th><th>Cuándo</th><th>Quién</th><th>Qué se carga</th></tr></thead>
+      <tbody>
+        <tr><td><span class="st st-n">Palabra</span></td><td>Escribió la palabra; ManyChat respondió</td><td>ManyChat</td><td>Palabra, video, fecha</td></tr>
+        <tr><td><span class="st st-n">Conversación abierta</span></td><td>Respondió la apertura</td><td>Setter</td><td>Subavatar, dolor, frase textual</td></tr>
+        <tr><td><span class="st st-n">Sin respuesta</span></td><td>Clavó el visto; se mandó el seguimiento único</td><td>Setter</td><td>Paso donde quedó, fecha del seguimiento</td></tr>
+        <tr><td><span class="st st-n">No califica · recurso</span></td><td>No vende hoy o no tiene capital</td><td>Setter</td><td>Recurso enviado</td></tr>
+        <tr><td><span class="st st-warn">Calificado sin agenda</span></td><td>Califica pero no aceptó la llamada</td><td>Setter</td><td>Objeción textual, fecha del seguimiento</td></tr>
+        <tr><td><span class="st st-ok">Agendado</span></td><td>Aceptó día y hora</td><td>Setter</td><td>Vende hoy, capital, carril tentativo, fecha</td></tr>
+        <tr><td><span class="st st-ok">Grupo · nutrición</span></td><td>Grupo creado; recursos enviados</td><td>Setter / closer</td><td>Qué vio de los 3</td></tr>
+        <tr><td><span class="st st-no">No se presentó</span></td><td>No se conecta a la call</td><td>Closer</td><td>Si reagendó</td></tr>
+        <tr><td><span class="st st-no">No se cerró</span></td><td>Después de la call</td><td>Closer</td><td>Razón, Fathom, fechas 2 · 7 · 14</td></tr>
+        <tr><td><span class="st st-warn">Cliente · falta onboarding</span></td><td>Pagó (seña o total)</td><td>Closer</td><td>Carril, Fathom, cuánto pagó, cuotas</td></tr>
+      </tbody>
+    </table>
+    <p class="tblh">Qué se mide</p>
+    <table>
+      <thead><tr><th>Métrica</th><th>Meta</th><th>Alerta</th><th>Fuente</th></tr></thead>
+      <tbody>
+        <tr><td>Tiempo de primera respuesta del setter</td><td>Menos de 20 min</td><td>Cualquiera con más de 24 h</td><td>Registro del setter</td></tr>
+        <tr><td>Respuesta a la apertura</td><td>~50% (benchmark Limitless outbound)</td><td>Debajo del promedio de 4 semanas</td><td>Registro del setter</td></tr>
+        <tr><td>Respuesta a la segmentación / calificación</td><td>~43% / ~33% (benchmark Limitless)</td><td>Debajo del promedio de 4 semanas</td><td>Registro del setter</td></tr>
+        <tr><td>Conversaciones calificadas por semana</td><td>KPI semanal <span class="pend">PENDIENTE · Manu y Santi</span></td><td>Debajo del KPI 2 semanas seguidas</td><td>Registro del setter</td></tr>
+        <tr><td>% de calificadas que agendan</td><td>Línea de base en las 2 primeras semanas</td><td>Cae 2 semanas seguidas</td><td>Tracker</td></tr>
+        <tr><td>Consumo de los 3 recursos antes de la call</td><td>3 de 3</td><td>Menos de la mitad ve el caso</td><td>Chequeo de 24 h</td></tr>
+        <tr><td>Show rate a la call</td><td>Línea de base propia</td><td>Cae 2 semanas seguidas</td><td>Tracker</td></tr>
+        <tr><td>Ventas OS ÷ llamadas con precio de OS</td><td>Más de 75%</td><td>Menos de 50%: no se toca el precio</td><td>Tracker, cada 5–10 ventas</td></tr>
+        <tr><td>Registro del setter completo</td><td>90% o más</td><td>Menos de 80%</td><td>Tracker</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="cover"><span class="ck">TRACKER</span><h2>Estados y métricas</h2></div>
+</section>
+
+<!-- Decisiones -->
+<section class="frame" id="dec" style="--pc:var(--p4)">
+  <div class="fh"><span class="fk">DECISIONES</span><h2>Lo que falta definir</h2><span class="fw">Cruce de los SOPs de Limitless con las bases 11, 12 y 15</span></div>
+  <div class="board">
+    <table>
+      <thead><tr><th>Tema</th><th>Qué propone este mapa</th><th>Por qué / contra qué choca</th><th>Quién</th></tr></thead>
+      <tbody>
+        <tr><td>Quién es el setter y desde cuándo</td><td>Un setter fijo en el WhatsApp de Manu, todos los días</td><td>Sin esto no se cumple la respuesta en menos de 20 min</td><td>Santi y Mati</td></tr>
+        <tr><td>Cómo se presenta el setter</td><td>Escribe como Manu, desde su número, de punta a punta</td><td>SOP Pre-call Soft. La base 12 decía «soy (nombre), del equipo de Manu»: si se mantiene, solo cambia el saludo</td><td>Santi</td></tr>
+        <tr><td>Agenda o formulario</td><td>Se agenda en el chat, con dos opciones de día</td><td>SOP Setting y lo que ya se hace post-lanzamiento. La base 12 mandaba al link de aplicación (un paso más donde se pierde gente)</td><td>Santi</td></tr>
+        <tr><td>Vende, con capital debajo de OS (D9)</td><td>Pasa a llamada; el closer decide OS o Lite</td><td>Si no, Lite no tiene por dónde aparecer</td><td>Santi</td></tr>
+        <tr><td>Plan de pagos de OS (D5)</td><td>Uno solo, escrito, que el closer no cambia</td><td>Hoy hay dos versiones en las bases</td><td>Santi</td></tr>
+        <tr><td>Seguimientos</td><td>Antes de agendar: uno a las 48 h. Después de la call: 2, 7 y 14 días</td><td>Base 09 decía uno solo; base 15 (manda sobre la 12) pide 2 · 7 · 14 después de la call</td><td>Santi</td></tr>
+        <tr><td>Recursos de S2 y S3</td><td>No se manda nada genérico hasta tenerlos</td><td>Caso de S2 con permiso, video del dolor 8, qué se le entrega a S3 (D10)</td><td>Manu</td></tr>
+        <tr><td>Promesa de la clase vs. la entrega</td><td>El setter y el closer no prometen «suscripción desde el minuto 1»</td><td>Base 15: en las llamadas Manu pide producto validado antes de montar la suscripción</td><td>Manu y Santi</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="cover"><span class="ck">DECISIONES</span><h2>Lo que falta definir</h2></div>
+</section>
+</div>
+</div>
+
+<!-- UI -->
+<div class="topbar">
+  <div class="ui brand"><span class="logo">G</span><div><b>Mapa de ventas</b><small>ORGÁNICO · EVERGREEN</small></div></div>
+  <nav class="ui nav" id="nav" aria-label="Fases">
+    <button type="button" data-go="all" style="font-weight:800">Mapa</button>
+    <button type="button" data-go="e1"><span class="dot" style="--c:var(--p1)"></span>01 Entrada</button>
+    <button type="button" data-go="e2"><span class="dot" style="--c:var(--p2)"></span>02 Setting</button>
+    <button type="button" data-go="e3"><span class="dot" style="--c:var(--p3)"></span>03 Califica</button>
+    <button type="button" data-go="e4"><span class="dot" style="--c:var(--p4)"></span>04 Agenda</button>
+    <button type="button" data-go="dir"><span class="dot" style="--c:var(--p10)"></span>Ruta directa</button>
+    <button type="button" data-go="e5"><span class="dot" style="--c:var(--p5)"></span>05 Grupo</button>
+    <button type="button" data-go="e6"><span class="dot" style="--c:var(--p6)"></span>06 Handoff</button>
+    <button type="button" data-go="e7"><span class="dot" style="--c:var(--p7)"></span>07 Show</button>
+    <button type="button" data-go="e8"><span class="dot" style="--c:var(--p8)"></span>08 Call</button>
+    <button type="button" data-go="obj"><span class="dot" style="--c:var(--p8)"></span>Objeciones</button>
+    <button type="button" data-go="e9"><span class="dot" style="--c:var(--p9)"></span>09 Después</button>
+    <button type="button" data-go="dec"><span class="dot" style="--c:var(--p4)"></span>Decisiones</button>
+  </nav>
+  <button class="pill trk" type="button" data-go="trk"><span class="dot" style="--c:var(--p7)"></span>Tracker</button>
+  <button class="pill" type="button" id="theme"><span class="half"></span><span id="theme-l">Modo claro</span></button>
+</div>
+<div class="ui legend">
+  <span><i class="sq" style="--c:var(--bot)"></i>ManyChat</span>
+  <span><i class="sq" style="--c:var(--manu)"></i>Cuenta de Manu (la opera el setter)</span>
+  <span><i class="sq" style="--c:var(--sdr)"></i>Setter con su número</span>
+  <span><i class="sq" style="--c:var(--closer)"></i>Closer</span>
+  <span><i class="dm"></i>Decisión</span>
+  <span><i class="sq" style="--c:var(--red-line)"></i>Rama «no»</span>
+</div>
+<div class="ui mini"><div class="mini-h"><span>VISTA GENERAL</span><span>MAPA</span></div><div id="mm"><span id="mm-v"></span></div></div>
+<div class="ui stepper" role="group" aria-label="Recorrer fases">
+  <button class="sp-b" type="button" id="sp-prev" aria-label="Fase anterior">‹</button>
+  <div class="sp-m"><small id="sp-k">Vista general</small><b id="sp-name">Mapa completo</b><div class="sp-track" id="sp-track"></div></div>
+  <button class="sp-b" type="button" id="sp-next" aria-label="Fase siguiente">›</button>
+</div>
+<div class="ui help" id="help" hidden>
+  <h4>Cómo usar el mapa</h4>
+  <dl>
+    <dt>CLIC</dt><dd>En una card, abre el detalle y el guion</dd>
+    <dt>‹ ›</dt><dd>Abajo, o con ← →, recorre las fases</dd>
+    <dt>RUEDA</dt><dd>Acerca y aleja (o pellizcá)</dd>
+    <dt>ARRASTRAR</dt><dd>Mueve el lienzo</dd>
+    <dt>0</dt><dd>Vuelve al mapa completo</dd>
+    <dt>ESC</dt><dd>Cierra el panel</dd>
+  </dl>
+  <button class="btn sm" type="button" id="help-ok">Entendido</button>
+</div>
+<div class="zoom">
+  <button class="ui zb" type="button" id="zhelp" aria-label="Ayuda" style="font-size:15px;font-weight:700">?</button>
+  <button class="ui zb" type="button" id="zin" aria-label="Acercar">+</button>
+  <button class="ui zb" type="button" id="zout" aria-label="Alejar">−</button>
+  <button class="ui zb" type="button" id="zfit" aria-label="Ver todo">⤢</button>
+  <span id="zl">100%</span>
+</div>
+
+<aside class="side" id="modal" aria-labelledby="m-title" hidden>
+  <div class="side-prog"><i id="m-bar"></i></div>
+  <div class="side-h">
+    <div><span class="side-k" id="m-kind"></span><h3 id="m-title"></h3><div class="tags" id="m-tags"></div></div>
+    <button class="btn sm" type="button" id="m-close">Cerrar</button>
+  </div>
+  <div class="side-b" id="m-body"></div>
+  <div class="side-f">
+    <button class="btn" type="button" id="m-prev">← Anterior</button>
+    <span id="m-pos"></span>
+    <button class="btn" type="button" id="m-next">Siguiente →</button>
+  </div>
+</aside>
+
+<script>
+{
+/* ---------- Guiones ---------- */
+const EX={
+  "mc":{what:"Cuando alguien comenta o responde la palabra, ManyChat le manda el video de esa palabra y el link al WhatsApp de Manu. El ejemplo es el de CUENTA; las otras palabras cambian el video y la pregunta.",
+    ch:"ManyChat · DM de Instagram · automático",
+    rule:"Una palabra = un video. El link de WhatsApp siempre al final, con una pregunta concreta para que el primer mensaje ya traiga información. Fuente: base 12, SOP 02.",
+    text:"Acá está la clase entera, con la cuenta de mi marca: de 30.000 a 90.000 por cliente → (link del video)\n\nSi después de verla querés ver la tuya, escribime acá: (link al WhatsApp de Manu) y contame qué vendés y cada cuánto se le termina a tu cliente."},
+  "apertura":{what:"Primer mensaje del setter, desde la cuenta de Manu, después de que ManyChat ya mandó el video. Una sola pregunta, según el subavatar que sugiere la palabra.",
+    ch:"WhatsApp o DM · cuenta de Manu al lead",
+    rule:"No se explica nada todavía. Si el lead ya contó algo en su primer mensaje, se le responde a eso con sus palabras y se salta a la pregunta que falte. Las aperturas son hipótesis hasta medir su respuesta.",
+    text:"— S1 · llega por CUENTA, PISO o CPA —\n(Nombre), ¿cómo andás? ¿Te llegó el video?\nUna sola pregunta mientras lo mirás: ¿cuándo fue tu último día bueno en la tienda?\n\n— S2 · llega por CICLO o TRATAMIENTO —\n(Nombre), ¿cómo andás? Te pregunto algo para entender tu caso: ¿cada cuánto se le termina el producto a tu cliente? Y si es un tratamiento, ¿cuánto tarda en hacer efecto?\n\n— S3 · llega por MARCA —\n(Nombre), ¿cómo andás? ¿Qué pasa con tus ventas cuando se te termina el stock?"},
+  "disc":{what:"Las 4 preguntas de calificación, de a una por mensaje y solo si respondió bien la anterior. Entre pregunta y pregunta, una devolución corta que muestre que lo escuchaste.",
+    ch:"WhatsApp · cuenta de Manu · de a un mensaje",
+    rule:"Es una charla, no un formulario. Con «vende hoy + capital» ya califica para la llamada. La pregunta de capital va después de que el lead contó su problema, nunca de entrada.",
+    text:"¿Qué vendés hoy y por dónde? ¿Tienda propia, Mercado Libre…?\n\n— responde —\n\nAh, buenísimo. ¿Y cada cuánto se le termina el producto a tu cliente?\n\n— responde —\n\nTe pregunto esto porque cambia todo el plan: ¿con cuánto capital contás para la marca estos meses?\n\n— responde —\n\n¿Y para cuándo lo querés tener andando?"},
+  "cons":{what:"Con su número sobre la mesa se le muestra el gap: dónde está y dónde quiere estar, y cuánto le cuesta cada mes igual. La consecuencia se afirma; el mensaje cierra con una pregunta.",
+    ch:"WhatsApp · cuenta de Manu",
+    rule:"Usar su número y su frase, nunca uno inventado. Si no dio números, se pregunta antes: «¿y hoy a cuánto estás?». Se puede sumar un caso parecido para el paralelismo.",
+    text:"Y de los (lo que quiere hacer) que buscás, ¿a cuánto estás hoy?\n\n— responde —\n\nClaro. Fijate que con (su número de clientes o ventas) y sin que nadie te vuelva a comprar, cada mes arrancás de cero. Son (X) que se te van todos los meses, (X × 12) en el año.\n\n¿Cuánto más pensás sostenerlo así?"},
+  "seg48":{what:"Si clavó el visto, un solo seguimiento a las 48 horas, siempre con algo de valor. Si ya hubo charla, un caso; si no, un recurso o una respuesta a una historia suya.",
+    ch:"WhatsApp · cuenta de Manu",
+    rule:"Uno solo. Nunca «ahí va», «¿lo viste?» ni «¿seguís interesado?». El que más reabre: nombrar la objeción antes de que la diga. Si responde, se sigue desde el paso donde quedó.",
+    text:"— si ya hubo charla —\n(Nombre), ¿sabés que una marca que trabaja conmigo estaba igual con (su problema) y lo destrabó cambiando (lo concreto)? Me acordé de vos.\n\n— si se enfrió por timing —\nPero la objeción de ordenar los números primero…"},
+  "nocal":{what:"Si no vende hoy o no tiene capital, se le deja el video del dolor para mirar con tiempo y se lo deja en la base. Sin llamada y sin nombrar Lite.",
+    ch:"WhatsApp · cuenta de Manu",
+    rule:"Tracker: «No califica · recurso». No se le insiste. Sigue recibiendo el contenido y puede volver con otra palabra.",
+    text:"Te dejo esto para que lo mires con tiempo: (video del dolor).\n\nCuando estés para invertir en la marca, escribime y lo vemos."},
+  "puente":{what:"Recién después de que reaccionó a la consecuencia: empatía con un caso del mismo cuello de botella, un consejo concreto de qué atacaría primero y una pregunta de chequeo.",
+    ch:"WhatsApp · cuenta de Manu · 2 mensajes",
+    rule:"El «qué», no el paso a paso. No se nombra precio ni «programa». El caso tiene que ser real y del mismo cuello de botella; si no hay, se usa el consejo solo.",
+    text:"Te entiendo. Me hace acordar a una marca que trabaja conmigo, estaba con lo mismo: (su problema). Arrancamos desde la cuenta de su base de clientes, la fuimos ajustando con ellos y en (tiempo) llegó a (resultado).\n\n— segundo mensaje —\n\nEn tu caso lo primero que atacaría es (consejo concreto). Con eso solo ya (beneficio).\n\n¿Ves cómo te podría funcionar a vos?"},
+  "pitch":{what:"La llamada se propone como un favor, con mejor caso y peor caso, y se cierra con dos opciones concretas de día.",
+    ch:"WhatsApp · cuenta de Manu",
+    rule:"El peor caso tiene que cumplirse en la llamada: la cuenta del techo con sus números y lo que haría Manu. Nunca «auditoría gratis». Nunca «¿cuándo podés?».",
+    text:"Lo que podemos hacer, si le ves sentido, es sentarnos con tu tienda abierta y hacer la cuenta con tus números: cuánto te podría dejar tu base si te vuelve a comprar y qué haría yo primero.\n\nEn el mejor de los casos terminás armándolo con nosotros, como (caso). En el peor, te llevás la cuenta hecha y el primer paso claro. ¿Te parece?\n\n— si dice que sí —\n\nGenial. ¿Te queda mejor mañana o pasado?"},
+  "objchat":{what:"Las objeciones más comunes antes de agendar. Se clarifica primero y se devuelve con una pregunta, sin discutir.",
+    ch:"WhatsApp · cuenta de Manu",
+    rule:"Nunca discutir ni hablar de números por chat. Si igual no agenda: «Calificado sin agenda» y seguimiento único a las 48 h.",
+    text:"— «lo tengo que pensar» —\nDale, ¿qué es puntualmente lo que tenés que pensar? Justamente la llamada es para que lo veas con tus números y decidas con todo claro. ¿Mañana o pasado?\n\n— «¿cuánto sale?» —\nEso lo vemos con la cuenta hecha. No te quiero tirar un número sin ver tu tienda primero.\n\n— «lo hablo con mi socio» —\nGenial, para eso es la llamada. Sumalo así ven los dos la cuenta y deciden juntos.\n\n— «no tengo tiempo» —\nEs menos de una hora. ¿Te queda mejor un viernes o un sábado?"},
+  "postag":{what:"Apenas agenda, desde el número de Manu: confirma la reunión y manda un audio que cuenta lo que sigue (el grupo, quién va a estar y que va a recibir material para llegar con todo).",
+    ch:"WhatsApp · cuenta de Manu · mensaje + audio",
+    rule:"El audio presenta al closer como su mano derecha y le dice que en el grupo puede sacarse las dudas antes. No se manda nada más hasta que confirme día y hora.",
+    text:"Listo (nombre), quedó la reunión para el (día) a las (hora).\n\nTe mando un audio con cómo seguimos.\n\n— audio —\nTe voy a armar un grupo con (closer), que es mi mano derecha y con quien vas a tener la llamada. Ahí te paso un par de cosas para que llegues con todo y le podés preguntar lo que quieras antes. ¿Me confirmás que el (día) a las (hora) estás?"},
+  "grupo":{what:"Cuando confirma, se crea el grupo desde el número de Manu con el closer y el lead, y se le pasa el contexto al closer delante del lead.",
+    ch:"Grupo de WhatsApp · cuenta de Manu",
+    rule:"El contexto usa las palabras del lead. Que el lead vea que no va a tener que contar todo de nuevo.",
+    text:"(Nombre), acá estamos con (closer), que va a estar en tu reunión del (día).\n\n(Closer), te paso contexto: vende (qué vende) por (dónde), se le termina cada (ciclo), y lo que más le pesa hoy es (su frase textual). Quiere (objetivo) para (cuándo).\n\n(Nombre), en un rato te dejo acá lo primero para mirar antes de la reunión."},
+  "nutri":{what:"Los 3 recursos de su subavatar, en orden: VSL, caso, recurso del problema. Cada uno con un loop de curiosidad corto y la fecha límite en la call. Lo manda el closer, o el setter desde el número del closer.",
+    ch:"Grupo de WhatsApp · closer · audio o video suyo si puede",
+    rule:"Espaciados según la ventana hasta la call. Nunca reciclar lo que ya vio en el chat. Si falta un recurso de su subavatar, no se reemplaza por uno genérico.",
+    text:"— 1 · VSL —\nArrancá por este video: es cómo lo hacemos con marcas como la tuya. En la reunión partimos de que ya lo viste, así vamos directo a tu cuenta.\n\n— 2 · caso —\nMirá este caso: estaba igual que vos con (su problema). Fijate qué cambió primero.\n\n— 3 · recurso del problema —\nTe dejo esto sobre (su dolor textual). El (día) lo bajamos a tus números."},
+  "handoff":{what:"En el grupo, Manu presenta al closer con un audio. Le da autoridad: no es una derivación.",
+    ch:"Audio en el grupo · Manu",
+    rule:"Inmediatamente después, el closer se presenta con el suyo.",
+    text:"(Nombre), ¿cómo estás? Te presento a (closer). Es mi mano derecha y el que decide con quién trabajamos y con quién no. La llamada la vas a tener con él. Ya tiene todo lo que hablamos, así que no tenés que contar nada de nuevo."},
+  "closer":{what:"El closer se presenta, confirma día y hora y abre la puerta a dudas.",
+    ch:"Audio en el grupo · closer",
+    rule:"Las dudas de antes de la call se responden en el grupo, sin precio.",
+    text:"¡Buenas, (nombre)! Te habla (closer). Como te dijo Manu, la llamada la tenemos juntos el (día) a las (hora). Ya estuve viendo lo que hablaron. Si te surge cualquier duda antes, escribila por acá y la vamos viendo."},
+  "h24":{what:"El día antes: confirma la reunión y pregunta por el caso que le mandó. El closer entra a la call sabiendo qué vio.",
+    ch:"Grupo de WhatsApp · closer",
+    rule:"Se carga qué vio de los 3 recursos. Si no vio nada, la call arranca más atrás: el closer lo sabe antes de entrar.",
+    text:"(Nombre), mañana a las (hora) tenemos la reunión. ¿Pudiste ver el caso que te dejé? Es el que más se parece a lo tuyo. Nos vemos mañana."},
+  "h3":{what:"El día de la call, un audio corto recordando la hora y qué tener abierto.",
+    ch:"Audio en el grupo · closer",
+    rule:"El link va 10 minutos antes, no antes.",
+    text:"(Nombre), ¿cómo va? Hoy a las (hora) tenemos la llamada. Si podés, conectate desde la compu y tené abierta la tienda y el administrador de anuncios, así hacemos la cuenta con tus números. Te paso el link 10 minutos antes."},
+  "noshow":{what:"Si a los 5 minutos no se conectó: doble llamada desde el número de Manu y un mensaje para reprogramar.",
+    ch:"WhatsApp · cuenta de Manu",
+    rule:"Acá sí se llama: es una reunión que ya esperaba. Nunca dos dobles llamadas seguidas; espaciar los horarios. Tracker: «No se presentó».",
+    text:"(Nombre), te esperábamos en la reunión y no te vimos. ¿Se te cruzó algo? Te dejo el lugar por hoy: decime si estás para ahora o si lo pasamos a (día A) o (día B)."},
+  "callap":{what:"Apertura de la call: por qué agendó, qué vio que le hizo creer que lo podemos ayudar, y el frame. Pedirle que abra la tienda y el administrador antes de arrancar.",
+    ch:"Llamada · closer",
+    rule:"De igual a igual: es un dueño de negocio. Nada de tono de coach ni sobre-explicar. «Al final te digo qué haría yo, entres o no» es el peor caso que prometió el setter: se cumple.",
+    text:"Antes de arrancar: ¿te parece si abrís tu tienda y el administrador de anuncios? Quiero ver lo mismo que ves vos. Al final te digo qué haría yo, entres o no.\n\nTengo lo que hablaste con Manu, pero contame vos: ¿por qué agendaste? ¿Qué viste en el contenido que te hizo pensar que te podemos ayudar con (lo que dijo)?\n\nLa idea es ver qué estás haciendo hoy, dónde se te cae, y armar el orden de pasos para (objetivo). Si al final vemos que encajamos, decidimos si arrancamos o no. ¿Te parece?"},
+  "calldisc":{what:"El discovery de la call de cierre B2B: situación con números, problema, hace cuánto, qué probó antes, qué buscaría en un equipo y qué pasa si nada cambia.",
+    ch:"Llamada · closer",
+    rule:"Pregunta mucho, presenta poco: la venta se hace acá. Si no tiene métricas, el problema ya está: «¿cómo decidís hoy?». Definir el carril: vende y tiene recompra (OS) o todavía hay que validar.",
+    text:"¿Cuánto estás facturando hoy? ¿Cuántos clientes nuevos por mes? ¿Cuántos te vuelven a comprar?\n\n¿Y desde tu lado, de dónde creés que viene (problema)? ¿Hace cuánto lo ves?\n\nAntes de hablar con nosotros, ¿probaste algo para resolverlo? ¿Con quién? ¿Qué te frenó?\n\nSi seguís exactamente igual otros 6 meses, ¿qué pasa con la marca? ¿Te lo podés permitir?"},
+  "roadmap":{what:"La presentación: por cada problema que dio, su problema y consecuencia, cómo lo resolvemos con el detalle técnico, y qué significa para su marca. Incluye la cuenta del techo con sus números.",
+    ch:"Llamada · closer · con la tienda abierta",
+    rule:"Nada genérico: son SUS problemas en el orden lógico del cuello de botella. Chequeo de acuerdo al final de cada pilar. En B2B el detalle técnico construye autoridad.",
+    text:"Vos me dijiste que (problema), y eso te está costando (consecuencia).\n\nLo que haríamos es (mecanismo por dentro: qué, en qué orden).\n\nCon tus números: (clientes por mes) que vuelven a comprar cada (ciclo) son (resultado). Ese es tu techo hoy.\n\n¿Vas conmigo con eso? ¿Cómo ves que te ayuda esa parte?"},
+  "precio":{what:"El guion de precio de la base 08: chequeo de dudas, el total, silencio y forma de pago. Lite no aparece acá.",
+    ch:"Llamada · closer",
+    rule:"Total, silencio, pago completo. Cuotas solo dentro de la objeción de plata, con el plan de pagos único (pendiente D5). Nunca descuento ni bonus para destrabar.",
+    text:"Con esto que te mostré, ¿te queda alguna duda de cómo trabajamos, qué hacemos nosotros y qué hacés vos?\n\nBien. Te paso la inversión: Genesis OS son USD 5.000.\n\n— silencio —\n\n— si responde con interés —\nPerfecto. Lo dejamos hoy así arrancás esta semana. ¿Transferencia o tarjeta?"},
+  "oplata":{what:"Rama plata: ayudarlo a resolver cómo fondearlo sin decirle qué hacer. Si no llega ni en pagos, recién ahí aparece Lite.",
+    ch:"Llamada · closer",
+    rule:"Que la solución la proponga él. Dos intentos; si no se compromete, es miedo. Lite solo después de la objeción de capital, como otro nivel, nunca como OS barato.",
+    text:"Si tuvieras los fondos, ¿esto te funciona? ¿Por qué?\n\nHicimos la cuenta: con (sus clientes por mes) que vuelven, esto se paga en (tiempo). ¿Cuánto pusiste de tu bolsillo este año en (lo que probó)?\n\n¿De dónde podrías sacar los fondos para arrancar?\n\n— si no llega ni en pagos —\nEntonces Genesis OS hoy no es para vos y no te lo voy a forzar. Hay otra forma de trabajar con nosotros: Genesis Lite. Son 3 meses, grupal, lo implementás vos con José al lado. Son USD 2.000.\n— silencio —"},
+  "osocio":{what:"Rama socio o pareja: ponerse del mismo lado de la mesa y ver si avanza igual. Si necesita al otro de verdad, la próxima call con los dos y con fecha.",
+    ch:"Llamada · closer",
+    rule:"Primero se la trata como real. Que lo plantee por el problema y la cuenta, no por la solución. La llamada termina con fecha agendada, nunca con «te aviso».",
+    text:"Re entendible. Si (socio) estuviera acá y estuviera 100% a favor, ¿esto sería lo que buscás? ¿Por qué?\n\n¿Y cómo creés que lo ve (socio), que tengas con qué llegar a (objetivo)?\n\nHagamos así: ¿te sirve que la próxima la hagamos con los dos, con la cuenta abierta? ¿Te queda mejor (día A) o (día B)?"},
+  "omiedo":{what:"Rama miedo: con lo logístico resuelto, solo queda un cambio de perspectiva. Tres reframes en orden; si el primero alcanza, no se usan los otros.",
+    ch:"Llamada · closer",
+    rule:"Como pregunta, para que llegue solo a la conclusión. Analogías de su mundo de e-commerce, no de autoayuda: es un dueño de negocio y el tono coach le sube la guardia.",
+    text:"— 1 · proceso de decisión —\nEntiendo que es un paso grande. ¿Estás conforme con dónde está hoy la marca? ¿Y querés que la misma forma de decidir siga marcando tus resultados?\n\n— 2 · la isla —\nHoy decidís mirando lo que ves desde tu tienda: la venta de mañana, el CPA de hoy. Desde arriba se ve otra cosa: cuánto te deja cada cliente en un año. ¿Desde dónde querés decidir?\n\n— 3 · las decisiones de quien ya llegó —\nLa marca que vive de recompra toma decisiones de marca que vive de recompra. ¿Qué decisión tendrías que tomar hoy para estar ahí?"},
+  "postno":{what:"Si no cerró y quedó con próximo paso: seguimiento a los 2, 7 y 14 días, cada uno con algo concreto (la cuenta que hicieron, un caso de su nicho).",
+    ch:"WhatsApp · closer",
+    rule:"Nada de «¿lo pensaste?». Al tercero sin respuesta, se cierra con un «no» explícito. Tracker: «No se cerró» con razón y Fathom.",
+    text:"— día 2 —\n(Nombre), me quedé pensando en lo que me dijiste de (su frase). Te dejo la cuenta que hicimos: (captura). Si querés avanzar, decime y lo dejamos andando.\n\n— día 7 —\nMirá este caso de (su nicho): (caso). Me acordé de lo tuyo.\n\n— día 14 —\n(Nombre), ¿lo seguimos o lo dejamos acá? Si no es el momento, también está bien: avisame y no te escribo más por esto."},
+  "d1":{what:"Apenas entra la aplicación directa, el setter avisa desde su número que lo va a llamar. Que sepa que hay una persona del otro lado.",
+    ch:"WhatsApp · setter desde su número · texto o video selfie",
+    rule:"En la ventana de oro: el interés está en el pico justo cuando aplicó.",
+    text:"Hola (nombre), soy (setter), del equipo de Manu. Vi tu aplicación y voy a ser quien te llame antes de la reunión. En breve te contacto; cualquier cosa, escribime por acá."},
+  "d2":{what:"Llamada de 10–15 minutos. Abre con el motivo, instala que esta no es la reunión, valida el form, profundiza el dolor, toca la consecuencia y da la píldora del método.",
+    ch:"Llamada · setter",
+    rule:"Nunca precio nuevo: solo se valida lo del form. Nunca el método completo. Energía alta.",
+    text:"Hola (nombre), ¿cómo andás? Contame algo antes de arrancar: ¿qué te hizo aplicar? ¿Qué estabas buscando resolver?\n\nBuenísimo. Te aclaro algo: esta no es todavía la reunión. Es una previa cortita para conocer tu caso y ver entre los dos si tiene sentido avanzar. ¿Estás con tiempo?\n\nEn el form pusiste que (dato del form). ¿Cómo viene eso hoy?\n\nY si esto sigue así 6 meses más, ¿dónde te ves?\n\nSin meterme en todo el detalle: lo que hacemos es (mecanismo en una frase). Pero el cómo te lo va a cerrar mucho mejor un caso real que yo por teléfono."},
+  "d3":{what:"El momento clave de la llamada previa: que quiera ver los recursos. Curiosidad + tarea con razón egoísta + fecha límite.",
+    ch:"Llamada · setter",
+    rule:"El loop de curiosidad no se cierra por teléfono. Después se valida el capital citando el form, sin precio nuevo.",
+    text:"Justo tengo el caso de una marca que estaba igualita a vos. Lo que hizo para destrabarlo te va a sorprender, pero no te lo spoileo por teléfono.\n\nHacemos así: te mando al grupo 3 cosas, un video de cómo funciona para marcas como la tuya, ese caso y algo sobre (su problema). Miralos antes del (día), así no gastamos la reunión en lo básico y vamos directo a tu cuenta.\n\nUna última: en el form marcaste que contás con (rango) para la marca. ¿Es así? Te pregunto para llegar con tu situación clara."},
+  "d4":{what:"Si no califica: se libera la reunión con un cierre honesto. No se suma al grupo ni se mandan recursos.",
+    ch:"Llamada · setter",
+    rule:"Solo se descalifica si no hay plata ni forma de conseguirla, o si no hay ganas reales de cambiar. Si el único freno es flujo de caja con ganas reales, sigue.",
+    text:"(Nombre), te voy a ser 100% honesto. Para lo que hacemos y el momento en el que estás hoy, no tiene sentido que ocupes la reunión: hace falta (lo que falta) y hoy no está dado. Prefiero decírtelo de frente. La libero, y cuando sea tu momento, volvés a escribirme."}
+};
+
+const ROLE={sdr:"t-sdr",manu:"t-manu",closer:"t-closer",bot:"t-bot"};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const V=s=>esc(s).replace(/\(([^)]+)\)/g,'<span class="var">($1)</span>');
+const $=id=>document.getElementById(id);
+const modal=$('modal');
+let current="",curStep=-1;
+
+const ORDER=['e1','e2','e3','e4','dir','e5','rec','e6','e7','e8','obj','e9','trk','dec'];
+const COLORS={e1:'--p1',e2:'--p2',e3:'--p3',e4:'--p4',dir:'--p10',e5:'--p5',rec:'--p5',e6:'--p6',e7:'--p7',e8:'--p8',obj:'--p8',e9:'--p9',trk:'--p7',dec:'--p4'};
+
+/* ---------- Pasos ---------- */
+const FLOW=['e1','e2','e3','e4','dir','e5','e6','e7','e8','obj','e9'];
+const STEPS=FLOW.flatMap(id=>[...$(id).querySelectorAll('.node')]).map((n,i)=>{
+  const cell=n.closest('.cell'),notes=[...cell.querySelectorAll('.note')];
+  const exEl=cell.querySelector('[data-ex]');
+  n.dataset.step=i;n.tabIndex=0;n.setAttribute('role','button');
+  notes.forEach(x=>x.dataset.step=i);
+  return{el:n,frame:n.closest('.frame'),notes,ex:exEl&&exEl.dataset.ex,dec:n.classList.contains('dec')};
+});
+const tagHTML=(t,c)=>`<span class="tag ${c}">${esc(t)}</span>`;
+function openStep(i){
+  const st=STEPS[i];if(!st)return;curStep=i;
+  const fr=st.frame,n=st.el,e=st.ex&&EX[st.ex];
+  modal.style.setProperty('--pc',`var(${COLORS[fr.id]})`);
+  $('m-kind').textContent=fr.querySelector('.fk').textContent+' · '+fr.querySelector('.fh h2').textContent;
+  const h3=n.querySelector('h3'),num=h3.querySelector('.n');
+  const name=[...h3.childNodes].filter(c=>c!==num).map(c=>c.textContent).join('').trim();
+  $('m-title').textContent=(num?num.textContent.replace('-','').trim()+' · ':'')+name;
+  const role=n.querySelector('.nh .tag');
+  $('m-tags').innerHTML=(role?tagHTML(role.textContent,role.className.replace('tag','').trim()):'')+(st.dec?tagHTML('DECISIÓN','t-dec'):'')+(e?tagHTML('GUION','t-ex'):'');
+  const desc=n.querySelector('p');
+  let h=`<span class="lbl">Qué se hace</span><p class="what">${esc(e&&n.querySelector('[data-ex]')?e.what:(desc?desc.textContent:''))}</p>`;
+  const extra=[...n.querySelectorAll(':scope > .chips, :scope > .fields')].map(x=>x.outerHTML).join('');
+  if(extra)h+=`<div class="xtra">${extra}</div>`;
+  if(st.notes.length){
+    h+=`<span class="lbl">${st.dec?'Si la respuesta es no':'A tener en cuenta'}</span>`;
+    st.notes.forEach(x=>{const c=x.cloneNode(true);c.querySelectorAll('.ex').forEach(b=>b.remove());
+      h+=`<div class="pnote${x.classList.contains('red')?' red':''}">${c.innerHTML}</div>`});
+  }
+  if(st.dec&&i<STEPS.length-1&&STEPS[i+1].frame===fr)h+=`<p class="yes"><b>SÍ</b> Sigue al próximo paso.</p>`;
+  const ex2=!e&&st.notes.map(x=>x.querySelector('[data-ex]')).find(Boolean);
+  const E=e||(ex2&&EX[ex2.dataset.ex]);
+  if(E){
+    current=E.text;
+    if(!e)h+=`<span class="lbl">Qué se hace en la rama</span><p class="what">${esc(E.what)}</p>`;
+    h+=`<span class="lbl">Ejemplo</span><div class="ch"><span>${esc(E.ch)}</span><button class="btn sm" type="button" id="m-copy">Copiar</button></div>
+      <div class="bubble" id="m-script">${V(E.text)}</div><span class="lbl">La regla</span><div class="rule">${esc(E.rule)}</div>`;
+  }
+  $('m-body').innerHTML=h;
+  if(E)$('m-copy').addEventListener('click',copyScript);
+  const same=STEPS.filter(x=>x.frame===fr),k=same.indexOf(st);
+  $('m-pos').textContent=`${k+1} de ${same.length} en esta fase`;
+  $('m-bar').style.width=((i+1)/STEPS.length*100)+'%';
+  $('m-prev').disabled=i===0;$('m-next').disabled=i===STEPS.length-1;
+  modal.hidden=false;$('m-body').scrollTop=0;
+  document.querySelectorAll('.active').forEach(x=>x.classList.remove('active'));
+  n.classList.add('active');reveal(n);
+}
+function copyScript(){
+  const b=$('m-copy');
+  const fb=()=>{const r=document.createRange();r.selectNodeContents($('m-script'));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);b.textContent='Seleccionado'};
+  try{navigator.clipboard.writeText(current).then(()=>b.textContent='Copiado ✓',fb)}catch(_){fb()}
+}
+function reveal(el){
+  const r=el.getBoundingClientRect(),panel=modal.getBoundingClientRect();
+  let dx=0,dy=0;
+  if(innerWidth<760){
+    const free=panel.top-16;if(r.bottom>free||r.top<80)dy=Math.max(80,(free-r.height)/2)-r.top;
+    if(r.left<16||r.right>innerWidth-16)dx=innerWidth/2-(r.left+r.width/2);
+  }else{
+    const free=panel.left-24;
+    if(r.right>free)dx=free-r.right;
+    if(r.left+dx<24)dx=24-r.left;
+    if(r.top<90)dy=90-r.top;else if(r.bottom>innerHeight-90)dy=innerHeight-90-r.bottom;
+  }
+  if(dx||dy)fly({s,tx:tx+dx,ty:ty+dy});
+}
+function closeEx(){modal.hidden=true;curStep=-1;document.querySelectorAll('.active').forEach(n=>n.classList.remove('active'));}
+const stepEx=d=>{const i=curStep+d;if(i>=0&&i<STEPS.length)openStep(i)};
+$('m-close').onclick=closeEx;$('m-prev').onclick=()=>stepEx(-1);$('m-next').onclick=()=>stepEx(1);
+
+/* ---------- Tema ---------- */
+const root=document.documentElement,themeL=$('theme-l');
+const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':!matchMedia('(prefers-color-scheme: light)').matches;
+const syncTheme=()=>{themeL.textContent=isDark()?'Modo claro':'Modo oscuro'};
+try{const t=localStorage.getItem('mvo-theme');if(t)root.dataset.theme=t}catch(e){}
+syncTheme();
+$('theme').onclick=()=>{root.dataset.theme=isDark()?'light':'dark';syncTheme();try{localStorage.setItem('mvo-theme',root.dataset.theme)}catch(e){}};
+
+/* ---------- Lienzo ---------- */
+const vp=$('vp'),world=$('world'),svg=$('wires');
+const zl=$('zl'),mm=$('mm'),mmv=$('mm-v');
+const R={};let bounds={x:0,y:0,w:1,h:1};
+let s=1,tx=0,ty=0,anim=0,cur=-1;
+const MIN=.03,MAX=2.2,FAR=.42,TOP=130;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const MAIN=['e1','e2','e3','e4','e5','e6','e7','e8','e9'];
+
+function layout(){
+  const GAP=240,DROP=200,size=id=>{const el=$(id);return{w:el.offsetWidth,h:el.offsetHeight}};
+  let x=0;
+  for(const id of MAIN){const f=size(id);R[id]={x,y:0,w:f.w,h:f.h};x+=f.w+GAP;}
+  const rowH=Math.max(...MAIN.map(id=>R[id].h));
+  const below=(id,p)=>{const f=size(id),q=R[p];R[id]={x:q.x+(q.w-f.w)/2,y:rowH+DROP,w:f.w,h:f.h}};
+  below('rec','e5');below('obj','e8');below('trk','e9');
+  {const f=size('dir');R.dir={x:R.e2.x,y:rowH+DROP,w:f.w,h:f.h};}
+  {const f=size('dec');R.dec={x:R.dir.x,y:R.dir.y+R.dir.h+DROP,w:f.w,h:f.h};}
+  if(R.rec.x<R.dir.x+R.dir.w+GAP){const d=R.dir.x+R.dir.w+GAP-R.rec.x;R.rec.x+=d;}
+  let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+  for(const id in R){const r=R[id],el=$(id);el.style.left=r.x+'px';el.style.top=r.y+'px';
+    x0=Math.min(x0,r.x);y0=Math.min(y0,r.y);x1=Math.max(x1,r.x+r.w);y1=Math.max(y1,r.y+r.h);}
+  bounds={x:x0,y:y0,w:x1-x0,h:y1-y0};
+  drawWires();buildMini();
+}
+function drawWires(){
+  svg.querySelectorAll('g').forEach(g=>g.remove());
+  const Y=96,ns='http://www.w3.org/2000/svg';
+  const add=(d,label,dash,lx,ly)=>{
+    const g=document.createElementNS(ns,'g');
+    const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('class','wire'+(dash?' dash':''));p.setAttribute('marker-end','url(#ah)');g.appendChild(p);
+    svg.appendChild(g);
+    if(label){const b=document.createElementNS(ns,'rect');b.setAttribute('class','wl-bg');b.setAttribute('rx',5);g.appendChild(b);
+      const t=document.createElementNS(ns,'text');t.setAttribute('class','wl');t.setAttribute('x',lx);t.setAttribute('y',ly);t.setAttribute('text-anchor','middle');t.setAttribute('dominant-baseline','central');t.textContent=label;g.appendChild(t);
+      const bb=t.getBBox();b.setAttribute('x',bb.x-9);b.setAttribute('y',bb.y-5);b.setAttribute('width',bb.width+18);b.setAttribute('height',bb.height+10);}
+  };
+  const h=(a,b,l)=>{const A=R[a],B=R[b],x1=A.x+A.w,x2=B.x-2;add(`M${x1} ${Y}H${x2}`,l,false,(x1+x2)/2,Y)};
+  const v=(a,b,l)=>{const A=R[a],B=R[b],cx=Math.max(A.x,B.x)+Math.min(A.w,B.w)/2,cx2=Math.min(Math.max(cx,A.x+20),A.x+A.w-20),y1=A.y+A.h,y2=B.y-2;add(`M${cx2} ${y1}V${y2}`,l,true,cx2,(y1+y2)/2)};
+  const labels=['ESCRIBIÓ','RESPONDIÓ LAS 4','CALIFICA','AGENDÓ','GRUPO CREADO','LLEGA EL DÍA','SE CONECTA','TERMINA LA CALL'];
+  MAIN.slice(1).forEach((id,k)=>h(MAIN[k],id,labels[k]));
+  v('e5','rec','SE ENVÍAN');v('e8','obj','SI HAY OBJECIÓN');v('e9','trk','SE CARGA EN');v('e2','dir','O APLICA DIRECTO');
+}
+function buildMini(){
+  mm.querySelectorAll('i').forEach(i=>i.remove());
+  const W=mm.clientWidth||220,H=mm.clientHeight||96,pad=8,m=Math.min((W-2*pad)/bounds.w,(H-2*pad)/bounds.h);
+  mm._m={m,ox:pad+(W-2*pad-bounds.w*m)/2-bounds.x*m,oy:pad+(H-2*pad-bounds.h*m)/2-bounds.y*m};
+  for(const id in R){const r=R[id],i=document.createElement('i');i.style.cssText=`left:${mm._m.ox+r.x*m}px;top:${mm._m.oy+r.y*m}px;width:${r.w*m}px;height:${r.h*m}px;--c:var(${COLORS[id]})`;mm.insertBefore(i,mmv);}
+}
+let syncQ=false;
+function apply(){
+  world.style.transform=`translate(${tx}px,${ty}px) scale(${s})`;
+  const g=24*s;vp.style.backgroundSize=`${g}px ${g}px`;vp.style.backgroundPosition=`${tx}px ${ty}px`;
+  zl.textContent=Math.round(s*100)+'%';
+  world.classList.toggle('far',s<FAR);
+  if(mm._m){const {m,ox,oy}=mm._m,vx=-tx/s,vy=-ty/s,vw=innerWidth/s,vh=innerHeight/s;
+    mmv.style.cssText=`left:${ox+vx*m}px;top:${oy+vy*m}px;width:${vw*m}px;height:${vh*m}px`;}
+  if(!syncQ){syncQ=true;requestAnimationFrame(syncNav)}
+}
+const navBtns=[...document.querySelectorAll('[data-go]')];
+function syncNav(){
+  syncQ=false;let id='all';
+  if(s>=FAR&&R.e1){
+    const cx=(innerWidth/2-tx)/s,cy=(innerHeight/2-ty)/s;let best=1e18;
+    for(const k of ORDER){const r=R[k],dx=Math.max(r.x-cx,0,cx-r.x-r.w),dy=Math.max(r.y-cy,0,cy-r.y-r.h),d=dx*dx+dy*dy;if(d<best){best=d;id=k}}
+  }
+  cur=ORDER.indexOf(id);
+  const navId=id==='rec'?'e5':id;
+  navBtns.forEach(b=>b.classList.toggle('on',b.dataset.go===navId));
+  if(id==='all'){$('sp-k').textContent='Vista general';$('sp-name').textContent='Mapa completo'}
+  else{const fr=$(id);$('sp-k').textContent=fr.querySelector('.fk').textContent+` · ${cur+1} de ${ORDER.length}`;$('sp-name').innerHTML=`<span class="dot" style="--c:var(${COLORS[id]})"></span>`+esc(fr.querySelector('.fh h2').textContent)}
+  [...$('sp-track').children].forEach((t,k)=>t.classList.toggle('on',k===cur));
+  $('sp-prev').disabled=cur<=0;
+  $('sp-next').disabled=cur===ORDER.length-1;
+}
+const clamp=v=>Math.min(MAX,Math.max(MIN,v));
+function zoomAt(px,py,ns){ns=clamp(ns);const wx=(px-tx)/s,wy=(py-ty)/s;s=ns;tx=px-wx*s;ty=py-wy*s;apply();}
+function viewFor(r,pad=40){
+  const W=innerWidth,H=innerHeight,top=W<760?126:TOP,bot=80;
+  const ns=clamp(Math.min((W-2*pad)/r.w,(H-top-bot-pad)/r.h,1.15));
+  if(r!==bounds&&ns<.6){const rs=W<760?.62:.6;return{s:rs,tx:16-r.x*rs,ty:top+16-r.y*rs}}
+  return{s:ns,tx:W/2-(r.x+r.w/2)*ns,ty:top+(H-top-bot)/2-(r.y+r.h/2)*ns};
+}
+function fly(t){
+  cancelAnimationFrame(anim);
+  if(reduce){s=t.s;tx=t.tx;ty=t.ty;apply();return}
+  const a={s,tx,ty},t0=performance.now(),D=520,ease=k=>1-Math.pow(1-k,3);
+  const step=now=>{const k=Math.min(1,(now-t0)/D),e=ease(k);
+    s=Math.exp(Math.log(a.s)+(Math.log(t.s)-Math.log(a.s))*e);
+    tx=a.tx+(t.tx-a.tx)*e;ty=a.ty+(t.ty-a.ty)*e;apply();if(k<1)anim=requestAnimationFrame(step)};
+  anim=requestAnimationFrame(step);
+}
+function go(id){
+  if(id!=='all'&&!modal.hidden&&STEPS[curStep]&&STEPS[curStep].frame.id!==id)closeEx();
+  fly(id==='all'?viewFor(bounds,60):viewFor(R[id]));
+}
+ORDER.forEach(id=>{const t=document.createElement('i');t.style.setProperty('--c',`var(${COLORS[id]})`);$('sp-track').appendChild(t)});
+$('sp-prev').onclick=()=>go(ORDER[Math.max(0,cur-1)]);
+$('sp-next').onclick=()=>go(ORDER[Math.min(ORDER.length-1,cur+1)]);
+FLOW.forEach(id=>{
+  const st=STEPS.filter(x=>x.frame.id===id),g=st.filter(x=>x.ex).length;
+  const roles=[...new Set(st.map(x=>{const t=x.el.querySelector('.nh .tag');return t?t.outerHTML:''}).filter(Boolean))];
+  $(id).querySelector('.cover').insertAdjacentHTML('beforeend',`<p class="cm">${st.length} pasos${g?` · ${g} guion${g>1?'es':''}`:''}</p><div class="cr">${roles.join('')}</div>`);
+});
+const help=$('help');
+const hideHelp=()=>{help.hidden=true;try{localStorage.setItem('mvo-help','1')}catch(_){}};
+$('zhelp').onclick=()=>{help.hidden=!help.hidden};$('help-ok').onclick=hideHelp;
+try{if(!localStorage.getItem('mvo-help'))help.hidden=false}catch(_){help.hidden=false}
+navBtns.forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
+$('zin').onclick=()=>{cancelAnimationFrame(anim);zoomAt(innerWidth/2,innerHeight/2,s*1.3)};
+$('zout').onclick=()=>{cancelAnimationFrame(anim);zoomAt(innerWidth/2,innerHeight/2,s/1.3)};
+$('zfit').onclick=()=>go('all');
+
+vp.addEventListener('wheel',e=>{e.preventDefault();cancelAnimationFrame(anim);
+  const k=e.ctrlKey?.012:.0016;zoomAt(e.clientX,e.clientY,s*Math.exp(-e.deltaY*k));},{passive:false});
+
+const P=new Map();let moved=false,pinch=null,captured=false;
+vp.addEventListener('pointerdown',e=>{
+  if(e.button!==0&&e.pointerType==='mouse')return;
+  cancelAnimationFrame(anim);P.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(P.size===1){moved=false;captured=false}
+  if(P.size===2){const [a,b]=[...P.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),mx:(a.x+b.x)/2,my:(a.y+b.y)/2};moved=true}
+});
+vp.addEventListener('pointermove',e=>{
+  const p=P.get(e.pointerId);if(!p)return;
+  const dx=e.clientX-p.x,dy=e.clientY-p.y;
+  if(P.size===1){
+    if(!moved&&Math.hypot(dx,dy)<4)return;
+    moved=true;
+    if(!captured){try{vp.setPointerCapture(e.pointerId)}catch(_){}captured=true;vp.classList.add('dragging')}
+    tx+=dx;ty+=dy;p.x=e.clientX;p.y=e.clientY;apply();
+  }else if(P.size===2&&pinch){
+    p.x=e.clientX;p.y=e.clientY;const [a,b]=[...P.values()];
+    const d=Math.hypot(a.x-b.x,a.y-b.y),mx=(a.x+b.x)/2,my=(a.y+b.y)/2;
+    tx+=mx-pinch.mx;ty+=my-pinch.my;zoomAt(mx,my,s*d/pinch.d);pinch={d,mx,my};
+  }
+});
+const up=e=>{P.delete(e.pointerId);if(P.size<2)pinch=null;if(!P.size){vp.classList.remove('dragging');captured=false}};
+vp.addEventListener('pointerup',up);vp.addEventListener('pointercancel',up);
+
+vp.addEventListener('click',e=>{
+  if(moved){e.preventDefault();e.stopPropagation();moved=false;return}
+  const card=e.target.closest('[data-step]');
+  if(card&&!world.classList.contains('far')){openStep(+card.dataset.step);return}
+  const fr=e.target.closest('.frame');
+  if(fr&&world.classList.contains('far'))go(fr.id);
+},true);
+vp.addEventListener('dblclick',e=>{if(e.target.closest('button'))return;
+  const ns=clamp(s*1.9),wx=(e.clientX-tx)/s,wy=(e.clientY-ty)/s;fly({s:ns,tx:e.clientX-wx*ns,ty:e.clientY-wy*ns});});
+
+addEventListener('keydown',e=>{
+  if((e.key==='Enter'||e.key===' ')&&document.activeElement&&document.activeElement.dataset.step){e.preventDefault();openStep(+document.activeElement.dataset.step);return}
+  if(e.key==='Escape'&&!help.hidden){hideHelp();return}
+  if(!modal.hidden){
+    if(e.key==='Escape'){closeEx();return}
+    if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();stepEx(e.key==='ArrowRight'?1:-1);return}
+  }
+  if(e.key==='ArrowRight'){e.preventDefault();go(ORDER[Math.min(ORDER.length-1,cur+1)])}
+  else if(e.key==='ArrowLeft'){e.preventDefault();go(ORDER[Math.max(0,cur-1)])}
+  else if(e.key==='+'||e.key==='='){zoomAt(innerWidth/2,innerHeight/2,s*1.3)}
+  else if(e.key==='-'){zoomAt(innerWidth/2,innerHeight/2,s/1.3)}
+  else if(e.key==='0'){go('all')}
+});
+
+mm.addEventListener('click',e=>{if(!mm._m)return;const r=mm.getBoundingClientRect(),{m,ox,oy}=mm._m;
+  const wx=(e.clientX-r.left-ox)/m,wy=(e.clientY-r.top-oy)/m;fly({s,tx:innerWidth/2-wx*s,ty:innerHeight/2-wy*s});});
+
+let started=false;
+function init(){layout();if(!started){const v=viewFor(bounds,60);s=v.s;tx=v.tx;ty=v.ty;started=true;navBtns[0].classList.add('on')}apply();}
+init();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{layout();if(cur<0){const v=viewFor(bounds,60);s=v.s;tx=v.tx;ty=v.ty}apply();});
+addEventListener('resize',()=>{buildMini();apply()});
+}
+</script>
+</body>
+</html>
