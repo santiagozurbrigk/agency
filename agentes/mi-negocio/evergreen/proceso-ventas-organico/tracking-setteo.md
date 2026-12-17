@@ -11,7 +11,7 @@ Documento base para seguir puliendo. Cubre desde que alguien escribe una palabra
 - **Toda la conversación de setting es por DM de Instagram**, desde la cuenta de Manu. Ningún punto de contacto manda a WhatsApp.
 - **WhatsApp aparece recién cuando el lead agenda**: triage, grupo con el closer, recursos y recordatorios.
 - Los 4 puntos de contacto son **reel, historia, bio de Instagram y YouTube**.
-- **Entre la agenda y la llamada hay 2 días como mínimo, sí o sí.** El calendario de GoHighLevel tiene un aviso mínimo de 48 h, así no ofrece horarios antes. Esos 2 días son para nutrir: VSL, caso, un SOP o herramienta, el recurso de su problema y la tarea de traer 3 números.
+- **Entre la agenda y la llamada hay 2 días como mínimo, sí o sí.** El calendario de GoHighLevel tiene un aviso mínimo de 48 h, así no ofrece horarios antes. **Al lead nunca se le dice que la espera es a propósito: para él, la agenda está llena** y esos son los primeros huecos libres. Uso interno: esos 2 días son para nutrir: VSL, caso, un SOP o herramienta, el recurso de su problema y la tarea de traer 3 números.
 
 ---
 
