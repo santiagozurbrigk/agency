@@ -11,6 +11,7 @@ Documento base para seguir puliendo. Cubre desde que alguien escribe una palabra
 - **Toda la conversación de setting es por DM de Instagram**, desde la cuenta de Manu. Ningún punto de contacto manda a WhatsApp.
 - **WhatsApp aparece recién cuando el lead agenda**: triage, grupo con el closer, recursos y recordatorios.
 - Los 4 puntos de contacto son **reel, historia, bio de Instagram y YouTube**.
+- **Entre la agenda y la llamada hay 2 días como mínimo, sí o sí.** El calendario de GoHighLevel tiene un aviso mínimo de 48 h, así no ofrece horarios antes. Esos 2 días son para nutrir: VSL, caso, un SOP o herramienta, el recurso de su problema y la tarea de traer 3 números.
 
 ---
 
@@ -149,7 +150,8 @@ Todas se pueden cortar por **canal, pieza, palabra, subavatar y setter**, y por 
 | Primera respuesta del setter (mediana y % en menos de 20 min) | Menos de 20 min; alerta con cualquiera de más de 24 h |
 | Palabra → agenda | Línea de base, en horas o días |
 | Agenda → llamada de triage | Minutos (la ventana de oro es justo después de agendar) |
-| Agenda → llamada de cierre | Días; si crece, baja el show rate |
+| Agenda → llamada de cierre | **Nunca menos de 2 días.** Alerta si entra una cita antes (por ejemplo, cargada a mano). Si pasa de 7, suele bajar el show rate |
+| Material consumido antes de la call | Recursos abiertos / enviados por lead; cruzarlo con show rate y cierre para ver si la nutrición mueve la aguja |
 | Sin actividad | Lead sin movimiento hace más de X días → aparece en «para seguir» |
 
 ### Del setter
@@ -175,6 +177,7 @@ Dos cosas distintas que conviene no mezclar:
 | Seguimiento único por visto | 48 h |
 | Lead «frío» sin actividad | 7 días |
 | Llamar al triage después de agendar | 15 min |
+| Espera mínima entre la agenda y la llamada | 2 días (aviso mínimo de 48 h en el calendario) |
 | Recordatorios antes de la llamada | 24 h · 2–3 h · 30 min · 10 min |
 | Ventana de atribución (si vuelve a escribir, sigue contando el primer canal) | 30 días |
 | % sin origen que dispara la alarma | 15% |
@@ -197,6 +200,8 @@ Cambiar un valor no reescribe la historia: cada lead guarda la fecha real de cad
 
 - [ ] Habilitar el link de referencia de Instagram en ManyChat y probarlo desde YouTube.
 - [ ] Agregar el encabezado `X-Genesis-Secret` en el pedido externo de ManyChat al endpoint `palabra`.
+- [ ] Configurar el aviso mínimo de 48 h en el calendario de GoHighLevel del orgánico.
+- [ ] Armar la biblioteca de SOPs y herramientas por subavatar para el día 1 de la nutrición.
 - [ ] Elegir la palabra exclusiva de la bio.
 - [ ] Definir si YouTube usa solo el link o también una palabra propia por video.
 - [ ] Sumar `entry_channel` a las vistas `content_results` y `keyword_results`, y el endpoint de «respondió el primer mensaje».
