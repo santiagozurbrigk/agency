@@ -15,7 +15,9 @@ export const lin = (s: number, a: number, b: number) => pr(s, a, b, (x) => x);
 
 /* ---------- tiempos por palabra ---------- */
 const norm = (x: string) => x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9%]/g, "");
-export const hacerCue = (words: [string, number, number][]) => {
+export const hacerCue = (words: [string, number, number][], mapa?: number[][]) => {
+  /** los `desde` escritos a mano estan en el tiempo del corte anterior: se pasan al nuevo */
+  const pasar = (d: number) => {if (!mapa || !d) return d; const i = mapa.findIndex((m) => m[0] >= d); if (i <= 0) return i ? mapa[mapa.length - 1][1] : mapa[0][1]; const [a, b] = [mapa[i - 1], mapa[i]]; return b[0] === a[0] ? b[1] : a[1] + (b[1] - a[1]) * (d - a[0]) / (b[0] - a[0]);};
   const W: {n: string; s: number; e: number}[] = [];
   words.forEach(([w, s, e]) => {const n = norm(w); if (n) W.push({n, s, e});});
   const txt = W.map((w) => w.n);
@@ -30,7 +32,38 @@ export const hacerCue = (words: [string, number, number][]) => {
     }
     throw new Error(`No encuentro «${frase}» desde ${d}`);
   };
-  return {q: (f: string, d = 0) => buscar(f, d, false), qe: (f: string, d = 0) => buscar(f, d, true)};
+  return {q: (f: string, d = 0) => buscar(f, pasar(d), false), qe: (f: string, d = 0) => buscar(f, pasar(d), true)};
+};
+
+/** pega los bordes de cada escena al corte o a la escena de al lado cuando quedarian destellos de menos de un segundo */
+export const pegar = (G: Record<string, [number, number]>, cortes: number[], otras: Record<string, [number, number]> = {}) => {
+  for (const x of Object.values(G)) {
+    const a = cortes.filter((c) => c < x[0] && x[0] - c < 0.65).pop(); if (a) x[0] = a;
+    const b = cortes.find((c) => c > x[1] && c - x[1] < 0.95); if (b) x[1] = b;
+    const cb = cortes.filter((c) => c < x[1] && x[1] - c < 0.35).pop(); if (cb && cb > x[0] + 0.8) x[1] = cb;
+    const ca = cortes.find((c) => c > x[0] && c - x[0] < 0.35); if (ca) x[0] = ca;
+  }
+  const L = [...Object.values(G), ...Object.values(otras)].sort((p, q) => p[0] - q[0]);
+  for (let i = 0; i < L.length - 1; i++) {const h = L[i + 1][0] - L[i][1]; if (h < 1 && h !== 0) {if (Object.values(G).includes(L[i])) L[i][1] = L[i + 1][0]; else L[i + 1][0] = L[i][1];}}
+};
+
+/** todo corte del crudo cambia de plano; los demas cambios respetan aire a los dos lados */
+export const planosEstrictos = (cortes: number[], words: [string, number, number][], fijos: {t: number; fin: number; e: string}[], escenas: [number, number][]): Plano[] => {
+  const tapado = (t: number) => escenas.some(([a, b]) => t > a + 0.1 && t < b - 0.1); const enF = (t: number) => fijos.find((f) => t >= f.t - 0.01 && t < f.fin - 0.01);
+  const duros = [...cortes.filter((t) => t > 0 && !tapado(t)), ...fijos.flatMap((f) => [f.t, f.fin]), ...escenas.flat()].sort((a, b) => a - b);
+  const pausas = words.flatMap((w, i) => (i && /[.,?]$/.test(words[i - 1][0].trim())) || (i && w[1] - words[i - 1][2] > 0.14) ? [Math.round(w[1] * 25) / 25] : []);
+  const out: Plano[] = [{t: 0, e: enF(0)?.e ?? "B"}]; const ciclo = ["B", "C", "D", "A"]; let c = 0; let u = 0;
+  const sig = () => {const p = ENC[out[out.length - 1].e]; for (let k = 0; k < 8; k++) {const e = ciclo[c++ % 4]; if (ENC[e].cam !== p.cam) return e;} return "A";};
+  const T = [...new Set([...duros, ...pausas])].sort((a, b) => a - b);
+  for (const t of T) {
+    if (t <= 0.05) continue; const f = enF(t); const corte = cortes.some((x) => Math.abs(x - t) < 0.03); const ult = out[out.length - 1];
+    if (f) {if (Math.abs(f.t - t) < 0.02) out.push({t, e: f.e}); else if (corte && !tapado(t)) out.push({t, e: ult.e.endsWith("2") ? f.e : f.e === "frente" ? "frente" : f.e + "2"}); u = t; continue;}
+    const finF = fijos.some((x) => Math.abs(x.fin - t) < 0.02); const finE = escenas.some((x) => Math.abs(x[1] - t) < 0.02);
+    if (tapado(t)) continue;
+    if (corte || finF || finE) {if (t - ult.t > 0.02) out.push({t, e: sig()}); u = t; continue;}
+    if (t - u >= 3.6 && !duros.some((x) => x > t && x - t < 1.3)) {out.push({t, e: sig()}); u = t;}
+  }
+  return out;
 };
 
 /* ---------- persona ---------- */
@@ -41,6 +74,7 @@ export const ENC: Record<string, Enc> = {
   izq: {cam: 2, z: 1.42, dx: 17, dy: 3}, // persona a la derecha, lugar a la izquierda
   der: {cam: 1, z: 1.12, dx: -4}, // persona a la izquierda, lugar a la derecha
   frente: {cam: 2, z: 1.2, dy: 5}, // para texto detrás
+  izq2: {cam: 2, z: 1.75, dx: 21, dy: 4}, der2: {cam: 1, z: 1.42, dx: -9, dy: 2}, // mismo lugar para el texto, otro tamaño: para tapar un corte
 };
 export type Plano = {t: number; e: string};
 const Ctx = createContext<{v: string; planos: Plano[]; escenas: [number, number][]; dur: number}>(null as any);

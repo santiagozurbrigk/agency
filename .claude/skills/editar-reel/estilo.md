@@ -104,6 +104,11 @@ Qué es cada cosa:
 
 ## Cómo corto
 
+- Ninguna frase se escucha dos veces. Antes de entregar, pasar el audio cortado por un modelo que transcriba
+  literal (CTC/wav2vec2): Whisper borra solo las repeticiones y las frases a medio decir, y no avisa.
+- Un corte de cámara a cámara siempre cambia de plano o de tamaño. Si la imagen salta con el mismo encuadre, queda raro.
+- Las pausas de menos de medio segundo dentro de una frase no se cortan. Al final de una frase queda aire.
+
 ## Cuándo cambio de plano
 
 ## Cuándo hago zoom
@@ -133,7 +138,12 @@ Qué es cada cosa:
 
 ## Lo que no quiero nunca
 
+- Capturas en los casos de éxito de José y Carlitos en los VSL: no las tenemos. Va la cifra sola, sin captura.
+
 ## Correcciones
 
 (Una línea por corrección, la más nueva arriba: fecha · qué no te gustó · qué regla quedó escrita
 y en qué sección.)
+
+- 2026-12-28 · VSL 1: "hay cortes que quedan raros o se vuelven a repetir" · reglas nuevas en "Cómo corto".
+- 2026-12-28 · VSL 1 y 2: José y Carlitos salían con capturas que no tenemos · regla en "Lo que no quiero nunca".

@@ -63,10 +63,10 @@ export const V2: React.FC = () => <Prov value={{v: "v2", planos, escenas, dur: d
   <Z.Marcas {...R("marcas")} sus={q("4000 suscriptores") - 0.1} />
   <Z.GolpeNegro {...R("cinco")} x="US$ 5 millones" sub="facturados con e-commerce" ts={q("facturados con", 94)} arriba="Más de" />
   <Detras t={DET.yo[0]} fin={DET.yo[1]} id="v2_yo" x="NO SOY SOLO YO" tam={222} top={130} />
-  <Z.Caso {...R("jose")} nombre="José" dato="Solo en noviembre" td={q("solamente en noviembre")} monto={1000} tm={q("1000 millones")} que="de pesos facturados" prueba="jose45" pie="Un solo día: 1 de noviembre" extra="+17.000 ventas" te={q("17000")} />
+  <Z.Caso {...R("jose")} nombre="José" dato="Solo en noviembre" td={q("solamente en noviembre")} monto={1000} tm={q("1000 millones")} que="de pesos facturados" I={L.TrendingUp} extra="+17.000 ventas" te={q("17000")} />
   <Z.Caso {...R("lio")} nombre="Lio" prueba="lio" dato="Su propio e-commerce" td={E.lio[0] + 0.3} monto={161} tm={q("161 millones")} que="en su segundo mes" I={L.Rocket} />
   <Z.Caso {...R("andi")} nombre="Andi" dato="Su propio e-commerce" td={q("con su e-commerce", 107)} pre="+$" monto={150} tm={q("150 millones")} que="de pesos facturados" prueba="andi" extra="Días de $6,6 millones" te={q("con días de 6")} />
-  <Z.Caso {...R("carl")} nombre="Carlitos" dato="16 años" td={q("16 años")} pre="Casi $" monto={10} tm={q("casi 10")} que="en un solo día" prueba="carlos" />
+  <Z.Caso {...R("carl")} nombre="Carlitos" dato="16 años" td={q("16 años")} pre="Casi $" monto={10} tm={q("casi 10")} que="en un solo día" I={L.CalendarCheck} />
   <Z.Desfile t={E.carl[1]} fin={qe("casos más", 118) + 0.3} />
   <Pecho t={q("Ahora lo vuelvo")} fin={E.reloj[0]} a={[w("Ahora lo vuelvo", "Ahora lo vuelvo a abrir")]} b={[w("con todo esto", "con todo esto adentro", 122, N)]} tam={116} />
   <Z.Reloj {...R("reloj")} a="Abierto solamente 48 horas" negro />
