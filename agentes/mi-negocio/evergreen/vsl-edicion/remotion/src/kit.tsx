@@ -225,3 +225,19 @@ export const armarPlanos = (cortes: number[], words: [string, number, number][],
   for (const f of fijos) {r.push({t: f.t, e: f.e}); if (!r.some((p) => Math.abs(p.t - f.fin) < 0.3) && !fijos.some((g) => Math.abs(g.t - f.fin) < 0.05)) r.push({t: f.fin, e: ENC[f.e].cam === 1 ? "C" : "D"});}
   return r.sort((a, b) => a.t - b.t);
 };
+
+/* ---------- grabaciones reales del campus ---------- */
+/** encuadre sobre la grabación de 2520x1530: borde izquierdo, borde superior y ancho; el alto sale de la proporción del marco */
+export type Enq = {t: number; x: number; y: number; w: number; d?: number};
+const DURC: Record<string, number> = {"fast-roadmap": 115, agentes: 200, "genesis-ai": 388, "ad-radar": 250, "funnel-hacking": 350};
+export const Camara: React.FC<{src: string; en: number; ini?: number; vel?: number; w: number; h: number; enq: Enq[]; marca?: {t: number; fin: number; x: number; y: number; w: number; h: number}}> = ({src, en, ini = 0, vel = 1, w, h, enq, marca}) => {
+  const f = useCurrentFrame(); const {fps} = useVideoConfig(); const s = f / fps; const io = Easing.inOut(Easing.cubic);
+  let [x, y, a] = [enq[0].x, enq[0].y, enq[0].w];
+  for (const e of enq.slice(1)) {const k = pr(s, e.t, e.t + (e.d ?? 0.6), io); x += (e.x - x) * k; y += (e.y - y) * k; a += (e.w - a) * k;}
+  const z = w / a; const cuadro = Math.max(0, Math.min(DURC[src] - 2, Math.round((ini + (s - en) * vel) * fps)));
+  const m = marca ? pr(s, marca.t, marca.t + 0.35) * (1 - pr(s, marca.fin - 0.25, marca.fin)) : 0;
+  return <div style={{position: "relative", width: w, height: h, overflow: "hidden", background: C.negro}}><div style={{position: "absolute", left: 0, top: 0, width: 2520, height: 1530, transformOrigin: "0 0", transform: `scale(${z}) translate(${-x}px, ${-y}px)`}}>
+    <Sequence from={f - cuadro} layout="none"><OffthreadVideo muted src={staticFile(`campus/${src}.mp4`)} style={{width: 2520, height: 1530, display: "block"}} /></Sequence>
+    {marca ? <div style={{position: "absolute", left: marca.x, top: marca.y, width: marca.w, height: marca.h, borderRadius: 99, border: `5px solid ${C.nar2}`, boxShadow: "0 0 34px rgba(255,154,82,.75)", opacity: m, transform: `scale(${1.25 - 0.25 * m})`}} /> : null}
+  </div></div>;
+};

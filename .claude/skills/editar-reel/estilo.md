@@ -140,12 +140,17 @@ Qué es cada cosa:
 
 - Captura en el caso de Carlitos en los VSL: no la tenemos. Va la cifra sola. En el de José va únicamente la del
   1 al 30 de noviembre ($1000.3M, 17.092 órdenes), nunca las de un solo día.
+- Pantallas de demo o recreadas del campus. Solo grabaciones reales de la app: ni marcas, ni anuncios, ni contactos, ni
+  respuestas, ni números agregados. Lo que no está grabado se le pide al usuario. Van grandes (1640 px) y la cámara
+  se acerca a lo que se nombra. No usar el cartel "21 clases" sin confirmarlo: la app muestra 26 en total.
+- La pantalla de Contactos sin preguntarle antes al usuario: varios figuran como "Muy pronto".
 
 ## Correcciones
 
 (Una línea por corrección, la más nueva arriba: fecha · qué no te gustó · qué regla quedó escrita
 y en qué sección.)
 
+- 2026-12-28 · VSL 1 y 2: "necesito que sean grabaciones reales del campus, no quiero que inventes nada" · regla en "Lo que no quiero nunca".
 - 2026-12-28 · VSL 1 y 2: el usuario pasó la captura del mes de José y pidió sumarla · regla en "Lo que no quiero nunca".
 - 2026-12-28 · VSL 1: "hay cortes que quedan raros o se vuelven a repetir" · reglas nuevas en "Cómo corto".
 - 2026-12-28 · VSL 1 y 2: José y Carlitos salían con capturas que no tenemos · regla en "Lo que no quiero nunca".

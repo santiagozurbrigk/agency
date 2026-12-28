@@ -9,3 +9,9 @@
 
 - VSL 1 recortado de nuevo: `edl2.py` arma los cortes, `datos.py` los tiempos por palabra, `ctc.py` transcribe literal para encontrar repeticiones y `cob.py` avisa si un corte quedó sin cambio de plano.
 - Carlitos va con la cifra sola. José lleva la captura del 1 al 30 de noviembre (`pruebas/jose.png`), en los dos VSL.
+
+## Pantallas reales del campus (28/12/2026: VSL 1 v9 y VSL 2 v7)
+
+- Las pantallas de demo salieron. `Camara` (`kit.tsx`) mueve el encuadre sobre las grabaciones reales y `Real` (`piezas.tsx`) las pone en el marco. Los encuadres están en píxeles de la grabación de 2520x1530.
+- Van en `remotion/public/campus/` (`fast-roadmap`, `agentes`, `genesis-ai`, `ad-radar`, `funnel-hacking`, en .mp4). No están en el repositorio: hay que pedírselas al usuario.
+- Contactos quedó sin pantalla hasta que el usuario decida.
