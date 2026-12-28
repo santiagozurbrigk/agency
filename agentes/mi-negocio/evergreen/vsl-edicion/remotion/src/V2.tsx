@@ -1,0 +1,78 @@
+import React from "react";
+import {AbsoluteFill} from "remotion";
+import * as L from "lucide-react";
+import d from "./datos_v2.json";
+import {armarPlanos, Destello, Detras, Esfera, Fila, hacerCue, Lado, Pecho, Persona, Prov, C} from "./kit";
+import * as Z from "./piezas";
+const {q, qe} = hacerCue(d.words as any);
+const w = (f: string, x: string, de = 0, c?: string) => ({t: q(f, de), x, c});
+const N = C.nar2;
+const E: Record<string, [number, number]> = {
+  meta: [q("con este testeador") - 0.05, q("te devuelvo toda")],
+  pil: [q("te voy a mostrar por dentro") + 0.2, q("Lo primero") - 0.05],
+  tb: [q("que se llama Test") - 0.05, q("que te arman todo")], listo: [q("Te buscan el producto") - 0.05, q("para que vos solamente")], sem: [q("Es el trabajo") + 0.1, q("Después está Genesis") - 0.05],
+  gai: [q("Genesis AI", 26) - 0.1, q("Yo pagué")], ment: [q("de 55000") - 0.1, q("y todo eso más")], duda: [q("vos le escribís") - 0.1, q("básicamente como si fuera yo")],
+  radar: [q("el Ad", 42) - 0.05, q("que básicamente te muestra", 44)], funnel: [q("con Funnel Hacking") - 0.05, q("absolutamente todo de cómo")], road: [q("el Fast Roadmap") - 0.05, q("en orden para que")], camino: [q("lanzar tu propia") - 0.1, qe("largo plazo") + 0.1],
+  red: [q("Laboratorios", 77.5) - 0.45, q("O sea es la red") - 0.02], marcas: [q("Tengo dos marcas"), q("y llevo más de 5")], cinco: [q("5 millones de dólares") - 0.05, qe("con e-commerce", 94) + 0.12],
+  jose: [q("Por ejemplo José") + 0.35, q("O Lío") - 0.02], lio: [q("facturó 161") - 0.35, q("O también Andy") - 0.02], andi: [q("O también Andy") + 0.1, q("O también Carlitos") - 0.02], carl: [q("O también Carlitos") + 0.1, qe("un solo día", 113) + 0.1],
+  reloj: [q("solamente 48 horas") - 0.05, qe("horas corriendo") + 0.2], precio: [q("78 dólares") - 0.15, qe("cuando vos quieras") + 0.15], opc: [q("no facturaste 5", 136) - 0.1, q("así que dale", 139)],
+};
+const R = (k: keyof typeof E) => ({t: E[k][0], fin: E[k][1]});
+const DET = {plata: [q("te devuelvo toda"), q("No tenés nada") - 0.05], todo: [q("sabe absolutamente") - 0.05, q("Ese cerebro")], yo: [q("Pero no soy solo") - 0.03, E.jose[0]]} as Record<string, [number, number]>;
+export const DETRAS2 = DET;
+const lado = {ele: [q("y así elegís"), q("mirando lo que")], esc: [q("con qué escala"), qe("hace rato") + 0.12], meses: [q("O sea es la red") - 0.02, q("pero acá lo tenés")], mil: [q("miles y miles") - 0.3, E.precio[0]]} as Record<string, [number, number]>;
+const fijos = [...Object.values(DET).map(([t, fin]) => ({t, fin, e: "frente"})), {t: lado.ele[0], fin: lado.ele[1], e: "izq"}, {t: lado.esc[0], fin: lado.esc[1], e: "der"}, {t: lado.meses[0], fin: lado.meses[1], e: "izq"}, {t: lado.mil[0], fin: lado.mil[1], e: "der"}];
+const escenas = Object.values(E).sort((a, b) => a[0] - b[0]);
+const planos = armarPlanos(d.cortes, d.words as any, d.dur, fijos, escenas);
+const LL = (k: string) => ({t: lado[k][0], fin: lado[k][1]});
+export const META2 = {escenas: E, det: DET, planos, lado, extra: {cta: q("Tocá el botón")}};
+export const V2: React.FC = () => <Prov value={{v: "v2", planos, escenas, dur: d.dur}}><AbsoluteFill style={{background: "#000"}}>
+  <Persona />
+  <Pecho t={0.15} fin={E.meta[0]} a={[w("Si no facturas", "Si no facturás")]} b={[w("5 millones", "$5 millones", 0, N)]} tam={190} />
+  <Z.Meta45 {...R("meta")} td={E.meta[0] + 0.15} tm={E.meta[0] + 0.7} />
+  <Detras t={DET.plata[0]} fin={DET.plata[1]} id="v2_plata" x="TODA LA PLATA" tam={240} top={130} />
+  <Pecho t={q("No tenés nada")} fin={qe("nada para perder") + 0.12} a={[w("No tenés nada", "No tenés")]} b={[w("nada para perder", "nada para perder")]} tam={130} />
+  <Destello t={qe("nada para perder") + 0.12} />
+  <Esfera t={E.pil[1] - 0.02}><Z.Pilares t={E.pil[0]} fin={E.pil[1] + 0.62} t0={E.pil[0] + 0.15} /></Esfera>
+  <Pecho t={q("testeador en automático", 9)} fin={E.tb[0]} a={[w("testeador en", "Un testeador", 9)]} b={[w("en automático", "en automático", 9, N)]} />
+  <Z.Herr {...R("tb")} b="Test Builder" w={1230} clip="tbmap" cd={3.7} vel={0.95} et="13 agentes de IA" />
+  <Pecho t={q("que te arman todo")} fin={E.listo[0]} a={[w("que te arman todo", "Todo el testeo de tu marca")]} b={[w("en automático", "en automático", 15, N)]} />
+  <Z.Listo {...R("listo")} a="Te arman todo" items={[{t: q("Te buscan el producto"), x: "Producto", I: L.SearchCheck}, {t: q("investigación de mercado", 17), x: "Investigación", I: L.ChartColumn}, {t: q("la marca", 18), x: "Marca", I: L.Palette}, {t: q("la tienda", 18), x: "Tienda", I: L.Store}, {t: q("los anuncios", 18), x: "Anuncios", I: L.Megaphone}, {t: q("toda la campaña"), x: "Campaña", I: L.Target}]} />
+  <Pecho t={q("para que vos solamente")} fin={E.sem[0]} a={[w("para que vos solamente", "Vos solamente")]} b={[w("la publiques", "la publicás", 20, N)]} />
+  <Z.SemanasDia {...R("sem")} td={q("menos de un solo")} />
+  <Z.Herr {...R("gai")} b="Genesis AI" w={960} clip="gai" cd={1.9} fondo="negro" />
+  <Z.Mentorias {...R("ment")} tn={q("55000")} />
+  <Pecho t={q("lo que aplico")} fin={q("está cargado")} a={[w("lo que aplico", "Más todo lo que aplico")]} b={[w("en mis propias", "en mis marcas", 30, N)]} />
+  <Detras t={DET.todo[0]} fin={DET.todo[1]} id="v2_todo" x={["SABE", "TODO"]} tam={270} top={100} />
+  <Z.Herr t={E.duda[0]} fin={q("te contesta como")} b="Le escribís tu duda" w={1420} clip="gaiq" cd={0.95} vel={0.8} />
+  <Z.Herr t={q("te contesta como")} fin={E.duda[1]} b="Te contesta como un mentor" w={1420} clip="gaia" cd={1.45} />
+  <Pecho t={q("como si fuera yo") - 0.1} fin={qe("si fuera yo") + 0.2} a={[w("como si fuera yo", "Como si")]} b={[w("fuera yo", "fuera yo")]} />
+  <Z.Herr {...R("radar")} b="Ad Radar" w={1480} clip="adradar" cd={5.9} vel={1.2} et="Biblioteca de anuncios" />
+  <Fila t={q("con qué productos")} fin={lado.ele[0]} items={[{t: q("con qué productos"), I: L.Package, x: "Qué productos escalan"}, {t: q("varios países"), I: L.Globe, x: "En varios países"}]} ancho={560} />
+  <Lado {...LL("ele")} lado="izq" a={[w("y así elegís", "Elegís")]} b={[w("qué vender", "qué vender", 47, N)]} y={330} tam={150} />
+  <Pecho t={q("replicar anuncios")} fin={qe("son ganadores") + 0.15} a={[w("replicar anuncios", "Replicás anuncios")]} b={[w("ganadores", "ganadores", 50, N)]} tam={150} />
+  <Z.Herr {...R("funnel")} b="Funnel Hacking" w={1480} clip="funnel" cd={0.95} />
+  <Fila t={q("absolutamente todo de cómo") + 0.3} fin={lado.esc[0]} items={[{t: q("qué anuncios corre"), I: L.Megaphone, x: "Qué anuncios"}, {t: q("qué cantidad"), I: L.Layers, x: "Qué cantidad"}, {t: q("qué páginas"), I: L.PanelsTopLeft, x: "Qué páginas"}, {t: q("qué ofertas"), I: L.BadgePercent, x: "Qué ofertas"}]} ancho={390} />
+  <Lado {...LL("esc")} lado="der" a={[w("con qué escala", "Con qué")]} b={[w("escala", "escala", 61, N), w("la persona", "el que ya vende", 61)]} y={180} tam={120} />
+  <Z.Herr {...R("road")} b="Fast Roadmap" w={1290} clip="roadmap" cd={5.4} vel={1.4} et="21 clases, siempre al grano" />
+  <Pecho t={q("en orden para que")} fin={E.camino[0]} a={[w("para que entiendas", "En orden, para entender")]} b={[w("cada paso", "cada paso", 70, N)]} />
+  <Z.Camino {...R("camino")} pasos={[{t: q("lanzar tu propia"), I: L.Rocket, x: "Lanzás tu marca"}, {t: q("poder escalarla"), I: L.TrendingUp, x: "La escalás"}, {t: q("mediano"), I: L.CalendarRange, x: "Mediano y largo plazo"}]} />
+  <Z.Red {...R("red")} nodos={[["Laboratorios", "Laboratorios"], ["importadores", "Importadores"], ["packaging", "Packaging"], ["logística", "Logística"], ["abogados", "Abogados"], ["contador", "Contador"], ["registro de", "ANMAT"], ["registro de cenaza", "SENASA"], ["de impi", "INPI"]].map(([a, x]) => ({t: q(a, 77.5), x}))} />
+  <Lado {...LL("meses")} lado="izq" a={[w("solo tardás", "Solo, tardás")]} b={[w("meses o años", "meses o"), w("años en armar", "años", 85, N)]} y={320} tam={170} />
+  <Pecho t={q("pero acá lo tenés")} fin={qe("todo para vos") + 0.12} a={[w("pero acá lo", "Acá lo tenés")]} b={[w("todo para vos", "todo para vos")]} />
+  <Z.Marcas {...R("marcas")} sus={q("4000 suscriptores") - 0.1} />
+  <Z.GolpeNegro {...R("cinco")} x="US$ 5 millones" sub="facturados con e-commerce" ts={q("facturados con", 94)} arriba="Más de" />
+  <Detras t={DET.yo[0]} fin={DET.yo[1]} id="v2_yo" x="NO SOY SOLO YO" tam={222} top={130} />
+  <Z.Caso {...R("jose")} nombre="José" dato="Solo en noviembre" td={q("solamente en noviembre")} monto={1000} tm={q("1000 millones")} que="de pesos facturados" prueba="jose45" pie="Un solo día: 1 de noviembre" extra="+17.000 ventas" te={q("17000")} />
+  <Z.Caso {...R("lio")} nombre="Lio" prueba="lio" dato="Su propio e-commerce" td={E.lio[0] + 0.3} monto={161} tm={q("161 millones")} que="en su segundo mes" I={L.Rocket} />
+  <Z.Caso {...R("andi")} nombre="Andi" dato="Su propio e-commerce" td={q("con su e-commerce", 107)} pre="+$" monto={150} tm={q("150 millones")} que="de pesos facturados" prueba="andi" extra="Días de $6,6 millones" te={q("con días de 6")} />
+  <Z.Caso {...R("carl")} nombre="Carlitos" dato="16 años" td={q("16 años")} pre="Casi $" monto={10} tm={q("casi 10")} que="en un solo día" prueba="carlos" />
+  <Z.Desfile t={E.carl[1]} fin={qe("casos más", 118) + 0.3} />
+  <Pecho t={q("Ahora lo vuelvo")} fin={E.reloj[0]} a={[w("Ahora lo vuelvo", "Ahora lo vuelvo a abrir")]} b={[w("con todo esto", "con todo esto adentro", 122, N)]} tam={116} />
+  <Z.Reloj {...R("reloj")} a="Abierto solamente 48 horas" negro />
+  <Fila t={q("todas estas herramientas")} fin={lado.mil[0]} items={[{t: q("herramientas"), I: L.Wrench, x: "Herramientas"}, {t: q("información", 127), I: L.BookOpen, x: "Información"}, {t: q("contactos", 127), I: L.Users, x: "Contactos"}]} />
+  <Lado {...LL("mil")} lado="der" a={[w("lo pagan miles", "Muchos lo pagan", 126)]} b={[w("miles y miles", "miles"), w("de dólares para", "de dólares", 126)]} y={190} tam={140} />
+  <Z.Precio {...R("precio")} ts={q("78 dólares")} sub="por mes" pie="Cancelás cuando quieras" tpie={q("podés cancelar")} />
+  <Z.Opciones {...R("opc")} t1={E.opc[0] + 0.05} t2={q("devolver toda")} />
+  <Z.Boton t={q("Tocá el botón")} fin={d.dur + 1} />
+</AbsoluteFill></Prov>;
