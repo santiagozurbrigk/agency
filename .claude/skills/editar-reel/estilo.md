@@ -138,12 +138,14 @@ Qué es cada cosa:
 
 ## Lo que no quiero nunca
 
-- Capturas en los casos de éxito de José y Carlitos en los VSL: no las tenemos. Va la cifra sola, sin captura.
+- Captura en el caso de Carlitos en los VSL: no la tenemos. Va la cifra sola. En el de José va únicamente la del
+  1 al 30 de noviembre ($1000.3M, 17.092 órdenes), nunca las de un solo día.
 
 ## Correcciones
 
 (Una línea por corrección, la más nueva arriba: fecha · qué no te gustó · qué regla quedó escrita
 y en qué sección.)
 
+- 2026-12-28 · VSL 1 y 2: el usuario pasó la captura del mes de José y pidió sumarla · regla en "Lo que no quiero nunca".
 - 2026-12-28 · VSL 1: "hay cortes que quedan raros o se vuelven a repetir" · reglas nuevas en "Cómo corto".
 - 2026-12-28 · VSL 1 y 2: José y Carlitos salían con capturas que no tenemos · regla en "Lo que no quiero nunca".

@@ -61,7 +61,7 @@ export const V1: React.FC = () => <Prov value={{v: "v1", planos, escenas, dur: d
   <Z.Foto {...R("consul")} src="mesa" a="Trabajo con" b="dueños de marca" tb={q("dueños de marca")} />
   <Lado {...LL("seg")} lado="izq" b={[]} y={300}><Contador t={q("y más de 15") + 0.1} hasta={15000} pre="+" tam={210} color="#fff" /><div style={{fontFamily: "Inter Tight V", fontSize: 60, fontWeight: 700, color: N, letterSpacing: "-0.03em"}}>seguidores en mis redes</div></Lado>
   <Pecho t={q("exactamente lo mismo") - 0.2} fin={E.jose[0]} a={[w("exactamente lo", "Mis alumnos hacen")]} b={[{t: q("lo mismo", 38), x: "lo mismo"}]} />
-  <Z.Caso {...R("jose")} nombre="José" dato="Solo en noviembre" td={q("solamente en noviembre", 41)} monto={1000} tm={q("mil millones")} que="de pesos facturados" I={L.TrendingUp} extra="+17.000 pedidos" te={q("17000 pedidos")} />
+  <Z.Caso {...R("jose")} nombre="José" dato="Solo en noviembre" td={q("solamente en noviembre", 41)} monto={1000} tm={q("mil millones")} que="de pesos facturados" prueba="jose" wp={860} pie="1 al 30 de noviembre" extra="+17.000 pedidos" te={q("17000 pedidos")} />
   <Z.Caso {...R("lio")} nombre="Lio" prueba="lio" dato="Su propio e-commerce" td={E.lio[0] + 0.3} monto={161} tm={q("161 millones")} que="en su segundo mes" I={L.Rocket} />
   <Z.Caso {...R("andi")} nombre="Andi" dato="Su propio e-commerce" td={q("facturados con su e-commerce", 50)} pre="+$" monto={150} tm={q("150 millones")} que="de pesos facturados" prueba="andi" extra="Días de $6,6 millones" te={q("con días de 6")} />
   <Z.Caso {...R("carl")} nombre="Carlitos" dato="16 años" td={q("16 años")} monto={10} tm={q("10 millones", 55)} que="en un solo día" I={L.CalendarCheck} />

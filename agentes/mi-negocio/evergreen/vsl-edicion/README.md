@@ -8,4 +8,4 @@
 ## Versión 2 (28/12/2026)
 
 - VSL 1 recortado de nuevo: `edl2.py` arma los cortes, `datos.py` los tiempos por palabra, `ctc.py` transcribe literal para encontrar repeticiones y `cob.py` avisa si un corte quedó sin cambio de plano.
-- José y Carlitos van con la cifra sola, sin captura, en los dos VSL.
+- Carlitos va con la cifra sola. José lleva la captura del 1 al 30 de noviembre (`pruebas/jose.png`), en los dos VSL.
