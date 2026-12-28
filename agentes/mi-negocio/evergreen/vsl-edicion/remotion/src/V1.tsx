@@ -19,7 +19,7 @@ const E: Record<string, [number, number]> = {
   road: [q("Fast Roadmap", 79) - 0.1, q("donde te enseño")], camino: [q("búsqueda y validación") - 0.15, q("todo el paso a paso") + 0.1],
   tb: [q("El Test Builder", 94) - 0.05, q("que hacen el 80")], sem: [q("tardarías semanas") - 0.2, q("la investigación de mercado", 105) - 0.05], listo: [q("la investigación de mercado", 105) - 0.05, q("y vos solamente te")],
   gai: [q("Genesis AI", 112) - 0.1, q("que tiene cargado")], ment: [q("de más de 55", 117) - 0.1, q("Simplemente le")], duda: [q("Simplemente le") + 0.15, q("como si fuera yo")],
-  radar: [q("el Ad Radar") - 0.05, q("con qué productos están")], funnel: [q("el funnel hacking") - 0.05, q("y básicamente cómo arman")],
+  radar: [q("el Ad Radar") - 0.05, q("con qué productos están")], funnel: [q("el funnel hacking") - 0.05, q("toda su estrategia") - 0.02],
   cont: [q("todos los contactos del rubro", 144) - 0.1, q("De laboratorios") - 0.02], red: [q("De laboratorios") - 0.02, q("absolutamente todo te lo")],
   c1: [q("El curso grabado"), q("en cualquier otro lado") + 0.3], c2: [q("Eso mínimo sale"), q("Genesis AI", 179) - 0.1], c3: [q("Tranquilamente la"), q("Y el Ad", 187) + 0.1], carr: [q("Y el Ad", 187) + 0.1, q("200 dólares") - 0.35], c4: [q("200 dólares") - 0.35, qe("entre los dos") + 0.1],
   red2: [q("tardar meses o años") - 0.6, q("lo valuamos") - 0.05], c5: [q("lo valuamos") - 0.05, qe("es de 3200 dólares", 201) + 0.2],
@@ -42,7 +42,9 @@ const fijos = [
   {t: lado.tach[0], fin: lado.tach[1], e: "izq"}, {t: lado.ofe[0], fin: lado.ofe[1], e: "der"}, {t: lado.sabe[0], fin: lado.sabe[1], e: "izq"}, {t: lado.contacto[0], fin: lado.contacto[1], e: "der"},
 ].map((f) => f.t < 0.2 ? {...f, t: 0} : f);
 const escenas = Object.values(E).sort((a, b) => a[0] - b[0]);
-const planos = planosEstrictos(d.cortes, d.words as any, fijos, escenas);
+// el plano de atrás de Funnel Hacking no se ve: se calcula con el final anterior para no mover los cambios de cámara que siguen
+const escP = escenas.map((x) => x === E.funnel ? [E.funnel[0], q("y básicamente cómo arman")] as [number, number] : x);
+const planos = planosEstrictos(d.cortes, d.words as any, fijos, escP);
 const LL = (k: string) => ({t: lado[k][0], fin: lado[k][1]});
 export const META1 = {escenas: E, det: DET, planos, lado, extra: {sinExp: q("sin necesidad de tener experiencia"), cta: q("tocá el botón que"), fin: q("Tocá el botón acá")}};
 
@@ -82,11 +84,17 @@ export const V1: React.FC = () => <Prov value={{v: "v1", planos, escenas, dur: d
   <Z.Real {...R("gai")} n="3" b="Genesis AI" fondo="negro" src="genesis-ai" enq={[{t: 0, x: 770, y: 110, w: 1080}, {t: q("Es una inteligencia", 112), x: 620, y: 128, w: 1400, d: 1}]} />
   <Pecho t={q("todo lo que aplico", 113)} fin={E.ment[0]} a={[w("todo lo que aplico", "Tiene cargado", 113)]} b={[w("lo que aplico", "todo lo que aplico", 113), w("en mis marcas", "en mis marcas", 113, N)]} tam={100} />
   <Z.Mentorias {...R("ment")} tn={q("55000", 117)} />
-  <Z.Real t={E.duda[0]} fin={E.radar[0]} b="Le escribís y te contesta como un mentor" src="genesis-ai" ini={4} enq={[{t: 0, x: 730, y: 710, w: 1160}, {t: q("escribís tu duda", 121), x: 745, y: 850, w: 720}, {t: q("te contesta", 122), x: 630, y: 135, w: 1380, d: 0.8}]} />
+  <Z.Tomas t={E.duda[0]} fin={E.radar[0]} b="Le escribís y te contesta como un mentor" tomas={[{t: E.duda[0], src: "gai-pregunta", ini: 4.6, vel: 5.5, enq: [{t: 0, x: 740, y: 700, w: 1130}]},
+    {t: q("te contesta", 122), src: "gai-respuesta", ini: 1, enq: [{t: 0, x: 630, y: 310, w: 1330}, {t: q("te contesta", 122), x: 634, y: 318, w: 1322, d: 1.2}]},
+    {t: q("como si fuera yo", 122) + 0.2, src: "gai-respuesta", ini: 9, enq: [{t: 0, x: 640, y: 640, w: 960}, {t: q("como si fuera yo", 122) + 0.2, x: 640, y: 646, w: 836, d: 0.8}]},
+  ]} />
   <Z.Real {...R("radar")} n="4" b="Ad Radar" src="ad-radar" ini={3.2} vel={1.15} enq={[{t: 0, x: 185, y: 325, w: 1150}, {t: q("una biblioteca", 126), x: 185, y: 325, w: 2230, d: 0.8}, {t: q("con esteroides", 126), x: 195, y: 115, w: 1500, d: 0.9}]} />
   <Fila t={q("afuera", 129)} fin={lado.rep[0]} items={[{t: q("todos los países"), I: L.Globe, x: "Todos los países"}, {t: q("qué anuncios le"), I: L.Megaphone, x: "Qué anuncios"}, {t: q("qué funnels"), I: L.Filter, x: "Qué funnels"}]} />
   <Lado {...LL("rep")} lado="der" a={[w("para que las puedas", "Lo que funciona,")]} b={[w("replicar", "replicalo", 133), w("para tu marca", "en tu marca", 133, N)]} y={190} tam={128} />
-  <Z.Real {...R("funnel")} n="5" b="Funnel Hacking" src="funnel-hacking" enq={[{t: 0, x: 620, y: 725, w: 1370}, {t: q("elegís una marca", 137), x: 430, y: 975, w: 690}, {t: q("sus anuncios", 137) - 0.1, x: 785, y: 975, w: 690, d: 0.45}, {t: q("sus páginas", 137) - 0.1, x: 1135, y: 975, w: 690, d: 0.4}, {t: q("su oferta", 137) - 0.1, x: 1485, y: 975, w: 690, d: 0.4}]} />
+  <Z.Tomas {...R("funnel")} n="5" b="Funnel Hacking" tomas={[{t: E.funnel[0], src: "funnel-reporte", ini: 1.4, vel: 1.8, enq: [{t: 0, x: 185, y: 325, w: 2230}, {t: q("elegís una marca", 137) - 0.65, x: 195, y: 584, w: 900, d: 0.6}]},
+    {t: q("elegís una marca", 137) - 0.05, src: "funnel-reporte", ini: 20, enq: [{t: 0, x: 195, y: 584, w: 900}, {t: q("elegís una marca", 137) - 0.05, x: 195, y: 584, w: 780, d: 0.7}]},
+    {t: q("te muestra cómo", 137) - 0.05, src: "funnel-reporte", ini: 46, enq: [{t: 0, x: 186, y: 345, w: 2240}, {t: q("sus anuncios", 137) - 0.1, x: 195, y: 862, w: 740, d: 0.45}, {t: q("sus páginas", 137) - 0.15, x: 795, y: 890, w: 1100, d: 0.4}, {t: q("su oferta", 137) - 0.15, x: 1640, y: 955, w: 840, d: 0.4}]},
+  ]} />
   <Pecho t={q("toda su estrategia")} fin={q("Y sexto")} a={[w("toda su", "Toda su")]} b={[w("estrategia de marketing", "estrategia", 140, N)]} />
   <Z.Icon1 {...R("cont")} I={L.Users} a="Sexto" b="Todos los contactos del rubro" tb={q("todos los contactos del rubro", 144)} />
   <Z.Red {...R("red")} nodos={[["laboratorios", "Laboratorios"], ["importadores", "Importadores"], ["packaging", "Packaging"], ["logística", "Logística"], ["abogado", "Abogado"], ["contador", "Contador"], ["de registro de", "ANMAT"], ["de SENASA", "SENASA"], ["de INPI", "INPI"]].map(([a, x]) => ({t: q(a, 146.8), x}))} />
@@ -97,7 +105,7 @@ export const V1: React.FC = () => <Prov value={{v: "v1", planos, escenas, dur: d
   <Pecho t={q("no existe en")} fin={E.c2[0]} a={[w("no existe en", "No existe en ningún otro")]} b={[w("programa argentino", "programa argentino")]} tam={112} />
   <Pecho t={q("55000", 179)} fin={q("y todo lo que aplico", 180)} a={[w("en mentorías", "en mentorías", 180)]} b={[w("55000", "+US$ 55.000", 179, N)]} tam={150} />
   <Pecho t={q("adentro de una sola")} fin={E.c3[0]} a={[w("adentro de", "Todo adentro de")]} b={[w("una sola inteligencia", "una sola IA", 183, N)]} tam={140} />
-  <Escena {...R("carr")}><div style={{display: "flex", flexDirection: "column", alignItems: "center", gap: 30}}><Titulo t={E.carr[0]} b="Cómo escala y cómo vende cada marca" tam={74} /><Carrusel w={1500} h={806} tiempos={[E.carr[0], q("con el", 188)]} pantallas={[<Camara src="ad-radar" en={E.carr[0]} ini={7.4} w={1482} h={788} enq={[{t: 0, x: 195, y: 115, w: 1700}]} />, <Camara src="funnel-hacking" en={E.carr[0]} w={1482} h={788} enq={[{t: 0, x: 560, y: 725, w: 1490}, {t: q("cómo escala", 188), x: 620, y: 745, w: 1370, d: 1}]} />]} /></div></Escena>
+  <Escena {...R("carr")}><div style={{display: "flex", flexDirection: "column", alignItems: "center", gap: 30}}><Titulo t={E.carr[0]} b="Cómo escala y cómo vende cada marca" tam={74} /><Carrusel w={1500} h={806} tiempos={[E.carr[0], q("con el", 188)]} pantallas={[<Camara src="ad-radar" en={E.carr[0]} ini={7.4} w={1482} h={788} enq={[{t: 0, x: 195, y: 115, w: 1700}]} />, <Camara src="funnel-reporte" en={E.carr[0]} ini={46} w={1482} h={788} enq={[{t: 0, x: 186, y: 325, w: 2240}, {t: q("cómo vende", 188) - 0.3, x: 872, y: 345, w: 836, d: 0.7}]} />]} /></div></Escena>
   <Z.Red {...R("red2")} malo={{t: E.red2[0] + 0.1, fin: q("armar tu propia red"), x: "Meses o años buscando"}} nodos={["Laboratorios", "Importadores", "Packaging", "Logística", "Abogado", "Contador", "Registros"].map((x, i) => ({t: q("armar tu propia red") + 0.15 + i * 0.14, x}))} />
   <Z.Precio {...R("precio")} tv={E.precio[0]} ts={q("78 dólares", 206)} sub="por mes" />
   <Z.Tachados {...LL("tach")} ps={[{t: q("3200", 211), x: "US$ 3.200"}, {t: q("no 1000"), x: "US$ 1.000"}, {t: q("no 500"), x: "US$ 500"}]} t78={q("78 dólares", 212)} />

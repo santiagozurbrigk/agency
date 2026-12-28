@@ -15,3 +15,10 @@
 - Las pantallas de demo salieron. `Camara` (`kit.tsx`) mueve el encuadre sobre las grabaciones reales y `Real` (`piezas.tsx`) las pone en el marco. Los encuadres están en píxeles de la grabación de 2520x1530.
 - Van en `remotion/public/campus/` (`fast-roadmap`, `agentes`, `genesis-ai`, `ad-radar`, `funnel-hacking`, en .mp4). No están en el repositorio: hay que pedírselas al usuario.
 - Contactos quedó sin pantalla hasta que el usuario decida.
+
+## Respuesta de Genesis AI y mapa de una marca (28/12/2026: VSL 1 v10 y VSL 2 v8)
+
+- `Tomas` (`piezas.tsx`) encadena varias tomas reales en el mismo marco, cada una con su segundo de inicio y su velocidad.
+- Grabaciones nuevas en `remotion/public/campus/`: `gai-pregunta`, `gai-respuesta`, `funnel-reporte` (.mp4). Tampoco están en el repositorio.
+- El audio es el mismo de las versiones anteriores. Contactos sigue sin pantalla hasta que el usuario decida.
+- Gymshark es una marca de terceros: no presentarla como clienta. El rótulo "En vivo · GetHookd" de esa pantalla queda fuera de cuadro.

@@ -229,7 +229,7 @@ export const armarPlanos = (cortes: number[], words: [string, number, number][],
 /* ---------- grabaciones reales del campus ---------- */
 /** encuadre sobre la grabación de 2520x1530: borde izquierdo, borde superior y ancho; el alto sale de la proporción del marco */
 export type Enq = {t: number; x: number; y: number; w: number; d?: number};
-const DURC: Record<string, number> = {"fast-roadmap": 115, agentes: 200, "genesis-ai": 388, "ad-radar": 250, "funnel-hacking": 350};
+const DURC: Record<string, number> = {"fast-roadmap": 115, agentes: 200, "genesis-ai": 388, "ad-radar": 250, "funnel-hacking": 350, "gai-pregunta": 1200, "gai-respuesta": 400, "funnel-reporte": 2075};
 export const Camara: React.FC<{src: string; en: number; ini?: number; vel?: number; w: number; h: number; enq: Enq[]; marca?: {t: number; fin: number; x: number; y: number; w: number; h: number}}> = ({src, en, ini = 0, vel = 1, w, h, enq, marca}) => {
   const f = useCurrentFrame(); const {fps} = useVideoConfig(); const s = f / fps; const io = Easing.inOut(Easing.cubic);
   let [x, y, a] = [enq[0].x, enq[0].y, enq[0].w];

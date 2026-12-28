@@ -11,7 +11,7 @@ const E: Record<string, [number, number]> = {
   meta: [q("con este testeador") - 0.05, q("te devuelvo toda")],
   pil: [q("te voy a mostrar por dentro") + 0.2, q("Lo primero") - 0.05],
   tb: [q("que se llama Test") - 0.05, q("que te arman todo")], listo: [q("Te buscan el producto") - 0.05, q("para que vos solamente")], sem: [q("Es el trabajo") + 0.1, q("Después está Genesis") - 0.05],
-  gai: [q("Genesis AI", 26) - 0.1, q("Yo pagué")], ment: [q("de 55000") - 0.1, q("y todo eso más")], duda: [q("vos le escribís") - 0.1, q("básicamente como si fuera yo")],
+  gai: [q("Genesis AI", 26) - 0.1, q("Yo pagué")], ment: [q("de 55000") - 0.1, q("y todo eso más")], duda: [q("simplemente vos") - 0.05, q("el Ad", 42) - 0.05],
   radar: [q("el Ad", 42) - 0.05, q("que básicamente te muestra", 44)], funnel: [q("con Funnel Hacking") - 0.05, q("con qué escala")], road: [q("el Fast Roadmap") - 0.05, q("en orden para que")], camino: [q("lanzar tu propia") - 0.1, qe("largo plazo") + 0.1],
   red: [q("Laboratorios", 77.5) - 0.45, q("O sea es la red") - 0.02], marcas: [q("Tengo dos marcas"), q("y llevo más de 5")], cinco: [q("5 millones de dólares") - 0.05, qe("con e-commerce", 94) + 0.12],
   jose: [q("Por ejemplo José") + 0.35, q("O Lío") - 0.02], lio: [q("facturó 161") - 0.35, q("O también Andy") - 0.02], andi: [q("O también Andy") + 0.1, q("O también Carlitos") - 0.02], carl: [q("O también Carlitos") + 0.1, qe("un solo día", 113) + 0.1],
@@ -24,7 +24,7 @@ const lado = {ele: [q("y así elegís"), q("mirando lo que")], esc: [q("con qué
 const fijos = [...Object.values(DET).map(([t, fin]) => ({t, fin, e: "frente"})), {t: lado.ele[0], fin: lado.ele[1], e: "izq"}, {t: lado.esc[0], fin: lado.esc[1], e: "der"}, {t: lado.meses[0], fin: lado.meses[1], e: "izq"}, {t: lado.mil[0], fin: lado.mil[1], e: "der"}];
 const escenas = Object.values(E).sort((a, b) => a[0] - b[0]);
 // el plano de atrás de Funnel Hacking no se ve: se calcula con el final anterior para no mover los cambios de cámara que siguen
-const escP = escenas.map((x) => x === E.funnel ? [E.funnel[0], q("absolutamente todo de cómo")] as [number, number] : x);
+const escP = escenas.map((x) => x === E.duda ? [q("vos le escribís") - 0.1, q("básicamente como si fuera yo")] as [number, number] : x === E.funnel ? [E.funnel[0], q("absolutamente todo de cómo")] as [number, number] : x);
 const planos = armarPlanos(d.cortes, d.words as any, d.dur, fijos, escP);
 const LL = (k: string) => ({t: lado[k][0], fin: lado[k][1]});
 export const META2 = {escenas: E, det: DET, planos, lado, extra: {cta: q("Tocá el botón")}};
@@ -46,13 +46,21 @@ export const V2: React.FC = () => <Prov value={{v: "v2", planos, escenas, dur: d
   <Z.Mentorias {...R("ment")} tn={q("55000")} />
   <Pecho t={q("lo que aplico")} fin={q("está cargado")} a={[w("lo que aplico", "Más todo lo que aplico")]} b={[w("en mis propias", "en mis marcas", 30, N)]} />
   <Detras t={DET.todo[0]} fin={DET.todo[1]} id="v2_todo" x={["SABE", "TODO"]} tam={270} top={100} />
-  <Z.Real {...R("duda")} b="Le escribís y te contesta como un mentor" src="genesis-ai" ini={4} enq={[{t: 0, x: 730, y: 710, w: 1160}, {t: q("escribís tu duda", 38), x: 745, y: 850, w: 720}, {t: q("te contesta", 38), x: 630, y: 135, w: 1380, d: 0.8}]} />
-  <Pecho t={q("como si fuera yo") - 0.1} fin={qe("si fuera yo") + 0.2} a={[w("como si fuera yo", "Como si")]} b={[w("fuera yo", "fuera yo")]} />
+  <Z.Tomas {...R("duda")} b="Le escribís y te contesta como un mentor" tomas={[{t: E.duda[0], src: "gai-pregunta", ini: 4.6, vel: 5.5, enq: [{t: 0, x: 740, y: 700, w: 1130}]},
+    {t: q("te contesta", 38) - 0.2, src: "gai-pregunta", ini: 21, vel: 18, enq: [{t: 0, x: 630, y: 110, w: 1330}]},
+    {t: q("te contesta", 38) + 0.35, src: "gai-respuesta", ini: 1, enq: [{t: 0, x: 630, y: 310, w: 1330}, {t: q("te contesta", 38) + 0.35, x: 634, y: 318, w: 1322, d: 1.2}]},
+    {t: q("básicamente como si fuera yo") + 0.35, src: "gai-respuesta", ini: 9, enq: [{t: 0, x: 640, y: 640, w: 960}, {t: q("básicamente como si fuera yo") + 0.35, x: 640, y: 646, w: 836, d: 0.8}]},
+  ]} />
+
   <Z.Real {...R("radar")} b="Ad Radar" src="ad-radar" ini={4.2} vel={1.45} enq={[{t: 0, x: 185, y: 325, w: 1300}, {t: q("una biblioteca", 42) - 0.2, x: 185, y: 325, w: 2230, d: 0.7}, {t: q("con esteroides", 42), x: 195, y: 115, w: 1700, d: 0.7}]} />
   <Fila t={q("con qué productos")} fin={lado.ele[0]} items={[{t: q("con qué productos"), I: L.Package, x: "Qué productos escalan"}, {t: q("varios países"), I: L.Globe, x: "En varios países"}]} ancho={560} />
   <Lado {...LL("ele")} lado="izq" a={[w("y así elegís", "Elegís")]} b={[w("qué vender", "qué vender", 47, N)]} y={330} tam={150} />
   <Pecho t={q("replicar anuncios")} fin={qe("son ganadores") + 0.15} a={[w("replicar anuncios", "Replicás anuncios")]} b={[w("ganadores", "ganadores", 50, N)]} tam={150} />
-  <Z.Real {...R("funnel")} b="Funnel Hacking" src="funnel-hacking" enq={[{t: 0, x: 620, y: 725, w: 1370}, {t: q("elegís una marca", 55), x: 430, y: 975, w: 690}, {t: q("absolutamente todo de cómo"), x: 620, y: 725, w: 1370, d: 0.8}, {t: q("qué anuncios corre") - 0.15, x: 785, y: 975, w: 690}, {t: q("qué páginas") - 0.15, x: 1135, y: 975, w: 690, d: 0.5}, {t: q("qué ofertas") - 0.15, x: 1485, y: 975, w: 690, d: 0.5}]} />
+  <Z.Tomas {...R("funnel")} b="Funnel Hacking" tomas={[{t: E.funnel[0], src: "funnel-reporte", ini: 1.4, vel: 1.8, enq: [{t: 0, x: 185, y: 325, w: 2230}, {t: q("elegís una marca", 55) - 0.65, x: 195, y: 584, w: 900, d: 0.6}]},
+    {t: q("elegís una marca", 55) - 0.05, src: "funnel-reporte", ini: 20, enq: [{t: 0, x: 195, y: 584, w: 900}, {t: q("elegís una marca", 55) - 0.05, x: 195, y: 584, w: 780, d: 0.7}]},
+    {t: q("te muestra absolutamente", 55) - 0.05, src: "funnel-reporte", ini: 46, enq: [{t: 0, x: 186, y: 345, w: 2240}, {t: q("qué anuncios corre") - 0.2, x: 195, y: 862, w: 740, d: 0.45}, {t: q("qué cantidad") - 0.2, x: 856, y: 345, w: 900, d: 0.45}, {t: q("qué páginas") - 0.2, x: 795, y: 890, w: 1100, d: 0.45}, {t: q("qué ofertas") - 0.2, x: 1640, y: 955, w: 840, d: 0.45}]},
+    {t: q("absolutamente todo para") + 0.05, src: "funnel-reporte", ini: 80.3, enq: [{t: 0, x: 186, y: 345, w: 2240}]},
+  ]} />
   <Lado {...LL("esc")} lado="der" a={[w("con qué escala", "Con qué")]} b={[w("escala", "escala", 61, N), w("la persona", "el que ya vende", 61)]} y={180} tam={120} />
   <Z.Real {...R("road")} b="Fast Roadmap" src="fast-roadmap" enq={[{t: 0, x: 470, y: 670, w: 1560}, {t: q("Roadmap", 67), x: 500, y: 656, w: 820, d: 0.7}, {t: q("yendo siempre", 67), x: 480, y: 670, w: 1540, d: 0.8}]} marca={{t: q("Roadmap", 67) + 0.35, fin: q("yendo siempre", 67) + 0.1, x: 724, y: 695, w: 258, h: 84}} />
   <Pecho t={q("en orden para que")} fin={E.camino[0]} a={[w("para que entiendas", "En orden, para entender")]} b={[w("cada paso", "cada paso", 70, N)]} />
