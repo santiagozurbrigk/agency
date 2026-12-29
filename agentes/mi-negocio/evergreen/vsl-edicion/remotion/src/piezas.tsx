@@ -1,7 +1,7 @@
 import React from "react";
 import {AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig} from "remotion";
 import * as L from "lucide-react";
-import {C, Contador, Escena, FUENTE, Golpe, Icono, Lado, Pantalla, Camara, type Enq, Pop, Tarjeta, Titulo, lin, pr, useS, fmt, Barras} from "./kit";
+import {C, Contador, Escena, FUENTE, Golpe, Icono, Lado, Pantalla, Camara, type Enq, type Marca, Pop, Tarjeta, Titulo, lin, pr, useS, fmt, Barras} from "./kit";
 
 const col: React.CSSProperties = {display: "flex", flexDirection: "column", alignItems: "center"};
 export type Sec = {t: number; fin: number};
@@ -94,14 +94,13 @@ export const Tildes: React.FC<Sec & {lado: "izq" | "der"; items: {t: number; x: 
 
 export const Foto: React.FC<Sec & {src: string; a: string; b: string; tb: number}> = ({t, fin, src, a, b, tb}) => <Escena t={t} fin={fin}><div style={{display: "flex", alignItems: "center", gap: 80}}><Pop t={t + 0.05} y={60}><div style={{border: `9px solid ${C.nar}`, borderRadius: 34, overflow: "hidden", lineHeight: 0, boxShadow: "0 40px 80px rgba(60,25,5,.3)"}}><Img src={staticFile(`pruebas/${src}.png`)} style={{width: 800, height: 600, objectFit: "cover"}} /></div></Pop><div><Titulo t={t + 0.1} b={a} tam={60} /><Pop t={tb}><div style={{fontSize: 96, fontWeight: 800, letterSpacing: "-0.05em", lineHeight: 1, color: C.nar, marginTop: 14}}>{b}</div></Pop></div></div></Escena>;
 
-/** pantalla real del campus, grande y con acercamientos */
-export const Real: React.FC<Sec & {n?: string; b: string; fondo?: "claro" | "negro"; src: string; ini?: number; vel?: number; enq: Enq[]; marca?: any}> = ({t, fin, n, b, fondo, src, ini, vel, enq, marca}) => <Escena t={t} fin={fin} fondo={fondo}><div style={{...col, gap: 20}}><div style={{display: "flex", alignItems: "center", gap: 22}}>{n ? <Pop t={t}><div style={{width: 76, height: 76, borderRadius: 38, background: C.nar, color: "#fff", fontSize: 46, fontWeight: 800, display: "flex", alignItems: "center", justifyContent: "center"}}>{n}</div></Pop> : null}<Titulo t={t + 0.05} b={b} tam={74} claro={fondo === "negro"} /></div><Pantalla t={t + 0.05} w={1640} giro={7}><Camara src={src} en={t} ini={ini} vel={vel} w={1620} h={870} enq={enq} marca={marca} /></Pantalla></div></Escena>;
 
-/** varias tomas reales encadenadas en el mismo marco; `ini`/`vel` = desde qué segundo de la grabación y a qué velocidad */
-export type Toma = {t: number; src: string; ini?: number; vel?: number; enq: Enq[]};
-export const Tomas: React.FC<Sec & {n?: string; b: string; tomas: Toma[]}> = ({t, fin, n, b, tomas}) => {
+/** grabaciones reales del campus, con el encuadre quieto: lo que se nombra se subraya o se recuadra (`marcas`), nunca con zoom.
+    `ini`/`vel` = desde qué segundo de la grabación y a qué velocidad */
+export type Toma = {t: number; src: string; ini?: number; vel?: number; enq: Enq[]; marcas?: Marca[]};
+export const Tomas: React.FC<Sec & {n?: string; b: string; fondo?: "claro" | "negro"; w?: number; h?: number; tomas: Toma[]}> = ({t, fin, n, b, fondo, w = 1800, h = 880, tomas}) => {
   const s = useCurrentFrame() / useVideoConfig().fps;
-  return <Escena t={t} fin={fin}><div style={{...col, gap: 20}}><div style={{display: "flex", alignItems: "center", gap: 22}}>{n ? <Pop t={t}><div style={{width: 76, height: 76, borderRadius: 38, background: C.nar, color: "#fff", fontSize: 46, fontWeight: 800, display: "flex", alignItems: "center", justifyContent: "center"}}>{n}</div></Pop> : null}<Titulo t={t + 0.05} b={b} tam={74} /></div>
-    <Pantalla t={t + 0.05} w={1780} giro={7}><div style={{position: "relative", width: 1760, height: 870, background: C.negro}}>{tomas.map((x, i) => {const sig = tomas[i + 1]?.t ?? 1e9; if (i && s < x.t || s > sig + 0.2) return null;
-      return <div key={i} style={{position: "absolute", inset: 0, opacity: i ? Math.min(1, (s - x.t) / 0.08) : 1}}><Camara src={x.src} en={x.t} ini={x.ini} vel={x.vel} w={1760} h={870} enq={x.enq} /></div>;})}</div></Pantalla></div></Escena>;
+  return <Escena t={t} fin={fin} fondo={fondo} quieta><div style={{...col, gap: 16}}><div style={{display: "flex", alignItems: "center", gap: 22}}>{n ? <Pop t={t}><div style={{width: 76, height: 76, borderRadius: 38, background: C.nar, color: "#fff", fontSize: 46, fontWeight: 800, display: "flex", alignItems: "center", justifyContent: "center"}}>{n}</div></Pop> : null}<Titulo t={t + 0.05} b={b} tam={74} claro={fondo === "negro"} /></div>
+    <Pantalla t={t + 0.05} w={w + 20} giro={0}><div style={{position: "relative", width: w, height: h, background: C.negro}}>{tomas.map((x, i) => {const sig = tomas[i + 1]?.t ?? 1e9; if (i && s < x.t || s > sig + 0.2) return null;
+      return <div key={i} style={{position: "absolute", inset: 0, opacity: i ? Math.min(1, (s - x.t) / 0.08) : 1}}><Camara src={x.src} en={x.t} ini={x.ini} vel={x.vel} w={w} h={h} enq={x.enq} marcas={x.marcas} /></div>;})}</div></Pantalla></div></Escena>;
 };

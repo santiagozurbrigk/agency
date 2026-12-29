@@ -143,13 +143,13 @@ export const Detras: React.FC<{t: number; fin: number; id: string; x: string | [
 };
 
 /* ---------- escenas ---------- */
-export const Escena: React.FC<{t: number; fin: number; fondo?: "claro" | "negro"; entra?: "blur" | "sube" | "seco"; sale?: "blur" | "sube" | "seco"; children: React.ReactNode}> = ({t, fin, fondo = "claro", entra = "blur", sale = "blur", children}) => {
+export const Escena: React.FC<{t: number; fin: number; fondo?: "claro" | "negro"; entra?: "blur" | "sube" | "seco"; sale?: "blur" | "sube" | "seco"; quieta?: boolean; children: React.ReactNode}> = ({t, fin, fondo = "claro", entra = "blur", sale = "blur", quieta, children}) => {
   const s = useS(); if (s < t || s >= fin) return null;
   const e = pr(s, t, t + (entra === "sube" ? 0.45 : 0.3)); const o = pr(s, fin - (sale === "sube" ? 0.4 : 0.15), fin, Easing.in(Easing.cubic));
   const bl = (entra === "blur" ? (1 - e) * 14 : 0) + (sale === "blur" ? o * 14 : 0);
   const y = (entra === "sube" ? (1 - e) * 100 : 0) - (sale === "sube" ? o * 100 : 0);
   return <AbsoluteFill style={{transform: `translateY(${y}%)`, opacity: entra === "blur" ? pr(s, t, t + 0.12, (x) => x) : 1, background: fondo === "claro" ? "radial-gradient(circle at 50% 44%, #f7f6f4 0%, #e9e7e4 52%, #b3afaa 100%)" : "radial-gradient(circle at 50% 46%, #2a1409 0%, #0d0705 55%, #050404 100%)"}}>
-    <AbsoluteFill style={{filter: bl > 0.1 ? `blur(${bl}px)` : undefined, transform: `scale(${interpolate(s, [t, fin], [1, 1.045]) + (entra === "blur" ? (1 - e) * 0.08 : 0)})`, alignItems: "center", justifyContent: "center", fontFamily: FUENTE}}>{children}</AbsoluteFill>
+    <AbsoluteFill style={{filter: bl > 0.1 ? `blur(${bl}px)` : undefined, transform: `scale(${(quieta ? 1 : interpolate(s, [t, fin], [1, 1.045])) + (entra === "blur" ? (1 - e) * 0.08 : 0)})`, alignItems: "center", justifyContent: "center", fontFamily: FUENTE}}>{children}</AbsoluteFill>
   </AbsoluteFill>;
 };
 export const Pop: React.FC<{t: number; d?: number; y?: number; style?: React.CSSProperties; children?: React.ReactNode}> = ({t, d = 0.5, y = 26, style, children}) => {
@@ -228,16 +228,23 @@ export const armarPlanos = (cortes: number[], words: [string, number, number][],
 
 /* ---------- grabaciones reales del campus ---------- */
 /** encuadre sobre la grabación de 2520x1530: borde izquierdo, borde superior y ancho; el alto sale de la proporción del marco */
+/** señal sobre la grabación, en píxeles de la grabación: `linea` = subrayado; `caja` = recuadro y el resto oscurecido */
+export type Marca = {t: number; fin: number; tipo: "linea" | "caja"; x: number; y: number; w: number; h?: number; r?: number; et?: string; luz?: boolean};
+const Senal: React.FC<Marca & {z: number}> = ({t, fin, tipo, x, y, w, h = 0, r = 26, et, luz = true, z}) => {
+  const s = useS(); if (s < t || s >= fin) return null; const e = pr(s, t, t + (tipo === "linea" ? 0.45 : 0.28)); const o = 1 - lin(s, fin - 0.14, fin);
+  if (tipo === "linea") return <div style={{position: "absolute", left: x, top: y, width: w * e, height: 7 / z, borderRadius: 9, background: C.nar2, boxShadow: `0 0 ${16 / z}px rgba(255,138,60,.8)`, opacity: o}} />;
+  return <><div style={{position: "absolute", left: x, top: y, width: w, height: h, borderRadius: r, boxSizing: "border-box", border: `${6 / z}px solid ${C.nar2}`, boxShadow: `0 0 ${34 / z}px rgba(255,138,60,.7)${luz ? ", 0 0 0 4000px rgba(5,3,2,.46)" : ""}`, opacity: e * o}} />
+    {et ? <div style={{position: "absolute", left: x + w / 2, top: y - 14 / z, transform: `translate(-50%, -100%) translateY(${(1 - e) * 24}px)`, whiteSpace: "nowrap", background: C.nar, color: "#fff", fontWeight: 750 as any, letterSpacing: "-0.02em", fontSize: 46 / z, lineHeight: 1, padding: `${15 / z}px ${30 / z}px`, borderRadius: 99, opacity: e * o}}>{et}</div> : null}</>;
+};
 export type Enq = {t: number; x: number; y: number; w: number; d?: number};
 const DURC: Record<string, number> = {"fast-roadmap": 115, agentes: 200, "genesis-ai": 388, "ad-radar": 250, "funnel-hacking": 350, "gai-pregunta": 1200, "gai-respuesta": 400, "funnel-reporte": 2075};
-export const Camara: React.FC<{src: string; en: number; ini?: number; vel?: number; w: number; h: number; enq: Enq[]; marca?: {t: number; fin: number; x: number; y: number; w: number; h: number}}> = ({src, en, ini = 0, vel = 1, w, h, enq, marca}) => {
+export const Camara: React.FC<{src: string; en: number; ini?: number; vel?: number; w: number; h: number; enq: Enq[]; marcas?: Marca[]}> = ({src, en, ini = 0, vel = 1, w, h, enq, marcas = []}) => {
   const f = useCurrentFrame(); const {fps} = useVideoConfig(); const s = f / fps; const io = Easing.inOut(Easing.cubic);
   let [x, y, a] = [enq[0].x, enq[0].y, enq[0].w];
   for (const e of enq.slice(1)) {const k = pr(s, e.t, e.t + (e.d ?? 0.6), io); x += (e.x - x) * k; y += (e.y - y) * k; a += (e.w - a) * k;}
   const z = w / a; const cuadro = Math.max(0, Math.min(DURC[src] - 2, Math.round((ini + (s - en) * vel) * fps)));
-  const m = marca ? pr(s, marca.t, marca.t + 0.35) * (1 - pr(s, marca.fin - 0.25, marca.fin)) : 0;
   return <div style={{position: "relative", width: w, height: h, overflow: "hidden", background: C.negro}}><div style={{position: "absolute", left: 0, top: 0, width: 2520, height: 1530, transformOrigin: "0 0", transform: `scale(${z}) translate(${-x}px, ${-y}px)`}}>
     <Sequence from={f - cuadro} layout="none"><OffthreadVideo muted src={staticFile(`campus/${src}.mp4`)} style={{width: 2520, height: 1530, display: "block"}} /></Sequence>
-    {marca ? <div style={{position: "absolute", left: marca.x, top: marca.y, width: marca.w, height: marca.h, borderRadius: 99, border: `5px solid ${C.nar2}`, boxShadow: "0 0 34px rgba(255,154,82,.75)", opacity: m, transform: `scale(${1.25 - 0.25 * m})`}} /> : null}
+    {marcas.map((m, i) => <Senal key={i} {...m} z={z} />)}
   </div></div>;
 };

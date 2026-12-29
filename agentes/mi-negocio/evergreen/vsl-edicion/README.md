@@ -22,3 +22,8 @@
 - Grabaciones nuevas en `remotion/public/campus/`: `gai-pregunta`, `gai-respuesta`, `funnel-reporte` (.mp4). Tampoco están en el repositorio.
 - El audio es el mismo de las versiones anteriores. Contactos sigue sin pantalla hasta que el usuario decida.
 - Gymshark es una marca de terceros: no presentarla como clienta. El rótulo "En vivo · GetHookd" de esa pantalla queda fuera de cuadro.
+
+## Campus sin zoom (29/12/2026: VSL 1 v11 y VSL 2 v9)
+
+- El encuadre de las pantallas queda quieto y lo que se nombra se señala con `marcas` (en `Tomas` y `Camara`): `linea` subraya, `caja` recuadra y oscurece el resto, `et` agrega una etiqueta con el mismo texto que muestra la app. Las posiciones están en píxeles de la grabación.
+- `Real` ya no existe: todas las pantallas usan `Tomas`.
