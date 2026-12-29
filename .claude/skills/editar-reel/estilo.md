@@ -147,11 +147,28 @@ Qué es cada cosa:
   texto enteras, y lo que se nombra se señala encima: subrayado, recuadro y el resto apenas oscurecido.
 - La pantalla de Contactos sin preguntarle antes al usuario: varios figuran como "Muy pronto".
 
+## Movimiento y sonido de los VSL
+
+- **Fluidez:** animaciones a 50 cuadros por segundo. Las grabaciones de pantalla no pueden trabarse: sin
+  cuadros repetidos, sin saltos de scroll y sin cortar de golpe entre dos tomas; se pasa de una a otra con
+  un empuje suave. Nada aparece ni desaparece en seco.
+- **Gráficos de lista (pilares, herramientas):** no alcanza con ícono y nombre. Que se vea lo real adentro
+  de cada tarjeta, en movimiento, con entrada fuerte, brillo y profundidad.
+- **Gráficos que explican una idea:** que no queden vacíos. El calendario muestra qué se hace en esas
+  semanas y cómo todo eso entra en un día.
+- **Sonido:** música oscura y minimalista en Re menor a 76, baja y grave. "Pop" grave y corto con cada
+  elemento que aparece, golpe bien grave en las cifras y los títulos fuertes, soplo de aire en los cambios
+  de escena y una subida antes de los momentos clave. Son parecidos a los de la referencia, no los originales.
+
 ## Correcciones
 
 (Una línea por corrección, la más nueva arriba: fecha · qué no te gustó · qué regla quedó escrita
 y en qué sección.)
 
+- 2026-12-29 · VSL 1 y 2: "me gustaría que utilicemos los mismos efectos de sonido" del VSL de Limitless · regla en "Movimiento y sonido de los VSL".
+- 2026-12-29 · VSL 1 y 2: "se ven como muy robóticas, necesito que haya más fluidez en todas las animaciones" · regla en "Movimiento y sonido de los VSL".
+- 2026-12-29 · VSL 2: el calendario de "semanas de trabajo" quedaba "un poco vacío" · regla en "Movimiento y sonido de los VSL".
+- 2026-12-29 · VSL 1 y 2: las tarjetas de "6 pilares" no gustaron, "más dopamínico, que tenga más cosas" · regla en "Movimiento y sonido de los VSL".
 - 2026-12-28 · VSL 1 y 2: "no quiero que hagas tanto zoom, sino que subrayes sobre lo que estás hablando" · regla en "Lo que no quiero nunca".
 - 2026-12-28 · VSL 1 y 2: "necesito que sean grabaciones reales del campus, no quiero que inventes nada" · regla en "Lo que no quiero nunca".
 - 2026-12-28 · VSL 1 y 2: el usuario pasó la captura del mes de José y pidió sumarla · regla en "Lo que no quiero nunca".

@@ -8,6 +8,8 @@ ff.load().then((f) => {(document.fonts as any).add(f); continueRender(esperar);}
 export const FUENTE = "'Inter Tight V', Inter, sans-serif";
 
 export const suave = Easing.bezier(0.16, 1, 0.3, 1);
+export const rebote = Easing.bezier(0.22, 1.32, 0.36, 1);
+export const medio = Easing.inOut(Easing.cubic);
 const lim = {extrapolateLeft: "clamp", extrapolateRight: "clamp"} as const;
 export const useS = () => {const f = useCurrentFrame(); const {fps} = useVideoConfig(); return f / fps;};
 export const pr = (s: number, a: number, b: number, e: (x: number) => number = suave) => interpolate(s, [a, b], [0, 1], {...lim, easing: e});
@@ -102,7 +104,7 @@ export const Persona: React.FC = () => {
 };
 /** persona recortada (secuencia de cuadros con transparencia), para que el texto quede detrás */
 export const Recorte: React.FC<{t: number; fin: number; id: string}> = ({t, fin, id}) => {
-  const f = useCurrentFrame(); const {s, st} = usePlano();
+  const {s, st} = usePlano(); const f = Math.floor(s * 25 + 1e-3);
   if (s < t - 1e-4 || s >= fin - 1e-4) return null;
   return <AbsoluteFill style={{overflow: "hidden"}}><AbsoluteFill style={st}><Img src={staticFile(`matte/${id}/${String(f).padStart(5, "0")}.webp`)} style={{width: "100%", height: "100%"}} /></AbsoluteFill></AbsoluteFill>;
 };
@@ -144,17 +146,20 @@ export const Detras: React.FC<{t: number; fin: number; id: string; x: string | [
 
 /* ---------- escenas ---------- */
 export const Escena: React.FC<{t: number; fin: number; fondo?: "claro" | "negro"; entra?: "blur" | "sube" | "seco"; sale?: "blur" | "sube" | "seco"; quieta?: boolean; children: React.ReactNode}> = ({t, fin, fondo = "claro", entra = "blur", sale = "blur", quieta, children}) => {
-  const s = useS(); if (s < t || s >= fin) return null;
-  const e = pr(s, t, t + (entra === "sube" ? 0.45 : 0.3)); const o = pr(s, fin - (sale === "sube" ? 0.4 : 0.15), fin, Easing.in(Easing.cubic));
-  const bl = (entra === "blur" ? (1 - e) * 14 : 0) + (sale === "blur" ? o * 14 : 0);
-  const y = (entra === "sube" ? (1 - e) * 100 : 0) - (sale === "sube" ? o * 100 : 0);
-  return <AbsoluteFill style={{transform: `translateY(${y}%)`, opacity: entra === "blur" ? pr(s, t, t + 0.12, (x) => x) : 1, background: fondo === "claro" ? "radial-gradient(circle at 50% 44%, #f7f6f4 0%, #e9e7e4 52%, #b3afaa 100%)" : "radial-gradient(circle at 50% 46%, #2a1409 0%, #0d0705 55%, #050404 100%)"}}>
+  const s = useS(); const {escenas} = useContext(Ctx); const sube = sale === "sube"; const COLA = sube ? 0 : 0.3;
+  if (s < t || s >= fin + COLA) return null;
+  // si otra escena arranca donde termina esta, queda debajo mientras la nueva aparece; si no, se disuelve sobre la persona
+  const sigue = escenas.some(([a]) => Math.abs(a - fin) < 0.1);
+  const e = pr(s, t, t + (entra === "sube" ? 0.6 : 0.45)); const o = sube ? pr(s, fin - 0.45, fin, Easing.in(Easing.cubic)) : pr(s, fin - 0.06, fin + COLA, Easing.inOut(Easing.quad));
+  const bl = (entra === "blur" ? (1 - e) * 12 : 0) + (sube ? 0 : o * 12);
+  const y = (entra === "sube" ? (1 - e) * 100 : 0) - (sube ? o * 100 : 0);
+  return <AbsoluteFill style={{transform: `translateY(${y}%)`, opacity: (entra === "blur" ? pr(s, t, t + 0.26, Easing.inOut(Easing.quad)) : 1) * (sube || sigue ? 1 : 1 - o), background: fondo === "claro" ? "radial-gradient(circle at 50% 44%, #f7f6f4 0%, #e9e7e4 52%, #b3afaa 100%)" : "radial-gradient(circle at 50% 46%, #2a1409 0%, #0d0705 55%, #050404 100%)"}}>
     <AbsoluteFill style={{filter: bl > 0.1 ? `blur(${bl}px)` : undefined, transform: `scale(${(quieta ? 1 : interpolate(s, [t, fin], [1, 1.045])) + (entra === "blur" ? (1 - e) * 0.08 : 0)})`, alignItems: "center", justifyContent: "center", fontFamily: FUENTE}}>{children}</AbsoluteFill>
   </AbsoluteFill>;
 };
 export const Pop: React.FC<{t: number; d?: number; y?: number; style?: React.CSSProperties; children?: React.ReactNode}> = ({t, d = 0.5, y = 26, style, children}) => {
   const s = useS(); const k = pr(s, t, t + d);
-  return <div style={{...style, opacity: Math.min(1, k * 1.4), transform: `translateY(${(1 - k) * y}px) scale(${0.85 + 0.15 * k}) ${style?.transform ?? ""}`, filter: k < 0.98 ? `blur(${(1 - k) * 8}px)` : undefined}}>{children}</div>;
+  return <div style={{...style, opacity: Math.min(1, k * 1.4), transform: `translateY(${(1 - k) * y}px) scale(${0.85 + 0.15 * pr(s, t, t + d * 1.25, rebote)}) ${style?.transform ?? ""}`, filter: k < 0.98 ? `blur(${(1 - k) * 8}px)` : undefined}}>{children}</div>;
 };
 export const fmt = (n: number) => Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
 export const Contador: React.FC<{t: number; desde?: number; hasta: number; dur?: number; pre?: string; suf?: string; tam?: number; color?: string; grad?: boolean; dec?: number}> = ({t, desde = 0, hasta, dur = 1.3, pre = "", suf = "", tam = 190, color = C.tinta, grad, dec}) => {
@@ -230,21 +235,35 @@ export const armarPlanos = (cortes: number[], words: [string, number, number][],
 /** encuadre sobre la grabación de 2520x1530: borde izquierdo, borde superior y ancho; el alto sale de la proporción del marco */
 /** señal sobre la grabación, en píxeles de la grabación: `linea` = subrayado; `caja` = recuadro y el resto oscurecido */
 export type Marca = {t: number; fin: number; tipo: "linea" | "caja"; x: number; y: number; w: number; h?: number; r?: number; et?: string; luz?: boolean};
-const Senal: React.FC<Marca & {z: number}> = ({t, fin, tipo, x, y, w, h = 0, r = 26, et, luz = true, z}) => {
-  const s = useS(); if (s < t || s >= fin) return null; const e = pr(s, t, t + (tipo === "linea" ? 0.45 : 0.28)); const o = 1 - lin(s, fin - 0.14, fin);
-  if (tipo === "linea") return <div style={{position: "absolute", left: x, top: y, width: w * e, height: 7 / z, borderRadius: 9, background: C.nar2, boxShadow: `0 0 ${16 / z}px rgba(255,138,60,.8)`, opacity: o}} />;
-  return <><div style={{position: "absolute", left: x, top: y, width: w, height: h, borderRadius: r, boxSizing: "border-box", border: `${6 / z}px solid ${C.nar2}`, boxShadow: `0 0 ${34 / z}px rgba(255,138,60,.7)${luz ? ", 0 0 0 4000px rgba(5,3,2,.46)" : ""}`, opacity: e * o}} />
-    {et ? <div style={{position: "absolute", left: x + w / 2, top: y - 14 / z, transform: `translate(-50%, -100%) translateY(${(1 - e) * 24}px)`, whiteSpace: "nowrap", background: C.nar, color: "#fff", fontWeight: 750 as any, letterSpacing: "-0.02em", fontSize: 46 / z, lineHeight: 1, padding: `${15 / z}px ${30 / z}px`, borderRadius: 99, opacity: e * o}}>{et}</div> : null}</>;
+const Linea: React.FC<Marca & {z: number}> = ({t, fin, x, y, w, z}) => {const s = useS(); if (s < t || s >= fin + 0.25) return null; const e = pr(s, t, t + 0.6, Easing.bezier(0.45, 0, 0.15, 1));
+  return <div style={{position: "absolute", left: x, top: y, width: w * e, height: 7 / z, borderRadius: 9, background: C.nar2, boxShadow: `0 0 ${16 / z}px rgba(255,138,60,.8)`, opacity: 1 - lin(s, fin, fin + 0.25)}} />;};
+const Pastilla: React.FC<Marca & {z: number}> = ({t, fin, x, y, w, h = 0, r = 26, z}) => {const s = useS(); if (s < t || s >= fin + 0.3) return null; const e = pr(s, t, t + 0.45); const g = (1 - e) * 16;
+  return <div style={{position: "absolute", left: x - g, top: y - g, width: w + 2 * g, height: h + 2 * g, borderRadius: r + g, boxSizing: "border-box", border: `${6 / z}px solid ${C.nar2}`, boxShadow: `0 0 ${34 / z}px rgba(255,138,60,.7)`, opacity: e}} />;};
+/** un solo recuadro que se desliza de una parte a la otra */
+const Foco: React.FC<{ms: Marca[]; z: number}> = ({ms, z}) => {
+  const s = useS(); if (!ms.length || s < ms[0].t) return null; const D = 0.44;
+  let g = {x: ms[0].x, y: ms[0].y, w: ms[0].w, h: ms[0].h ?? 0, r: ms[0].r ?? 26}; let o = pr(s, ms[0].t, ms[0].t + 0.35, medio) * (1 - pr(s, ms[0].fin, ms[0].fin + 0.35, medio));
+  for (let i = 1; i < ms.length; i++) {const m = ms[i], p = ms[i - 1]; if (s < m.t - 0.2) break; const junto = m.t - p.fin < 0.3; const k = junto ? pr(s, m.t - 0.2, m.t - 0.2 + D, medio) : 1; const b = {x: m.x, y: m.y, w: m.w, h: m.h ?? 0, r: m.r ?? 26};
+    g = Object.fromEntries(Object.keys(g).map((q) => [q, (g as any)[q] + ((b as any)[q] - (g as any)[q]) * k])) as typeof g; o = (junto ? 1 : pr(s, m.t - 0.2, m.t + 0.25, medio)) * (1 - pr(s, m.fin, m.fin + 0.35, medio)); if (junto && s < m.fin) o = 1;}
+  // entre dos marcas seguidas la luz no se apaga
+  for (let i = 1; i < ms.length; i++) if (ms[i].t - ms[i - 1].fin < 0.3 && s >= ms[i - 1].fin - 0.01 && s < ms[i].t) o = 1;
+  return <><div style={{position: "absolute", left: g.x, top: g.y, width: g.w, height: g.h, borderRadius: g.r, boxSizing: "border-box", border: `${6 / z}px solid ${C.nar2}`, boxShadow: `0 0 ${34 / z}px rgba(255,138,60,.7), 0 0 0 5000px rgba(5,3,2,.46)`, opacity: o}} />
+    {ms.map((m, i) => {if (!m.et) return null; const e = pr(s, m.t, m.t + 0.45); const f = 1 - pr(s, m.fin - 0.15, m.fin + 0.1, medio); if (e * f < 0.01) return null; return <div key={i} style={{position: "absolute", left: g.x + g.w / 2, top: g.y - 14 / z, transform: `translate(-50%, -100%) translateY(${(1 - e) * 24}px)`, whiteSpace: "nowrap", background: C.nar, color: "#fff", fontWeight: 750 as any, letterSpacing: "-0.02em", fontSize: 46 / z, lineHeight: 1, padding: `${15 / z}px ${30 / z}px`, borderRadius: 99, opacity: e * f}}>{m.et}</div>;})}</>;
 };
+/** continuación de la página debajo de la grabación (sale de la misma grabación, ya bajada) */
+export type Pie = {src: string; y: number};
 export type Enq = {t: number; x: number; y: number; w: number; d?: number};
-const DURC: Record<string, number> = {"fast-roadmap": 115, agentes: 200, "genesis-ai": 388, "ad-radar": 250, "funnel-hacking": 350, "gai-pregunta": 1200, "gai-respuesta": 400, "funnel-reporte": 2075};
-export const Camara: React.FC<{src: string; en: number; ini?: number; vel?: number; w: number; h: number; enq: Enq[]; marcas?: Marca[]}> = ({src, en, ini = 0, vel = 1, w, h, enq, marcas = []}) => {
-  const f = useCurrentFrame(); const {fps} = useVideoConfig(); const s = f / fps; const io = Easing.inOut(Easing.cubic);
+const DURC: Record<string, number> = {"fr-road": 112, "fr-ag": 154, "fr-gen": 154, "fr-res": 86, "fr-lista": 124, "fr-mapa": 164, "fr-mapa2": 174, "fr-busca": 149, "ad-radar": 100, "gai-pregunta": 1200};
+export const Camara: React.FC<{src: string; en: number; ini?: number; vel?: number; w: number; h: number; enq: Enq[]; marcas?: Marca[]; pie?: Pie}> = ({src, en, ini = 0, vel = 1, w, h, enq, marcas = [], pie}) => {
+  const f = useCurrentFrame(); const {fps} = useVideoConfig(); const s = f / fps; const io = Easing.bezier(0.5, 0, 0.12, 1);
   let [x, y, a] = [enq[0].x, enq[0].y, enq[0].w];
   for (const e of enq.slice(1)) {const k = pr(s, e.t, e.t + (e.d ?? 0.6), io); x += (e.x - x) * k; y += (e.y - y) * k; a += (e.w - a) * k;}
-  const z = w / a; const cuadro = Math.max(0, Math.min(DURC[src] - 2, Math.round((ini + (s - en) * vel) * fps)));
+  const z = w / a; const cuadro = Math.max(0, Math.min((DURC[src] - 2) / 25 * fps, Math.round((ini + (s - en) * vel) * fps)));
   return <div style={{position: "relative", width: w, height: h, overflow: "hidden", background: C.negro}}><div style={{position: "absolute", left: 0, top: 0, width: 2520, height: 1530, transformOrigin: "0 0", transform: `scale(${z}) translate(${-x}px, ${-y}px)`}}>
     <Sequence from={f - cuadro} layout="none"><OffthreadVideo muted src={staticFile(`campus/${src}.mp4`)} style={{width: 2520, height: 1530, display: "block"}} /></Sequence>
-    {marcas.map((m, i) => <Senal key={i} {...m} z={z} />)}
+    {pie ? <Img src={staticFile(`campus/${pie.src}.png`)} style={{position: "absolute", left: 0, top: pie.y, width: 2520}} /> : null}
+    <Foco ms={marcas.filter((m) => m.tipo === "caja" && m.luz !== false)} z={z} />{marcas.map((m, i) => m.tipo === "linea" ? <Linea key={i} {...m} z={z} /> : m.luz === false ? <Pastilla key={i} {...m} z={z} /> : null)}
   </div></div>;
 };
+/** vista previa en bucle, ya recortada */
+export const Clip50: React.FC<{src: string; en: number; w: number; h: number}> = ({src, en, w, h}) => {const f = useCurrentFrame(); const {fps} = useVideoConfig(); const c = Math.max(0, Math.min(5.8 * fps, Math.round(f - en * fps))); return <Sequence from={f - c} layout="none"><OffthreadVideo muted src={staticFile(`campus/${src}.mp4`)} style={{width: w, height: h, display: "block"}} /></Sequence>;};

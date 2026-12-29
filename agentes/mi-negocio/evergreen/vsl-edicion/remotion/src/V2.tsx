@@ -37,37 +37,35 @@ export const V2: React.FC = () => <Prov value={{v: "v2", planos, escenas, dur: d
   <Destello t={qe("nada para perder") + 0.12} />
   <Esfera t={E.pil[1] - 0.02}><Z.Pilares t={E.pil[0]} fin={E.pil[1] + 0.62} t0={E.pil[0] + 0.15} /></Esfera>
   <Pecho t={q("testeador en automático", 9)} fin={E.tb[0]} a={[w("testeador en", "Un testeador", 9)]} b={[w("en automático", "en automático", 9, N)]} />
-  <Z.Tomas {...R("tb")} b="Test Builder · 13 agentes" w={1400} tomas={[{t: E.tb[0], src: "agentes", ini: 0.5, enq: [{t: 0, x: 880, y: 395, w: 1335}], marcas: [[1352, 715, 155], [1345, 615, 158], [1417, 515, 180], [1592, 445, 168], [1815, 427, 178], [2070, 485, 133], [1992, 1125, 158], [1617, 1203, 233], [1277, 1173, 155], [947, 1035, 145]].map(([x, y, w], i) => ({t: q("13 agentes", 12) + i * 0.07, fin: E.tb[1], tipo: "caja" as const, luz: false, x: x - 8, y: y - 24, w: w + 16, h: 48, r: 24}))}]} />
+  <Z.Tomas {...R("tb")} b="Test Builder · 13 agentes" w={1400} tomas={[{t: E.tb[0], src: "fr-ag", ini: 0.5, enq: [{t: 0, x: 880, y: 395, w: 1335}], marcas: [[1352, 715, 155], [1345, 615, 158], [1417, 515, 180], [1592, 445, 168], [1815, 427, 178], [2070, 485, 133], [1992, 1125, 158], [1617, 1203, 233], [1277, 1173, 155], [947, 1035, 145]].map(([x, y, w], i) => ({t: q("13 agentes", 12) + i * 0.07, fin: E.tb[1], tipo: "caja" as const, luz: false, x: x - 8, y: y - 24, w: w + 16, h: 48, r: 24}))}]} />
   <Pecho t={q("que te arman todo")} fin={E.listo[0]} a={[w("que te arman todo", "Todo el testeo de tu marca")]} b={[w("en automático", "en automático", 15, N)]} />
   <Z.Listo {...R("listo")} a="Te arman todo" items={[{t: q("Te buscan el producto"), x: "Producto", I: L.SearchCheck}, {t: q("investigación de mercado", 17), x: "Investigación", I: L.ChartColumn}, {t: q("la marca", 18), x: "Marca", I: L.Palette}, {t: q("la tienda", 18), x: "Tienda", I: L.Store}, {t: q("los anuncios", 18), x: "Anuncios", I: L.Megaphone}, {t: q("toda la campaña"), x: "Campaña", I: L.Target}]} />
   <Pecho t={q("para que vos solamente")} fin={E.sem[0]} a={[w("para que vos solamente", "Vos solamente")]} b={[w("la publiques", "la publicás", 20, N)]} />
   <Z.SemanasDia {...R("sem")} td={q("menos de un solo")} />
-  <Z.Tomas {...R("gai")} b="Genesis AI" fondo="negro" tomas={[{t: E.gai[0], src: "genesis-ai", enq: [{t: 0, x: 525, y: 160, w: 1560}], marcas: [{t: E.gai[0] + 0.5, fin: E.gai[1], tipo: "linea", x: 1002, y: 903, w: 601}]}]} />
+  <Z.Tomas {...R("gai")} b="Genesis AI" fondo="negro" tomas={[{t: E.gai[0], src: "fr-gen", enq: [{t: 0, x: 525, y: 160, w: 1560}], marcas: [{t: E.gai[0] + 0.5, fin: E.gai[1], tipo: "linea", x: 1002, y: 903, w: 601}]}]} />
   <Z.Mentorias {...R("ment")} tn={q("55000")} />
   <Pecho t={q("lo que aplico")} fin={q("está cargado")} a={[w("lo que aplico", "Más todo lo que aplico")]} b={[w("en mis propias", "en mis marcas", 30, N)]} />
   <Detras t={DET.todo[0]} fin={DET.todo[1]} id="v2_todo" x={["SABE", "TODO"]} tam={270} top={100} />
   <Z.Tomas t={E.duda[0]} fin={E.radar[0]} b="Le escribís y te contesta como un mentor" tomas={[
     {t: E.duda[0], src: "gai-pregunta", ini: 4.6, vel: 5.5, enq: [{t: 0, x: 606, y: 700, w: 1400}], marcas: [{t: q("tu duda", 38), fin: q("te contesta", 38) + 0.2, tipo: "linea", x: 795, y: 963, w: 278}]},
-    {t: q("te contesta", 38), src: "gai-respuesta", ini: 1, enq: [{t: 0, x: 595, y: 304, w: 1400}], marcas: [{t: q("te contesta", 38) + 0.4, fin: E.radar[0], tipo: "linea", x: 654, y: 462, w: 1184}, {t: q("te contesta", 38) + 0.8, fin: E.radar[0], tipo: "linea", x: 654, y: 497, w: 104}]},
+    {t: q("te contesta", 38), src: "fr-res", ini: 0.2, paso: "sube", enq: [{t: 0, x: 595, y: 304, w: 1400}], marcas: [{t: q("te contesta", 38) + 0.4, fin: E.radar[0], tipo: "linea", x: 654, y: 462, w: 1184}, {t: q("te contesta", 38) + 0.8, fin: E.radar[0], tipo: "linea", x: 654, y: 497, w: 104}]},
   ]} />
 
   <Z.Tomas {...R("radar")} b="Ad Radar" tomas={[
-    {t: E.radar[0], src: "ad-radar", ini: 1, enq: [{t: 0, x: 185, y: 325, w: 2240}], marcas: [{t: E.radar[0] + 0.25, fin: q("una biblioteca", 42), tipo: "linea", x: 210, y: 398, w: 762}, {t: q("una biblioteca", 42), fin: q("pero con esteroides", 42), tipo: "caja", x: 200, y: 1022, w: 2210, h: 392}]},
-    {t: q("pero con esteroides", 42), src: "ad-radar", ini: 4.2, vel: 4, enq: [{t: 0, x: 185, y: 325, w: 2240}, {t: q("pero con esteroides", 42) + 0.2, x: 185, y: 112, w: 2240, d: 0.6}]},
+    {t: E.radar[0], src: "ad-radar", ini: 1, pie: {src: "pie-radar", y: 1440}, enq: [{t: 0, x: 185, y: 325, w: 2240}, {t: q("una biblioteca", 42) + 0.5, x: 185, y: 1000, w: 2240, d: 1.15}], marcas: [{t: E.radar[0] + 0.25, fin: q("una biblioteca", 42) - 0.1, tipo: "linea", x: 210, y: 398, w: 762}, {t: q("una biblioteca", 42), fin: E.radar[1], tipo: "caja", x: 198, y: 1022, w: 2210, h: 860}]},
   ]} />
   <Fila t={q("con qué productos")} fin={lado.ele[0]} items={[{t: q("con qué productos"), I: L.Package, x: "Qué productos escalan"}, {t: q("varios países"), I: L.Globe, x: "En varios países"}]} ancho={560} />
   <Lado {...LL("ele")} lado="izq" a={[w("y así elegís", "Elegís")]} b={[w("qué vender", "qué vender", 47, N)]} y={330} tam={150} />
   <Pecho t={q("replicar anuncios")} fin={qe("son ganadores") + 0.15} a={[w("replicar anuncios", "Replicás anuncios")]} b={[w("ganadores", "ganadores", 50, N)]} tam={150} />
   <Z.Tomas {...R("funnel")} b="Funnel Hacking" tomas={[
-    {t: E.funnel[0], src: "funnel-reporte", ini: 1.4, vel: 1.8, enq: [{t: 0, x: 186, y: 325, w: 2240}], marcas: [{t: E.funnel[0] + 0.5, fin: q("elegís una marca", 55) - 0.05 + 0.1, tipo: "caja", x: 200, y: 584, w: 2212, h: 102}]},
-    {t: q("elegís una marca", 55) - 0.05, src: "funnel-reporte", ini: 20, enq: [{t: 0, x: 186, y: 325, w: 2240}], marcas: [{t: q("elegís una marca", 55) - 0.05 + 0.05, fin: q("te muestra absolutamente", 55) - 0.05 + 0.1, tipo: "caja", x: 204, y: 741, w: 552, h: 114}]},
-    {t: q("te muestra absolutamente", 55) - 0.05, src: "funnel-reporte", ini: 46, enq: [{t: 0, x: 186, y: 352, w: 2240}], marcas: [
+    {t: E.funnel[0], src: "fr-busca", ini: 1.4, vel: 1.8, enq: [{t: 0, x: 186, y: 325, w: 2240}], marcas: [{t: E.funnel[0] + 0.5, fin: q("elegís una marca", 55) - 0.05 + 0.1, tipo: "caja", x: 200, y: 584, w: 2212, h: 102}]},
+    {t: q("elegís una marca", 55) - 0.05, src: "fr-lista", ini: 1, enq: [{t: 0, x: 186, y: 325, w: 2240}], marcas: [{t: q("elegís una marca", 55) - 0.05 + 0.05, fin: q("te muestra absolutamente", 55) - 0.05 + 0.1, tipo: "caja", x: 204, y: 741, w: 552, h: 114}]},
+    {t: q("te muestra absolutamente", 55) - 0.05, paso: "sube", src: "fr-mapa2", ini: 0.1, vel: 0.95, pie: {src: "pie-funnel", y: 1360}, enq: [{t: 0, x: 186, y: 352, w: 2240}, {t: q("absolutamente todo para") - 0.05, x: 186, y: 795, w: 2240, d: 1.1}], marcas: [
       {t: q("qué anuncios corre"), fin: q("qué cantidad"), tipo: "caja", x: 202, y: 942, w: 716, h: 502, et: "Los anuncios"}, {t: q("qué cantidad"), fin: q("qué páginas"), tipo: "caja", x: 908, y: 362, w: 796, h: 136, r: 68}, {t: q("qué páginas"), fin: q("qué ofertas"), tipo: "caja", x: 1088, y: 950, w: 512, h: 484, et: "A dónde manda"},
-      {t: q("qué ofertas"), fin: q("absolutamente todo para") + 0.15, tipo: "caja", x: 1770, y: 960, w: 640, h: 412, et: "Qué promete"}]},
-    {t: q("absolutamente todo para") + 0.05, src: "funnel-reporte", ini: 80.3, enq: [{t: 0, x: 186, y: 345, w: 2240}], marcas: [{t: q("para saber"), fin: E.funnel[1], tipo: "caja", x: 202, y: 1070, w: 2208, h: 356}]},
+      {t: q("qué ofertas"), fin: q("absolutamente todo para"), tipo: "caja", x: 1770, y: 960, w: 640, h: 440, et: "Qué promete"}, {t: q("absolutamente todo para") + 0.1, fin: E.funnel[1], tipo: "caja", x: 202, y: 1520, w: 2208, h: 356}]},
   ]} />
   <Lado {...LL("esc")} lado="der" a={[w("con qué escala", "Con qué")]} b={[w("escala", "escala", 61, N), w("la persona", "el que ya vende", 61)]} y={180} tam={120} />
-  <Z.Tomas {...R("road")} b="Fast Roadmap" tomas={[{t: E.road[0], src: "fast-roadmap", enq: [{t: 0, x: 500, y: 675, w: 1620}], marcas: [{t: q("Roadmap", 67), fin: E.road[1], tipo: "caja", x: 724, y: 694, w: 256, h: 84, r: 42, luz: false}]}]} />
+  <Z.Tomas {...R("road")} b="Fast Roadmap" tomas={[{t: E.road[0], src: "fr-road", vel: 0.9, enq: [{t: 0, x: 500, y: 675, w: 1620}], marcas: [{t: q("Roadmap", 67), fin: E.road[1], tipo: "caja", x: 724, y: 694, w: 256, h: 84, r: 42, luz: false}]}]} />
   <Pecho t={q("en orden para que")} fin={E.camino[0]} a={[w("para que entiendas", "En orden, para entender")]} b={[w("cada paso", "cada paso", 70, N)]} />
   <Z.Camino {...R("camino")} pasos={[{t: q("lanzar tu propia"), I: L.Rocket, x: "Lanzás tu marca"}, {t: q("poder escalarla"), I: L.TrendingUp, x: "La escalás"}, {t: q("mediano"), I: L.CalendarRange, x: "Mediano y largo plazo"}]} />
   <Z.Red {...R("red")} nodos={[["Laboratorios", "Laboratorios"], ["importadores", "Importadores"], ["packaging", "Packaging"], ["logística", "Logística"], ["abogados", "Abogados"], ["contador", "Contador"], ["registro de", "ANMAT"], ["registro de cenaza", "SENASA"], ["de impi", "INPI"]].map(([a, x]) => ({t: q(a, 77.5), x}))} />

@@ -27,3 +27,10 @@
 
 - El encuadre de las pantallas queda quieto y lo que se nombra se señala con `marcas` (en `Tomas` y `Camara`): `linea` subraya, `caja` recuadra y oscurece el resto, `et` agrega una etiqueta con el mismo texto que muestra la app. Las posiciones están en píxeles de la grabación.
 - `Real` ya no existe: todas las pantallas usan `Tomas`.
+
+## Más fluidez, pilares y calendario nuevos, sonido nuevo (29/12/2026: VSL 1 v12 y VSL 2 v10)
+
+- Los gráficos van a 50 cuadros por segundo. `flujo.py` pasa las grabaciones del campus a 50 y saca los cuadros repetidos (`fr-*.mp4`); `pega.py` arma las imágenes `pie-*.png` para que el scroll sea un solo movimiento.
+- `Pilares` muestra cada herramienta con su grabación real (`p-*.mp4`). Contactos lleva un dibujo sin nombres ni datos hasta que el usuario decida.
+- `SemanasDia` es el calendario que se llena de tareas y se junta en un día.
+- `mezcla2.py` reemplaza a `mezcla.py`: música y efectos de `sonido/` (generados, parecidos a los de la referencia que pasó el usuario; no son los originales). `fxlog.mjs` y `fxlog2.mjs` listan en qué segundo aparece cada elemento. La voz y los cortes no cambiaron.
