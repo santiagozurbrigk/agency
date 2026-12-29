@@ -156,6 +156,9 @@ Qué es cada cosa:
   de cada tarjeta, en movimiento, con entrada fuerte, brillo y profundidad.
 - **Gráficos que explican una idea:** que no queden vacíos. El calendario muestra qué se hace en esas
   semanas y cómo todo eso entra en un día.
+- **Herramientas con muchas partes (Test Builder):** épico y premium. Fondo negro, luz naranja, título metálico
+  gigante, la cifra que entra con un golpe y cada parte con su tarjeta grande y legible, que se enciende de a una.
+  La grabación real queda de fondo. Los nombres son exactamente los de la app. Nada de un mapa chico con letra chica.
 - **Sonido:** música oscura y minimalista en Re menor a 76, baja y grave. "Pop" grave y corto con cada
   elemento que aparece, golpe bien grave en las cifras y los títulos fuertes, soplo de aire en los cambios
   de escena y una subida antes de los momentos clave. Son parecidos a los de la referencia, no los originales.
@@ -165,6 +168,7 @@ Qué es cada cosa:
 (Una línea por corrección, la más nueva arriba: fecha · qué no te gustó · qué regla quedó escrita
 y en qué sección.)
 
+- 2026-12-29 · VSL 1 y 2: el mapa de "13 agentes" "no se entiende bien y no se aprecia", lo quiere "más épico", "más high ticket" · regla en "Movimiento y sonido de los VSL".
 - 2026-12-29 · VSL 1 y 2: "me gustaría que utilicemos los mismos efectos de sonido" del VSL de Limitless · regla en "Movimiento y sonido de los VSL".
 - 2026-12-29 · VSL 1 y 2: "se ven como muy robóticas, necesito que haya más fluidez en todas las animaciones" · regla en "Movimiento y sonido de los VSL".
 - 2026-12-29 · VSL 2: el calendario de "semanas de trabajo" quedaba "un poco vacío" · regla en "Movimiento y sonido de los VSL".

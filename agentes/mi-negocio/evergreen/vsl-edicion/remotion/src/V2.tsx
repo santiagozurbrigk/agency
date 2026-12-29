@@ -10,7 +10,7 @@ const N = C.nar2;
 const E: Record<string, [number, number]> = {
   meta: [q("con este testeador") - 0.05, q("te devuelvo toda")],
   pil: [q("te voy a mostrar por dentro") + 0.2, q("Lo primero") - 0.05],
-  tb: [q("que se llama Test") - 0.05, q("que te arman todo")], listo: [q("Te buscan el producto") - 0.05, q("para que vos solamente")], sem: [q("Es el trabajo") + 0.1, q("Después está Genesis") - 0.05],
+  tb: [q("que se llama Test") - 0.05, q("Te buscan el producto") - 0.05], listo: [q("Te buscan el producto") - 0.05, q("para que vos solamente")], sem: [q("Es el trabajo") + 0.1, q("Después está Genesis") - 0.05],
   gai: [q("Genesis AI", 26) - 0.1, q("Yo pagué")], ment: [q("de 55000") - 0.1, q("y todo eso más")], duda: [q("simplemente vos") - 0.05, q("el Ad", 42) - 0.05],
   radar: [q("el Ad", 42) - 0.05, q("que básicamente te muestra", 44)], funnel: [q("con Funnel Hacking") - 0.05, q("con qué escala")], road: [q("el Fast Roadmap") - 0.05, q("en orden para que")], camino: [q("lanzar tu propia") - 0.1, qe("largo plazo") + 0.1],
   red: [q("Laboratorios", 77.5) - 0.45, q("O sea es la red") - 0.02], marcas: [q("Tengo dos marcas"), q("y llevo más de 5")], cinco: [q("5 millones de dólares") - 0.05, qe("con e-commerce", 94) + 0.12],
@@ -24,7 +24,7 @@ const lado = {ele: [q("y así elegís"), q("mirando lo que")], esc: [q("con qué
 const fijos = [...Object.values(DET).map(([t, fin]) => ({t, fin, e: "frente"})), {t: lado.ele[0], fin: lado.ele[1], e: "izq"}, {t: lado.esc[0], fin: lado.esc[1], e: "der"}, {t: lado.meses[0], fin: lado.meses[1], e: "izq"}, {t: lado.mil[0], fin: lado.mil[1], e: "der"}];
 const escenas = Object.values(E).sort((a, b) => a[0] - b[0]);
 // el plano de atrás de Funnel Hacking no se ve: se calcula con el final anterior para no mover los cambios de cámara que siguen
-const escP = escenas.map((x) => x === E.duda ? [q("vos le escribís") - 0.1, q("básicamente como si fuera yo")] as [number, number] : x === E.funnel ? [E.funnel[0], q("absolutamente todo de cómo")] as [number, number] : x);
+const escP = escenas.map((x) => x === E.tb ? [E.tb[0], q("que te arman todo")] as [number, number] : x === E.duda ? [q("vos le escribís") - 0.1, q("básicamente como si fuera yo")] as [number, number] : x === E.funnel ? [E.funnel[0], q("absolutamente todo de cómo")] as [number, number] : x);
 const planos = armarPlanos(d.cortes, d.words as any, d.dur, fijos, escP);
 const LL = (k: string) => ({t: lado[k][0], fin: lado[k][1]});
 export const META2 = {escenas: E, det: DET, planos, lado, extra: {cta: q("Tocá el botón")}};
@@ -37,8 +37,7 @@ export const V2: React.FC = () => <Prov value={{v: "v2", planos, escenas, dur: d
   <Destello t={qe("nada para perder") + 0.12} />
   <Esfera t={E.pil[1] - 0.02}><Z.Pilares t={E.pil[0]} fin={E.pil[1] + 0.62} t0={E.pil[0] + 0.15} /></Esfera>
   <Pecho t={q("testeador en automático", 9)} fin={E.tb[0]} a={[w("testeador en", "Un testeador", 9)]} b={[w("en automático", "en automático", 9, N)]} />
-  <Z.Tomas {...R("tb")} b="Test Builder · 13 agentes" w={1400} tomas={[{t: E.tb[0], src: "fr-ag", ini: 0.5, enq: [{t: 0, x: 880, y: 395, w: 1335}], marcas: [[1352, 715, 155], [1345, 615, 158], [1417, 515, 180], [1592, 445, 168], [1815, 427, 178], [2070, 485, 133], [1992, 1125, 158], [1617, 1203, 233], [1277, 1173, 155], [947, 1035, 145]].map(([x, y, w], i) => ({t: q("13 agentes", 12) + i * 0.07, fin: E.tb[1], tipo: "caja" as const, luz: false, x: x - 8, y: y - 24, w: w + 16, h: 48, r: 24}))}]} />
-  <Pecho t={q("que te arman todo")} fin={E.listo[0]} a={[w("que te arman todo", "Todo el testeo de tu marca")]} b={[w("en automático", "en automático", 15, N)]} />
+  <Z.Agentes {...R("tb")} t13={q("13 agentes", 12)} frase={{t: q("que te arman todo"), a: "Todo el testeo de tu marca", tb: q("en automático", 16), b: "en automático"}} />
   <Z.Listo {...R("listo")} a="Te arman todo" items={[{t: q("Te buscan el producto"), x: "Producto", I: L.SearchCheck}, {t: q("investigación de mercado", 17), x: "Investigación", I: L.ChartColumn}, {t: q("la marca", 18), x: "Marca", I: L.Palette}, {t: q("la tienda", 18), x: "Tienda", I: L.Store}, {t: q("los anuncios", 18), x: "Anuncios", I: L.Megaphone}, {t: q("toda la campaña"), x: "Campaña", I: L.Target}]} />
   <Pecho t={q("para que vos solamente")} fin={E.sem[0]} a={[w("para que vos solamente", "Vos solamente")]} b={[w("la publiques", "la publicás", 20, N)]} />
   <Z.SemanasDia {...R("sem")} td={q("menos de un solo")} />

@@ -83,6 +83,12 @@ pp=sorted([(tt,n) for n,tt in ev if n in('pop','pal','pilar','foco','brillo')]);
 for tt,n in pp:
     if tt-last<.075: continue
     run=run+1 if tt-last<.45 else 0; last=tt; put(n if n=='foco' else 'pop',pop(205*2**(min(run,7)*(2/12 if n in('pilar',) else .6/12)),run),tt+.04,G({'pilar':-11,'brillo':-20,'foco':-17,'pal':-18}.get(n,-14.5)),.2*(-1)**run)
+# Test Builder: subida, golpe con el 13 y una nota por agente que se enciende (escala de Re menor)
+esc=[0,2,3,5,7,8,10,12,14,15,17,19,20]; ag=[x for n,x in ev if n=='agente']; tr=[x for n,x in ev if n=='trece'][0]
+put('subida',RI,tr-2.0,G(-14)); put('golpe',sub(1.9,44),tr,G(-9)); put('soplo',WH[0],tr-.40,G(-13)); put('soplo',WH[1],tr-.20,G(-17),-.3)
+for i,x in enumerate(ag): put('agente',pop(146.8*2**(esc[i]/12),i),x,G(-16),-.35+.7*i/12)
+put('campana',DI,ag[-1]+.08,G(-20))
+for x in [x for n,x in ev if n=='remate']: put('golpe',sub(1.1,50),x,G(-12)); put('campana',DI,x+.05,G(-20))
 # calendario: un tic por día y campanita con cada tarea lista
 td=[x for n,x in ev if n=='dia'][0]; a0=E['sem'][0]+.3; a1=td-.3
 u=np.linspace(0,1,400); me=u*u*(3-2*u); av=.35*u+.65*me

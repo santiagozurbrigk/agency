@@ -1,5 +1,5 @@
 import React from "react";
-import {AbsoluteFill, Img, staticFile, useCurrentFrame, useVideoConfig} from "remotion";
+import {AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from "remotion";
 import * as L from "lucide-react";
 import {C, Contador, Escena, FUENTE, Golpe, Icono, Lado, Pantalla, Camara, type Enq, type Marca, type Pie, Clip50, Pop, Tarjeta, Titulo, lin, medio, pr, rebote, suave, useS, fmt, Barras} from "./kit";
 
@@ -141,3 +141,58 @@ export const Tomas: React.FC<Sec & {n?: string; b: string; fondo?: "claro" | "ne
       const e = i ? K(x) : 1; const y = (x.paso === "sube" ? (1 - e) * h : 0) - (sg?.paso === "sube" ? K(sg) * h : 0);
       return <div key={i} style={{position: "absolute", inset: 0, opacity: x.paso === "sube" ? 1 : e, transform: y ? `translateY(${y}px)` : undefined}}><Camara src={x.src} en={x.t} ini={x.ini} vel={x.vel} w={w} h={h} enq={x.enq} marcas={x.marcas} pie={x.pie} /></div>;})}</div></Pantalla></div></Escena>;
 };
+
+/** los 13 agentes, con el nombre exacto que muestra la app y ubicados en el mismo orden que en el mapa real (01 a la izquierda, 05 arriba, 08 a la derecha, 10 a 13 abajo) */
+const AG: [any, string, number, number][] = [
+  [L.Search, "Buscador", 206, 664], [L.BadgeCheck, "Validador", 206, 416],
+  [L.Microscope, "Investigador", 226, 150], [L.Calculator, "Cotización", 593, 112], [L.Landmark, "Setup fiscal", 960, 98], [L.Tag, "Oferta", 1327, 112], [L.Palette, "Marca", 1694, 150],
+  [L.Store, "Tienda", 1714, 416], [L.Crosshair, "Meta y píxel", 1714, 664],
+  [L.Compass, "Estratega", 1580, 938], [L.Clapperboard, "Creativos · Fábrica", 1167, 976], [L.Rocket, "Lanzador", 753, 976], [L.ChartLine, "Analista", 340, 938]];
+const az = (i: number) => {const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x);};
+const ORO = "linear-gradient(180deg,#FFFFFF 8%,#FFE3C4 38%,#FF9A4A 68%,#E2590E 96%)";
+const metal = (g = ORO): React.CSSProperties => ({backgroundImage: g, WebkitBackgroundClip: "text", backgroundClip: "text", WebkitTextFillColor: "transparent", color: "transparent"});
+export const Agentes: React.FC<Sec & {t13: number; n?: string; frase?: {t: number; a: string; tb: number; b: string}}> = ({t, fin, t13, n, frase}) => {
+  const s = useS(); const {fps} = useVideoConfig(); if (s < t || s >= fin + 0.3) return null;
+  const T = t13 - 0.04; const a = pr(s, t, t + 0.9), z = pr(s, T - 0.45, T + 0.35, medio), g = s < T ? 0 : Math.exp(-(s - T) * 5), k13 = pr(s, T, T + 0.55), f = frase ? pr(s, frase.t - 0.1, frase.t + 0.35, medio) : 0, fb = frase ? pr(s, frase.tb, frase.tb + 0.4) : 0;
+  const pul = frase && s > frase.tb ? Math.exp(-(s - frase.tb) * 3) : 0;
+  const P = Math.min(0.085, (fin - T - 1.0) / 13); const sale = (i: number) => T + 0.04 + i * 0.022, luz = (i: number) => T + 0.42 + i * P;
+  const giro = 4 * Math.sin((s - T) * 0.75 - 0.5), cab = 2.4 * Math.cos((s - T) * 0.6);
+  const av = lin(s, luz(0), luz(12) + P) * 13; // hasta qué agente llegó la luz
+  return <Escena t={t} fin={fin} fondo="negro" quieta><div style={{position: "absolute", inset: 0, overflow: "hidden", background: "#040201"}}>
+    {/* la galaxia real del Test Builder, a pantalla completa y con el centro en el medio */}
+    <div style={{position: "absolute", inset: 0, opacity: a * (1 - 0.66 * z), filter: z > 0.01 ? `blur(${z * 9}px) saturate(${1 + 0.35 * z})` : "saturate(1.15) contrast(1.06)", transform: `scale(${1.1 - 0.1 * a + 0.018 * (s - t) + 0.75 * z})`}}>
+      <div style={{position: "absolute", left: -254, top: 0, width: 1920, height: 1080, overflow: "hidden", WebkitMaskImage: "linear-gradient(90deg,transparent 0,#000 24%,#000 66%,transparent 97%)", maskImage: "linear-gradient(90deg,transparent 0,#000 24%,#000 66%,transparent 97%)"}}>
+        <Sequence from={Math.round(t * fps)} layout="none"><OffthreadVideo muted src={staticFile("campus/fr-ag.mp4")} style={{position: "absolute", width: 2520 * 1.438, height: 1530 * 1.438, left: -880 * 1.438, top: -385 * 1.438, maxWidth: "none"}} /></Sequence></div></div>
+    <div style={{position: "absolute", inset: 0, background: "radial-gradient(ellipse 62% 66% at 50% 50%,rgba(4,2,1,0) 35%,rgba(4,2,1,.9) 100%)"}} />
+    {/* polvo de estrellas */}
+    <svg width={1920} height={1080} style={{position: "absolute", inset: 0}}>{Array.from({length: 110}, (_, i) => {const v = 0.05 + az(i) * 0.09 + z * 0.02; const r = ((az(i + 200) + (s - t) * v + z * 0.5) % 1), an = az(i + 400) * 6.283 + r * 0.7; const d = 90 + r * r * 1150; return <circle key={i} cx={960 + Math.cos(an) * d} cy={540 + Math.sin(an) * d * 0.62} r={0.8 + r * 2.6 * az(i + 600)} fill={az(i + 7) > 0.7 ? "#fff" : "#FFB071"} opacity={a * Math.min(1, r * 4) * (1 - r) * 1.5 * (0.35 + 0.65 * az(i + 9))} />;})}</svg>
+    {/* antes del 13: el nombre */}
+    <div style={{position: "absolute", inset: 0, ...col, justifyContent: "center", opacity: 1 - pr(s, T - 0.22, T, (x) => x * x), transform: `translateY(${n ? 120 : 150}px) scale(${1 + 0.05 * (s - t) + 0.5 * pr(s, T - 0.3, T, (x) => x * x * x)})`}}>
+      <div style={{position: "absolute", width: 1900, height: 660, background: "radial-gradient(ellipse closest-side,rgba(4,2,1,.9) 0%,rgba(4,2,1,.72) 45%,rgba(4,2,1,.25) 78%,rgba(4,2,1,0) 100%)"}} />
+      {n ? <div style={{position: "relative", opacity: pr(s, t + 0.1, t + 0.5), width: 84, height: 84, borderRadius: 42, border: "3px solid #FF9A4A", color: "#FFD9B5", fontSize: 46, fontWeight: 800, display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 10, boxShadow: "0 0 40px rgba(242,106,27,.6), inset 0 0 20px rgba(242,106,27,.35)"}}>{n}</div> : null}
+      <div style={{position: "relative", fontSize: 214, fontWeight: 900, letterSpacing: `${-0.05 + 0.05 * (1 - pr(s, t + 0.05, t + 1))}em`, lineHeight: 1.12, padding: "0 30px", whiteSpace: "nowrap", opacity: pr(s, t + 0.08, t + 0.5), filter: `blur(${(1 - pr(s, t + 0.08, t + 0.6)) * 16}px) drop-shadow(0 0 46px rgba(242,106,27,.55))`}}><span style={metal()}>Test Builder</span></div>
+      <div style={{position: "relative", height: 3, marginTop: 14, width: 900 * pr(s, t + 0.3, t + 1.1), background: "linear-gradient(90deg,transparent,#FF9A4A,#fff,#FF9A4A,transparent)", boxShadow: "0 0 24px #F26A1B"}} /></div>
+    {/* 13 agentes */}
+    {s >= T ? <div style={{position: "absolute", inset: 0, perspective: 1700}}><div style={{position: "absolute", inset: 0, transformStyle: "preserve-3d", transform: `rotateY(${giro}deg) rotateX(${cab}deg) scale(${0.925 + 0.006 * (s - T)})`}}>
+      <svg width={1920} height={1080} style={{position: "absolute", inset: 0, overflow: "visible", transform: "translateZ(-60px)"}}>
+        <defs><radialGradient id="nuc"><stop offset="0" stopColor="#FF8A3C" stopOpacity=".6" /><stop offset=".5" stopColor="#B8430A" stopOpacity=".22" /><stop offset="1" stopColor="#000" stopOpacity="0" /></radialGradient></defs>
+        <ellipse cx={960} cy={540} rx={640 + 160 * pul} ry={400 + 100 * pul} fill="url(#nuc)" opacity={0.75 * k13 + 0.5 * g + 0.4 * pul} />
+        {[0, 1, 2].map((i) => <ellipse key={i} cx={960} cy={540} rx={(500 + i * 90) * k13} ry={(272 + i * 52) * k13} fill="none" stroke="#FF9A4A" strokeWidth={i === 1 ? 2.5 : 1.4} strokeDasharray={i === 1 ? "150 90 12 90" : "3 16"} strokeDashoffset={(s - T) * (i % 2 ? -90 : 50)} opacity={0.5 - i * 0.1} />)}
+        {AG.map(([, , x, y], i) => {const l = pr(s, luz(i) - 0.05, luz(i) + 0.25); return <line key={i} x1={960 + (x - 960) * 0.42} y1={540 + (y - 540) * 0.5} x2={960 + (x - 960) * (0.42 + 0.58 * l)} y2={540 + (y - 540) * (0.5 + 0.5 * l)} stroke="#FFB071" strokeWidth={2.2} opacity={l * (0.34 + 0.5 * Math.exp(-Math.max(0, s - luz(i)) * 4) + 0.4 * pul)} />;})}
+        {s >= T ? [0, 0.12].map((d) => {const o = pr(s, T + d, T + d + 0.8); return <ellipse key={d} cx={960} cy={540} rx={1250 * o} ry={780 * o} fill="none" stroke="#FFD0A0" strokeWidth={14 * (1 - o)} opacity={(1 - o) * 0.9} />;}) : null}</svg>
+      {/* centro */}
+      <div style={{position: "absolute", left: 460, top: 230, width: 1000, height: 620, ...col, justifyContent: "center", transform: `translateZ(90px) translateY(${-24 * f}px)`}}>
+        <div style={{transform: `scale(${(1 + (1 - k13) * 3.2) * (1 - 0.2 * f) * (1 + 0.05 * pul)})`, opacity: pr(s, T, T + 0.1), filter: `blur(${(1 - k13) * 14}px) drop-shadow(0 0 ${60 + 80 * g + 60 * pul}px rgba(255,122,40,.8))`, fontSize: 430, fontWeight: 900, letterSpacing: "-0.065em", lineHeight: 0.92, padding: "0 40px"}}><span style={{...metal(), paddingRight: 28}}>13</span></div>
+        <div style={{position: "relative", width: 1000, height: 150, marginTop: 6 - 40 * f}}>
+          <div style={{position: "absolute", inset: 0, ...col, opacity: pr(s, T + 0.16, T + 0.5) * (1 - f), transform: `translateY(${(1 - pr(s, T + 0.16, T + 0.6)) * 34 - 20 * f}px)`, textAlign: "center"}}><div style={{fontSize: 76, fontWeight: 850 as any, letterSpacing: "-0.04em", lineHeight: 1, color: "#fff"}}>agentes</div><div style={{fontSize: 44, fontWeight: 600, letterSpacing: "-0.02em", color: "#FFC79B", marginTop: 10}}>de inteligencia artificial</div></div>
+          {frase ? <div style={{position: "absolute", inset: 0, ...col, opacity: f, transform: `translateY(${(1 - f) * 30}px)`, textAlign: "center", whiteSpace: "nowrap"}}><div style={{fontSize: 56, fontWeight: 750 as any, letterSpacing: "-0.035em", lineHeight: 1.05, color: "#fff"}}>{frase.a}</div><div style={{fontSize: 92, fontWeight: 900, letterSpacing: "-0.045em", lineHeight: 1.12, opacity: fb, filter: `blur(${(1 - fb) * 10}px)`, transform: `translateY(${(1 - fb) * 20}px)`, padding: "0 20px"}}><span style={metal("linear-gradient(180deg,#FFD9B5,#FF8A3C 75%)")}>{frase.b}</span></div></div> : null}</div></div>
+      {/* tarjetas */}
+      {AG.map(([I, x, cx, cy], i) => {const k = pr(s, sale(i), sale(i) + 0.75, rebote), l = pr(s, luz(i), luz(i) + 0.2), h = s >= luz(i) ? Math.exp(-(s - luz(i)) * 4.5) : 0, br = Math.max(h, pul * 0.8); const w = x.length > 14 ? 400 : 336; const fl = Math.sin((s - T) * 1.5 + i * 1.3) * 6;
+        const X = 960 + (cx - 960) * k, Y = 540 + (cy - 540) * k + fl * k;
+        return <div key={i} style={{position: "absolute", left: X - w / 2, top: Y - 54, width: w, height: 108, opacity: pr(s, sale(i), sale(i) + 0.18), transform: `translateZ(${(i % 3) * 26 + 46 * h}px) scale(${0.3 + 0.7 * k + 0.07 * h}) rotateZ(${(1 - k) * (i % 2 ? 24 : -24)}deg)`, borderRadius: 26, boxSizing: "border-box", border: `2px solid rgba(255,${Math.round(150 + 80 * br)},${Math.round(80 + 130 * br)},${0.3 + 0.7 * Math.max(l * 0.65, br)})`, background: `linear-gradient(155deg,rgba(${Math.round(58 + 120 * br)},${Math.round(30 + 50 * br)},${Math.round(14 + 14 * br)},.96),rgba(14,8,5,.96) 70%)`, boxShadow: `0 26px 60px rgba(0,0,0,.65), 0 0 ${22 * l + 70 * br}px rgba(242,106,27,${0.35 * l + 0.55 * br}), inset 0 1px 0 rgba(255,235,215,.28)`, display: "flex", alignItems: "center", gap: 18, padding: "0 18px", overflow: "hidden"}}>
+          <div style={{flex: "none", width: 70, height: 70, borderRadius: 19, display: "flex", alignItems: "center", justifyContent: "center", background: `linear-gradient(150deg,rgba(255,154,74,${0.18 + 0.82 * l}),rgba(226,89,14,${0.14 + 0.86 * l}))`, border: "1px solid rgba(255,200,150,.35)", boxShadow: "inset 0 1px 0 rgba(255,255,255,.35)"}}><I size={38} color="#fff" strokeWidth={2.2} /></div>
+          <div style={{lineHeight: 1.02, whiteSpace: "nowrap"}}><div style={{fontSize: 24, fontWeight: 700, color: "#FFAE6E", letterSpacing: "0.04em", fontVariantNumeric: "tabular-nums"}}>{String(i + 1).padStart(2, "0")}</div><div style={{fontSize: x.length > 14 ? 33 : 37, fontWeight: 750 as any, letterSpacing: "-0.03em", color: "#fff", marginTop: 3}}>{x}</div></div>
+          <div style={{position: "absolute", top: -30, bottom: -30, width: 70, left: -140 + 640 * lin(s, luz(i), luz(i) + 0.5), background: "linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent)", transform: "skewX(-20deg)"}} /></div>;})}
+    </div></div> : null}
+    <div style={{position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 50%,#fff 0%,#FFD0A0 24%,rgba(242,106,27,.6) 55%,transparent 85%)", opacity: 0.75 * (s < T ? pr(s, T - 0.1, T, (x) => x * x) : Math.exp(-(s - T) * 9)), mixBlendMode: "screen"}} />
+  </div></Escena>;};
