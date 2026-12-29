@@ -81,7 +81,7 @@ export const V1: React.FC = () => <Prov value={{v: "v1", planos, escenas, dur: d
   <Z.SemanasDia {...R("sem")} td={q("menos de un día")} />
   <Z.Listo {...R("listo")} a="Te lo arma en automático" items={[{t: q("la investigación de mercado", 105), x: "Investigación", I: L.ChartColumn}, {t: q("la marca", 106), x: "Marca", I: L.Palette}, {t: q("la tienda", 106), x: "Tienda", I: L.Store}, {t: q("los anuncios", 106), x: "Anuncios", I: L.Megaphone}, {t: q("la campaña"), x: "Campaña", I: L.Target}]} />
   <Pecho t={q("y vos solamente te")} fin={qe("encargar de publicarla") + 0.15} a={[w("y vos solamente te", "Vos solamente")]} b={[w("publicarla", "la publicás", 109, N)]} />
-  <Z.Tomas {...R("gai")} n="3" b="Genesis AI" fondo="negro" tomas={[{t: E.gai[0], src: "fr-gen", enq: [{t: 0, x: 525, y: 160, w: 1560}], marcas: [{t: q("inteligencia artificial", 112), fin: E.gai[1], tipo: "linea", x: 1002, y: 903, w: 601}]}]} />
+  <Z.Cerebro {...R("gai")} n="3" tg={q("Genesis AI", 112)} />
   <Pecho t={q("todo lo que aplico", 113)} fin={E.ment[0]} a={[w("todo lo que aplico", "Tiene cargado", 113)]} b={[w("lo que aplico", "todo lo que aplico", 113), w("en mis marcas", "en mis marcas", 113, N)]} tam={100} />
   <Z.Mentorias {...R("ment")} tn={q("55000", 117)} />
   <Z.Tomas t={E.duda[0]} fin={E.radar[0]} b="Le escribís y te contesta como un mentor" tomas={[

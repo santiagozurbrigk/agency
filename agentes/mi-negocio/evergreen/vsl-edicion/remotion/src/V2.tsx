@@ -11,7 +11,7 @@ const E: Record<string, [number, number]> = {
   meta: [q("con este testeador") - 0.05, q("te devuelvo toda")],
   pil: [q("te voy a mostrar por dentro") + 0.2, q("Lo primero") - 0.05],
   tb: [q("que se llama Test") - 0.05, q("Te buscan el producto") - 0.05], listo: [q("Te buscan el producto") - 0.05, q("para que vos solamente")], sem: [q("Es el trabajo") + 0.1, q("Después está Genesis") - 0.05],
-  gai: [q("Genesis AI", 26) - 0.1, q("Yo pagué")], ment: [q("de 55000") - 0.1, q("y todo eso más")], duda: [q("simplemente vos") - 0.05, q("el Ad", 42) - 0.05],
+  gai: [q("Después está Genesis") - 0.05, q("de 55000") - 0.1], ment: [q("de 55000") - 0.1, q("y todo eso más")], duda: [q("simplemente vos") - 0.05, q("el Ad", 42) - 0.05],
   radar: [q("el Ad", 42) - 0.05, q("que básicamente te muestra", 44)], funnel: [q("con Funnel Hacking") - 0.05, q("con qué escala")], road: [q("el Fast Roadmap") - 0.05, q("en orden para que")], camino: [q("lanzar tu propia") - 0.1, qe("largo plazo") + 0.1],
   red: [q("Laboratorios", 77.5) - 0.45, q("O sea es la red") - 0.02], marcas: [q("Tengo dos marcas"), q("y llevo más de 5")], cinco: [q("5 millones de dólares") - 0.05, qe("con e-commerce", 94) + 0.12],
   jose: [q("Por ejemplo José") + 0.35, q("O Lío") - 0.02], lio: [q("facturó 161") - 0.35, q("O también Andy") - 0.02], andi: [q("O también Andy") + 0.1, q("O también Carlitos") - 0.02], carl: [q("O también Carlitos") + 0.1, qe("un solo día", 113) + 0.1],
@@ -24,7 +24,7 @@ const lado = {ele: [q("y así elegís"), q("mirando lo que")], esc: [q("con qué
 const fijos = [...Object.values(DET).map(([t, fin]) => ({t, fin, e: "frente"})), {t: lado.ele[0], fin: lado.ele[1], e: "izq"}, {t: lado.esc[0], fin: lado.esc[1], e: "der"}, {t: lado.meses[0], fin: lado.meses[1], e: "izq"}, {t: lado.mil[0], fin: lado.mil[1], e: "der"}];
 const escenas = Object.values(E).sort((a, b) => a[0] - b[0]);
 // el plano de atrás de Funnel Hacking no se ve: se calcula con el final anterior para no mover los cambios de cámara que siguen
-const escP = escenas.map((x) => x === E.tb ? [E.tb[0], q("que te arman todo")] as [number, number] : x === E.duda ? [q("vos le escribís") - 0.1, q("básicamente como si fuera yo")] as [number, number] : x === E.funnel ? [E.funnel[0], q("absolutamente todo de cómo")] as [number, number] : x);
+const escP = escenas.map((x) => x === E.gai ? [q("Genesis AI", 26) - 0.1, q("Yo pagué")] as [number, number] : x === E.tb ? [E.tb[0], q("que te arman todo")] as [number, number] : x === E.duda ? [q("vos le escribís") - 0.1, q("básicamente como si fuera yo")] as [number, number] : x === E.funnel ? [E.funnel[0], q("absolutamente todo de cómo")] as [number, number] : x);
 const planos = armarPlanos(d.cortes, d.words as any, d.dur, fijos, escP);
 const LL = (k: string) => ({t: lado[k][0], fin: lado[k][1]});
 export const META2 = {escenas: E, det: DET, planos, lado, extra: {cta: q("Tocá el botón")}};
@@ -41,7 +41,7 @@ export const V2: React.FC = () => <Prov value={{v: "v2", planos, escenas, dur: d
   <Z.Listo {...R("listo")} a="Te arman todo" items={[{t: q("Te buscan el producto"), x: "Producto", I: L.SearchCheck}, {t: q("investigación de mercado", 17), x: "Investigación", I: L.ChartColumn}, {t: q("la marca", 18), x: "Marca", I: L.Palette}, {t: q("la tienda", 18), x: "Tienda", I: L.Store}, {t: q("los anuncios", 18), x: "Anuncios", I: L.Megaphone}, {t: q("toda la campaña"), x: "Campaña", I: L.Target}]} />
   <Pecho t={q("para que vos solamente")} fin={E.sem[0]} a={[w("para que vos solamente", "Vos solamente")]} b={[w("la publiques", "la publicás", 20, N)]} />
   <Z.SemanasDia {...R("sem")} td={q("menos de un solo")} />
-  <Z.Tomas {...R("gai")} b="Genesis AI" fondo="negro" tomas={[{t: E.gai[0], src: "fr-gen", enq: [{t: 0, x: 525, y: 160, w: 1560}], marcas: [{t: E.gai[0] + 0.5, fin: E.gai[1], tipo: "linea", x: 1002, y: 903, w: 601}]}]} />
+  <Z.Cerebro {...R("gai")} tg={q("Genesis AI", 26)} />
   <Z.Mentorias {...R("ment")} tn={q("55000")} />
   <Pecho t={q("lo que aplico")} fin={q("está cargado")} a={[w("lo que aplico", "Más todo lo que aplico")]} b={[w("en mis propias", "en mis marcas", 30, N)]} />
   <Detras t={DET.todo[0]} fin={DET.todo[1]} id="v2_todo" x={["SABE", "TODO"]} tam={270} top={100} />

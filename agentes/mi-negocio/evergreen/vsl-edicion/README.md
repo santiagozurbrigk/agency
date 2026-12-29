@@ -34,3 +34,16 @@
 - `Pilares` muestra cada herramienta con su grabación real (`p-*.mp4`). Contactos lleva un dibujo sin nombres ni datos hasta que el usuario decida.
 - `SemanasDia` es el calendario que se llena de tareas y se junta en un día.
 - `mezcla2.py` reemplaza a `mezcla.py`: música y efectos de `sonido/` (generados, parecidos a los de la referencia que pasó el usuario; no son los originales). `fxlog.mjs` y `fxlog2.mjs` listan en qué segundo aparece cada elemento. La voz y los cortes no cambiaron.
+
+## Test Builder nuevo (29/12/2026: VSL 1 v13 y VSL 2 v11)
+
+- Escena `Agentes`: nombre metálico sobre la galaxia real, el 13 que cae y las trece tarjetas que se encienden de a una.
+
+## Genesis AI en 3D (29/12/2026: VSL 1 v14 y VSL 2 v12)
+
+- Escena `Cerebro` (VSL 1 1:52, VSL 2 0:26). Reemplaza la pantalla dentro del marco.
+- El cerebro es el de la app: `cerebro.py` saca las partículas de `campus/fr-gen.mp4` (160 cuadros con transparencia
+  en `public/cerebro/`, que no se suben) y deja en `src/cerebro.json` los puntos del primer cuadro, que son los que se
+  juntan al principio. Órbitas, piso y título son gráficos. La frase de abajo es la que muestra la app.
+- No es zoom sobre la pantalla: la cámara gira alrededor. El título va en su propio espacio 3D para que no lo corte el piso.
+- Sonido (`mezcla2.py`, bloque "Genesis AI en 3D"): subida, granitos mientras se junta, golpe con el nombre y campana.

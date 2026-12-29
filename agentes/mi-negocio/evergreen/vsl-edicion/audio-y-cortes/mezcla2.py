@@ -6,6 +6,7 @@ from scipy.io import wavfile
 import os
 v=sys.argv[1]; m=json.load(open(f'rem/meta_{v.upper()}.json')); E=m['escenas']; segs=json.load(open(f'edl_{v}.json'))['segs']
 ev=[tuple(x) for x in json.load(open(f'fx_{v}.json'))]+[tuple(x) for x in json.load(open(f'foco_{v}.json')) if x[0]=='foco']
+ev=[x for x in ev if not E['gai'][0]-.02<=x[1]<E['ment'][0]-.02 or x[0]=='cont'] if v=='v2' else [x for x in ev if not E['gai'][0]-.02<=x[1]<E['gai'][1]]
 def rd(f,ch=1): 
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac',str(ch),'-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout,np.float32); return x if ch==1 else x.reshape(-1,ch).T
 raw=rd(f'raw/{v}c1.mp4'); F=int(.005*SR); vo=[]
@@ -89,6 +90,11 @@ put('subida',RI,tr-2.0,G(-14)); put('golpe',sub(1.9,44),tr,G(-9)); put('soplo',W
 for i,x in enumerate(ag): put('agente',pop(146.8*2**(esc[i]/12),i),x,G(-16),-.35+.7*i/12)
 put('campana',DI,ag[-1]+.08,G(-20))
 for x in [x for n,x in ev if n=='remate']: put('golpe',sub(1.1,50),x,G(-12)); put('campana',DI,x+.05,G(-20))
+# Genesis AI en 3D: las partículas se juntan (subida y granitos), golpe con el nombre y brillo al pasar la luz
+tg=[w[1] for w in json.load(open(f'rem/src/datos_{v}.json'))['words'] if w[0]=='Genesis' and w[1]>E['gai'][0]][0]-.03; gi=E['gai'][0]
+put('subida',RI,tg-2.0,G(-16)); put('golpe',sub(1.7,44),tg,G(-9)); put('soplo',WH[1],tg-.32,G(-14))
+for i,x in enumerate(np.linspace(gi+.05,tg-.05,14)): put('grano',pop(293.7*2**(esc[i%13]/12),i),x,G(-27+7*i/13),.45*(-1)**i)
+put('campana',DI,tg+.5,G(-21))
 # calendario: un tic por día y campanita con cada tarea lista
 td=[x for n,x in ev if n=='dia'][0]; a0=E['sem'][0]+.3; a1=td-.3
 u=np.linspace(0,1,400); me=u*u*(3-2*u); av=.35*u+.65*me

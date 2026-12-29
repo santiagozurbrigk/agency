@@ -1,4 +1,5 @@
-import React from "react";
+import React, {useLayoutEffect, useRef} from "react";
+import PUNTOS from "./cerebro.json";
 import {AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from "remotion";
 import * as L from "lucide-react";
 import {C, Contador, Escena, FUENTE, Golpe, Icono, Lado, Pantalla, Camara, type Enq, type Marca, type Pie, Clip50, Pop, Tarjeta, Titulo, lin, medio, pr, rebote, suave, useS, fmt, Barras} from "./kit";
@@ -196,3 +197,59 @@ export const Agentes: React.FC<Sec & {t13: number; n?: string; frase?: {t: numbe
     </div></div> : null}
     <div style={{position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 50%,#fff 0%,#FFD0A0 24%,rgba(242,106,27,.6) 55%,transparent 85%)", opacity: 0.75 * (s < T ? pr(s, T - 0.1, T, (x) => x * x) : Math.exp(-(s - T) * 9)), mixBlendMode: "screen"}} />
   </div></Escena>;};
+
+/* ---------- Genesis AI en 3D ---------- */
+const CW3 = 1390, CH3 = 875; // tamaño del cerebro ya recortado; su órbita real: centro 695,500 y radios 661 y 207
+/** las partículas reales del primer cuadro vienen de todos lados (con profundidad) y arman el cerebro */
+const Junta: React.FC<{t: number; fin: number; x0: number; y0: number}> = ({t, fin, x0, y0}) => {
+  const ref = useRef<HTMLCanvasElement>(null); const s = useS();
+  useLayoutEffect(() => {const g = ref.current!.getContext("2d")!; g.clearRect(0, 0, 1920, 1080); g.globalCompositeOperation = "lighter"; if (s < t || s > fin + 0.2) return;
+    const out = 1 - lin(s, fin - 0.04, fin + 0.16);
+    (PUNTOS as number[][]).forEach(([px, py, b], i) => {const r1 = az(i), r2 = az(i + 9000), r3 = az(i + 18000); const k = pr(s, t + r3 * 0.22, fin - 0.16 + r3 * 0.16, (x) => 1 - Math.pow(1 - x, 3)); const X = x0 + px - 960, Y = y0 + py - 540;
+      const an = r1 * 6.283 + (1 - k) * 2.4, R = 500 + r2 * 1500; const sx = Math.cos(an) * R, sy = Math.sin(an) * R * 0.6, z = (1 - k) * (r3 * 1500 - 850); const x = sx + (X - sx) * k, y = sy + (Y - sy) * k; const f = 1100 / (1100 + z); if (f < 0) return;
+      const l = Math.min(1, b / 170), q = 960 + x * f, w = 540 + y * f, rad = (0.9 + l * 1.5) * f * (1 + (1 - k) * 0.9); g.globalAlpha = Math.min(1, (0.3 + 0.7 * l) * (0.25 + 0.75 * k) * lin(s, t, t + 0.12) * out);
+      g.fillStyle = l > 0.55 ? "#FFF0DC" : "#FF9A4A"; g.beginPath(); g.arc(q, w, rad, 0, 6.283); g.fill();});}, [s]);
+  return <canvas ref={ref} width={1920} height={1080} style={{position: "absolute", inset: 0}} />;
+};
+export const Cerebro: React.FC<Sec & {tg: number; n?: string}> = ({t, fin, tg, n}) => {
+  const s = useS(); const {fps} = useVideoConfig(); if (s < t || s >= fin + 0.3) return null;
+  const x0 = 960 - 695, y0 = -42; const cx = 960, cy = y0 + 500; const T = tg - 0.03;
+  const cuadro = Math.max(0, Math.min(159, Math.round((s - T) * fps))); const src = staticFile(`cerebro/${String(cuadro).padStart(3, "0")}.webp`);
+  const g = s < T ? 0 : Math.exp(-(s - T) * 4.5), on = pr(s, T - 0.04, T + 0.14, (x) => x), k = pr(s, T, T + 0.6);
+  const cam = -20 * (1 - pr(s, T - 0.3, T + 1.5)) + 9 * lin(s, T, T + 2.3), cab = 7 * (1 - pr(s, t, T + 0.9)) - 2; const giroT = -46 * (1 - pr(s, T, T + 0.95)) + 7 * lin(s, T + 0.3, T + 2.4);
+  const anillo = (frente: boolean, r: number, inc: number, v: number, o: number) => {const w = r * 2; return <svg width={w} height={w} viewBox={`${-r} ${-r} ${w} ${w}`} style={{position: "absolute", left: cx - r, top: cy - r, overflow: "visible", transform: `rotateZ(${inc}deg) rotateX(71.8deg)`, clipPath: inc ? undefined : frente ? `inset(49.9% -5% -5% -5%)` : `inset(-5% -5% 49.9% -5%)`}}><circle r={r - 8} fill="none" stroke={frente ? "#FFB277" : "#C9652A"} strokeWidth={4} opacity={o} /><g transform={`rotate(${(s - t) * v})`}><circle r={r - 8} fill="none" stroke="#fff" strokeWidth={6} strokeDasharray={`${r * 0.5} ${r * 1.594}`} opacity={o * 0.85} /></g></svg>;};
+  const txt: React.CSSProperties = {position: "absolute", left: 0, right: 0, top: 0, textAlign: "center", fontSize: 212, fontWeight: 900, letterSpacing: "-0.055em", lineHeight: "240px", whiteSpace: "nowrap"};
+  return <Escena t={t} fin={fin} fondo="negro" quieta><div style={{position: "absolute", inset: 0, overflow: "hidden", background: "radial-gradient(ellipse 70% 72% at 50% 42%,#2b1206 0%,#0d0502 52%,#030201 100%)"}}>
+    <div style={{position: "absolute", left: cx - 760, top: cy - 520, width: 1520, height: 1040, background: "radial-gradient(ellipse closest-side,rgba(255,132,48,.42),rgba(196,74,14,.16) 48%,transparent)", opacity: 0.35 * lin(s, t, T) + 0.65 * on + 0.8 * g, transform: `scale(${1 + g * 0.35})`}} />
+    <div style={{position: "absolute", inset: 0, perspective: 1500, perspectiveOrigin: "50% 42%"}}><div style={{position: "absolute", inset: 0, transformStyle: "preserve-3d", transform: `translateZ(${-150 * (1 - pr(s, t, T + 1)) + 22 * (s - T)}px) rotateX(${cab}deg) rotateY(${cam}deg) scale(0.9)`, transformOrigin: "50% 26%"}}>
+      {/* piso: base de luz con ondas que se abren */}
+      <svg width={2800} height={2800} viewBox="-1400 -1400 2800 2800" style={{position: "absolute", left: cx - 1400, top: 800 - 1400, transform: "rotateX(80deg)"}}>
+        <defs><radialGradient id="piso"><stop offset="0" stopColor="#FF8A3C" stopOpacity=".75" /><stop offset=".22" stopColor="#D9550F" stopOpacity=".34" /><stop offset="1" stopColor="#000" stopOpacity="0" /></radialGradient></defs>
+        <circle r={1250} fill="url(#piso)" opacity={0.25 + 0.6 * on + 0.5 * g} />
+        {Array.from({length: 24}, (_, i) => <line key={i} x1={Math.cos(i * 0.2618) * 330} y1={Math.sin(i * 0.2618) * 330} x2={Math.cos(i * 0.2618) * 1300} y2={Math.sin(i * 0.2618) * 1300} stroke="#FF9A4A" strokeWidth={3} opacity={0.16 * on} />)}
+        {[330, 520, 760, 1040].map((r, i) => <circle key={r} r={r} fill="none" stroke="#FF9A4A" strokeWidth={i ? 3 : 7} strokeDasharray={i % 2 ? "26 18" : undefined} strokeDashoffset={(s - t) * 60} opacity={(i ? 0.34 : 0.95) * on} />)}
+        {[0, 0.14].map((d) => {const o = pr(s, T + d, T + d + 1.1); return s < T + d ? null : <circle key={d} r={330 + 1050 * o} fill="none" stroke="#FFE1BF" strokeWidth={26 * (1 - o)} opacity={(1 - o) * 0.9} />;})}</svg>
+      {/* mitad de atrás de las órbitas */}
+      <div style={{position: "absolute", inset: 0, opacity: on, transform: `translateZ(-1px) scale(${0.7 + 0.3 * k})`}}>{anillo(false, 669, 0, 70, 0.8)}{anillo(false, 760, -17, -52, 0.6)}</div>
+      {/* cerebro real de la app, en tres planos */}
+      <div style={{position: "absolute", left: x0, top: y0, width: CW3, height: CH3, opacity: on * 0.75 + g * 0.25, transform: "translateZ(-70px) scale(1.03)", filter: "blur(16px) saturate(1.5) brightness(1.7)"}}><Img src={src} style={{width: CW3, height: CH3}} /></div>
+      <Img src={src} style={{position: "absolute", left: x0, top: y0, width: CW3, height: CH3, opacity: on, filter: `brightness(${1.15 + g}) drop-shadow(0 0 5px rgba(255,140,60,.75))`}} />
+      <Img src={src} style={{position: "absolute", left: x0, top: y0, width: CW3, height: CH3, opacity: on * 0.45, transform: "translateZ(8px)", filter: "contrast(1.4)"}} />
+      <Junta t={t} fin={T + 0.02} x0={x0} y0={y0} />
+      <div style={{position: "absolute", inset: 0, opacity: on, transform: `translateZ(1px) scale(${0.7 + 0.3 * k})`}}>{anillo(true, 669, 0, 70, 0.95)}</div>
+    </div></div>
+    <div style={{position: "absolute", inset: 0, perspective: 1500, perspectiveOrigin: "50% 72%"}}>
+      {/* título con volumen: capas hacia atrás y el frente metálico */}
+      {s >= T ? <div style={{position: "absolute", left: 0, top: 712, width: 1920, height: 240, transformStyle: "preserve-3d", transform: `translateZ(${60 + 520 * (1 - k)}px) rotateX(${-14 * (1 - k)}deg) rotateY(${giroT}deg)`}}>
+        {Array.from({length: 16}, (_, i) => <div key={i} style={{...txt, transform: `translateZ(${-(16 - i) * 3.2}px)`, color: `rgb(${70 + i * 6},${24 + i * 3},${6 + i})`, opacity: pr(s, T, T + 0.12), textShadow: i ? undefined : "0 24px 60px rgba(0,0,0,.95), 0 0 90px rgba(242,106,27,.6)"}}>Genesis AI</div>)}
+        <div style={{...txt, opacity: pr(s, T, T + 0.12)}}><span style={{...metal(), padding: "0 30px"}}>Genesis AI</span></div>
+        <div style={{...txt, transform: "translateZ(3px)"}}><span style={{...metal(`linear-gradient(105deg,transparent ${-30 + 150 * lin(s, T + 0.35, T + 1.25)}%,rgba(255,255,255,.95) ${-20 + 150 * lin(s, T + 0.35, T + 1.25)}%,transparent ${-8 + 150 * lin(s, T + 0.35, T + 1.25)}%)`), padding: "0 30px"}}>Genesis AI</span></div></div> : null}
+    </div>
+    <div style={{position: "absolute", left: 0, right: 0, top: 978, textAlign: "center", fontSize: 44, fontWeight: 600, letterSpacing: "-0.015em", color: "#FFD9B8", opacity: pr(s, T + 0.45, T + 0.85), transform: `translateY(${(1 - pr(s, T + 0.45, T + 0.95)) * 26}px)`, textShadow: "0 2px 14px #000"}}>Todo el conocimiento del método, conectado a tu negocio.</div>
+    {n ? <div style={{position: "absolute", left: 96, top: 76, width: 92, height: 92, borderRadius: 46, border: "3px solid #FF9A4A", color: "#FFD9B5", fontSize: 50, fontWeight: 800, display: "flex", alignItems: "center", justifyContent: "center", opacity: pr(s, t + 0.1, t + 0.5), boxShadow: "0 0 40px rgba(242,106,27,.6), inset 0 0 20px rgba(242,106,27,.35)"}}>{n}</div> : null}
+    {/* motas cerca de la cámara */}
+    {Array.from({length: 22}, (_, i) => {const d = 5 + az(i) * 16; return <div key={i} style={{position: "absolute", left: ((az(i + 50) * 2100 + (s - t) * (20 + d * 5)) % 2100) - 90, top: az(i + 90) * 1080 - (s - t) * d * 2, width: d, height: d, borderRadius: d, background: "#FF9A4A", filter: `blur(${d * 0.28}px)`, opacity: 0.1 + 0.28 * az(i + 130)}} />;})}
+    <div style={{position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 42%,#fff 0%,#FFD0A0 22%,rgba(242,106,27,.55) 52%,transparent 82%)", opacity: 0.6 * (s < T ? pr(s, T - 0.08, T, (x) => x * x) : Math.exp(-(s - T) * 10)), mixBlendMode: "screen"}} />
+    <div style={{position: "absolute", inset: 0, background: "radial-gradient(ellipse 72% 74% at 50% 50%,transparent 58%,rgba(0,0,0,.72) 100%)"}} />
+  </div></Escena>;
+};
