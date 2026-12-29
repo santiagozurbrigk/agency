@@ -104,7 +104,7 @@ export const Persona: React.FC = () => {
 };
 /** persona recortada (secuencia de cuadros con transparencia), para que el texto quede detrás */
 export const Recorte: React.FC<{t: number; fin: number; id: string}> = ({t, fin, id}) => {
-  const {s, st} = usePlano(); const f = Math.floor(s * 25 + 1e-3);
+  const {s, st} = usePlano(); const f = Math.max(Math.ceil(t * 25 - 1e-3), Math.floor(s * 25 + 1e-3));
   if (s < t - 1e-4 || s >= fin - 1e-4) return null;
   return <AbsoluteFill style={{overflow: "hidden"}}><AbsoluteFill style={st}><Img src={staticFile(`matte/${id}/${String(f).padStart(5, "0")}.webp`)} style={{width: "100%", height: "100%"}} /></AbsoluteFill></AbsoluteFill>;
 };
@@ -194,7 +194,7 @@ export const Pantalla: React.FC<{t: number; w: number; giro?: number; et?: strin
 };
 /** carrusel en profundidad */
 export const Carrusel: React.FC<{tiempos: number[]; pantallas: React.ReactNode[]; w?: number; h?: number}> = ({tiempos, pantallas, w = 1120, h = 600}) => {
-  const s = useS(); const pos = tiempos.slice(1).reduce((a, t) => a + pr(s, t, t + 0.55), 0);
+  const s = useS(); const pos = tiempos.slice(1).reduce((a, t) => a + pr(s, t - 0.15, t + 0.7, medio), 0);
   return <div style={{position: "relative", width: w, height: h, perspective: 1600}}>{pantallas.map((x, i) => {const d = i - pos, a = Math.abs(d), sg = Math.sign(d); const X = sg * Math.min(a, 1) * 560 + sg * Math.max(0, a - 1) * 160;
     return <div key={i} style={{position: "absolute", inset: 0, zIndex: 100 - Math.round(a * 10), opacity: interpolate(a, [2.4, 3.2], [1, 0], lim), transform: `translateX(${X}px) translateZ(${-Math.min(a, 3) * 420}px) rotateY(${-Math.max(-1, Math.min(1, d)) * 48}deg)`, border: `9px solid ${C.nar}`, borderRadius: 34, overflow: "hidden", background: C.negro, boxShadow: "0 40px 80px rgba(60,25,5,.3)", display: "flex", alignItems: "center", justifyContent: "center"}}>{x}</div>;})}</div>;
 };
