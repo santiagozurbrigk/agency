@@ -72,9 +72,11 @@ Usa el disparador de respuesta a historias de ManyChat, separado del de reels, p
 
 #### Bio
 
-Escribe SUSCRIPCIONES. Lo hace: ManyChat, solo. Etiquetas: #entrada-bio.
+Escribe MRR. Lo hace: ManyChat, solo. Etiquetas: #entrada-bio.
 
-La palabra SUSCRIPCIONES vive solo en la bio. Si la usás también en un reel, la bio deja de medirse.
+La bio dice: DM "MRR" para el paso a paso. Lo primero que recibe es ese paso a paso, y en el mismo mensaje va la pregunta. La palabra MRR vive solo en la bio. Si la usás también en un reel o una historia, la bio deja de medirse.
+
+Nota: Antes la palabra era SUSCRIPCIONES. Dejala activa unas semanas en el mismo flujo, por si alguien la escribe todavía.
 
 #### YouTube
 
@@ -180,9 +182,9 @@ Nota: Si nunca tocó el primer botón, no se le puede mandar otro mensaje: Insta
 
 **Guion: Desde la bio**
 
-> Hola [NOMBRE], cómo andás? Qué bueno que escribiste. Si pusiste SUSCRIPCIONES es porque la idea ya te suena.
+> Hola [NOMBRE], cómo andás? Acá tenés el paso a paso que te prometí en la bio: [LINK DEL PASO A PASO]
 >
-> Contame para ubicarme: ya tenés una marca vendiendo o estás por arrancar?
+> Te digo por qué parte te conviene empezar. Ya tenés una marca vendiendo o estás por arrancar?
 
 **Guion: Desde YouTube**
 
@@ -1265,7 +1267,7 @@ Nota: Si compra el de 78 sin cancelar el de 49, paga los dos: USD 127. El setter
 
 **Guion: Ofrecer el cambio**
 
-> Por lo que me venís preguntando te conviene el plan completo. Suma la IA que te responde en el momento con lo que Manu aplica en sus marcas, y ves qué anuncios están escalando afuera para elegir el próximo.
+> Por lo que me venís preguntando te conviene el plan completo. Suma la IA que te responde en el momento con lo que aplico en mis marcas, y ves qué anuncios están escalando afuera para elegir el próximo.
 >
 > Son 78 en lugar de 49. Querés que te pase cómo hacerlo?
 
@@ -1303,7 +1305,7 @@ Nota: Las condiciones escritas de la garantía todavía no están. Hasta que est
 
 - #entrada-reel: Comentó la palabra de un reel
 - #entrada-historia: Respondió una historia
-- #entrada-bio: Escribió SUSCRIPCIONES
+- #entrada-bio: Escribió MRR
 - #entrada-yt: Llegó con un código YT-
 - #entrada-anuncio: Escribió por un anuncio de la app
 - #entrada-seguidor: Contestó la bienvenida a nuevos seguidores
@@ -1349,7 +1351,7 @@ Nota: Las condiciones escritas de la garantía todavía no están. Hasta que est
 - entry_channel: ig_reel, ig_historia, ig_bio, ig_seguidor, youtube o anuncio (ManyChat)
 - entry_content_id: Qué reel o video: yt-herbora, reel-oferta (ManyChat)
 - entry_keyword: La palabra que escribió (ManyChat)
-- vende_hoy: Sí o no (Setter)
+- vende_hoy: Sí o no, según el botón que tocó (ManyChat)
 - perfil: Breakeven, tratamiento, importador o arranca (Setter)
 - ya_probo: Si arranca: ya probó vender o es lo primero (Setter)
 - para_cuando: Ahora o más adelante (Setter)

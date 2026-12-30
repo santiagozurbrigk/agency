@@ -1,0 +1,98 @@
+Sos mi asistente para configurar ManyChat. Usá el navegador de mi computadora, donde ya tengo la sesión abierta. La cuenta de Instagram es @manudomzz.
+
+Te adjunto proceso-setteo-para-ia.md, con el proceso completo y los guiones. Si algo de ese archivo no coincide con este mensaje, vale este mensaje.
+
+REGLAS
+- Antes de tocar nada, recorré las automatizaciones y pasame una lista: nombre, disparador, si está activa y qué manda. Esperá mi OK.
+- Antes de editar un flujo que ya existe, duplicalo y dejá la copia apagada, con "COPIA" en el nombre.
+- Trabajá en borrador. Antes de publicar o activar cada cambio, mostrame cómo quedó y esperá mi OK.
+- No borres flujos, etiquetas, campos ni contactos.
+- No le escribas a ninguna persona real ni mandes envíos masivos.
+- No toques plan, pagos, usuarios ni conexiones de la cuenta.
+- Si te pide contraseña, código o clave, frená y avisame. Los cargo yo.
+- Copiá los textos tal cual, sin emojis ni signos de apertura de pregunta. [NOMBRE] es la variable del primer nombre.
+- Si algo no existe o se llama distinto, decímelo. No inventes un reemplazo.
+
+DATO QUE TENGO QUE DARTE
+- Link del paso a paso de la bio: [PEGAR LINK]
+Si no está completo, pedímelo antes de armar el cambio 2.
+
+CAMBIO 1. ETIQUETAS Y CAMPOS
+Creá solo los que falten, con el nombre exacto y sin #.
+Etiquetas: entrada-reel, entrada-historia, entrada-bio, entrada-yt, entrada-anuncio, entrada-seguidor, recurso-enviado, respondio-calificacion, sin-origen, pendiente-setter, calificado, pasa-a-manu, low-ticket, no-calificado, llamada-propuesta, call-agendada, reagendar, no-show, lt-link-enviado, lt-compro, lt-senal-llamada, lt-baja, call-realizada, cliente-os, cliente-lite, no-cerro-seguimiento, no-cerro-definitivo.
+Campos de contacto, tipo texto: entry_channel, entry_content_id, entry_keyword, vende_hoy, perfil, ya_probo, para_cuando, decide, antiguedad, canal_venta, facturacion, objetivo, margen, vuelven, papeles, previa, recompra, capital, dolor, lt_recomendado, lt_plan, fecha_call.
+
+BLOQUE COMÚN, "PREGUNTA INICIAL"
+Lo usan los cambios 2 a 6. La pregunta va siempre con dos botones:
+- Ya vendo: guarda vende_hoy = si.
+- Estoy por arrancar: guarda vende_hoy = no.
+Los dos ponen respondio-calificacion y no mandan nada más: sigue una persona. Si contesta escribiendo en vez de tocar, también tiene que quedar con respondio-calificacion. Si ese bloque no lo permite, decime qué opciones hay.
+
+CAMBIO 2. BIO, ES LO URGENTE
+La bio dice: DM "MRR" para el paso a paso. Hoy quien lo escribe no recibe nada.
+- Disparador: mensaje directo, regla "Message is", con: MRR, MRR!, MRR., "MRR", hola MRR, DM MRR, SUSCRIPCIONES.
+- Acciones: etiquetas entrada-bio y recurso-enviado, entry_channel = ig_bio, entry_keyword = MRR.
+- Mensaje, con los dos botones:
+Hola [NOMBRE], cómo andás? Acá tenés el paso a paso que te prometí en la bio: [LINK]
+
+Te digo por qué parte te conviene empezar. Ya tenés una marca vendiendo o estás por arrancar?
+
+CAMBIO 3. PLAYBOOK
+Es el flujo que manda "Tengo listo el playbook completo de email marketing" con el botón Pasámelo.
+- Al entrar: entrada-reel, entry_channel = ig_reel, entry_keyword = la palabra del reel, entry_content_id = el nombre del reel.
+- Al entregar el playbook: recurso-enviado.
+- El mensaje de los 30 minutos, que hoy dice "Y que onda? Avisame si pudiste verlo", se reemplaza por este, con los dos botones:
+Te digo por qué parte del playbook te conviene empezar.
+
+Ya estás vendiendo o estás por arrancar?
+
+CAMBIO 4. NUEVOS SEGUIDORES
+Es el mensaje automático que agradece por seguir la cuenta.
+- Acciones: entrada-seguidor y entry_channel = ig_seguidor, solo si la persona no tiene otra etiqueta que empiece con entrada-.
+- Que no le salga a quien ya tiene recurso-enviado.
+- Texto nuevo, con los dos botones:
+Buenas [NOMBRE], gracias por seguirme. Te quiero mandar algo que te sirva de verdad.
+
+Ya estás vendiendo o estás por arrancar?
+
+CAMBIO 5. LOS DEMÁS REELS
+En cada flujo de reel activo:
+- Las mismas etiquetas y campos del cambio 3.
+- Si la palabra solo funciona como comentario, sumala también como mensaje directo con "Message is". Alguien escribió "Creativos" por privado y no recibió nada.
+- Revisá el paso que pide seguir la cuenta: a una persona que ya la seguía no la reconoció y nunca recibió el recurso. Decime cómo está armado antes de cambiarlo.
+- Después de entregar el recurso, este mensaje con los dos botones:
+Hola [NOMBRE], cómo andás? Vi que pediste [RECURSO].
+
+Tengo varias cosas según tu caso, así que contame en qué punto estás y te mando lo que más te sirva: ya estás vendiendo algo o estás por arrancar?
+
+CAMBIO 6. HISTORIAS Y YOUTUBE
+Si ya hay flujos, completalos. Si no, creá uno para cada uno.
+- Historias: disparador de respuesta a historia con la palabra que yo te diga. Etiqueta entrada-historia, entry_channel = ig_historia. Mensaje:
+Hola [NOMBRE], cómo andás? Vi que respondiste la historia.
+
+Contame en qué punto estás así te mando algo que te sirva: ya estás vendiendo algo o estás por arrancar?
+- YouTube: mensaje directo que contiene YT-. Etiqueta entrada-yt, entry_channel = youtube, y entry_content_id = el texto que escribió la persona. Mensaje:
+Hola [NOMBRE], cómo andás? Vi que venís de un video de YouTube.
+
+Contame en qué punto estás así te mando lo que sigue: ya estás vendiendo algo o estás por arrancar?
+
+CAMBIO 7. RESPUESTAS GUARDADAS PARA EL INBOX
+Con el mismo nombre y texto que tienen en el archivo adjunto. Primero estas:
+- 3A. Link del de 49 y 3B. Link del de 78. Si se puede, que al usarlas pongan lt-link-enviado y guarden lt_recomendado en 49 o en 78. En el link, [PALABRA] es el campo entry_keyword y [ID DE CONTACTO] es el ID de contacto de ManyChat.
+- Los guiones de los pasos 2 a 5 de la etapa 3 y la etapa 5.
+- Las objeciones y los seguimientos.
+Mostrame las primeras cinco antes de seguir con el resto.
+
+CAMBIO 8. FILTROS DEL INBOX
+- Contestar ahora: tiene respondio-calificacion y no tiene calificado, low-ticket, no-calificado, pasa-a-manu ni pendiente-setter.
+- Retomar: tiene pendiente-setter o llamada-propuesta.
+- App sin comprar: tiene lt-link-enviado y no tiene lt-compro.
+- Proponer llamada: tiene lt-senal-llamada.
+
+NO HAGAS
+- La conexión con la plataforma (solicitud externa). Lleva una clave y la cargo yo.
+
+AL TERMINAR CADA CAMBIO
+Decime qué quedó publicado, qué quedó en borrador y qué tengo que probar yo desde otra cuenta. Al final, pasame una lista de lo hecho y lo pendiente.
+
+Empezá recorriendo las automatizaciones y mostrame la lista.
