@@ -13,29 +13,82 @@ REGLAS
 - Copiá los textos tal cual, sin emojis ni signos de apertura de pregunta. [NOMBRE] es la variable del primer nombre.
 - Si algo no existe o se llama distinto, decímelo. No inventes un reemplazo.
 
-DATO QUE TENGO QUE DARTE
-- Link del paso a paso de la bio: [PEGAR LINK]
-Si no está completo, pedímelo antes de armar el cambio 2.
-
 CAMBIO 1. ETIQUETAS Y CAMPOS
 Creá solo los que falten, con el nombre exacto y sin #.
 Etiquetas: entrada-reel, entrada-historia, entrada-bio, entrada-yt, entrada-anuncio, entrada-seguidor, recurso-enviado, respondio-calificacion, sin-origen, pendiente-setter, calificado, pasa-a-manu, low-ticket, no-calificado, llamada-propuesta, call-agendada, reagendar, no-show, lt-link-enviado, lt-compro, lt-senal-llamada, lt-baja, call-realizada, cliente-os, cliente-lite, no-cerro-seguimiento, no-cerro-definitivo.
 Campos de contacto, tipo texto: entry_channel, entry_content_id, entry_keyword, vende_hoy, perfil, ya_probo, para_cuando, decide, antiguedad, canal_venta, facturacion, objetivo, margen, vuelven, papeles, previa, recompra, capital, dolor, lt_recomendado, lt_plan, fecha_call.
 
 BLOQUE COMÚN, "PREGUNTA INICIAL"
-Lo usan los cambios 2 a 6. La pregunta va siempre con dos botones:
+Lo usan los cambios 3 a 6. El 2 tiene sus propias preguntas. La pregunta va siempre con dos botones:
 - Ya vendo: guarda vende_hoy = si.
 - Estoy por arrancar: guarda vende_hoy = no.
 Los dos ponen respondio-calificacion y no mandan nada más: sigue una persona. Si contesta escribiendo en vez de tocar, también tiene que quedar con respondio-calificacion. Si ese bloque no lo permite, decime qué opciones hay.
 
 CAMBIO 2. BIO, ES LO URGENTE
-La bio dice: DM "MRR" para el paso a paso. Hoy quien lo escribe no recibe nada.
+La bio dice: DM "MRR" para el paso a paso. Hoy quien lo escribe no recibe nada. Primero contesta tres preguntas y recién ahí recibe el recurso, según lo que contó.
 - Disparador: mensaje directo, regla "Message is", con: MRR, MRR!, MRR., "MRR", hola MRR, DM MRR, SUSCRIPCIONES.
-- Acciones: etiquetas entrada-bio y recurso-enviado, entry_channel = ig_bio, entry_keyword = MRR.
-- Mensaje, con los dos botones:
-Hola [NOMBRE], cómo andás? Acá tenés el paso a paso que te prometí en la bio: [LINK]
+- Al entrar: etiqueta entrada-bio, entry_channel = ig_bio, entry_keyword = MRR.
 
-Te digo por qué parte te conviene empezar. Ya tenés una marca vendiendo o estás por arrancar?
+Pregunta 1. Botones: Ya vendo (vende_hoy = si, sigue en 2A) y Estoy por arrancar (vende_hoy = no, sigue en 2B).
+Buenas [NOMBRE], cómo andás? Te paso el paso a paso. Son tres preguntas rápidas, así te mando el que te sirve a vos.
+
+Ya tenés una marca vendiendo o estás por arrancar?
+
+Pregunta 2A. Botones: No me queda margen, No vuelven a comprar, Vender más. También tiene que aceptar que escriba. Guardá la respuesta en dolor y seguí en 3A.
+Buenísimo. Y hoy qué es lo que más te está costando con la marca? Tocá una o contame con tus palabras.
+
+Pregunta 3A. Botones: Se vuelve a comprar (recompra = si) y Una sola compra (recompra = no).
+Última. Sin que me digas qué vendés: es algo que se termina y te vuelven a comprar, o es de una sola compra?
+
+Pregunta 2B. Botones: Ya probé (ya_probo = si) y Sería lo primero (ya_probo = no). Los dos siguen en 3B.
+Dale. Y ya probaste vender algo o esto sería lo primero?
+
+Pregunta 3B. Botones: No sé qué vender y Perder la plata. Guardá la respuesta en dolor.
+Última. Qué es lo que más te frena, no saber qué vender o perder la plata?
+
+Entregas. Sale una sola:
+
+E1. recompra = si, y dolor es No me queda margen o algo que escribió:
+Listo, este es el que te sirve: pasar tu marca a suscripción en 4 semanas, con lo que ya tenés: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+
+Tocá Recorrido y mirá primero el paso 2. Ahí se arma la oferta, que es de donde sale lo que te queda.
+
+Se ve mejor en la compu. Querés que te diga cómo lo haría en tu caso?
+
+E2. recompra = si, y dolor es No vuelven a comprar:
+Listo, este es el que te sirve: pasar tu marca a suscripción en 4 semanas, con lo que ya tenés: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+
+Tocá Recorrido y mirá primero el paso 6. Es qué hacer con alguien desde el día que te compra, para que vuelva.
+
+Se ve mejor en la compu. Querés que te diga cómo lo haría en tu caso?
+
+E3. recompra = si, y dolor es Vender más:
+Listo, este es el que te sirve: pasar tu marca a suscripción en 4 semanas, con lo que ya tenés: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+
+Tocá Recorrido y mirá primero el paso 3. Es venderle a los que ya te compraron, que es lo más barato que hay.
+
+Se ve mejor en la compu. Querés que te diga cómo lo haría en tu caso?
+
+E4. recompra = no:
+El paso a paso es para productos que se vuelven a comprar. Te lo dejo igual, así ves cómo funciona: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+
+Querés seguir con lo que vendés o sumar algo que te vuelvan a comprar todos los meses?
+
+E5. Estoy por arrancar, cualquiera sea la respuesta de 3B:
+Lo de la suscripción viene después. Primero hay que elegir un producto que la gente vuelva a comprar.
+
+Para eso te sirve esto, son las 7 preguntas que me hago antes de testear uno: https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR
+
+Ya tenés alguno en mente para pasarlo por ahí?
+
+- Con la entrega: etiquetas recurso-enviado y respondio-calificacion. Después no se manda nada más: sigue una persona.
+- No pongas respondio-calificacion antes, porque el setter escribiría mientras el flujo sigue preguntando.
+- Si contestó alguna pregunta y se cortó, a los 30 minutos poné respondio-calificacion y frená el flujo.
+- Si no contestó ninguna, a las 3 horas mandá este recordatorio, una sola vez, con los botones de la pregunta 1:
+Me falta un dato para mandarte el que te sirve.
+
+Ya tenés una marca vendiendo o estás por arrancar?
+- El link de E5 tiene que abrirse sin iniciar sesión. Probalo en una ventana de incógnito. Si pide cuenta, dejá el flujo en borrador y avisame.
 
 CAMBIO 3. PLAYBOOK
 Es el flujo que manda "Tengo listo el playbook completo de email marketing" con el botón Pasámelo.

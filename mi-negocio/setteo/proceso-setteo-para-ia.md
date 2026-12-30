@@ -74,7 +74,7 @@ Usa el disparador de respuesta a historias de ManyChat, separado del de reels, p
 
 Escribe MRR. Lo hace: ManyChat, solo. Etiquetas: #entrada-bio.
 
-La bio dice: DM "MRR" para el paso a paso. Lo primero que recibe es ese paso a paso, y en el mismo mensaje va la pregunta. La palabra MRR vive solo en la bio. Si la usás también en un reel o una historia, la bio deja de medirse.
+La bio dice: DM "MRR" para el paso a paso. Antes de mandarlo, ManyChat hace tres preguntas para elegir qué le sirve. La palabra MRR vive solo en la bio. Si la usás también en un reel o una historia, la bio deja de medirse.
 
 Nota: Antes la palabra era SUSCRIPCIONES. Dejala activa unas semanas en el mismo flujo, por si alguien la escribe todavía.
 
@@ -154,11 +154,99 @@ Nota: En el playbook, la mayoría se queda en el primer botón. Este texto cambi
 >
 > Ya estás vendiendo o estás por arrancar?
 
+#### Bio: pregunta antes de mandar
+
+Tres preguntas y recibe lo que le sirve. Lo hace: ManyChat, solo. Estado: Falta armar. Etiquetas: #recurso-enviado, #respondio-calificacion.
+
+Quien escribe MRR contesta tres preguntas cortas y recién ahí recibe el recurso, elegido según lo que contó. De entrada se le avisa que son tres, porque la bio le prometió el paso a paso.
+
+**Botones de cada pregunta**
+
+- Apertura: Ya vendo / Estoy por arrancar.
+- Qué le cuesta: No me queda margen / No vuelven a comprar / Vender más. También puede escribirlo.
+- Recompra: Se vuelve a comprar / Una sola compra.
+- Si ya probó: Ya probé / Sería lo primero.
+- Qué lo frena: No sé qué vender / Perder la plata.
+
+**Qué hace el setter después**
+
+- Entra cuando ya recibió el recurso, con las respuestas guardadas en la ficha. No repite ninguna de esas preguntas.
+- Si ya vende, sigue en el paso 3. Si está por arrancar, sigue con la plata para la prueba.
+- Si se cortó en la mitad, a los 30 minutos le aparece igual en su filtro.
+
+Nota: #respondio-calificacion va al final, junto con el recurso. Si se pone antes, el setter y ManyChat contestan a la vez.
+
+**Guion: 1. Apertura**
+
+> Buenas [NOMBRE], cómo andás? Te paso el paso a paso. Son tres preguntas rápidas, así te mando el que te sirve a vos.
+>
+> Ya tenés una marca vendiendo o estás por arrancar?
+
+**Guion: 2. Si ya vende: qué le cuesta**
+
+> Buenísimo. Y hoy qué es lo que más te está costando con la marca? Tocá una o contame con tus palabras.
+
+**Guion: 3. Si ya vende: recompra**
+
+> Última. Sin que me digas qué vendés: es algo que se termina y te vuelven a comprar, o es de una sola compra?
+
+**Guion: Entrega: no le queda margen, o escribió otra cosa**
+
+> Listo, este es el que te sirve: pasar tu marca a suscripción en 4 semanas, con lo que ya tenés: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+>
+> Tocá Recorrido y mirá primero el paso 2. Ahí se arma la oferta, que es de donde sale lo que te queda.
+>
+> Se ve mejor en la compu. Querés que te diga cómo lo haría en tu caso?
+
+**Guion: Entrega: no le vuelven a comprar**
+
+> Listo, este es el que te sirve: pasar tu marca a suscripción en 4 semanas, con lo que ya tenés: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+>
+> Tocá Recorrido y mirá primero el paso 6. Es qué hacer con alguien desde el día que te compra, para que vuelva.
+>
+> Se ve mejor en la compu. Querés que te diga cómo lo haría en tu caso?
+
+**Guion: Entrega: quiere vender más**
+
+> Listo, este es el que te sirve: pasar tu marca a suscripción en 4 semanas, con lo que ya tenés: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+>
+> Tocá Recorrido y mirá primero el paso 3. Es venderle a los que ya te compraron, que es lo más barato que hay.
+>
+> Se ve mejor en la compu. Querés que te diga cómo lo haría en tu caso?
+
+**Guion: Entrega: es de una sola compra**
+
+> El paso a paso es para productos que se vuelven a comprar. Te lo dejo igual, así ves cómo funciona: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+>
+> Querés seguir con lo que vendés o sumar algo que te vuelvan a comprar todos los meses?
+
+**Guion: 2. Si está por arrancar: si ya probó**
+
+> Dale. Y ya probaste vender algo o esto sería lo primero?
+
+**Guion: 3. Si está por arrancar: qué lo frena**
+
+> Última. Qué es lo que más te frena, no saber qué vender o perder la plata?
+
+**Guion: Entrega: está por arrancar**
+
+> Lo de la suscripción viene después. Primero hay que elegir un producto que la gente vuelva a comprar.
+>
+> Para eso te sirve esto, son las 7 preguntas que me hago antes de testear uno: https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR
+>
+> Ya tenés alguno en mente para pasarlo por ahí?
+
+**Guion: Recordatorio a las 3 horas, uno solo**
+
+> Me falta un dato para mandarte el que te sirve.
+>
+> Ya tenés una marca vendiendo o estás por arrancar?
+
 #### Paso 1: abre según por dónde entró
 
 Y pregunta si ya vende o está por arrancar. Lo hace: ManyChat, solo. Etiquetas: #respondio-calificacion.
 
-Cada entrada tiene su propio mensaje, porque no llega igual quien comentó un reel que quien ya vio un video entero. La pregunta del final es la misma: separa a los que ya venden de los que todavía no.
+Cada entrada tiene su propio mensaje, porque no llega igual quien comentó un reel que quien ya vio un video entero. El de la bio está aparte, en la tarjeta de MRR. La pregunta del final es la misma: separa a los que ya venden de los que todavía no.
 
 - Todos van con dos botones: Ya vendo y Estoy por arrancar. Tocar es más fácil que escribir.
 - Cuando contesta el del playbook, el setter cumple: le dice la parte exacta según su caso.
@@ -179,12 +267,6 @@ Nota: Si nunca tocó el primer botón, no se le puede mandar otro mensaje: Insta
 > Hola [NOMBRE], cómo andás? Vi que respondiste la historia de [TEMA].
 >
 > Contame en qué punto estás así te mando algo que te sirva: ya estás vendiendo algo o estás por arrancar?
-
-**Guion: Desde la bio**
-
-> Hola [NOMBRE], cómo andás? Acá tenés el paso a paso que te prometí en la bio: [LINK DEL PASO A PASO]
->
-> Te digo por qué parte te conviene empezar. Ya tenés una marca vendiendo o estás por arrancar?
 
 **Guion: Desde YouTube**
 
@@ -1353,7 +1435,7 @@ Nota: Las condiciones escritas de la garantía todavía no están. Hasta que est
 - entry_keyword: La palabra que escribió (ManyChat)
 - vende_hoy: Sí o no, según el botón que tocó (ManyChat)
 - perfil: Breakeven, tratamiento, importador o arranca (Setter)
-- ya_probo: Si arranca: ya probó vender o es lo primero (Setter)
+- ya_probo: Si arranca: ya probó vender o es lo primero (ManyChat o setter)
 - para_cuando: Ahora o más adelante (Setter)
 - decide: La persona sola o con alguien más (Setter)
 - antiguedad: Hace cuánto vende (Setter)
@@ -1364,9 +1446,9 @@ Nota: Las condiciones escritas de la garantía todavía no están. Hasta que est
 - vuelven: Cuántos volvieron a comprar (Setter)
 - papeles: Si factura y si el producto lleva registro (Setter)
 - previa: Con llamada corta o sin llamada (Setter)
-- recompra: Vuelve a comprar, o una sola vez (Setter)
+- recompra: Vuelve a comprar, o una sola vez (ManyChat o setter)
 - capital: Menos de 2.000, 2.000 a 5.000, 5.000 o más (Setter)
-- dolor: Lo que más le pesa, textual (Setter)
+- dolor: Lo que más le pesa, textual (ManyChat o setter)
 - lt_recomendado: 49 o 78, el que le recomendaste (ManyChat)
 - lt_plan: 49 o 78, el que paga hoy (Setter)
 - fecha_call: Día y hora (Setter)
