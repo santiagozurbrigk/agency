@@ -9,10 +9,10 @@ Dos caminos que terminan en la misma llamada. Quien ya vende y tiene capital age
 ## Los 6 pasos del setteo
 
 - **1. Apertura** (Etapa 2): Contesta y dice si ya vende, está testeando o arranca de cero
-- **2. Descubrir** (Etapa 3): Sabés su perfil: breakeven, tratamiento, importador o arranca
-- **3. Consecuencia, urgencia y destino** (Etapa 3): Dice por qué lo quiere ahora, qué busca y con qué cuenta. Ya sabés si va a llamada o a la app
-- **4. Solución** (Etapa 5): Se reconoce en un caso y se lleva un consejo útil
-- **5. Propuesta y agenda** (Etapa 5): Dice que sí y elige entre dos días
+- **2. Descubrir** (Etapa 3): Dijo a dónde quiere llegar y qué lo frena
+- **3. Consecuencia y caso** (Etapa 3): Se reconoce en un caso y dice que quiere algo así
+- **4. Urgencia y destino** (Etapa 3): Dice por qué lo quiere ahora, qué busca y con qué cuenta. Ya sabés si va a llamada o a la app
+- **5. Propuesta y agenda** (Etapa 5): Escucha el audio, elige mañana o pasado y avisa que agendó
 - **6. Previa** (Etapa 6): Llega habiendo visto los recursos, y el closer sabe cuáles
 
 ## Qué hay que averiguar
@@ -20,12 +20,13 @@ Dos caminos que terminan en la misma llamada. Quien ya vende y tiene capital age
 | Pregunta | Para qué | Dónde se hace |
 |---|---|---|
 | Si ya vende, está testeando o arranca de cero | Elegir el camino | Chat, paso 1 |
-| Qué es lo que más le cuesta | Con esa frase abre el closer | Chat, paso 2 |
-| Si se termina y le vuelven a comprar | Si la suscripción aplica | Chat, paso 2 |
-| Para cuándo lo quiere | No agendar a quien solo está mirando | Chat, paso 3 |
-| Por qué lo quiere ahora | Su urgencia: vuelve en la propuesta y en el día 6 | Chat, paso 3 |
-| Qué busca: herramienta, guía o armarlo juntos | Elegir entre app, Lite y OS | Chat, paso 3 |
-| Capital, con tres rangos | Elegir entre llamada y app, y entre Lite y OS | Chat, paso 3 |
+| A dónde quiere llegar | Abre la charla | Chat, paso 2 |
+| Qué es lo que más lo frena | Con esa frase abre el closer | Chat, paso 3 |
+| Si se termina y le vuelven a comprar | Si la suscripción aplica | Chat, paso 6 |
+| Para cuándo lo quiere | No agendar a quien solo está mirando | Chat, paso 6 |
+| Por qué lo quiere ahora | Su urgencia: vuelve en la propuesta y en el día 6 | Chat, paso 6 |
+| Qué busca: herramienta, guía o armarlo juntos | Elegir entre app, Lite y OS | Chat, paso 6 |
+| Capital, con tres rangos | Elegir entre llamada y app, y entre Lite y OS | Chat, paso 6 |
 | Cómo le va con los testeos y qué lo traba | Entender por qué no vende | Chat, si testea |
 | Quién decide | Que estén todos en la llamada | Chat, ya agendada |
 | Cuánto factura y por dónde vende | Que el closer llegue con el caso visto | Chat, ya agendada |
@@ -43,6 +44,9 @@ Dos caminos que terminan en la misma llamada. Quien ya vende y tiene capital age
 
 ## Lo que no se dice nunca
 
+- **Se están agendando un montón, o vi que agendó alguien con tu nombre**: Si no pasó, no se dice. Se pregunta si pudo agendar
+- **No tengo setter, contesto yo**: No se le miente a quien está por pagar. Manu le manda un audio
+- **A qué te dedicás y cuál es tu objetivo?**: Son dos preguntas juntas. Va una sola
 - **Quedan pocos lugares, es solo por hoy, sube el precio**: La urgencia es la de la persona. No la creamos nosotros
 - **El equipo de Manu, o Manu dice**: Por Instagram habla Manu, en primera persona. El setter se presenta recién por WhatsApp
 - **Te ofrezco**: Suena a vendedor y corta la charla
@@ -343,7 +347,7 @@ Por Instagram la persona habla con Manu: todo va en primera persona y nunca se n
 
 **Cómo se conversa**
 
-- Escribí como en la Charla modelo: mensajes de una línea, de a dos o tres.
+- Seguí La estructura del setteo, en la próxima tarjeta.
 - Una sola pregunta por vez.
 - Reacciona a lo que contestó antes de preguntar lo siguiente.
 - Cada mensaje termina en una pregunta o en una propuesta.
@@ -383,90 +387,104 @@ Nota: Pasados los 20 minutos la respuesta cae fuerte. Entre el primer mensaje y 
 >
 > Vos ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
-#### Charla modelo
+#### La estructura del setteo
 
-Así suena Manu cuando escribe. Lo hace: Setter.
+Ocho pasos, del saludo al calendario. Lo hace: Setter. Etiquetas: #pendiente-setter.
 
-Sale de una charla real de Manu, que pasó de la palabra MRR al sí de la llamada en 14 minutos. Es el tono y el orden para copiar. Los demás guiones son para cuando la charla se va por otro lado.
+Es la estructura del setter que agendaba, con el tono de Manu. Se sigue en este orden. Las demás tarjetas son el detalle de cada paso, para cuando la charla se va por otro lado.
 
-**Por qué funciona**
+**Cómo se usa**
 
-- Mensajes de una línea, de a dos o tres seguidos. Cada renglón separado del guion se manda como un mensaje aparte.
-- Primero reacciona con una palabra (Entiendo, Okey, Excelentee) y después pregunta.
-- No manda la lista de funciones ni explica el método.
-- Pregunta qué le llamó la atención: la persona dice sola por qué confía, y recién ahí se propone.
+- Cada renglón separado es un mensaje aparte. De a dos o tres, y se espera.
+- Una sola pregunta por vez. El objetivo solo lo contestaron 4 de 4. Cuando iba en el mismo mensaje con otra pregunta, 2 de 5.
+- Lo que ya contó no se vuelve a preguntar. Si viene de MRR ya dijo en qué está y qué lo frena: se arranca en el paso 2 y se saltea el 3.
+- Si contesta cortito, antes del caso va: Y que fue lo que te llamo la atencion de mi?
+- Recompra y qué busca se preguntan en el paso 6, solo si no salieron antes. Con quien está testeando, qué busca va siempre.
 
-**Qué le sumamos**
+**Lo que le sumamos**
 
-- El paso 7: en esa charla no se preguntó para cuándo lo quiere.
-- La plata, antes de proponer. Si va a llamada, el capital con tres rangos. Si arranca de cero, la plata para la prueba.
-- El link del calendario listo para mandarlo apenas dice que sí.
+- El paso 6. Antes se agendaba sin saber para cuándo lo querían ni con cuánta plata contaban, y eso aparecía después.
+- El destino. Quien arranca de cero hace los mismos pasos, y el audio lo lleva a la app.
 
-Nota: Se copia el estilo, no la frase exacta: si la persona no habló de miedo, no se le habla de miedo.
+Nota: Desde el paso 7 no se suelta la charla: en tres de las cuatro que confirmaron la agenda, entre el audio y el calendario pasó menos de media hora.
 
-**Guion: 1. Saluda y espera**
+**Guion: 1. Saluda por el nombre y lo ubica**
 
-> [NOMBRE] queridoo
+> [NOMBRE], como andas?
 >
-> Como va
+> Contame, ya tenes una marca o estas arrancando de cero, como venis?
 
-**Guion: 2. Lo ubica**
+**Guion: 2. A dónde quiere llegar**
 
-> Excelentee
+> Ahh miraa
 >
-> Ya venis haciendo algo de ecom? o todavia 0
+> Y a donde te gustaria llegar con tu marca?
+
+**Guion: 2. Si arranca de cero**
+
+> Ahh miraa
+>
+> Y que te gustaria lograr con tu ecom?
 
 **Guion: 3. Qué lo frena**
 
-> Entiendo
+> Buenisimo, si haces bien las cosas es recontra posible
 >
-> Que es lo que te frena?
+> Y hoy que es lo que mas te esta frenando para llegar ahi?
 
-**Guion: 4. Le da la razón y lo mueve**
+**Guion: 4. Le contesta lo que contó**
 
-> Yy, siempre esta el miedo
+> Uff, te entiendo
 >
-> Pero es lo que te tiene que mover para poder arrancar
-
-**Guion: 5. Le muestra dónde queda si sigue igual**
-
-> Mira, lo que veo yo por lo que me contas es que si seguis frenandote por [LO QUE LO FRENA] vas a seguir siempre en el mismo lugar
+> Eso le pasa a la mayoria, y pasa por [LA CAUSA, EN UNA FRASE]
 >
-> Obvio que te entiendo, nos pasa a todos
+> Si lo dejas asi vas a seguir en el mismo lugar
+
+**Guion: 5. Le cuenta un caso parecido**
+
+> Mira, te cuento un caso que arranco igual que vos
 >
-> Pero es la barrera a romper
-
-**Guion: 6. Que diga por qué Manu**
-
-> Y que fue lo que te llamo la atencion de mi?
-
-**Guion: 7. Para cuándo**
-
-> Perfecto, bien ahi que notes eso
+> [DONDE ESTABA]
 >
-> Y para cuando te gustaria tenerlo andando?
-
-**Guion: 8. Propone la llamada, si califica**
-
-> Te re banco la actitud
+> [QUE HICIMOS]
 >
-> Si queres podes tener una llamada con mi mano derecha, se llama [CLOSER], asi le preguntas todo lo que quieras sobre Genesis y como laburamos
-
-**Guion: 8. Propone la app, si arranca de cero**
-
-> Te re banco la actitud
+> [DONDE ESTA HOY, CON LA CAPTURA]
 >
-> Mira, para donde estas hoy yo arrancaria por la app. Tiene 13 agentes de IA que te arman la prueba, asi ves si el producto vende antes de ponerle mas plata
->
-> Hay un plan de 49 y uno de 78 dolares cada 4 semanas, lo cancelas cuando quieras
->
-> Por lo que me contaste a vos te sirve el de [49 o 78], te paso el link?
+> Te gustaria que veamos como armar algo asi para tu caso?
 
-#### Paso 2: descubre, si ya vende
+**Guion: 6. Para cuándo**
+
+> Buenisimo
+>
+> Y esto lo queres resolver ahora o lo estas mirando para mas adelante?
+
+**Guion: 6. Con cuánto cuenta, si puede ir a llamada**
+
+> Ultima y te digo que haria yo
+>
+> Contando producto, anuncios y ayuda, hoy estas por debajo de 2.000 dolares, entre 2.000 y 5.000, o arriba de 5.000?
+
+**Guion: 7. Pide permiso para el audio**
+
+> Dale, entonces hay trabajo para hacer
+>
+> Tenes 5 minutos? asi te mando un audio de como podemos avanzar en tu caso
+
+**Guion: 8. Va a llamada: apenas sale el audio**
+
+> Te queda mejor mañana o pasado?
+
+**Guion: 8. Va a la app: apenas sale el audio**
+
+> A vos te sirve el de [49 o 78], porque me contaste que [SUS PALABRAS]
+>
+> Te paso el link y arrancas?
+
+#### Pasos 2 y 3, si ya vende
 
 Qué le cuesta y si se recompra. Lo hace: Setter.
 
-Primero lo que le pesa, después el resto. No hace falta saber cuánto factura ni a cuánto quiere llegar para que cuente su problema. Nunca se pregunta qué producto vende: tienen miedo de que se lo copien.
+Primero a dónde quiere llegar, después lo que se lo frena. No hace falta saber cuánto factura. Nunca se pregunta qué producto vende: tienen miedo de que se lo copien.
 
 **Con esto ya sabés qué perfil es**
 
@@ -476,11 +494,17 @@ Primero lo que le pesa, después el resto. No hace falta saber cuánto factura n
 
 Nota: Si ya contó algo sin que se lo pregunten, esa pregunta se saltea. Anotá textual lo que le pesa: el closer abre la llamada con esa frase.
 
+**Guion: A dónde quiere llegar**
+
+> Ahh miraa
+>
+> Y a donde te gustaria llegar con tu marca?
+
 **Guion: Lo que más le pesa**
 
-> Buenisimo
+> Buenisimo, si haces bien las cosas es recontra posible
 >
-> Y hoy que es lo que mas te esta costando con la marca?
+> Y hoy que es lo que mas te esta frenando para llegar ahi?
 
 **Guion: Si contesta algo general, como vender más**
 
@@ -506,7 +530,7 @@ Nota: Si ya contó algo sin que se lo pregunten, esa pregunta se saltea. Anotá 
 
 > Qué fue lo que te faltó esa vez?
 
-#### Paso 2: si contestó corto
+#### Paso 3: si contestó corto
 
 Una sola pregunta más, la de su perfil. Lo hace: Setter.
 
@@ -562,13 +586,19 @@ Nota: Todavía no está definido qué recibe el importador dentro de OS. Hasta q
 
 > Qué te hizo pensar en cambiar?
 
-#### Paso 2: descubre, si está testeando
+#### Pasos 2 y 3, si está testeando
 
 Cómo le va, qué lo traba y si se recompra. Lo hace: Setter. Estado: Propuesta.
 
 Ya puso plata en anuncios pero todavía no vende todos los meses. Es el único de los tres que puede ir a los dos lados: a la app o a una llamada.
 
-Nota: Sigue con la consecuencia, su urgencia y la tarjeta Qué busca y con qué cuenta. Ahí se decide.
+Nota: Sigue con los pasos 4, 5 y 6. En el 6 se decide si va a llamada o a la app.
+
+**Guion: A dónde quiere llegar**
+
+> Ahh miraa
+>
+> Y a donde te gustaria llegar con esto?
 
 **Guion: Cómo le viene yendo**
 
@@ -590,14 +620,61 @@ Nota: Sigue con la consecuencia, su urgencia y la tarjeta Qué busca y con qué 
 
 > Sin que me digas qué es: lo que estás probando se termina y te lo vuelven a comprar, o es de una sola compra?
 
-#### Paso 3: le muestra lo que cuesta seguir igual
+#### Pasos 2 y 3, si arranca de cero
+
+Si ya probó, qué lo frena, su urgencia y la plata. Lo hace: Setter. Estado: Propuesta.
+
+Primero si ya probó, después qué lo frena. Antes de hablar de plata van los pasos 4 y 5 y su urgencia, que está en el 6. Con eso se le recomienda el plan. Quien arranca de cero va siempre a la app, tenga la plata que tenga.
+
+- Justo o cómodo define el plan. Todavía no llega: entra en la nutrición, con destino a la app.
+- La computadora se pregunta después, cuando acepta el link.
+
+Nota: Los USD 240 son la regla de Manu, con un CPA de equilibrio de USD 20. La página no da un monto: dice que depende del producto. Por eso siempre va el "unos".
+
+**Guion: Qué quiere lograr**
+
+> Ahh miraa
+>
+> Y que te gustaria lograr con tu ecom?
+
+**Guion: Si ya probó**
+
+> Entiendo
+>
+> Y ya probaste vender algo o seria lo primero?
+
+**Guion: Si ya probó y no vendió**
+
+> Cuando lo apagaste, supiste por qué no vendió?
+
+**Guion: Si es lo primero que hace**
+
+> Okey
+>
+> Y que es lo que te frena para arrancar?
+
+**Guion: Plata para la prueba**
+
+> Te la hago derecho: probar un producto son unos 240 dolares de anuncios en 4 dias, segun el producto. Aparte van el producto, la tienda y la app
+>
+> Hoy llegas justo, llegas comodo o todavia no?
+
+**Guion: Producto, solo si no quedó claro**
+
+> Ya tenés decidido qué vender o todavía lo estás buscando? No me digas qué es, solo si ya lo elegiste.
+
+**Guion: Si dudás de que sea físico**
+
+> Es un producto físico o algo digital?
+
+#### Paso 4: le muestra lo que cuesta seguir igual
 
 Se afirma con lo que contó, no se pregunta. Lo hace: Setter.
 
 No se le pregunta si quiere cambiar. Se le muestra lo que le cuesta seguir igual, con lo que contó, y se espera a que reaccione. Va sobre lo que le queda y no sobre lo que factura: quien vende mucho y empata no siente que le falte vender.
 
 - Se usa solo lo que la persona dijo. Si no lo contó, va la última versión.
-- Cuando reacciona, sigue su urgencia, en la próxima tarjeta.
+- Cuando reacciona, sigue el caso parecido, en la próxima tarjeta.
 
 **Guion: Si contó que no le queda plata**
 
@@ -637,48 +714,59 @@ No se le pregunta si quiere cambiar. Se le muestra lo que le cuesta seguir igual
 >
 > Un año más así son doce arranques. Lo habías visto así?
 
-#### Pasos 2 y 3, si arranca de cero
+#### Paso 5: le cuenta un caso parecido
 
-Si ya probó, qué lo frena, su urgencia y la plata. Lo hace: Setter. Estado: Propuesta.
+Un caso igual, un consejo útil y una pregunta. Lo hace: Setter.
 
-Primero si ya probó, después qué lo frena. Antes de hablar de plata va su urgencia, que está en la próxima tarjeta. Con eso se le recomienda el plan. Quien arranca de cero va siempre a la app, tenga la plata que tenga.
+Va recién después de que reaccionó a la cuenta. Tres movimientos en orden: alguien que estaba igual, qué harías primero en su caso, y la pregunta que pide el sí. Con ese sí se pasa al paso que sigue.
 
-- Justo o cómodo define el plan. Todavía no llega: entra en la nutrición, con destino a la app.
-- La computadora se pregunta después, cuando acepta el link.
+Nota: Los casos de testeo y de arranque de cero todavía no están: hasta que Manu los confirme con números y captura, no se cuentan. El único caso con suscripción es el de Manu. El de los chicos copiados es real y se cuenta sin decir la marca y sin mezclarlo con suscripciones. El 40% de margen queda afuera hasta que Manu lo confirme. Del método se cuenta qué harías, nunca el paso a paso.
 
-Nota: Los USD 240 son la regla de Manu, con un CPA de equilibrio de USD 20. La página no da un monto: dice que depende del producto. Por eso siempre va el "unos".
+**Guion: Breakeven**
 
-**Guion: Si ya probó**
-
-> Entiendo
+> Te entiendo, yo estaba igual. Facturaba 60 millones por mes y cada día 1 arrancaba de cero.
 >
-> Y ya probaste vender algo o seria lo primero?
-
-**Guion: Si ya probó y no vendió**
-
-> Cuando lo apagaste, supiste por qué no vendió?
-
-**Guion: Si es lo primero que hace**
-
-> Okey
+> En mis marcas la primera venta deja muy poco. La segunda deja mucho más, porque a ese cliente ya no lo tengo que volver a pagar. Hoy tengo más de 4.000 suscriptores activos, acá en Argentina.
 >
-> Y que es lo que te frena para arrancar?
+> En tu caso lo primero que miraría es cuántos de los que ya te compraron volvieron. Esa gente ya la pagaste. Te gustaría que veamos cómo armar algo así para tu caso?
 
-**Guion: Plata para la prueba**
+**Guion: Tratamiento**
 
-> Te la hago derecho: probar un producto son unos 240 dolares de anuncios en 4 dias, segun el producto. Aparte van el producto, la tienda y la app
+> Te entiendo. Con un tratamiento, cuando la persona mejora deja de comprar, y vos tenés que salir a buscar otra.
 >
-> Hoy llegas justo, llegas comodo o todavia no?
+> Yo venía de la compra única y hoy tengo más de 4.000 suscriptores activos.
+>
+> En tu caso lo primero que miraría es qué necesita esa persona después, para mantener el resultado. Ahí está la segunda compra. Te gustaría que veamos cómo armar algo así para tu caso?
 
-**Guion: Producto, solo si no quedó claro**
+**Guion: Importador**
 
-> Ya tenés decidido qué vender o todavía lo estás buscando? No me digas qué es, solo si ya lo elegiste.
+> Te entiendo. Se termina el stock y se termina la venta, y en Mercado Libre el cliente nunca es tuyo.
+>
+> En tu caso lo primero que miraría es qué de lo que vendés la gente vuelve a necesitar. Eso puede ser una marca, el resto es vender y volver a empezar.
+>
+> Te gustaría que veamos cómo armar algo así para tu caso?
 
-**Guion: Si dudás de que sea físico**
+**Guion: Si lo que le pesa es que lo copian**
 
-> Es un producto físico o algo digital?
+> Me hacés acordar a unos chicos que llegaron igual. Tenían siete competidores pautando lo mismo y les habían copiado la página y los anuncios.
+>
+> Nos metimos en la marca y en los números con ellos, y la relanzamos.
+>
+> En tu caso lo primero que miraría es la oferta, que es lo que te pueden copiar en dos días. Te gustaría que veamos cómo armar algo así para tu caso?
 
-#### Su urgencia: por qué ahora
+**Guion: Si está testeando o arranca de cero**
+
+> Mira, te cuento un caso que arranco igual que vos
+>
+> [DONDE ESTABA: SIN MARCA, O TESTEANDO SIN SABER QUE FALLABA]
+>
+> [QUE HICIMOS, EN UNA FRASE]
+>
+> [DONDE ESTA HOY, CON LA CAPTURA]
+>
+> Te gustaria que veamos como armar algo asi para tu caso?
+
+#### Paso 6: su urgencia, por qué ahora
 
 La dice la persona, no la inventamos. Lo hace: Setter.
 
@@ -726,7 +814,7 @@ Nota: Si ya contó el motivo sin que se lo pregunten, no se vuelve a preguntar.
 
 > Buenísimo. Qué cambiaría para vos si lo lográs?
 
-#### Qué busca y con qué cuenta
+#### Paso 6: qué busca y con qué cuenta
 
 Las dos preguntas que definen el destino. Lo hace: Setter.
 
@@ -894,94 +982,86 @@ Es el low ticket, Genesis AI. La persona entra con el plan de 49 o el de 78, pru
 - Quien arranca de cero va siempre acá, aunque tenga plata para Lite.
 - Quien ya vende pero tiene menos de USD 2.000 también entra acá, hasta que junte.
 
-### 5. Solución y agenda
+### 5. Propuesta y agenda
 
-#### Paso 4: muestra que hay salida
+#### Pasos 7 y 8: propone la llamada por audio
 
-Un caso igual, un consejo útil y una pregunta. Lo hace: Setter.
+Permiso, audio, mañana o pasado, calendario. Lo hace: Setter. Estado: Propuesta. Etiquetas: #llamada-propuesta.
 
-Va recién después de que reaccionó a la cuenta. Tres movimientos en orden: alguien que estaba igual, qué harías primero en su caso, y chequear que lo sigue.
+Va seguido y sin cortes: pide permiso, manda el audio, pregunta el día en el momento y pasa el calendario apenas elige. Nunca se pregunta cuándo puede.
 
-Nota: El único caso con suscripción es el de Manu. El de los chicos copiados es real y se cuenta sin decir la marca y sin mezclarlo con suscripciones. El 40% de margen queda afuera hasta que Manu lo confirme. Del método se cuenta qué harías, nunca el paso a paso.
+**El audio**
 
-**Guion: Breakeven**
+- Lo graba Manu, porque la persona cree que habla con Manu. Se graba una sola vez, sin nombre ni datos de nadie, y sirve para todos.
+- Nombra al closer en el audio. Si no, al agendar preguntan si la llamada es con Manu.
+- La pregunta del día va pegada al audio, sin esperar a que conteste.
 
-> Te entiendo, yo estaba igual. Facturaba 60 millones por mes y cada día 1 arrancaba de cero.
+**Antes de proponer**
+
+- Ya dijo que lo quiere resolver ahora. Si lo mira para más adelante, no se agenda: entra en la nutrición.
+- Tiene USD 2.000 o más. Si no llega, el audio es el de la app.
+
+Nota: Se promete un plan, así que el closer lo tiene que dar siempre, compre o no. Tiene que haber lugares mañana y pasado, también a la noche: si el calendario está vacío se pierde la agenda.
+
+**Guion: 1. Pide permiso**
+
+> Dale, entonces hay trabajo para hacer
 >
-> En mis marcas la primera venta deja muy poco. La segunda deja mucho más, porque a ese cliente ya no lo tengo que volver a pagar. Hoy tengo más de 4.000 suscriptores activos, acá en Argentina.
+> Tenes 5 minutos? asi te mando un audio de como podemos avanzar en tu caso
+
+**Guion: 2. Audio de 20 a 30 segundos, lo graba Manu**
+
+> Mira, por lo que me venis contando lo mejor es verlo bien con tu caso, por chat se me hace imposible.
 >
-> En tu caso lo primero que miraría es cuántos de los que ya te compraron volvieron. Esa gente ya la pagaste. Ves cómo te podría servir a vos?
-
-**Guion: Tratamiento**
-
-> Te entiendo. Con un tratamiento, cuando la persona mejora deja de comprar, y vos tenés que salir a buscar otra.
+> Lo que hacemos es una sesion de diagnostico de 45 minutos. La tenes con [CLOSER], que es mi mano derecha, y yo antes le cuento de vos.
 >
-> Yo venía de la compra única y hoy tengo más de 4.000 suscriptores activos.
+> Miran donde estas hoy, que te esta frenando y que haria yo primero. Te vas con un plan si o si. Si tiene sentido trabajar juntos te cuenta como, y si no, el plan te lo llevas igual.
+
+**Guion: 3. Apenas sale el audio**
+
+> Te queda mejor mañana o pasado?
+
+**Guion: 4. Apenas elige**
+
+> Dale, aca tenes el calendario: [LINK DEL CALENDARIO]
 >
-> En tu caso lo primero que miraría es qué necesita esa persona después, para mantener el resultado. Ahí está la segunda compra. Ves cómo te podría servir a vos?
-
-**Guion: Importador**
-
-> Te entiendo. Se termina el stock y se termina la venta, y en Mercado Libre el cliente nunca es tuyo.
+> Elegi un horario que te quede comodo
 >
-> En tu caso lo primero que miraría es qué de lo que vendés la gente vuelve a necesitar. Eso puede ser una marca, el resto es vender y volver a empezar.
+> Avisame cuando agendes, asi chequeo que este todo ok
+
+**Guion: Si no puede escuchar el audio**
+
+> Si queres podes tener una sesion de diagnostico con mi mano derecha, se llama [CLOSER]
 >
-> Ves cómo te podría servir a vos?
-
-**Guion: Si lo que le pesa es que lo copian**
-
-> Me hacés acordar a unos chicos que llegaron igual. Tenían siete competidores pautando lo mismo y les habían copiado la página y los anuncios.
+> Son 45 minutos, miran tu caso y te vas con un plan si o si
 >
-> Nos metimos en la marca y en los números con ellos, y la relanzamos.
+> Te queda mejor mañana o pasado?
+
+**Guion: Si no le sirven los horarios**
+
+> Tranqui, decime que horario te queda y te libero un espacio
+
+**Guion: Cuando hay lugar**
+
+> Ahi te libere un espacio a las [HORA]
 >
-> En tu caso lo primero que miraría es la oferta, que es lo que te pueden copiar en dos días. Ves cómo te podría servir a vos?
+> Avisame cuando agendes, asi chequeo que este todo ok
 
-#### Paso 5: propone la llamada
+**Guion: Si no avisó en el día**
 
-Como un favor, con mejor y peor caso. Lo hace: Setter. Etiquetas: #llamada-propuesta.
-
-Primero el sí, después el calendario, en el momento. Si no elige, dos días concretos: nunca se pregunta cuándo puede.
-
-- Se propone cuando ya dijo por qué lo quiere resolver ahora. Si lo mira para más adelante, no se agenda: entra en la nutrición.
-- Las llamadas donde esto se descubre al final no cierran.
-
-Nota: Si es una marca más grande o desconfía, antes de proponer mandale el video de cómo funciona y charlalo.
-
-**Guion: Propuesta, si ya vende**
-
-> Me dijiste que lo queres resolver ahora porque [SU MOTIVO]
+> [NOMBRE], como va? pudiste agendar? todavia no me aparece
 >
-> Si queres podes tener una llamada con mi mano derecha, se llama [CLOSER], y miran como quedaria esto en tu marca
->
-> Son 45 minutos. En el peor de los casos te vas sabiendo que harias primero. Te parece?
+> Si no te servia ningun horario decime y te libero uno
 
-**Guion: Propuesta, si está testeando**
+**Guion: Si puede recién la semana que viene**
 
-> Te re banco la actitud
->
-> Me dijiste que lo queres resolver ahora porque [SU MOTIVO]
->
-> Si queres podes tener una llamada con mi mano derecha, se llama [CLOSER], y miran que esta fallando en tus testeos
->
-> Son 45 minutos. En el peor de los casos te vas sabiendo que corregir antes del proximo. Te parece?
-
-**Guion: Cuando dice que sí**
-
-> Dale, aca tenes su calendario: [LINK DEL CALENDARIO]
->
-> Elegi el dia que mejor te quede y avisame, asi le cuento de vos
-
-**Guion: Si no eligió en el día**
-
-> Pudiste ver el calendario?
->
-> Te queda mejor el [DÍA] o el [DÍA]?
+> Dale, sin drama. Pasame tu WhatsApp asi te lo dejo agendado. Te queda mejor el [DÍA] o el [DÍA]?
 
 **Guion: Si no eligió día, a las 48 h**
 
 > Te dejo este video, que va justo a lo que me contaste de [SUS PALABRAS]: [LINK]
 >
-> Si te hace sentido lo vemos con tus números. Te queda mejor el [DÍA] o el [DÍA]?
+> Si te hace sentido lo vemos con tu caso. Te queda mejor el [DÍA] o el [DÍA]?
 
 #### Si pone una objeción
 
@@ -1020,6 +1100,16 @@ Nota: Si no llega al capital de verdad, no se insiste con la llamada: va a la ap
 **Guion: Lo veo y te escribo**
 
 > Dale, genial. Te quedó alguna duda en particular?
+
+**Guion: Con vos tengo la llamada?**
+
+> La tenes con [CLOSER], que es mi mano derecha y sabe del tema. Ya le cuento de vos asi llega con todo el contexto
+
+**Guion: De qué es la llamada?**
+
+> Es una sesion de diagnostico, te vas con un plan concreto si o si
+>
+> Si al final tiene sentido trabajar juntos te cuenta como, y si no, igual te llevas el plan
 
 **Guion: No tengo tiempo**
 
@@ -1116,12 +1206,12 @@ Nota: La garantía de la app es otra cosa: el setter repite lo que dice la pági
 
 Con quién viene, números y WhatsApp. Lo hace: Setter. Etiquetas: #call-agendada.
 
-El setter carga la cita en el calendario de GoHighLevel y completa el campo fecha_call. Recién acá se pide el WhatsApp.
+La persona elige en el calendario y avisa. El setter revisa que la cita esté bien y completa el campo fecha_call. Si no puede agendar sola, la carga el setter. Recién acá se pide el WhatsApp.
 
 - De a una, después de que eligió el día. Contesta más fácil cuando ya sabe para qué es.
 - Si deciden entre dos, la llamada se agenda con los dos.
 
-Nota: La llamada va entre 2 y 4 días después. Menos no alcanza para que vea los recursos, más y se enfría.
+Nota: La llamada va mañana o pasado, y como mucho a 4 días. Por eso los recursos se mandan apenas agenda, así llega habiendo visto al menos uno.
 
 **Guion: Quién decide**
 
@@ -1139,7 +1229,7 @@ Nota: La llamada va entre 2 y 4 días después. Menos no alcanza para que vea lo
 
 > Pasame tu WhatsApp. Te escribe [SETTER], que trabaja conmigo, y te confirma todo por ahí.
 
-### 6. Paso 6: antes de la llamada
+### 6. Antes de la llamada
 
 #### Con llamada corta o sin llamada
 
@@ -1493,11 +1583,31 @@ Son los únicos precios que el setter da por chat.
 **Siempre cierra con un paso**
 
 - Va a la app: el link del plan que le recomendaste.
-- Va a llamada: dos días concretos.
+- Va a llamada: mañana o pasado, y el calendario.
 
 Nota: Si no quiere el de 78, se le ofrece el de 49. Al revés no se insiste: el que eligió el de 49 se lleva el de 49. El link va directo a los planes y lleva la palabra, el contacto y qué plan le recomendaste.
 
-**Guion: 1. Si arranca de cero**
+**Guion: Con la estructura: pide permiso**
+
+> Dale, entonces hay trabajo para hacer
+>
+> Tenes 5 minutos? asi te mando un audio de como arrancaria yo en tu caso
+
+**Guion: Con la estructura: audio de 20 a 30 segundos, lo graba Manu**
+
+> Mira, por lo que me venis contando, para donde estas hoy yo no arrancaria con una mentoria, arrancaria probando el producto.
+>
+> Para eso arme la app. Tiene 13 agentes de IA que te arman la prueba, asi ves si vende antes de ponerle mas plata.
+>
+> Hay un plan de 49 dolares y uno de 78 cada 4 semanas, y lo cancelas cuando quieras. Ahora te digo por aca cual te sirve a vos.
+
+**Guion: Con la estructura: apenas sale el audio**
+
+> A vos te sirve el de [49 o 78], porque me contaste que [SUS PALABRAS]
+>
+> Te paso el link y arrancas?
+
+**Guion: Por escrito, si arranca de cero**
 
 > Te re banco la actitud
 >
@@ -1507,7 +1617,7 @@ Nota: Si no quiere el de 78, se le ofrece el de 49. Al revés no se insiste: el 
 >
 > Por lo que me contaste a vos te sirve el de [49 o 78], te paso el link?
 
-**Guion: 1. Si está testeando**
+**Guion: Por escrito, si está testeando**
 
 > Mira, lo que te falta hoy es saber que fallo antes de probar otro
 >
@@ -1517,7 +1627,7 @@ Nota: Si no quiere el de 78, se le ofrece el de 49. Al revés no se insiste: el 
 >
 > Por lo que me contaste a vos te sirve el de [49 o 78], te paso el link?
 
-**Guion: 1. Si ya vende y todavía no junta para la llamada**
+**Guion: Por escrito, si ya vende y todavía no junta para la llamada**
 
 > Por lo que me contás, antes de una llamada te conviene probar anuncios nuevos sin gastar de más.
 >

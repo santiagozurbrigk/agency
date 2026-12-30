@@ -188,7 +188,8 @@ Contame en qué punto estás así te mando lo que sigue: ya tenés una marca ven
 CAMBIO 7. RESPUESTAS GUARDADAS PARA EL INBOX
 Con el mismo nombre y texto que tienen en el archivo adjunto. Primero estas:
 - 3A. Link del de 49 y 3B. Link del de 78. Si se puede, que al usarlas pongan lt-link-enviado y guarden lt_recomendado en 49 o en 78. En el link, [PALABRA] es el campo entry_keyword y [ID DE CONTACTO] es el ID de contacto de ManyChat.
-- Los guiones de los pasos 2 a 5 de la etapa 3 y la etapa 5.
+- Los ocho pasos de La estructura del setteo, con el número en el nombre. Son los que más se usan: cargalos primero.
+- Los guiones de detalle de la etapa 3 (pasos 2 a 6) y los de la etapa 5. Los que dicen audio no se cargan como texto: los graba Manu.
 - Las objeciones y la nutrición, con el día en el nombre (Día 2, Día 4, Día 6). La nutrición la manda el setter a mano: no armes una secuencia automática. El Día 14 no se carga, va por WhatsApp.
 - Los de la etapa 6 no van: son para WhatsApp y teléfono.
 Mostrame las primeras cinco antes de seguir con el resto.
