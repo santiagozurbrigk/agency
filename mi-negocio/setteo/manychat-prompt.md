@@ -21,7 +21,7 @@ Etiquetas: entrada-reel, entrada-historia, entrada-bio, entrada-yt, entrada-anun
 Campos de contacto, tipo texto: entry_channel, entry_content_id, entry_keyword, situacion, tuvo_ventas, busca, apunta_a, perfil, ya_probo, para_cuando, motivo, decide, antiguedad, canal_venta, facturacion, objetivo, margen, vuelven, papeles, previa, recompra, capital, dolor, lt_recomendado, lt_plan, fecha_call. Además, proximo_contacto, tipo fecha.
 
 BLOQUE COMÚN, "PREGUNTA INICIAL"
-Lo usan los cambios 3 a 6. El 2 tiene sus propias preguntas. La pregunta va siempre con tres botones:
+Lo usan los cambios 3, 5 y 6. El 2 tiene sus propias preguntas y el 4 queda con su mensaje de hoy. La pregunta va siempre con tres botones:
 - Ya vendo: guarda situacion = marca.
 - Estoy testeando: guarda situacion = testeando.
 - Arranco de cero: guarda situacion = cero.
@@ -32,10 +32,10 @@ La bio dice: DM "MRR" para el paso a paso. Hoy quien lo escribe no recibe nada. 
 - Disparador: mensaje directo, regla "Message is", con: MRR, MRR!, MRR., "MRR", hola MRR, DM MRR, SUSCRIPCIONES.
 - Al entrar: etiqueta entrada-bio, entry_channel = ig_bio, entry_keyword = MRR.
 
-Pregunta 1. Botones: Ya vendo (situacion = marca, sigue en 2A), Estoy testeando (situacion = testeando, sigue en 2B) y Arranco de cero (situacion = cero, sigue en 2C).
-Buenas [NOMBRE], cómo andás? Te paso el paso a paso. Son tres preguntas rápidas, así te mando el que te sirve a vos.
+Pregunta 1. Botones: Ya tengo mi ecom (situacion = marca, sigue en 2A), Estoy testeando (situacion = testeando, sigue en 2B) y Estoy de 0 (situacion = cero, sigue en 2C). El texto va así, en minúscula y sin corregir. Si escribe en vez de tocar un botón, poné respondio-calificacion y frená el flujo: sigue una persona.
+como andass? ya te paso el paso a paso, te hago 3 preguntas rapidas asi te mando el que te sirve
 
-Ya tenés una marca vendiendo, estás testeando o arrancás de cero?
+vos ya tenes tu ecom o estas de 0??
 
 Pregunta 2A. Botones: No me queda margen, No vuelven a comprar, Vender más. También tiene que aceptar que escriba. Guardá la respuesta en dolor y seguí en 3A.
 Buenísimo. Y hoy qué es lo que más te está costando con la marca? Tocá una o contame con tus palabras.
@@ -105,9 +105,9 @@ Ya tenés alguno en mente para pasarlo por ahí?
 - No pongas respondio-calificacion antes, porque el setter escribiría mientras el flujo sigue preguntando.
 - Si contestó alguna pregunta y se cortó, a los 30 minutos poné respondio-calificacion y frená el flujo.
 - Si no contestó ninguna, a las 3 horas mandá este recordatorio, una sola vez, con los botones de la pregunta 1:
-Me falta un dato para mandarte el que te sirve.
+me falta un dato para mandarte el que te sirve
 
-Ya tenés una marca vendiendo, estás testeando o arrancás de cero?
+vos ya tenes tu ecom o estas de 0??
 - El link de E5 y E6 tiene que abrirse sin iniciar sesión. Probalo en una ventana de incógnito. Si pide cuenta, dejá el flujo en borrador y avisame.
 
 CAMBIO 3. PLAYBOOK
@@ -123,10 +123,11 @@ CAMBIO 4. NUEVOS SEGUIDORES
 Es el mensaje automático que agradece por seguir la cuenta.
 - Acciones: entrada-seguidor y entry_channel = ig_seguidor, solo si la persona no tiene otra etiqueta que empiece con entrada-.
 - Que no le salga a quien ya tiene recurso-enviado.
-- Texto nuevo, con los tres botones:
-Buenas [NOMBRE], gracias por seguirme. Te quiero mandar algo que te sirva de verdad.
+- El texto no se toca y no lleva botones. Hoy salen estas dos variantes; si encontrás otras, dejalas y mostrámelas:
+como andass? gracias por el follow, te consulto vos ya tenes tu ecom o estas de 0??
 
-Hoy ya tenés una marca vendiendo, estás testeando o arrancás de cero?
+todo bien? gracias por el follow, te hago una pregunta rapida asi te doy una mano, vos ya haces ecom o estas desde 0??
+- Cuando contesta, cualquier respuesta: respondio-calificacion. Después no se manda nada más: sigue una persona.
 
 CAMBIO 5. LOS DEMÁS REELS
 En cada flujo de reel activo:

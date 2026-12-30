@@ -98,20 +98,24 @@ En la descripción y en el comentario fijado va un link distinto por video. La p
 
 #### Nuevo seguidor
 
-Mensaje automático de bienvenida. Lo hace: ManyChat, solo. Estado: Propuesta. Etiquetas: #entrada-seguidor.
+La pregunta que ya sale hoy. Lo hace: ManyChat, solo. Estado: Ya existe. Etiquetas: #entrada-seguidor.
 
-Ya sale hoy, pero sin etiqueta y sin decir para qué se pregunta. Así la persona tiene un motivo para contestar y alcanza con tocar un botón.
+Se queda como está, con sus variantes: es corta, suena a Manu y ubica a la persona de entrada. Solo falta sumarle la etiqueta.
 
-- Botones: Ya vendo, Estoy testeando y Arranco de cero.
-- Para saber si mejora, mandá mitad el de hoy y mitad este, en los mismos días. Hacen falta unas 150 personas por versión para estar seguros.
+**Qué hace el setter con la respuesta**
+
+- Está de 0: situacion en cero, sigue con los pasos 2 y 3 de quien arranca.
+- Ya tiene ecom: falta saber si vende o está testeando. Le hace la repregunta que está en Toma la conversación.
 
 Nota: A quien pidió un recurso en el mismo día no le mandes también este.
 
-**Guion: Bienvenida**
+**Guion: Variante 1**
 
-> Buenas [NOMBRE], gracias por seguirme. Te quiero mandar algo que te sirva de verdad.
->
-> Hoy ya tenés una marca vendiendo, estás testeando o arrancás de cero?
+> como andass? gracias por el follow, te consulto vos ya tenes tu ecom o estas de 0??
+
+**Guion: Variante 2**
+
+> todo bien? gracias por el follow, te hago una pregunta rapida asi te doy una mano, vos ya haces ecom o estas desde 0??
 
 #### Escribe sin palabra
 
@@ -163,11 +167,11 @@ Nota: En el playbook, la mayoría se queda en el primer botón. Este texto cambi
 
 Tres preguntas y recibe lo que le sirve. Lo hace: ManyChat, solo. Estado: Falta armar. Etiquetas: #recurso-enviado, #respondio-calificacion.
 
-Quien escribe MRR contesta tres preguntas cortas y recién ahí recibe el recurso, elegido según lo que contó. De entrada se le avisa que son tres, porque la bio le prometió el paso a paso.
+Quien escribe MRR contesta tres preguntas cortas y recién ahí recibe el recurso, elegido según lo que contó. La primera es la misma que a los seguidores nuevos. De entrada se le avisa que son tres, porque la bio le prometió el paso a paso.
 
 **Botones de cada pregunta**
 
-- Apertura: Ya vendo / Estoy testeando / Arranco de cero.
+- Apertura: Ya tengo mi ecom / Estoy testeando / Estoy de 0. Si escribe en vez de tocar, se frena el flujo y sigue el setter.
 - Cómo le va: Ya tuve ventas / Todavía nada.
 - Qué lo traba: La oferta / Los anuncios / El producto. También puede escribirlo.
 - Qué le cuesta: No me queda margen / No vuelven a comprar / Vender más. También puede escribirlo.
@@ -185,9 +189,9 @@ Nota: #respondio-calificacion va al final, junto con el recurso. Si se pone ante
 
 **Guion: 1. Apertura**
 
-> Buenas [NOMBRE], cómo andás? Te paso el paso a paso. Son tres preguntas rápidas, así te mando el que te sirve a vos.
+> como andass? ya te paso el paso a paso, te hago 3 preguntas rapidas asi te mando el que te sirve
 >
-> Ya tenés una marca vendiendo, estás testeando o arrancás de cero?
+> vos ya tenes tu ecom o estas de 0??
 
 **Guion: 2. Si ya vende: qué le cuesta**
 
@@ -259,9 +263,9 @@ Nota: #respondio-calificacion va al final, junto con el recurso. Si se pone ante
 
 **Guion: Recordatorio a las 3 horas, uno solo**
 
-> Me falta un dato para mandarte el que te sirve.
+> me falta un dato para mandarte el que te sirve
 >
-> Ya tenés una marca vendiendo, estás testeando o arrancás de cero?
+> vos ya tenes tu ecom o estas de 0??
 
 #### Paso 1: abre según por dónde entró
 
@@ -309,6 +313,8 @@ En menos de 20 minutos. Lo hace: Setter. Etiquetas: #pendiente-setter.
 
 Por Instagram la persona habla con Manu: todo va en primera persona y nunca se nombra a un equipo ni a un setter. El setter trabaja en el inbox de ManyChat, desde la cuenta de Manu. Filtra por #respondio-calificacion y agarra lo más nuevo primero. No vende ni diagnostica: abre la charla, encuentra lo que duele, muestra que hay salida y agenda.
 
+**Cómo se conversa**
+
 - Una pregunta por mensaje, corta.
 - Reacciona a lo que contestó antes de preguntar lo siguiente.
 - Cada mensaje termina en una pregunta o en una propuesta.
@@ -321,6 +327,18 @@ Por Instagram la persona habla con Manu: todo va en primera persona y nunca se n
 - Después el setter sigue la charla desde ahí.
 
 Nota: Pasados los 20 minutos la respuesta cae fuerte. Entre el primer mensaje y la agenda no deberían pasar más de 3 o 4 días.
+
+**Guion: Si dice que ya tiene ecom**
+
+> Buenísimo. Y ya vendés todos los meses o todavía estás testeando?
+
+**Guion: Si tiene un negocio pero no aclara dónde vende**
+
+> Qué bueno. Y hoy vendés por internet también o todo en el local?
+
+**Guion: Si pregunta qué es ecom**
+
+> Es vender un producto por internet, con tu tienda y tus anuncios. Vos hoy vendés algo así o estás de 0?
 
 **Guion: Cuánto sale? Si todavía no sabés en qué está**
 
@@ -1626,7 +1644,7 @@ Nota: Las condiciones escritas de la garantía todavía no están. Hasta que est
 - entry_channel: ig_reel, ig_historia, ig_bio, ig_seguidor, youtube o anuncio (ManyChat)
 - entry_content_id: Qué reel o video: yt-herbora, reel-oferta (ManyChat)
 - entry_keyword: La palabra que escribió (ManyChat)
-- situacion: Marca, testeando o cero, según el botón que tocó (ManyChat)
+- situacion: Marca, testeando o cero: según el botón, o lo que contestó escribiendo (ManyChat o setter)
 - perfil: Breakeven, tratamiento, importador o arranca (Setter)
 - tuvo_ventas: Si está testeando: ya tuvo ventas o todavía nada (ManyChat o setter)
 - busca: Hacerlo por su cuenta, que lo guíen o que lo armen juntos (Setter)
