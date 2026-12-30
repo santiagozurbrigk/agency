@@ -1,2197 +1,444 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Proceso de Ventas Orgánico</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Mapa interactivo del proceso de ventas de Genesis con el low ticket integrado: entradas por Instagram y YouTube, setteo en ManyChat, landing y pago de la app, seguimiento del comprador y llamada con el closer. Incluye etiquetas, guiones para copiar, armado de ManyChat, números y pendientes. Fondo oscuro, naranja Genesis.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap">
 <style>
-:root{
-  --bg:#080A10;--surface:#0F1118;--s2:#141824;--s3:#1A1F2E;
-  --b1:#1D2235;--b2:#252B42;--b3:#2E3550;
-  --fg:#E6EAF4;--fg2:#8B95B0;--fg3:#50596E;
-  --ig:#F0507A;--bio:#8B6CF5;--yt:#FF4040;
-  --mc:#FF8A30;--setter:#4F72F0;--setting:#3A85F5;
-  --precall:#E8A020;--nutri:#22BF7A;--llamada:#9B6CE0;
-  --cierre:#15C4A0;--trk:#20C0D8;
-  color-scheme:dark;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100dvh;overflow:hidden}
-body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--fg)}
-
-/* ── canvas ── */
-#vp{
-  position:fixed;inset:0;overflow:hidden;cursor:grab;
-  background-color:var(--bg);
-  background-image:radial-gradient(circle,var(--b1) 1px,transparent 1px);
-  background-size:24px 24px;
-  user-select:none;-webkit-user-select:none;
-}
-#vp.dragging{cursor:grabbing}
-#world{position:absolute;transform-origin:0 0;will-change:transform}
-#wires{position:absolute;top:0;left:0;pointer-events:none;overflow:visible}
-
-/* ── lane backgrounds ── */
-.lane-strip{
-  position:absolute;pointer-events:none;border-radius:20px;
-  border:1px solid color-mix(in srgb,var(--lc) 18%,transparent);
-  background:color-mix(in srgb,var(--lc) 4%,transparent);
-  transition:opacity .2s;
-}
-.lane-tag{
-  position:absolute;pointer-events:none;
-  display:flex;align-items:center;gap:6px;
-  font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--lc);opacity:.7;
-}
-.lane-tag::before{
-  content:'';display:block;width:3px;height:16px;border-radius:2px;
-  background:var(--lc);opacity:.8;
-}
-
-/* ── frames ── */
-.frame{
-  position:absolute;
-  background:var(--surface);
-  border:1px solid var(--b1);
-  border-radius:16px;
-  overflow:hidden;
-  box-shadow:0 2px 24px rgba(0,0,0,.35);
-}
-.fh{
-  display:flex;align-items:center;gap:10px;
-  padding:14px 18px 12px;
-  background:linear-gradient(135deg,color-mix(in srgb,var(--pc,#333) 10%,var(--s2)) 0%,var(--s2) 100%);
-  border-bottom:1px solid var(--b1);
-}
-.fh-dot{
-  width:8px;height:8px;border-radius:50%;
-  background:var(--pc,#555);flex-shrink:0;
-  box-shadow:0 0 8px color-mix(in srgb,var(--pc,#555) 60%,transparent);
-}
-.fh-title{font-size:10px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--fg2)}
-.fb{padding:14px 16px 16px}
-
-/* ── nodes ── */
-.node{
-  display:flex;flex-direction:column;gap:8px;
-  background:var(--s3);
-  border:1px solid var(--b2);
-  border-left:3px solid var(--pc,#444);
-  border-radius:10px;
-  padding:12px 13px;
-  cursor:pointer;
-  transition:border-color .15s,background .15s,box-shadow .15s,transform .12s;
-  margin-bottom:7px;position:relative;
-}
-.node:last-child{margin-bottom:0}
-.node:hover{
-  background:var(--s2);
-  border-color:var(--pc,#444);
-  box-shadow:0 0 0 1px color-mix(in srgb,var(--pc,#444) 35%,transparent),
-             0 4px 16px rgba(0,0,0,.4);
-  transform:translateY(-1px);
-}
-.node:focus{outline:2px solid var(--pc,#444);outline-offset:2px;border-radius:10px}
-.node-top{display:flex;align-items:flex-start;gap:9px}
-.node-icon{
-  font-size:9px;font-weight:700;line-height:1;flex-shrink:0;
-  width:28px;height:28px;border-radius:7px;
-  background:color-mix(in srgb,var(--pc,#444) 15%,transparent);
-  display:flex;align-items:center;justify-content:center;
-  color:color-mix(in srgb,var(--pc,#444) 80%,white);
-  margin-top:1px;letter-spacing:-.01em;
-}
-.node-text{flex:1;min-width:0}
-.node h3{font-size:12px;font-weight:600;color:var(--fg);line-height:1.35;margin-bottom:2px}
-.node p{font-size:11px;color:var(--fg2);line-height:1.5}
-.node.dec{
-  border-left-width:3px;
-  background:color-mix(in srgb,var(--pc,#333) 7%,var(--s3));
-  border-color:color-mix(in srgb,var(--pc,#333) 50%,var(--b2));
-  border-left-color:var(--pc,#444);
-}
-.node-note{
-  font-size:10px;color:var(--fg3);line-height:1.5;
-  padding:6px 9px;border-radius:6px;
-  background:color-mix(in srgb,var(--pc,#333) 7%,transparent);
-  border-left:2px solid color-mix(in srgb,var(--pc,#333) 35%,transparent);
-}
-
-/* ── badges ── */
-.roles{display:flex;flex-wrap:wrap;gap:4px}
-.badge{
-  font-size:9px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
-  padding:2px 7px;border-radius:20px;line-height:1.6;
-}
-.b-ig{background:color-mix(in srgb,var(--ig) 15%,transparent);color:var(--ig)}
-.b-yt{background:color-mix(in srgb,var(--yt) 15%,transparent);color:var(--yt)}
-.b-auto{background:color-mix(in srgb,var(--mc) 15%,transparent);color:var(--mc)}
-.b-setter{background:color-mix(in srgb,var(--setter) 18%,transparent);color:#7B9EFF}
-.b-closer{background:color-mix(in srgb,var(--ig) 15%,transparent);color:var(--ig)}
-.b-manu{background:color-mix(in srgb,#f97316 15%,transparent);color:#fb923c}
-
-/* ── cols ── */
-.cols2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
-.col-label{font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
-            color:var(--clr,var(--fg3));margin-bottom:8px}
-
-/* ── tracking table ── */
-.trk-tbl{width:100%;border-collapse:collapse}
-.trk-tbl th{
-  text-align:left;padding:7px 10px;
-  background:var(--s3);color:var(--fg3);
-  font-size:9px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
-  border-bottom:1px solid var(--b2);
-}
-.trk-tbl td{padding:7px 10px;border-bottom:1px solid var(--b1);font-size:11px;color:var(--fg)}
-.trk-tbl tr:last-child td{border-bottom:none}
-.trk-tbl td:first-child{font-family:monospace;font-size:10px;color:var(--fg2)}
-.trk-ph{color:var(--pc)!important;font-weight:600;font-family:'Inter',system-ui}
-
-/* ── panel ── */
-#panel{
-  position:fixed;right:0;top:0;bottom:0;width:400px;
-  background:var(--surface);
-  border-left:1px solid var(--b1);
-  transform:translateX(100%);
-  transition:transform .24s cubic-bezier(.32,.72,0,1);
-  z-index:50;display:flex;flex-direction:column;overflow:hidden;
-  box-shadow:-8px 0 40px rgba(0,0,0,.5);
-}
-#panel.open{transform:translateX(0)}
-#panel-head{
-  padding:20px 22px 16px;
-  border-bottom:1px solid var(--b1);
-  flex-shrink:0;
-  background:linear-gradient(180deg,var(--s2),var(--surface));
-}
-#panel-phase{font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
-             color:var(--pc,var(--fg3));margin-bottom:5px}
-#panel-title{font-size:17px;font-weight:700;color:var(--fg);line-height:1.25}
-#panel-role{margin-top:9px}
-#close-btn{
-  position:absolute;right:14px;top:14px;background:var(--s3);border:1px solid var(--b2);
-  color:var(--fg2);cursor:pointer;width:28px;height:28px;border-radius:7px;
-  display:flex;align-items:center;justify-content:center;font-size:12px;
-  transition:all .15s;
-}
-#close-btn:hover{background:var(--b2);color:var(--fg)}
-#panel-body{flex:1;overflow-y:auto;padding:18px 22px}
-#panel-body::-webkit-scrollbar{width:4px}
-#panel-body::-webkit-scrollbar-track{background:transparent}
-#panel-body::-webkit-scrollbar-thumb{background:var(--b2);border-radius:2px}
-#panel-body h4{
-  font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--fg3);margin:18px 0 8px;
-}
-#panel-body h4:first-child{margin-top:0}
-#panel-body p{font-size:12px;color:var(--fg2);line-height:1.7;margin-bottom:8px}
-#panel-body .script{
-  background:var(--bg);border:1px solid var(--b1);border-radius:9px;
-  padding:14px;font-size:12px;color:var(--fg);line-height:1.65;
-  white-space:pre-wrap;font-family:inherit;margin-bottom:8px;
-}
-#panel-body .rule{
-  background:color-mix(in srgb,var(--pc,#444) 8%,transparent);
-  border-left:3px solid color-mix(in srgb,var(--pc,#444) 55%,transparent);
-  border-radius:0 8px 8px 0;
-  padding:10px 13px;font-size:12px;color:var(--fg2);margin-bottom:8px;line-height:1.65;
-}
-#panel-body .tag-chip{
-  display:inline-flex;align-items:center;gap:3px;
-  background:color-mix(in srgb,var(--mc) 14%,transparent);
-  border:1px solid color-mix(in srgb,var(--mc) 35%,transparent);
-  border-radius:5px;padding:1px 8px;
-  vertical-align:middle;line-height:1.8;
-  margin:1px 2px;
-  font-size:11.5px;font-family:monospace;color:var(--mc);
-}
-#panel-body .tag-chip::before{content:'#';opacity:.6;}
-.node-tag{
-  display:inline-block;margin-top:5px;
-  background:color-mix(in srgb,var(--mc) 12%,transparent);
-  border:1px solid color-mix(in srgb,var(--mc) 28%,transparent);
-  border-radius:4px;padding:2px 7px;
-  font-size:9px;font-family:monospace;letter-spacing:.03em;
-  color:color-mix(in srgb,var(--mc) 85%,white);
-}
-
-/* ── toolbar ── */
-#toolbar{
-  position:fixed;bottom:20px;left:50%;transform:translateX(-50%);
-  background:color-mix(in srgb,var(--s2) 95%,transparent);
-  backdrop-filter:blur(16px);
-  border:1px solid var(--b2);border-radius:14px;
-  padding:5px 8px;display:flex;align-items:center;gap:2px;z-index:40;
-  box-shadow:0 4px 32px rgba(0,0,0,.55);
-  flex-wrap:wrap;max-width:calc(100vw - 32px);
-}
-.tbtn{
-  background:none;border:none;color:var(--fg2);cursor:pointer;
-  font-size:11px;font-weight:600;padding:5px 11px;border-radius:8px;
-  white-space:nowrap;transition:background .12s,color .12s;letter-spacing:.03em;
-  font-family:'Inter',system-ui;
-}
-.tbtn:hover{background:var(--s3);color:var(--fg)}
-.tbtn.active{background:color-mix(in srgb,var(--setter) 20%,transparent);color:#7B9EFF}
-#tb-sep{width:1px;height:16px;background:var(--b2);margin:0 1px;flex-shrink:0}
-
-/* ── stepper ── */
-#stepper{
-  position:fixed;bottom:20px;right:16px;
-  background:color-mix(in srgb,var(--s2) 95%,transparent);
-  backdrop-filter:blur(16px);
-  border:1px solid var(--b2);border-radius:10px;
-  padding:4px 12px;font-size:11px;color:var(--fg2);z-index:40;
-  display:flex;align-items:center;gap:7px;
-  box-shadow:0 4px 20px rgba(0,0,0,.4);
-}
-#stepper button{background:none;border:none;color:var(--fg3);cursor:pointer;font-size:14px;padding:0 2px;transition:color .1s}
-#stepper button:hover{color:var(--fg)}
-#step-txt{font-weight:600;color:var(--fg)}
-
-/* ── minimap ── */
-#mm{
-  position:fixed;bottom:68px;left:16px;width:148px;height:68px;
-  background:color-mix(in srgb,var(--s2) 95%,transparent);
-  backdrop-filter:blur(16px);
-  border:1px solid var(--b2);border-radius:9px;overflow:hidden;cursor:pointer;z-index:40;
-  box-shadow:0 4px 20px rgba(0,0,0,.4);
-}
-#mm-canvas{width:100%;height:100%;display:block}
-</style>
-
-<div id="vp"><div id="world">
-<svg id="wires"></svg>
-
-<!-- Lane strips (positioned by layout()) -->
-<div class="lane-strip" id="ls1" style="--lc:var(--ig)"></div>
-<div class="lane-strip" id="ls2" style="--lc:var(--bio)"></div>
-<div class="lane-strip" id="ls3" style="--lc:var(--yt)"></div>
-<div class="lane-tag" id="lt1" style="--lc:var(--ig)">IG Reel</div>
-<div class="lane-tag" id="lt2" style="--lc:var(--bio)">IG Bio</div>
-<div class="lane-tag" id="lt3" style="--lc:var(--yt)">YouTube</div>
-
-<!-- ══ L1 · IG Reel ══ -->
-<div class="frame" id="l1-entry" style="--pc:var(--ig)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Punto de entrada</span></div>
-  <div class="fb" style="width:230px">
-    <div class="node" data-ex="igReel" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">CTA</div>
-        <div class="node-text">
-          <h3>CTA con keyword única</h3>
-          <p>Cada reel o historia tiene su propia keyword en el CTA</p>
-        </div>
-      </div>
-      <div class="roles"><span class="badge b-ig">IG</span><span class="badge b-auto">ManyChat</span></div>
-    </div>
-  </div>
-</div>
-
-<div class="frame" id="l1-mc" style="--pc:var(--mc)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">ManyChat · IG Reel</span></div>
-  <div class="fb" style="width:260px">
-    <div class="node" data-ex="mcDetect" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">KW</div>
-        <div class="node-text">
-          <h3>Detecta keyword → registra entrada</h3>
-          <p>entry_keyword + entry_content_id + entry_channel</p>
-        </div>
-      </div>
-      <div class="roles"><span class="badge b-auto">Auto</span></div>
-    </div>
-    <div class="node" data-ex="mcResource" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">RSC</div>
-        <div class="node-text">
-          <h3>Envía recurso + califica</h3>
-          <p>Responde con el recurso prometido y pregunta de cualificación</p>
-        </div>
-      </div>
-      <div class="roles"><span class="badge b-auto">Auto</span></div>
-    </div>
-    <div class="node dec" data-ex="mcCal" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">?</div>
-        <div class="node-text">
-          <h3>Lead responde → setter aplica tag</h3>
-          <p>El setter lee en el inbox y aplica #calificado o #no-calificado</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ══ L2 · IG Bio ══ -->
-<div class="frame" id="l2-entry" style="--pc:var(--bio)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Punto de entrada</span></div>
-  <div class="fb" style="width:230px">
-    <div class="node" data-ex="igBio" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">BIO</div>
-        <div class="node-text">
-          <h3>Bio · DM con SUSCRIPCIONES</h3>
-          <p>Keyword fija desde la bio de Instagram</p>
-        </div>
-      </div>
-      <div class="roles"><span class="badge b-ig">IG</span><span class="badge b-auto">ManyChat</span></div>
-    </div>
-  </div>
-</div>
-
-<div class="frame" id="l2-mc" style="--pc:var(--bio)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">ManyChat · IG Bio</span></div>
-  <div class="fb" style="width:260px">
-    <div class="node" data-ex="mcDetectBio" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">KW</div>
-        <div class="node-text">
-          <h3>Detecta SUSCRIPCIONES → registra entrada</h3>
-          <p>entry_keyword = SUSCRIPCIONES · entry_channel = ig_bio</p>
-        </div>
-      </div>
-      <div class="roles"><span class="badge b-auto">Auto</span></div>
-    </div>
-    <div class="node" data-ex="mcResourceBio" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">RSC</div>
-        <div class="node-text">
-          <h3>Envía recurso de bienvenida</h3>
-          <p>Recurso de la bio + pregunta de calificación</p>
-        </div>
-      </div>
-      <div class="roles"><span class="badge b-auto">Auto</span></div>
-    </div>
-    <div class="node dec" data-ex="mcCal" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">?</div>
-        <div class="node-text">
-          <h3>Lead responde → setter aplica tag</h3>
-          <p>El setter lee en el inbox y aplica #calificado o #no-calificado</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ══ L3 · YouTube ══ -->
-<div class="frame" id="l3-entry" style="--pc:var(--yt)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Punto de entrada</span></div>
-  <div class="fb" style="width:240px">
-    <div class="node" data-ex="ytEntrada" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">LINK</div>
-        <div class="node-text">
-          <h3>ig.me link con texto pre-cargado</h3>
-          <p>Descripción del video → link único → Instagram abre con keyword escrita</p>
-        </div>
-      </div>
-      <div class="roles"><span class="badge b-yt">YT</span></div>
-    </div>
-  </div>
-</div>
-
-<div class="frame" id="l3-wa" style="--pc:var(--yt)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">ManyChat · YouTube</span></div>
-  <div class="fb" style="width:280px">
-    <div class="node" data-ex="ytWa" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">KW</div>
-        <div class="node-text">
-          <h3>Detecta YT-[VIDEO] → registra entrada</h3>
-          <p>entry_content_id + entry_channel = youtube</p>
-        </div>
-      </div>
-      <div class="roles"><span class="badge b-auto">Auto</span></div>
-    </div>
-    <div class="node" data-ex="ytResponse" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">RSC</div>
-        <div class="node-text">
-          <h3>Responde referenciando el video + califica</h3>
-          <p>Mensaje automático que nombra el tema del video que vio el lead</p>
-        </div>
-      </div>
-      <div class="roles"><span class="badge b-auto">Auto</span></div>
-    </div>
-    <div class="node dec" data-ex="ytCal" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">?</div>
-        <div class="node-text">
-          <h3>Lead responde → setter aplica tag</h3>
-          <p>Mismo flujo que reel y bio desde acá</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ══ Setter (convergencia) ══ -->
-<div class="frame" id="f-setter" style="--pc:var(--setter)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setter · Toma el lead en ManyChat</span></div>
-  <div class="fb" style="width:300px">
-    <div class="node" data-ex="setterInbox" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">INB</div>
-        <div class="node-text">
-          <h3>Inbox de ManyChat ordenado por tags</h3>
-          <p>El setter ve la conversación con las etiquetas de entrada ya aplicadas</p>
-        </div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-    <div class="node" data-ex="setterCal" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">CAL</div>
-        <div class="node-text">
-          <h3>Setter revisa respuesta y aplica tag</h3>
-          <p>Consumible ≤30d → aplica #calificado · Si no → #no-calificado</p>
-        </div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-    <div class="node-note">Todo sucede dentro de ManyChat · Sin software externo · El setter responde desde la cuenta de Manu</div>
-  </div>
-</div>
-
-<!-- ══ Setting · apertura por entrada ══ -->
-<div class="frame" id="f-s1-reel" style="--pc:var(--ig)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Apertura · Reel</span></div>
-  <div class="fb" style="width:210px">
-    <div class="node" data-ex="s1Reel" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">KW</div>
-        <div class="node-text"><h3>Apertura por Reel</h3><p>Referencia el recurso pedido y el tema del reel</p></div>
-      </div>
-      <div class="roles"><span class="badge b-manu">Manu</span></div>
-      <div class="node-tag">#apertura-reel</div>
-    </div>
-  </div>
-</div>
-
-<div class="frame" id="f-s1-bio" style="--pc:var(--bio)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Apertura · Bio</span></div>
-  <div class="fb" style="width:210px">
-    <div class="node" data-ex="s1Bio" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">BIO</div>
-        <div class="node-text"><h3>Apertura por Bio</h3><p>Lead caliente — ya conoce el modelo</p></div>
-      </div>
-      <div class="roles"><span class="badge b-manu">Manu</span></div>
-      <div class="node-tag">#apertura-bio</div>
-    </div>
-  </div>
-</div>
-
-<div class="frame" id="f-s1-yt" style="--pc:var(--yt)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Apertura · YouTube</span></div>
-  <div class="fb" style="width:210px">
-    <div class="node" data-ex="s1Yt" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">YT</div>
-        <div class="node-text"><h3>Apertura por YouTube</h3><p>Referencia el tema del video por el que llegó</p></div>
-      </div>
-      <div class="roles"><span class="badge b-manu">Manu</span></div>
-      <div class="node-tag">#apertura-yt</div>
-    </div>
-  </div>
-</div>
-
-<div class="frame" id="f-s2" style="--pc:var(--setting)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setting · 2</span></div>
-  <div class="fb" style="width:220px">
-    <div class="node" data-ex="s2" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">02</div>
-        <div class="node-text"><h3>Discovery + Subavatar</h3><p>Plataforma, ciclo · Preguntas por S1 / S2 / S3</p></div>
-      </div>
-      <div class="roles"><span class="badge b-manu">Manu</span></div>
-      <div class="node-tag">#subavatar-s1 | s2 | s3</div>
-    </div>
-  </div>
-</div>
-
-<div class="frame" id="f-s3" style="--pc:var(--setting)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setting · 3</span></div>
-  <div class="fb" style="width:220px">
-    <div class="node" data-ex="s3" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">03</div>
-        <div class="node-text"><h3>Situación actual</h3><p>Pedidos, margen, canal. Números del negocio.</p></div>
-      </div>
-      <div class="roles"><span class="badge b-manu">Manu</span></div>
-    </div>
-  </div>
-</div>
-
-<div class="frame" id="f-s4" style="--pc:var(--setting)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setting · 4</span></div>
-  <div class="fb" style="width:220px">
-    <div class="node" data-ex="s4" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">04</div>
-        <div class="node-text"><h3>Dolor + consecuencia</h3><p>GAP actual → objetivo. Costo de no moverse.</p></div>
-      </div>
-      <div class="roles"><span class="badge b-manu">Manu</span></div>
-    </div>
-  </div>
-</div>
-
-<div class="frame" id="f-s5" style="--pc:var(--setting)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setting · 5</span></div>
-  <div class="fb" style="width:220px">
-    <div class="node" data-ex="s5" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">05</div>
-        <div class="node-text"><h3>Solución + caso similar</h3><p>Empatía → caso por subavatar → pitch</p></div>
-      </div>
-      <div class="roles"><span class="badge b-manu">Manu</span></div>
-    </div>
-  </div>
-</div>
-
-<div class="frame" id="f-s6" style="--pc:var(--setting)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Setting · 6</span></div>
-  <div class="fb" style="width:220px">
-    <div class="node" data-ex="s6" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">06</div>
-        <div class="node-text"><h3>Pitch + Agenda</h3><p>24h + 1h antes. Brief completo al closer.</p></div>
-      </div>
-      <div class="roles"><span class="badge b-manu">Manu</span></div>
-      <div class="node-tag">#setting-agenda</div>
-    </div>
-  </div>
-</div>
-
-<!-- ══ Pre-Call ══ -->
-<div class="frame" id="f-pcdec" style="--pc:var(--precall)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Pre-Call · Decision</span></div>
-  <div class="fb" style="width:240px">
-    <div class="node dec" data-ex="precallDec" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">?</div>
-        <div class="node-text"><h3>¿Fricción del lead?</h3><p>Evalúa la resistencia durante el setting</p></div>
-      </div>
-      <div class="node-tag">#precall-push | precall-soft</div>
-    </div>
-  </div>
-</div>
-
-<div class="frame" id="f-push" style="--pc:var(--precall)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Push · baja fricción</span></div>
-  <div class="fb" style="width:260px">
-    <div class="node" data-ex="push1" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">TEL</div>
-        <div class="node-text"><h3>Llamada fría 10-15 min</h3><p>Setter llama para calentar antes del cierre</p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-    <div class="node" data-ex="push2" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">GUI</div>
-        <div class="node-text"><h3>Guion · 8 secciones</h3><p>Apertura → Contexto → GAP → Solución → Agenda → Objeción</p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-    <div class="node" data-ex="push3" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">AUD</div>
-        <div class="node-text"><h3>Audio post-llamada</h3><p>Resume + link de Calendly confirmado</p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-  </div>
-</div>
-
-<div class="frame" id="f-soft" style="--pc:var(--nutri)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Soft · alta fricción</span></div>
-  <div class="fb" style="width:260px">
-    <div class="node" data-ex="soft1" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">NO</div>
-        <div class="node-text"><h3>Sin llamada fría</h3><p>Solo texto/audio por Instagram DM</p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-    <div class="node" data-ex="soft2" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">AUD</div>
-        <div class="node-text"><h3>Audio post-agenda</h3><p>Felicita + explica qué esperar en la llamada</p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-    <div class="node" data-ex="soft3" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">GRP</div>
-        <div class="node-text"><h3>Grupo de acceso anticipado</h3><p>Grupo privado — pre-valor 48h antes</p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-  </div>
-</div>
-
-<!-- ══ Sala de Espera ══ -->
-<div class="frame" id="f-espera-dec" style="--pc:var(--nutri)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Sala de Espera</span></div>
-  <div class="fb" style="width:260px">
-    <div class="node dec" data-ex="esperaDec" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">?</div>
-        <div class="node-text"><h3>¿Días hasta la llamada?</h3><p>Decide la cadencia de contenido a enviar</p></div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="frame" id="f-espera-short" style="--pc:var(--nutri)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Espera Corta · &lt;48h</span></div>
-  <div class="fb" style="width:280px">
-    <div class="node" data-ex="esperaShort1" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">BLQ</div>
-        <div class="node-text"><h3>Bloque de contenido · mismo día</h3><p>3 recursos con 2-3h de separación · asignados por subavatar</p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-    <div class="node" data-ex="esperaShort2" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">24H</div>
-        <div class="node-text"><h3>Chequeo + recordatorio</h3><p>¿Consumió los recursos? Brief al closer. 1h: confirmación final.</p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-  </div>
-</div>
-
-<div class="frame" id="f-espera-long" style="--pc:var(--nutri)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Espera Larga · 4-7 días</span></div>
-  <div class="fb" style="width:300px">
-    <div class="node" data-ex="esperaLong1" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">D0</div>
-        <div class="node-text"><h3>Día 0 · Confirmación + VSL</h3><p>Caso real del mismo subavatar</p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-    <div class="node" data-ex="esperaLong2" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">D1</div>
-        <div class="node-text"><h3>Día 1-2 · Testimonio</h3><p>Cliente mismo subavatar · números reales</p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-    <div class="node" data-ex="esperaLong3" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">D3</div>
-        <div class="node-text"><h3>Día 2-5 · Video específico</h3><p>YT por subavatar · objeción si hubo señal</p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-    <div class="node" data-ex="esperaLong4" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">-1</div>
-        <div class="node-text"><h3>Día -1 · Chequeo + recordatorio</h3><p>¿Consumió? Brief al closer. 1h: confirmación final.</p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-  </div>
-</div>
-
-<!-- ══ Llamada ══ -->
-<div class="frame" id="f-llamada" style="--pc:var(--llamada)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Llamada de Cierre</span></div>
-  <div class="fb" style="width:280px">
-    <div class="node" data-ex="ll1" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">APE</div>
-        <div class="node-text"><h3>Apertura con contexto</h3><p>Closer llega con el brief completo del setter</p></div>
-      </div>
-      <div class="roles"><span class="badge b-closer">Closer</span></div>
-    </div>
-    <div class="node" data-ex="ll2" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">ROI</div>
-        <div class="node-text"><h3>Matemática en la cuenta</h3><p>¿Cuánto vale resolver esto? ROI a 12 meses.</p></div>
-      </div>
-      <div class="roles"><span class="badge b-closer">Closer</span></div>
-    </div>
-    <div class="node" data-ex="ll3" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">PRO</div>
-        <div class="node-text"><h3>Propuesta como pregunta</h3><p>"¿Tiene sentido que trabajemos juntos?"</p></div>
-      </div>
-      <div class="roles"><span class="badge b-closer">Closer</span></div>
-    </div>
-  </div>
-</div>
-
-<!-- ══ Cierre ══ -->
-<div class="frame" id="f-cierre" style="--pc:var(--cierre)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Cierre</span></div>
-  <div class="fb">
-    <div class="node dec" data-ex="cierreDec" tabindex="0" style="margin-bottom:12px">
-      <div class="node-top">
-        <div class="node-icon">?</div>
-        <div class="node-text"><h3>¿Decisión del lead?</h3><p>1 follow-up a 24h máximo</p></div>
-      </div>
-      <div class="node-tag">#cierre-genesis-os | cierre-lite | cierre-proximo</div>
-    </div>
-    <div class="cols3" style="min-width:520px">
-      <div class="node" data-ex="cOs" tabindex="0">
-        <div class="node-top">
-          <div class="node-icon">OS</div>
-          <div class="node-text"><h3>Genesis OS</h3><p>USD 5.000 · 4 meses · Done-With-You</p></div>
-        </div>
-        <div class="node-note" style="margin-top:4px">consumible + capital</div>
-        <div class="roles"><span class="badge b-closer">Closer</span></div>
-      </div>
-      <div class="node" data-ex="cLite" tabindex="0">
-        <div class="node-top">
-          <div class="node-icon">LT</div>
-          <div class="node-text"><h3>Genesis Lite</h3><p>USD 2.000 · Solo en llamada</p></div>
-        </div>
-        <div class="roles"><span class="badge b-closer">Closer</span></div>
-      </div>
-      <div class="node" data-ex="cProx" tabindex="0">
-        <div class="node-top">
-          <div class="node-icon">PRX</div>
-          <div class="node-text"><h3>Próximo ciclo</h3><p>No es el momento · nurture</p></div>
-        </div>
-        <div class="roles"><span class="badge b-setter">Setter</span></div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ══ Tracking ══ -->
-<div class="frame" id="f-trk" style="--pc:var(--trk)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Tracking · campos capturados</span></div>
-  <div class="fb" style="width:640px;overflow-x:auto">
-    <table class="trk-tbl">
-      <tr><th>Campo</th><th>Qué captura</th><th>Fase</th></tr>
-      <tr><td>entry_keyword</td><td>Keyword que disparó el flujo</td><td class="trk-ph" style="--pc:var(--ig)">Entrada</td></tr>
-      <tr><td>entry_content_id</td><td>ID del reel, historia o video de YT</td><td class="trk-ph" style="--pc:var(--ig)">Entrada</td></tr>
-      <tr><td>entry_channel</td><td>ig_reel / ig_bio / youtube</td><td class="trk-ph" style="--pc:var(--ig)">Entrada</td></tr>
-      <tr><td>subavatar</td><td>Perfil específico del lead</td><td class="trk-ph" style="--pc:var(--setting)">Setting</td></tr>
-      <tr><td>pain</td><td>Intensidad del dolor 1-10</td><td class="trk-ph" style="--pc:var(--setting)">Setting</td></tr>
-      <tr><td>pain_phrase</td><td>Frase exacta del lead describiendo su problema</td><td class="trk-ph" style="--pc:var(--setting)">Setting</td></tr>
-      <tr><td>objetivo</td><td>Meta declarada en la conversación</td><td class="trk-ph" style="--pc:var(--setting)">Setting</td></tr>
-      <tr><td>situacion_actual</td><td>Dónde está hoy el lead</td><td class="trk-ph" style="--pc:var(--setting)">Setting</td></tr>
-      <tr><td>gap</td><td>Brecha calculada actual → objetivo</td><td class="trk-ph" style="--pc:var(--setting)">Setting</td></tr>
-      <tr><td>calificado</td><td>sí / no / pendiente</td><td class="trk-ph" style="--pc:var(--setting)">Setting</td></tr>
-      <tr><td>agenda</td><td>Fecha y hora de la llamada agendada</td><td class="trk-ph" style="--pc:var(--setting)">Setting</td></tr>
-      <tr><td>pre_call_tipo</td><td>push / soft</td><td class="trk-ph" style="--pc:var(--precall)">Pre-Call</td></tr>
-      <tr><td>recursos_enviados</td><td>Lista de recursos enviados</td><td class="trk-ph" style="--pc:var(--nutri)">Nutrición</td></tr>
-      <tr><td>recursos_consumidos</td><td>Cuáles abrió o vio el lead</td><td class="trk-ph" style="--pc:var(--nutri)">Nutrición</td></tr>
-      <tr><td>show_call</td><td>sí / no-show</td><td class="trk-ph" style="--pc:var(--llamada)">Llamada</td></tr>
-      <tr><td>cierre</td><td>genesis_os / genesis_lite / proximo / perdido</td><td class="trk-ph" style="--pc:var(--cierre)">Cierre</td></tr>
-      <tr><td>monto_pagado</td><td>USD efectivos cobrados</td><td class="trk-ph" style="--pc:var(--cierre)">Cierre</td></tr>
-      <tr><td>objecion</td><td>Objeción principal</td><td class="trk-ph" style="--pc:var(--cierre)">Cierre</td></tr>
-      <tr><td>fathom</td><td>Link a la grabación de la llamada</td><td class="trk-ph" style="--pc:var(--cierre)">Cierre</td></tr>
-    </table>
-  </div>
-</div>
-
-<!-- ══ ManyChat · Setup Completo ══ -->
-<div class="frame" id="f-mc" style="--pc:var(--mc)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">ManyChat · Setup Completo</span></div>
-  <div class="fb" style="width:300px">
-    <div class="node-note" style="margin-bottom:10px">Todo lo que hay que configurar antes de activar el funnel</div>
-    <div class="node" data-ex="mcSetupReel" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">IG</div>
-        <div class="node-text"><h3>Flujo por Reel (una keyword por reel)</h3><p>Trigger · recurso · calificación · notificación setter</p></div>
-      </div>
-      <div class="roles"><span class="badge b-auto">Auto</span></div>
-    </div>
-    <div class="node" data-ex="mcSetupBio" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">BIO</div>
-        <div class="node-text"><h3>Flujo SUSCRIPCIONES · Bio</h3><p>Lead caliente — notificación prioritaria al setter</p></div>
-      </div>
-      <div class="roles"><span class="badge b-auto">Auto</span></div>
-    </div>
-    <div class="node" data-ex="mcSetupFields" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">VAR</div>
-        <div class="node-text"><h3>Custom Fields a crear</h3><p>Todos los campos que los flujos necesitan antes de arrancar</p></div>
-      </div>
-      <div class="roles"><span class="badge b-auto">ManyChat</span></div>
-    </div>
-    <div class="node" data-ex="mcSetupNotif" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">NOT</div>
-        <div class="node-text"><h3>Notificación al setter</h3><p>Formato y datos del aviso cuando califica un lead</p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-    <div class="node" data-ex="mcSetupQual" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">CAL</div>
-        <div class="node-text"><h3>Regla de calificación</h3><p>Calificado · No calificado · Pendiente · Nurture automático</p></div>
-      </div>
-      <div class="roles"><span class="badge b-auto">Auto</span></div>
-    </div>
-  </div>
-</div>
-
-<!-- ══ Calificación · Preguntas de Setteo ══ -->
-<div class="frame" id="f-cal" style="--pc:var(--setting)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Calificación · Script de Preguntas</span></div>
-  <div class="fb" style="width:360px">
-    <div class="node-note" style="margin-bottom:10px">Script para Instagram DM · Enviadas desde @manudomzz · Una pregunta por mensaje · Esperar respuesta antes de la siguiente</div>
-    <div class="node" data-ex="calIntro" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">APE</div>
-        <div class="node-text"><h3>Apertura</h3><p>Contextualiza según cómo llegó el lead (reel / bio / YouTube)</p></div>
-      </div>
-      <div class="roles"><span class="badge b-manu">Manu</span></div>
-    </div>
-    <div class="node" data-ex="calB1" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">B1</div>
-        <div class="node-text"><h3>Bloque 1 · Marca y producto</h3><p>Tiene marca · consumible · ciclo · antigüedad · blanco/negro</p></div>
-      </div>
-      <div class="roles"><span class="badge b-manu">Manu</span></div>
-    </div>
-    <div class="node" data-ex="calB2" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">B2</div>
-        <div class="node-text"><h3>Bloque 2 · Los números</h3><p>Facturación · margen · porcentaje de recompra</p></div>
-      </div>
-      <div class="roles"><span class="badge b-manu">Manu</span></div>
-    </div>
-    <div class="node" data-ex="calB3" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">B3</div>
-        <div class="node-text"><h3>Bloque 3 · El canal</h3><p>Por dónde está vendiendo hoy</p></div>
-      </div>
-      <div class="roles"><span class="badge b-manu">Manu</span></div>
-    </div>
-    <div class="node" data-ex="calB4" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">B4</div>
-        <div class="node-text"><h3>Bloque 4 · La situación</h3><p>Qué complica · intentos previos · consecuencia en 6 meses</p></div>
-      </div>
-      <div class="roles"><span class="badge b-manu">Manu</span></div>
-    </div>
-    <div class="node dec" data-ex="calDec" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">?</div>
-        <div class="node-text"><h3>¿Califica?</h3><p>Consumible ≤30d + vende hoy + capital · 3 cierres posibles</p></div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ══ Etiquetas ManyChat · Referencia completa ══ -->
-<div class="frame" id="f-tags" style="--pc:var(--mc)">
-  <div class="fh"><span class="fh-dot"></span><span class="fh-title">Etiquetas ManyChat · Referencia</span></div>
-  <div class="fb" style="width:320px">
-    <div class="node-note" style="margin-bottom:10px">El setter aplica estas etiquetas en ManyChat · Cada tag activa la siguiente secuencia automática de mensajes</div>
-    <div class="node" data-ex="tagAuto" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">AUTO</div>
-        <div class="node-text"><h3>Tags automáticos (ManyChat)</h3><p>entrada-reel · entrada-bio · recurso-enviado · calificado · no-calificado</p></div>
-      </div>
-      <div class="roles"><span class="badge b-auto">Auto</span></div>
-    </div>
-    <div class="node" data-ex="tagSetting" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">SET</div>
-        <div class="node-text"><h3>Tags de setting (setter aplica)</h3><p>apertura-reel/bio/yt · subavatar-s1/s2/s3 · setting-s2→s5 · setting-agenda</p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-    <div class="node" data-ex="tagPrecall" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">PRE</div>
-        <div class="node-text"><h3>Tags pre-call y espera (setter aplica)</h3><p>precall-push/soft · espera-short/d0/d1/d3/dm1 · reminder-24h · reminder-1h</p></div>
-      </div>
-      <div class="roles"><span class="badge b-setter">Setter</span></div>
-    </div>
-    <div class="node" data-ex="tagCierre" tabindex="0">
-      <div class="node-top">
-        <div class="node-icon">CIE</div>
-        <div class="node-text"><h3>Tags de cierre (closer aplica)</h3><p>show-si/no · cierre-genesis-os · cierre-genesis-lite · cierre-proximo · cierre-perdido</p></div>
-      </div>
-      <div class="roles"><span class="badge b-closer">Closer</span></div>
-    </div>
-  </div>
-</div>
-
-</div></div><!-- /world /vp -->
-
-<div id="panel">
-  <div id="panel-head">
-    <div id="panel-phase"></div>
-    <div id="panel-title"></div>
-    <div id="panel-role"></div>
-    <button id="close-btn" aria-label="Cerrar">✕</button>
-  </div>
-  <div id="panel-body"></div>
-</div>
-
-<div id="toolbar">
-  <button class="tbtn" onclick="goFrame('l1-entry')">IG Reel</button>
-  <button class="tbtn" onclick="goFrame('l2-entry')">IG Bio</button>
-  <button class="tbtn" onclick="goFrame('l3-entry')">YouTube</button>
-  <button class="tbtn" onclick="goFrame('f-mc')">ManyChat</button>
-  <button class="tbtn" onclick="goFrame('f-tags')">Etiquetas</button>
-  <button class="tbtn" onclick="goFrame('f-cal')">Calificación</button>
-  <div id="tb-sep"></div>
-  <button class="tbtn" onclick="goFrame('f-setter')">Setter</button>
-  <button class="tbtn" onclick="goFrame('f-s2')">Setting</button>
-  <button class="tbtn" onclick="goFrame('f-pcdec')">Pre-Call</button>
-  <button class="tbtn" onclick="goFrame('f-espera-dec')">Sala de Espera</button>
-  <button class="tbtn" onclick="goFrame('f-llamada')">Llamada</button>
-  <button class="tbtn" onclick="goFrame('f-cierre')">Cierre</button>
-  <div id="tb-sep"></div>
-  <button class="tbtn" onclick="goFrame('f-trk')">Tracking</button>
-  <div id="tb-sep"></div>
-  <button class="tbtn" onclick="fitAll()">↔</button>
-</div>
-<div id="stepper">
-  <button onclick="prevStep()">‹</button>
-  <span id="step-txt">1/1</span>
-  <button onclick="nextStep()">›</button>
-</div>
-<div id="mm"><canvas id="mm-canvas"></canvas></div>
-
+:root{--bg:#0b0907;--card:#17130f;--card2:#211b16;--line:#3a3028;--ink:#f6efe8;--mut:#b9ada2;--acc:#f0641f;
+--mc:#ff8a4c;--setter:#86b6ff;--closer:#f29ac4;--sis:#e5c26b;--ok:#8ed6a4;--app:#f0641f}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-padding-top:80px}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header{position:fixed;inset:0 0 auto;z-index:30;height:60px;display:flex;align-items:center;gap:20px;padding-inline:16px;background:var(--bg);border-bottom:1px solid var(--line)}
+header h1{font-size:18px;font-weight:800;white-space:nowrap}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;height:100%;align-items:center}
+nav a{flex:none;color:var(--mut);text-decoration:none;font-weight:600;font-size:15px;padding:11px 12px;border-radius:8px}
+nav a:hover{color:var(--ink)}nav a[aria-current]{background:var(--acc);color:#160800}
+/* mapa */
+#vp{position:fixed;inset:60px 0 0;overflow:hidden;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;background:radial-gradient(circle,#2a221b 1.2px,transparent 1.3px) 0 0/28px 28px}
+#vp.drag{cursor:grabbing}
+#world{position:absolute;transform-origin:0 0;width:0;height:0}
+#wires{position:absolute;overflow:visible;width:1px;height:1px;pointer-events:none}
+.fr{position:absolute;width:340px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.fr>h2{position:absolute;left:0;bottom:calc(100% + 12px);width:430px;font-weight:800;line-height:1.1;font-size:calc(22px*var(--k,1));text-wrap:balance}
+.fr.app{background:#23140b;border-color:#7a3c1a}
+.nd{display:block;width:100%;text-align:left;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:12px 13px;margin-top:10px}
+.nd:first-of-type{margin-top:0}.nd:hover,.nd.on{border-color:var(--ink)}
+.app .nd{background:#311c10;border-color:#6b3719}.app .nd:hover,.app .nd.on{border-color:var(--ink)}
+.nd b{display:block;font-size:16px;line-height:1.25;font-weight:700}
+.nd span.s{display:block;font-size:14px;line-height:1.4;color:var(--mut);margin-top:4px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px;align-items:center}
+.who{font-size:13px;font-weight:700;line-height:1.3}
+.w-mc{color:var(--mc)}.w-setter{color:var(--setter)}.w-closer{color:var(--closer)}.w-sis{color:var(--sis)}.w-manu{color:var(--ink)}
+.st{font-size:13px;line-height:1.3;padding:2px 8px;border-radius:20px;border:1px solid}
+.st-ok{color:var(--ok)}.st-prop{color:var(--mut);border-style:dashed}.st-falta{color:#ff9d8f}
+.tag{display:inline-block;font:600 13px/1.4 ui-monospace,Menlo,Consolas,monospace;background:#3b2112;color:#ffc7a6;border:1px solid #8a4a25;border-radius:6px;padding:1px 7px;white-space:nowrap;margin:1px 0}
+.key{position:absolute;width:790px;padding:26px 28px;border-radius:14px;background:var(--acc);color:#160800}
+.key h2{font-size:34px;line-height:1.08;font-weight:800;text-wrap:balance}
+.key p{font-size:18px;line-height:1.45;margin-top:12px}
+.key dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:16px 0 0;font-size:16px}.key dt{font-weight:800}.key dd{margin:0}
+.lb{position:absolute;transform:translate(-50%,-50%);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;font-size:14px;font-weight:600;line-height:1.25;padding:5px 9px;text-align:center;width:max-content;max-width:var(--mw,220px)}
+#bar{position:fixed;z-index:20;left:16px;right:16px;bottom:14px;display:flex;gap:8px;justify-content:center;pointer-events:none}
+#bar>div{pointer-events:auto;display:flex;gap:2px;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:4px;overflow-x:auto;scrollbar-width:none}
+#bar button{flex:none;background:none;border:0;border-radius:8px;min-height:44px;min-width:44px;padding:0 12px;font-size:14px;font-weight:600;color:var(--mut)}
+#bar button:hover{color:var(--ink)}#bar button.on{background:var(--ink);color:var(--bg)}
+/* panel */
+#pn{position:fixed;z-index:40;top:60px;right:0;bottom:0;width:min(460px,100vw);background:var(--card);border-left:1px solid var(--line);display:flex;flex-direction:column;visibility:hidden;transform:translateX(100%);transition:transform .2s,visibility .2s}
+#pn.open{transform:none;visibility:visible}
+#pn .hd{padding:18px 64px 14px 20px;border-bottom:1px solid var(--line)}
+#pn .hd small{font-size:14px;color:var(--mut)}#pn .hd h2{font-size:23px;line-height:1.15;font-weight:800;margin-top:2px;text-wrap:balance}
+#px{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:10px;background:var(--card2);border:1px solid var(--line);font-size:20px}
+#pb{overflow-y:auto;padding:18px 20px 40px;flex:1}
+#pf{display:flex;gap:8px;padding:10px 20px;border-top:1px solid var(--line)}
+.btn{background:var(--card2);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 14px;font-weight:600;font-size:15px}.btn:hover{border-color:var(--ink)}
+#pf .btn{flex:1}
+.d h3{font-size:16px;font-weight:700;margin:20px 0 6px}.d h3:first-child{margin-top:0}
+.d p{margin-bottom:8px}.d ul,.d ol{padding-left:20px}.d li{margin:5px 0}
+.rule{background:#3b2112;border-radius:10px;padding:12px 14px;margin:16px 0}
+.msg{background:var(--card2);border:1px solid var(--line);border-radius:12px;margin-top:10px;overflow:hidden}
+.msg header{all:unset;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 6px 6px 14px;border-bottom:1px solid var(--line);font-weight:600;font-size:15px;color:var(--mut)}
+.msg .tx{white-space:pre-line;padding:12px 14px;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}
+.cp{flex:none;background:none;border:0;min-height:44px;padding:0 10px;font-weight:700;font-size:14px;color:var(--mc)}
+/* vistas de lectura */
+.vw{padding:92px max(16px,calc((100vw - 1120px)/2)) 80px}
+.vw>h2{font-size:clamp(30px,4.6vw,46px);line-height:1.05;font-weight:800;text-wrap:balance;max-width:22ch}
+.vw>.in{font-size:18px;color:var(--mut);max-width:66ch;margin-top:12px}
+.sec{margin-top:44px}.sec>h3{font-size:24px;font-weight:800;line-height:1.15;margin-bottom:6px}.sec>p{color:var(--mut);max-width:68ch;margin-bottom:14px}
+table{border-collapse:collapse;width:100%}th{text-align:left;font-size:14px;color:var(--mut);font-weight:600;padding:8px 14px 8px 0;border-bottom:1px solid var(--line)}
+td{padding:13px 14px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{width:27%}.n td:not(:first-child),.n th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums;padding-right:0;padding-left:14px}
+.neg{color:#ff9d8f}.pos{color:var(--ok)}
+.gd{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:14px 24px;align-items:start}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:2px;margin-top:26px;border-radius:14px;overflow:hidden}
+.big div{background:var(--card2);padding:20px}.big div.a{background:var(--acc);color:#160800}.big strong{display:block;font-size:42px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums}.big span{display:block;margin-top:8px;font-size:15px;line-height:1.4}
+.steps{list-style:none;padding:0;counter-reset:i;display:grid;gap:12px}
+.steps>li{counter-increment:i;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px 16px 58px;position:relative}
+.steps>li::before{content:counter(i);position:absolute;left:16px;top:15px;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#160800;font-weight:800;font-size:15px;display:grid;place-items:center}
+.steps b{font-size:17px;line-height:1.3;display:block}.steps p{margin-top:4px;color:var(--mut)}.steps ul{padding-left:20px;margin-top:6px}
+.path{font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;overflow-wrap:anywhere}
+/* lista en celular */
+#ls{display:none}
+#ls .fr{position:static;width:auto;margin-top:58px}#ls .fr>h2{position:static;width:auto;font-size:24px;margin:-46px 0 26px}
+#ls .fr:first-of-type{margin-top:70px}#ls .key{position:static;width:auto;margin-top:18px;padding:22px 20px}#ls .key h2{font-size:27px}
+.nx{margin:12px 4px 0;color:var(--mut);font-size:15px}
+@media(max-width:820px){header{flex-direction:column;align-items:stretch;gap:0;height:96px;padding:10px 0 0}header h1{padding-inline:16px}nav{padding-inline:8px;height:54px}
+#vp,#bar{display:none!important}#ls.show{display:block;padding:108px 16px 60px}.vw{padding-top:124px}#pn{top:0;z-index:50}html{scroll-padding-top:110px}
+.stack thead{display:none}.stack tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.stack td{display:block;width:auto!important;border:0;padding:2px 0}.stack td[data-l]::before{content:attr(data-l) ": ";color:var(--mut);font-weight:600}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><h1>Proceso de ventas</h1><nav id="nv" aria-label="Secciones"></nav></header>
+<main id="mn"></main>
+<div id="vp" hidden><div id="world"><svg id="wires" aria-hidden="true"></svg></div></div>
+<div id="bar" hidden></div>
+<aside id="pn" aria-label="Detalle"><div class="hd"><small id="pp"></small><h2 id="pt"></h2><div class="meta" id="pm"></div></div><button id="px" aria-label="Cerrar">×</button><div id="pb" class="d"></div><div id="pf"><button class="btn" id="pv">Anterior</button><button class="btn" id="nx">Siguiente</button></div></aside>
 <script>
-// ═══════════════════════════
-// DATA
-// ═══════════════════════════
-const EX={
-  igReel:{phase:"Entrada · IG Reel",title:"Reel con keyword única",role:"auto",
-    what:"Cada reel tiene un CTA con una palabra clave única. El lead la escribe en el DM y ManyChat lo detecta automáticamente. El recurso prometido en el reel es lo primero que recibe.",
-    rule:"Cada pieza de contenido tiene su propia keyword. Nunca compartir keywords entre reels. El recurso debe ser específico del dolor de ese reel (ej. 'Escribime CUENTA' para el reel del CPA).",
-    setup:`Configuración ManyChat:
-• Trigger: Mensaje contiene [PALABRA CLAVE]
-• Acción 1: Registrar entry_keyword + entry_content_id + entry_channel = "ig_reel"
-• Acción 2: Enviar recurso prometido en el reel (PDF / video / calculadora)
-• Acción 3: Notificar al setter con contexto completo del reel`},
-  igBio:{phase:"Entrada · IG Bio",title:"Bio · keyword SUSCRIPCIONES",role:"auto",
-    what:"La bio de Instagram tiene el CTA 'Escribime SUSCRIPCIONES'. Es la puerta de entrada para quien ya siguió a Manu y quiere saber cómo funciona el modelo. Lead más caliente que el reel.",
-    rule:"Keyword EXCLUSIVA de la bio — nunca usar SUSCRIPCIONES en reels, historias ni ningún otro contenido. Es el único lugar donde aparece. entry_channel = ig_bio · entry_content_id = ig_bio_cta",
-    setup:`Configuración ManyChat:
-• Trigger: Mensaje contiene SUSCRIPCIONES
-• Registrar entry_channel = "ig_bio"
-• Enviar Cuenta del CPA de Suscripciones (PDF/calculadora)
-• Pregunta de cualificación: ¿Qué consumible vendés?
-• Notificar setter con flag de lead caliente`},
-  ytEntrada:{phase:"Entrada · YouTube",title:"ig.me link con texto pre-cargado por video",role:"yt",
-    what:"Cada video tiene en la descripción un link único con ig.me?text= que abre el DM de Instagram de Manu con una keyword ya escrita. El lead solo toca Enviar. ManyChat detecta la keyword y sabe exactamente qué video vio el lead.",
-    rule:"Un keyword por video. ManyChat detecta el texto → registra entry_content_id. Nunca reutilizar la misma keyword en dos videos.",
-    setup:`Links para la descripción de cada video:
-
-YT-HERBORA   → https://ig.me/m/manudomzz?text=YT-HERBORA
-YT-LOPO      → https://ig.me/m/manudomzz?text=YT-LOPO
-YT-BASE      → https://ig.me/m/manudomzz?text=YT-BASE
-YT-CHURN     → https://ig.me/m/manudomzz?text=YT-CHURN
-YT-MATE      → https://ig.me/m/manudomzz?text=YT-MATE
-YT-ARG       → https://ig.me/m/manudomzz?text=YT-ARG
-YT-MENTORIA  → https://ig.me/m/manudomzz?text=YT-MENTORIA
-YT-GONZA     → https://ig.me/m/manudomzz?text=YT-GONZA
-YT-SUSCRIP   → https://ig.me/m/manudomzz?text=YT-SUSCRIP
-YT-PISO      → https://ig.me/m/manudomzz?text=YT-PISO
-
-El lead toca el link → Instagram abre con el mensaje ya escrito → le da Enviar → ManyChat lo detecta automáticamente.`},
-  mcDetect:{phase:"ManyChat · IG Reel",title:"Detección de keyword",role:"auto",
-    what:"ManyChat detecta la keyword y registra: entry_keyword, entry_content_id, entry_channel. Luego envía el recurso prometido y hace la primera pregunta de calificación.",
-    rule:"Todo lead de IG Reel debe tener los 3 campos completos antes de pasar al setter. Sin keyword registrada → no asignar.",
-    text:`[Respuesta automática inmediata]
-
-¡Hola! 👋 Gracias por escribir.
-
-Acá te mando lo que pediste 👇
-
-[RECURSO DEL REEL — PDF / calculadora / video]
-
-¿Lo pudiste abrir? Avisáme cuando lo hayas visto 🙌
-
-Y mientras tanto: ¿qué producto consumible vendés actualmente?`},
-  mcDetectBio:{phase:"ManyChat · IG Bio",title:"Detección SUSCRIPCIONES",role:"auto",
-    what:"ManyChat detecta 'SUSCRIPCIONES' y registra entry_channel = ig_bio. Lead caliente: ya consume contenido de Manu y preguntó activamente.",
-    rule:"SUSCRIPCIONES es de uso exclusivo de la bio. Ningún reel ni historia puede usar esta keyword. Si llega un lead con esta keyword → es de bio, siempre. entry_channel = ig_bio · entry_content_id = ig_bio_cta",
-    text:`[Respuesta automática bio]
-
-¡Hola! 👋 Qué bueno que escribiste.
-
-Te mando la Cuenta del CPA de Suscripciones para que entiendas la matemática del modelo 👇
-
-[LINK AL RECURSO PRINCIPAL]
-
-Una pregunta rápida mientras lo revisás:
-¿Qué consumible vendés y cuánto es tu margen por pedido aproximadamente?`},
-  mcResource:{phase:"ManyChat · IG Reel",title:"Calificación inicial",role:"auto",
-    text:`Mientras lo revisás, te hago dos preguntas rápidas:
-
-1️⃣ ¿Qué consumible vendés? (suplemento, cosmético, café, proteína, etc.)
-
-2️⃣ ¿Cuántos pedidos nuevos recibís por mes aproximadamente?
-
-(No necesito número exacto, una idea alcanza 🙌)`},
-  mcResourceBio:{phase:"ManyChat · IG Bio",title:"Recurso de bienvenida bio",role:"auto",
-    text:`Acá está la Cuenta del CPA 👇
-
-[LINK A LA CUENTA DEL CPA]
-
-Calculá cuánto te costaría conseguir un suscriptor versus lo que vale su LTV.
-
-Una pregunta: ¿hace cuánto vendés ese consumible y cuánto es tu margen por pedido?`},
-  mcCal:{phase:"ManyChat · Espera respuesta",title:"Lead responde → setter aplica tag",role:"setter",
-    what:"ManyChat mandó el recurso y la pregunta de calificación. El lead respondió. Ahora el setter abre el inbox, lee la respuesta, y aplica manualmente el tag que activa la siguiente secuencia. No hay calificación automática — el setter decide.",
-    rule:`El setter abre el inbox de ManyChat y busca conversaciones con:
-#respondio-calificacion (lead que contestó la pregunta de calificación)
-
-Lee la respuesta y aplica el tag correspondiente:
-
-✅ #calificado → activa secuencia de setting desde la cuenta de Manu
-El lead menciona consumible con ciclo ≤30 días (suplemento, cosmético, café, proteína)
-
-❌ #no-calificado → activa nurture pasivo automático
-Producto sin recurrencia o no tiene producto activo
-
-⚠️ #pendiente-setter → setter hace una pregunta más antes de decidir
-Respuesta vaga o señales mixtas
-
-→ Tiempo máximo para revisar: 2 horas desde que el lead respondió
-→ IG Bio: prioritario — revisar primero`},
-  ytWa:{phase:"ManyChat · YouTube",title:"Detecta keyword → registra entrada",role:"auto",
-    what:"ManyChat detecta la keyword YT-[VIDEO] que el lead envió. Registra automáticamente entry_content_id = el video específico y entry_channel = youtube. Aplica el tag #entrada-yt.",
-    rule:"Configurar un Keyword Trigger en ManyChat por cada video. Cada trigger detecta su keyword y registra el content_id correspondiente. Luego activa el flujo de respuesta automática.",
-    setup:`Configuración en ManyChat (repetir por cada video):
-
-Keyword Trigger: YT-HERBORA
-→ Set Custom Field: entry_content_id = "yt-herbora"
-→ Set Custom Field: entry_channel = "youtube"
-→ Add Tag: #entrada-yt
-→ Continuar al flujo de respuesta
-
-(Repetir con YT-LOPO, YT-BASE, YT-CHURN, YT-MATE, YT-ARG, YT-MENTORIA, YT-GONZA, YT-SUSCRIP, YT-PISO)`},
-  ytResponse:{phase:"ManyChat · YouTube",title:"Respuesta automática que referencia el video",role:"auto",
-    what:"ManyChat manda una respuesta inmediata que nombra el tema específico del video que vio el lead. Después manda la primera pregunta de calificación. Todo automático, sin setter.",
-    rule:"La respuesta SIEMPRE menciona el tema del video. No decir 'vi que llegaste de YouTube' — decir el tema concreto. Usar el custom field entry_content_id para elegir el mensaje correcto.",
-    text:`[Respuesta automática · ejemplo para YT-HERBORA]
-
-Hola! 👋 Vi que llegaste por el video de Herbora.
-
-Ese caso me encanta porque muestra exactamente cómo funciona el modelo cuando el consumible ya tiene demanda.
-
-Teno un par de preguntas para entender tu negocio:
-
-¿Qué consumible vendés vos?
-
-— — —
-
-[Respuesta automática · ejemplo para YT-SUSCRIP]
-
-Hola! 👋 Vi que llegaste por el video de suscripciones.
-
-Justo ese video lo hice pensando en marcas que ya venden pero no tienen el sistema armado todavía.
-
-¿Qué consumible vendés vos actualmente?`},
-  ytCal:{phase:"ManyChat · YouTube · Calificación",title:"Lead responde → setter aplica tag",role:"setter",
-    what:"ManyChat mandó la pregunta de calificación. El lead respondió. El setter abre el inbox, filtra por #entrada-yt + #respondio-calificacion, lee la respuesta y aplica el tag correspondiente.",
-    rule:`Mismo proceso que reel y bio. El setter lee la respuesta y aplica:
-
-✅ Consumible ≤30d + volumen + margen viable → aplica #calificado
-❌ No cumple → aplica #no-calificado
-⏳ Respuesta incompleta → aplica #pendiente-setter y vuelve a preguntar
-
-Tiempo máximo para revisar: 2 horas desde que el lead respondió.`},
-  setterInbox:{phase:"Setter · Inbox ManyChat",title:"El inbox es el sistema de asignación",role:"setter",
-    what:"No hay software externo. ManyChat organiza automáticamente las conversaciones por las etiquetas que ya aplicó. El setter entra al inbox de ManyChat y ve los leads ordenados por tag de entrada y estado de calificación.",
-    rule:`Las etiquetas que ManyChat aplica solas al entrar:
-#entrada-reel — lead llegó por reel
-#entrada-bio — lead llegó por bio (prioritario)
-#entrada-yt — lead llegó desde YouTube
-
-Las que el setter puede ver en la conversación:
-#recurso-enviado — ManyChat ya envió el recurso prometido
-#respondio-calificacion — el lead respondió la pregunta de calificación
-
-Orden de prioridad del inbox:
-1. #entrada-bio (lead más caliente)
-2. #respondio-calificacion (lead que contestó y espera)
-3. #entrada-reel (lead nuevo, ManyChat mandó el recurso)
-
-Todo sucede dentro de ManyChat. Sin CRM externo. Sin notificaciones adicionales.`},
-  setterCal:{phase:"Setter · Calificación manual",title:"Setter revisa respuesta y aplica el tag",role:"setter",
-    what:"Después de que ManyChat manda la pregunta de calificación y el lead responde, el setter lee la respuesta en el inbox y aplica manualmente el tag que corresponde. Ese tag activa la siguiente secuencia automática.",
-    rule:`El setter abre la conversación en ManyChat y lee la respuesta del lead.
-
-✅ CALIFICA — aplica #calificado:
-El producto que menciona es consumible (se gasta y se vuelve a comprar)
-El ciclo de reposición es ≤30 días (suplemento, cosmético, café, proteína)
-Tiene o está cerca de tener capital para invertir
-
-→ Aplicar tag #calificado en ManyChat
-→ ManyChat activa la secuencia de setting desde la cuenta de Manu
-→ El setter toma la conversación y arranca con la apertura (s1)
-
-❌ NO CALIFICA — aplica #no-calificado:
-Producto sin recurrencia (ropa, tecnología, arte, servicios)
-No tiene producto activo todavía
-No quiere salir de MercadoLibre y el capital no alcanza
-
-→ Aplicar tag #no-calificado en ManyChat
-→ ManyChat activa secuencia de nurture pasivo (1 pieza/semana)
-→ No iniciar setting
-
-⚠️ PENDIENTE — aplica #pendiente-setter:
-La respuesta es vaga o hay señales mixtas
-→ El setter hace una pregunta más antes de decidir`},
-  s1Reel:{phase:"Setting · Apertura · Reel",title:"Apertura por Reel (keyword única)",role:"manu",trigger:"apertura-reel",
-    rule:"Lead llegó por Reel con keyword. Ya recibió el recurso prometido. Referenciar el TEMA del reel y el recurso pedido. Nunca abrir genérico. Desde la cuenta de Manu.",
-    text:`Hola [NOMBRE], vi que pediste [RECURSO] en el reel sobre [TEMA DEL REEL].
-¿Lo pudiste ver? Y mientras lo tenés fresco — ¿tenes una tienda online con ese producto o lo vendés por otro lado?`},
-  s1Bio:{phase:"Setting · Apertura · Bio",title:"Apertura por Bio (SUSCRIPCIONES)",role:"manu",trigger:"apertura-bio",
-    rule:"Lead caliente: escribió SUSCRIPCIONES desde la bio. Ya conoce el modelo o está buscando activamente. Ir más directo al negocio — no hace falta calentar. Desde la cuenta de Manu.",
-    text:`Hola [NOMBRE], vi que mandaste SUSCRIPCIONES.
-Qué bueno que escribiste — eso me dice que ya conocés el modelo. ¿Cuánto tiempo llevas con el consumible y por dónde lo vendés más?`},
-  s1Yt:{phase:"Setting · Apertura · YouTube",title:"Apertura por YouTube (UTM del video)",role:"manu",trigger:"apertura-yt",
-    rule:"Lead llegó desde el link en la descripción del video. Registrar entry_content_id = id del video. Referenciar el TEMA del video, nunca el número. Desde la cuenta de Manu.",
-    text:`Hola [NOMBRE], vi que llegaste por el video de [TEMA DEL VIDEO].
-¿Lo pudiste ver completo? ¿Y tenes una tienda online con ese producto o lo vendés por otro lado?`},
-  s2:{phase:"Setting · Paso 2",title:"Discovery · e-commerce y subavatar",role:"manu",trigger:"setting-s2 + subavatar-s1 | subavatar-s2 | subavatar-s3",
-    rule:"Objetivo: identificar plataforma, antigüedad, producto, ciclo. SIN e-commerce propio o sin producto activo → no calificado. Identificar subavatar S1/S2/S3 antes de pasar al paso 3. Registrar: plataforma, antigüedad, producto, ciclo.",
-    text:`[Tiene tienda — confirmar plataforma]
-Buenísimo. ¿Cuánto tiempo llevas con la tienda y en qué plataforma? ¿Tiendanube, Shopify, otra?
-
-[Sin tienda — importador / MercadoLibre / S3]
-Entiendo. ¿Lo vendés solo por MercadoLibre o también tenés tienda propia?
-¿Y pensaste en armar algo con recurrencia o vendés solo reactivo?
-
----
-PREGUNTAS POR SUBAVATAR (identificar primero, luego profundizar):
-
-S1 — marca en breakeven (ej. Herbora, suplemento, proteína, café):
-→ ¿Cuánto es tu margen por pedido aproximadamente?
-→ ¿Estás escalando o todavía consolidando el breakeven?
-→ ¿Alguna vez calculaste cuántos pedidos necesitás solo para cubrir tus ads?
-
-S2 — tratamiento / cosmético (ej. crema para hongos, colágeno, producto de ciclo):
-→ ¿El cliente necesita varias unidades para completar el tratamiento?
-→ ¿Con qué frecuencia vuelve a comprar alguien que ya usó el producto?
-→ ¿Intentaste alguna vez armar un plan de mantenimiento o tratamiento continuo?
-
-S3 — importador / dependiente de plataformas (ej. Lopo, MercadoLibre):
-→ ¿Qué porcentaje de tus pedidos viene de MercadoLibre versus tienda propia?
-→ ¿Cómo manejás las variaciones de precio cuando sube el dólar o hay restricciones?
-→ ¿Intentaste alguna vez protegerte de la estacionalidad con un modelo de recurrencia?`},
-  s3:{phase:"Setting · Paso 3",title:"Situación actual · números del negocio",role:"manu",trigger:"setting-s3",
-    rule:"Registrar: pedidos/mes, margen, % clientes que repitieron, canal principal. Son los datos para la matemática en la llamada. Copiar textual la frase que use el lead para describir su problema → pain_phrase.",
-    text:`¿Más o menos cuántos pedidos estás recibiendo por mes ahora?
-
-Y de esos clientes, ¿cuántos te volvieron a comprar en los últimos 3 meses? Una idea alcanza.
-
-¿Cuál es tu mayor canal hoy — ¿paga, orgánico, MercadoLibre?
-
----
-PREGUNTAS ADICIONALES POR SUBAVATAR:
-
-S1 — marca en breakeven:
-→ En los meses que Meta te falla, ¿cuánto cae la facturación?
-→ ¿Calculaste alguna vez cuánto es tu CPA real cuando bajás el ROAS?
-→ ¿Cuál es el margen neto por pedido después de ads, packaging y envío?
-
-S2 — tratamiento / cosmético:
-→ ¿El cliente típico compra una o dos veces y no vuelve, o hay un porcentaje que repite?
-→ ¿Cuántos meses dura normalmente un ciclo completo de tratamiento?
-→ ¿Lo estás vendiendo como solución de una vez o como algo que se mantiene?
-
-S3 — importador / MercadoLibre:
-→ ¿Tuviste algún mes en que MercadoLibre te cambió el ranking o Meta te frenó una cuenta?
-→ ¿Cuánto de tu facturación depende de que el dólar se quede estable?
-→ ¿Alguna vez calculaste cuánto podrías facturar si el 20% de tus compradores volvieran solos cada mes?`},
-  s4:{phase:"Setting · Paso 4",title:"Dolor + consecuencia del GAP",role:"manu",trigger:"setting-s4",
-    rule:"Anclar el costo de la inestabilidad. No pasar a la solución sin que el lead haya puesto en palabras lo que le está costando no resolver esto. Registrar pain_phrase textual.",
-    text:`Y cuando hay un mes malo, que pasa? Meta sube, las campanas no convierten, y la facturacion cae?
-
-Cuanto te costo eso el ultimo trimestre, de forma aproximada?
-
-[Esperar — dejar que el lead calcule o describa]
-
-Y si en 6 meses sigue igual, que pasa con el negocio?`},
-  s5:{phase:"Setting · Paso 5",title:"Solución + caso similar",role:"manu",trigger:"setting-s5",
-    rule:"Presentar el B.A.S.E. con un caso real del mismo subavatar. No describir el programa en detalle — solo lo suficiente para que el lead quiera saber más.",
-    text:`[S1 / breakeven — ej. Herbora]
-Tengo un cliente con suplementos que estaba en la misma situacion. Hoy tiene mas de 300 suscriptores activos y el negocio no depende de que les vaya bien los ads ese mes.
-
-[S2 / tratamiento — ej. crema para hongos]
-Tengo un cliente con un producto de tratamiento, pensaba que no se podia suscribir. Armamos un modelo de mantenimiento y hoy tiene un piso fijo mensual.
-
-[S3 / importador — ej. Lopo]
-Tengo un cliente que venia de MercadoLibre. No tenia tienda propia. Arrancamos desde ahi y hoy tiene recurrencia sin depender del algoritmo.
-
-Lo que hago es un sistema en 3 pasos para que eso funcione en tu caso especifico. Te puede interesar que hablemos 30 minutos para ver si aplica?`},
-  s6:{phase:"Setting · Paso 6",title:"Pitch + Agenda",role:"manu",trigger:"setting-agenda",
-    rule:"Nunca preguntar cuando tiene tiempo. Dar dos opciones concretas. Peor/mejor caso antes de las opciones. 1 follow-up máximo a 48h si no confirma. Recordatorio 24h + 1h antes.",
-    text:`Peor caso: salis de la llamada con claridad de que tenes que hacer.
-Mejor caso: encontramos la forma de trabajar juntos.
-
-Te queda mejor manana o pasado?
-Tengo lugar a las [HORA] o las [HORA].
-
-[LINK DE CALENDLY]
-
----
-[Recordatorio 24h antes — desde la cuenta de Manu]
-Mañana a las [HORA] es nuestra llamada. Seguís?
-
-[Recordatorio 1h antes — desde la cuenta de Manu]
-En 1 hora arrancamos. Listo?
-
----
-[Brief al closer — INTERNO, no enviar]
-Lead: [NOMBRE] | @[HANDLE]
-Entro por: [KEYWORD/VIDEO]
-Tiene e-commerce: [SI/NO] — plataforma: [PLATAFORMA] — antiguedad: [TIEMPO]
-Consumible: [PRODUCTO] — ciclo reposicion: [DIAS]
-Pedidos/mes: [N] — margen por pedido: $[MONTO]
-Repitieron en 3 meses: [%]
-Canal principal: [ADS / ORGANICO / ML]
-Subavatar: [S1/S2/S3]
-Dolor exacto: "[PAIN_PHRASE]"
-Objetivo: [OBJETIVO]
-Recursos consumidos: [CUALES]
-Precall: [PUSH/SOFT]`},
-  precallDec:{phase:"Pre-Call · Decisión",title:"¿Qué tanta fricción tiene el lead?",role:"setter",trigger:"precall-push | precall-soft",
-    rule:`Baja fricción = responde rápido, pregunta activo, habló de números → Push
-Alta fricción = respuestas lentas, objección temprana (Argentina, mentoría, producto) → Soft
-En caso de duda: Soft siempre`},
-  push1:{phase:"Pre-Call · Push",title:"Llamada fría 10-15 min",role:"setter",
-    rule:"Máximo 15 min. No vender nada. Solo confirmar, calentar y validar que el dolor sigue vigente.",
-    text:`[Apertura Push]
-
-"Hola [NOMBRE], soy [SETTER], trabajo con Manu. Te llamo rápido para confirmar nuestra llamada del [FECHA].
-
-¿Tenés 10 minutos ahora?
-
-[Si sí]: Perfecto. Solo quería asegurarme de que [PAIN_PHRASE] sigue siendo lo principal para vos antes de que hables con Manu."`},
-  push2:{phase:"Pre-Call · Push",title:"Guion 8 secciones",role:"setter",
-    rule:"Seguir el orden. No saltear secciones. Objección más común: 'en Argentina no se suscribe nadie' → ir a sección 7.",
-    text:`8 SECCIONES:
-1. Apertura (1 min) — rapport rápido, referencia el canal de entrada
-2. Contexto (1 min) — "Manu me pasó tu caso, me comentó que..."
-3. Validación del dolor (2 min) — ¿sigue siendo [PAIN_PHRASE] lo principal?
-4. Amplificación del GAP (2 min) — ¿qué pasa en 6 meses si seguís igual?
-5. Presentación de solución (2 min) — B.A.S.E.: 3 pasos, 4 meses, caso similar
-6. Agenda confirmada (1 min) — "¿seguís para el [FECHA]?"
-7. Manejo de objección si aparece:
-   • "No se suscribe en Argentina" → Herbora / Lopo / Núñez (casos reales)
-   • "Mi producto no es para suscripción" → si tiene reposición ≤30 días, aplica
-   • "Ya pagué mentoría y no me sirvió" → sistema vs mentoría: vos no necesitás aprender, necesitás ejecutar
-8. Cierre (1 min) — mando el link ahora mismo`},
-  push3:{phase:"Pre-Call · Push",title:"Audio post-llamada",role:"setter",trigger:"precall-push",
-    text:`[Audio WA post-Push]
-
-"Hola [NOMBRE], te mando un audio para resumir lo que hablamos.
-
-Básicamente confirmamos que [PAIN_PHRASE] sigue siendo lo que más te pesa, y que el objetivo es llegar a [OBJETIVO].
-
-La llamada con Manu es el [FECHA] a las [HORA]. Acá el link por si necesitás cambiarlo: [LINK CALENDLY] 🙌"`},
-  soft1:{phase:"Pre-Call · Soft",title:"Sin llamada fría",role:"setter",
-    rule:"Alta fricción = objección temprana ('en Argentina no funciona', 'ya pagué una mentoría'), respuestas lentas, poco entusiasmo. En duda siempre Soft. No forzar una llamada que el lead no quiere."},
-  soft2:{phase:"Pre-Call · Soft",title:"Audio post-agenda",role:"setter",
-    text:`[Audio post-agenda Soft]
-
-"Hola [NOMBRE], te mando este audio para felicitarte por dar este paso.
-
-Lo que va a pasar en la llamada con Manu es simple: él va a ver tu negocio — el consumible que vendés, cuántos pedidos tenés, cuánto es el margen — y va a ver si el Método B.A.S.E. aplica.
-
-No es una clase, es una conversación. ¡Nos vemos el [FECHA]! 🙌"`},
-  soft3:{phase:"Pre-Call · Soft",title:"Grupo de acceso anticipado",role:"setter",trigger:"precall-soft",
-    rule:"Acceso solo por 48h antes de la llamada. Mostrar resultados reales de clientes actuales.",
-    text:`Manu tiene un grupo privado donde muestra en vivo lo que están haciendo sus clientes actuales con sus consumibles.
-
-¿Querés que te agregue? Es solo hasta la llamada 👇
-
-(Ahí vas a ver la matemática real antes de hablar con él)`},
-  esperaDec:{phase:"Sala de Espera",title:"¿Cuántos días hasta la llamada?",role:"setter",trigger:"espera-short | espera-d0",
-    rule:`Cadencia según días disponibles:
-&lt; 48h → Ruta corta: enviar todos los recursos el mismo día con 2-3h de separación
-4-7 días → Ruta larga: un recurso por día, comenzar al día siguiente
-Más de 7 días → Empezar al día 3, espaciar más
-En caso de duda: siempre ruta larga. Nunca saturar.`},
-  esperaShort1:{phase:"Sala de Espera · Corta",title:"Bloque de contenido · mismo día",role:"setter",
-    rule:"Enviar los 3 bloques el mismo día con 2-3h de separación. Elegir el contenido por subavatar identificado en el setting.",
-    text:`BLOQUE 1 — Inmediatamente post-agenda
-"Mientras esperamos la llamada, te mando el caso más parecido al tuyo:"
-→ S1 (breakeven): YT-1 Herbora / YT-8 Gonza
-→ S2 (tratamiento): VSL Genesis + YT-3 Método B.A.S.E.
-→ S3 (importador): YT-2 Lopo
-
-BLOQUE 2 — 2-3h después
-"Esto responde exactamente lo que me comentaste sobre [PAIN_PHRASE]:"
-→ S1: YT-10 (piso de facturación) · YT-4 (churn) · YT-5 (matemática)
-→ S2: YT-4 (churn) · YT-5 (matemática de suscripciones)
-→ S3: YT-5 (matemática) · YT-9 (suscripciones e-commerce)
-
-BLOQUE 3 — 5-6h después
-"Por último, lo más específico para tu caso:"
-→ S1: YT-9 (suscripciones) · IG Reel CPA de suscriptores
-→ S2: Caso crema para hongos (IG o PDF) · YT-3 (B.A.S.E.)
-→ S3: YT-7 (mentoría vs sistema) · YT-6 (Argentina sí)`},
-  esperaShort2:{phase:"Sala de Espera · Corta",title:"Chequeo + recordatorio 24h/1h",role:"setter",trigger:"reminder-24h → reminder-1h",
-    rule:"Sin consumo → reenviar el recurso más corto. Con consumo → preguntar qué rezonó. Brief al closer antes de la llamada.",
-    text:`[24h antes o misma mañana de la llamada]
-"[NOMBRE], mañana/hoy a las [HORA] es tu llamada con Manu.
-¿Pudiste ver los recursos que te mandé? ¿Alguno te rezonó especialmente?"
-
-[Sin consumo] → "Te los reenvío por las dudas:"
-[Con consumo] → "¿Qué fue lo que más te llamó la atención?"
-
-[1h antes]
-"En 1 hora arrancamos. ¿Listo?"
-
-[Brief al closer — INTERNO]
-Lead: [NOMBRE] | @[HANDLE] | Canal: [ENTRADA]
-Subavatar: [S1/S2/S3] · Producto: [CONSUMIBLE]
-Pain: "[PAIN_PHRASE]" (dolor exacto textual)
-Precall: [PUSH / SOFT] · Recursos consumidos: [CUÁLES]`},
-  esperaLong1:{phase:"Sala de Espera · Larga",title:"Día 0 · Confirmación + VSL",role:"setter",
-    rule:"Enviar el mismo día que se agenda la llamada. El VSL del caso más similar al subavatar del lead.",
-    text:`"[NOMBRE], confirmado el [FECHA] a las [HORA] con Manu.
-Mientras tanto te mando esto:"
-
-→ S1 (breakeven/Herbora):
-YT-1: "Cómo Herbora pasó de breakeven a 300 suscriptores activos"
-(o YT-8 si el caso Gonza se parece más)
-
-→ S2 (tratamiento/cosmético):
-VSL Genesis — Manu muestra los números reales del modelo
-+ YT-3: Método B.A.S.E. explicado
-
-→ S3 (importador/MercadoLibre):
-YT-2: "Cómo Lopo construyó recurrencia sin depender del algoritmo"
-
-"Avisáme cuando lo veas, te voy a dar un dato puntual sobre tu categoría."`},
-  esperaLong2:{phase:"Sala de Espera · Larga",title:"Día 1-2 · Testimonio mismo subavatar",role:"setter",
-    text:`"También quería mostrarte esto —
-[NOMBRE DEL CLIENTE] tenía exactamente tu situación: [PAIN_PHRASE similar]."
-
-→ S1 → Herbora: 3.943 suscriptores · 7,2% churn · $275M/mes
-"Pasó de depender de Meta a tener un piso que no se mueve aunque bajen los ads."
-
-→ S2 → Crema para hongos: modelo de mantenimiento 4-6 meses
-"Convirtió el tratamiento de resultado en suscripción de continuidad.
-El cliente no para cuando mejora — sigue porque no quiere volver a tener el problema."
-
-→ S3 → Lopo: recurrencia sin plataformas
-"Construyó la recurrencia antes de tener tienda propia.
-Hoy sus clientes le compran solos, sin MercadoLibre, sin ads."
-
-"¿Se parece a tu caso?"`},
-  esperaLong3:{phase:"Sala de Espera · Larga",title:"Día 2-5 · Video específico + objeción",role:"setter",
-    rule:"Elegir por subavatar. Si hubo señal de objeción durante setting → priorizar el video que la resuelve.",
-    text:`SEGÚN SUBAVATAR:
-→ S1: YT-10 (piso de facturación) · YT-4 (churn sin suscripciones) · YT-5 (matemática)
-→ S2: YT-4 (churn) · YT-5 (matemática) · IG Reel sobre tratamientos continuos
-→ S3: YT-9 (suscripciones e-commerce) · YT-5 (matemática) · YT-7 (mentoría vs sistema)
-
-SEGÚN OBJECIÓN (si hubo señal durante setting):
-→ "En Argentina no funciona" → YT-6
-→ "Mi producto no es para suscripción" → caso del mismo subavatar
-→ "Ya pagué mentoría y no me sirvió" → YT-7 (sistema vs mentoría)
-
-MENSAJE:
-"Por último, esto es lo más relevante para tu caso puntual:
-[RECURSO ELEGIDO]
-¿Qué pensás? ¿Aplica a lo que tenés?"`},
-  esperaLong4:{phase:"Sala de Espera · Larga",title:"Día -1 · Chequeo + reminders",role:"setter",trigger:"reminder-24h → reminder-1h",
-    rule:"Chequeo 24h antes. Sin consumo → reenviar el recurso más corto. Con consumo → preguntar qué rezonó. Brief al closer siempre.",
-    text:`[24h antes]
-"Mañana a las [HORA] es tu llamada con Manu.
-¿Pudiste ver los recursos que te mandé?"
-
-[Sin consumo] → "Te los reenvío por las dudas:"
-[Con consumo] → "¿Qué fue lo que más te rezonó?"
-
-[1h antes]
-"En 1 hora arrancamos. ¿Listo?"
-
-[Brief al closer — INTERNO]
-Lead: [NOMBRE] | @[HANDLE] | Canal: [ENTRADA]
-E-commerce: [SI/NO] · Plataforma: [X] · Antigüedad: [X]
-Consumible: [PRODUCTO] · Ciclo: [DÍAS]
-Pedidos/mes: [N] · Margen: $[X] · Canal principal: [X]
-Subavatar: [S1/S2/S3]
-Pain exacto: "[PAIN_PHRASE]"
-Objetivo: [X]
-Precall: [PUSH/SOFT]
-Recursos consumidos: [CUÁLES]
-Objeción principal: [X]`},
-  ll1:{phase:"Llamada · Apertura",title:"Apertura con brief completo",role:"closer",trigger:"show-si | show-no",
-    rule:"Leer el brief completo antes de la llamada. No improvisar el contexto. Validar que el dolor sigue vigente en los primeros 2 minutos.",
-    text:`"Hola [NOMBRE], ¿cómo estás? Soy [CLOSER], trabajo con Manu.
-
-[SETTER] me comentó que entraste por [CONTENIDO], que vendés [CONSUMIBLE] y que tu mayor desafío hoy es [PAIN_PHRASE].
-
-¿Eso sigue siendo lo más urgente para vos?
-
-[Si sí]: Perfecto, arrancamos por ahí entonces."`},
-  ll2:{phase:"Llamada · Matemática en la cuenta",title:"ROI del consumible",role:"closer",
-    rule:"Los números deben venir del lead. El closer solo hace las preguntas. Con los números del B.A.S.E.: 30K margen → 90K con suscripción → 75K piso operativo.",
-    text:`"Decime una cosa — si tuvieras 300 suscriptores activos comprando cada 30 días al mismo margen que tenés hoy, ¿qué significa eso en dinero al mes?
-
-[Esperar — el lead hace el cálculo]
-
-Y si no construís ese piso en los próximos 4 meses, ¿qué pasa con tu negocio en un mal mes de Meta o en temporada baja?
-
-[Esperar]
-
-Entonces construir ese piso vale [X] para vos. ¿Suena correcto?"`},
-  ll3:{phase:"Llamada · Propuesta",title:"Genesis OS como pregunta",role:"closer",
-    rule:"Genesis OS primero SIEMPRE. Genesis Lite solo si hay objección real de capital — nunca proactivamente. Objección 'ya pagué mentoría' → diferencia sistema vs mentoría.",
-    text:`"Lo que hace Manu es trabajar con vos durante 4 meses en el Método B.A.S.E. — se llama Genesis OS.
-
-No es una mentoría donde aprendés y ejecutás solo. Es Done-With-You: construímos el sistema con vos, en tu tienda, con tus productos.
-
-Los 3 pasos:
-1. De pedido a suscriptor — tu primer flujo de suscripciones activo
-2. Migración sin frenar — tus clientes actuales migran sin bajar las ventas
-3. Piso de facturación — el sistema queda en piloto automático
-
-La inversión es USD 5.000.
-
-Teniendo en cuenta que ese piso vale [MONTO que el lead calculó], ¿tiene sentido que trabajemos juntos?"`},
-  cierreDec:{phase:"Cierre · Decisión",title:"¿Decisión del lead?",role:"closer",trigger:"cierre-genesis-os | cierre-genesis-lite | cierre-proximo | cierre-perdido",
-    rule:"1 follow-up a 24h máximo por el closer. Sin respuesta → próximo ciclo y nutrir. No insistir más de 1 vez."},
-  cOs:{phase:"Cierre · Genesis OS",title:"Genesis OS — USD 5.000",role:"closer",trigger:"cierre-genesis-os",
-    rule:"Califica: tiene consumible con ciclo de reposición ≤30 días + capital disponible. 4 meses Done-With-You. Opciones de pago: PIF / 2×2.850 / 3×2.000 (con recargo).",
-    text:`"Perfecto. Los próximos pasos:
-
-1. Te mando el link de pago ahora mismo
-2. Una vez procesado, Manu te agenda el kickoff (esta semana)
-3. Empezamos el B.A.S.E. — Paso 1: tu primer flujo de suscriptores
-
-Opciones de pago:
-• PIF: USD 5.000
-• 2 cuotas: 2 × USD 2.850
-• 3 cuotas: 3 × USD 2.000
-
-¿Con cuál te queda mejor?
-
-[Link de pago]: [LINK DE PAGO]"`},
-  cLite:{phase:"Cierre · Genesis Lite",title:"Genesis Lite — USD 2.000",role:"closer",trigger:"cierre-genesis-lite",
-    rule:"Ofrecer SOLO si: quiere trabajar con Manu, el consumible califica, pero el capital es el freno real y genuino. NUNCA comunicado públicamente. NUNCA ofrecerlo primero.",
-    text:`"Manu tiene una opción de entrada — Genesis Lite.
-
-Es USD 2.000. No es el programa completo, pero es el primer paso si el capital es el freno real ahora.
-
-Con Genesis Lite trabajamos el Paso 1 del B.A.S.E. — tu primer flujo de suscriptores activo.
-
-¿Eso te da más posibilidad de arrancar?
-
-[Link de pago Lite]: [LINK DE PAGO LITE]"`},
-  cProx:{phase:"Cierre · Próximo ciclo",title:"No es el momento — nurture",role:"setter",trigger:"cierre-proximo",
-    rule:"No insistir. 1 follow-up a 24h máximo. Registrar objección + fecha estimada + pasar a secuencia de nurture de largo plazo.",
-    text:`"Entiendo perfectamente. No es el momento correcto y lo respeto.
-
-¿Cuándo creés que estarías en mejor posición? ¿3 meses? ¿6 meses?
-
-[Registrar fecha estimada → pasar a nurture de largo plazo]
-
-Mientras tanto te voy a ir mandando contenido de Manu para que cuando sea el momento, llegues con todo el contexto."`},
-  mcSetupReel:{phase:"ManyChat · Flujo Reel",title:"Configuración · Flujo por Reel",role:"auto",
-    rule:"Crear UN flujo separado por cada reel/pieza de contenido con CTA. Cada keyword es única y no puede repetirse en ningún otro flujo. Se activa con 'mensaje contiene' para que el lead pueda escribir más que solo la keyword.",
-    setup:`PASO 1 — Trigger
-• Tipo: "El mensaje de entrada contiene"
-• Keyword: [PALABRA CLAVE ÚNICA DEL REEL]
-• Activar también para: historias del mismo reel
-
-PASO 2 — Registrar entrada (Custom Fields)
-• entry_keyword = [KEYWORD]
-• entry_content_id = [slug del reel, ej: "cpa-suscriptores"]
-• entry_channel = "ig_reel"
-• recurso_enviado = [nombre del recurso]
-
-PASO 3 — Respuesta automática inmediata
-• Enviar el recurso prometido (PDF, link, calculadora)
-• Esperar apertura o continuar a los 5 minutos
-
-PASO 4 — Calificación
-• Pregunta 1: "¿Qué consumible vendés?"
-• Esperar respuesta (timeout: 24hs)
-• Pregunta 2: "¿Cuántos pedidos recibís por mes? Una idea alcanza."
-
-PASO 5 — Condición de calificación
-• SI consumible con ciclo ≤30 días → calificado = "sí"
-• SI producto sin recurrencia → calificado = "no" → flujo nurture
-• SI no tiene producto → calificado = "no" → flujo nurture
-
-PASO 6 — Notificación al setter
-• Disparar cuando calificado = "sí"
-• Formato: @handle + keyword + recurso enviado + consumible
-• Vía: Slack (webhook) / email / DM interno`},
-  mcSetupBio:{phase:"ManyChat · Flujo Bio",title:"Configuración · Flujo SUSCRIPCIONES",role:"auto",
-    rule:"Este flujo se activa SOLO con la keyword SUSCRIPCIONES. Nunca usar esta keyword en reels ni historias. Es la única puerta de entrada por bio. Lead caliente = menor fricción = notificar al setter más rápido que con reel.",
-    setup:`PASO 1 — Trigger
-• Tipo: "El mensaje de entrada contiene"
-• Keyword: SUSCRIPCIONES (en mayúsculas — sin variaciones)
-• Activar para: DM directo solo (no comentarios)
-
-PASO 2 — Registrar entrada
-• entry_keyword = "SUSCRIPCIONES"
-• entry_content_id = "ig_bio_cta"
-• entry_channel = "ig_bio"
-• lead_temperatura = "caliente"
-
-PASO 3 — Respuesta automática
-• Mensaje: "¡Hola! Qué bueno que escribiste..."
-• Adjuntar: Cuenta del CPA de Suscripciones (PDF/link)
-
-PASO 4 — Calificación (más directa)
-• Pregunta única: "¿Qué consumible vendés y cuánto es tu margen por pedido aproximadamente?"
-• No enviar recursos adicionales — lead caliente va directo al setter
-
-PASO 5 — Notificación al setter (prioritaria)
-• Disparar al primer mensaje del lead (no esperar calificación completa)
-• Flag visible: "LEAD CALIENTE — BIO"
-• Incluir: @handle + respuesta del lead + hora de entrada`},
-  mcSetupFields:{phase:"ManyChat · Custom Fields",title:"Custom Fields a crear",role:"auto",
-    rule:"Crear todos estos campos ANTES de armar los flujos. Son los datos que el setter y el closer necesitan para hacer su trabajo. Sin estos campos el flujo no puede registrar nada.",
-    setup:`CAMPOS DE ENTRADA (tipo: texto):
-• entry_keyword — keyword que disparó el flujo
-• entry_content_id — ID del reel/video/bio
-• entry_channel — ig_reel / ig_bio / youtube
-• recurso_enviado — nombre o link del recurso dado
-
-CAMPOS DE CALIFICACIÓN:
-• consumible — producto que vende el lead (texto libre)
-• pedidos_mes — número aproximado (texto o número)
-• calificado — sí / no / pendiente
-• lead_temperatura — caliente (solo bio) / normal
-
-CAMPOS DE SEGUIMIENTO:
-• setter_notificado — sí / no
-• fecha_entrada — timestamp (si ManyChat lo soporta)
-• fecha_notificacion — cuándo se notificó al setter
-
-CAMPOS POST-SETTING (completar manualmente):
-• agenda — fecha/hora de la llamada agendada
-• subavatar — S1 / S2 / S3
-• precall_tipo — push / soft`},
-  mcSetupNotif:{phase:"ManyChat · Notificación setter",title:"Notificación al setter",role:"auto",
-    rule:"La notificación debe llegar inmediatamente cuando el lead califica. Incluir TODO el contexto para que el setter no tenga que buscar nada. El setter responde desde la cuenta de Manu en máximo 2 horas.",
-    setup:`OPCIÓN A — Slack (recomendado)
-• Integración: ManyChat → Slack webhook
-• Canal: #leads-nuevos
-• Mensaje: "Nuevo lead calificado: @[handle] | Canal: [entry_channel] | Keyword: [entry_keyword] | Consumible: [consumible] | Pedidos/mes: [pedidos_mes]"
-
-OPCIÓN B — Email
-• Trigger: lead calificado
-• Para: setter@[dominio]
-• Asunto: "Lead calificado — @[handle] por [entry_channel]"
-• Cuerpo: todos los custom fields completados
-
-OPCIÓN C — DM interno en Instagram
-• Cuenta de notificaciones separada
-• Enviar DM automático con contexto completo
-
-DATOS A INCLUIR SIEMPRE:
-• @handle del lead
-• entry_channel (de dónde vino)
-• entry_keyword o entry_content_id
-• recurso_enviado (sí/no + cuál)
-• consumible mencionado
-• Si es ig_bio: flag LEAD CALIENTE`},
-  tagAuto:{phase:"Etiquetas · Automáticas",title:"Tags que ManyChat aplica solo",role:"auto",
-    what:"Estos tags los aplica ManyChat automáticamente durante los flujos de entrada y calificación. No requieren acción del setter.",
-    rule:`entrada-reel — lead entró por reel (ManyChat detecta keyword)
-entrada-bio — lead entró por bio (keyword SUSCRIPCIONES)
-entrada-yt — lead entró manualmente desde YouTube (setter aplica)
-recurso-enviado — ManyChat confirmó el envío del recurso prometido
-respondio-calificacion — lead respondió las preguntas de calificación
-notificado-setter — setter recibió la notificación de asignación
-calificado — lead cumple los 2 criterios: consumible con ciclo ≤30d + capital
-no-calificado — no cumple · entra a secuencia de nurture automático`},
-  tagSetting:{phase:"Etiquetas · Setting",title:"Tags que el setter aplica al hacer el setting",role:"manu",
-    what:"El setter los aplica manualmente en ManyChat a medida que avanza la conversación. Cada tag dispara la siguiente secuencia automática de mensajes desde la cuenta de Manu.",
-    rule:`APERTURA (aplicar al abrir la conversación):
-apertura-reel — lead entró por reel
-apertura-bio — lead entró por bio
-apertura-yt — lead entró por YouTube
-
-DISCOVERY S2 (aplicar al identificar subavatar):
-subavatar-s1 — marca en breakeven (Herbora, suplemento, café, proteína)
-subavatar-s2 — tratamiento / cosmético (crema, colágeno, producto de ciclo)
-subavatar-s3 — importador / MercadoLibre (Lopo, dependiente de plataformas)
-setting-s2 — confirma que se completó el discovery
-
-PROGRESIÓN S3–S5:
-setting-s3 — situación actual registrada (pedidos, margen, canal)
-setting-s4 — dolor y consecuencia del GAP anclados
-setting-s5 — solución presentada con caso del mismo subavatar
-
-AGENDA S6:
-setting-agenda — lead aceptó agendar una llamada
-agenda-confirmada — setter confirmó fecha y hora con el lead`},
-  tagPrecall:{phase:"Etiquetas · Pre-Call y Sala de Espera",title:"Tags para sala de espera y reminders",role:"setter",
-    what:"El setter los aplica para activar el flujo correcto de nutrición y los recordatorios automáticos de ManyChat antes de la llamada.",
-    rule:`PRE-CALL (aplicar al finalizar el setting):
-precall-push — ruta push: lead de baja fricción → setter hace llamada fría
-precall-soft — ruta soft: lead de alta fricción → solo texto/audio por DM
-
-SALA DE ESPERA (aplicar al definir la cadencia):
-espera-short — ruta corta: llamada en menos de 48h
-espera-d0 — día 0: confirmar agenda + enviar VSL del subavatar
-espera-d1 — día 1-2: testimonio del mismo subavatar
-espera-d3 — día 2-5: video específico por subavatar u objeción
-espera-dm1 — día -1: chequeo de consumo + brief al closer
-
-RECORDATORIOS (ManyChat puede automatizar si el setter aplica el tag de espera):
-reminder-24h — recordatorio automático 24h antes
-reminder-1h — confirmación final 1h antes`},
-  tagCierre:{phase:"Etiquetas · Llamada y Cierre",title:"Tags que el closer aplica post-llamada",role:"closer",
-    what:"El closer los aplica en ManyChat al terminar la llamada. Son los que alimentan el tracking y definen el próximo paso para el lead.",
-    rule:`SHOW / NO-SHOW (aplicar al arrancar la llamada o si no aparece):
-show-si — lead asistió a la llamada
-show-no — no-show · setter hace 1 intento de reagendar
-
-CIERRE (aplicar al finalizar la llamada):
-cierre-genesis-os — compró Genesis OS · USD 5.000
-cierre-genesis-lite — compró Genesis Lite · USD 2.000 (solo si capital fue el freno real)
-cierre-proximo — no es el momento · próximo ciclo → nurture de largo plazo
-cierre-perdido — no cerró y no hay próximo ciclo · registrar objeción principal`},
-  calIntro:{phase:"Calificación · Apertura",title:"Apertura contextual según entrada",role:"manu",
-    what:"El primer mensaje siempre referencia cómo llegó el lead. Nunca abrir genérico. Desde la cuenta de Manu. Esperar respuesta antes de continuar.",
-    rule:"Reel → referenciar recurso pedido y tema\nBio → reconocer que ya conoce el modelo\nYouTube → referenciar el tema del video\n\nSiempre pedir respuesta de confirmación antes de arrancar las preguntas.",
-    text:`[Lead por Reel]
-Hola [NOMBRE], vi que pediste [RECURSO] en el reel sobre [TEMA].
-Mientras lo revisás te hago un par de preguntas para entender tu negocio.
-
-[Lead por Bio]
-Hola [NOMBRE], vi que mandaste SUSCRIPCIONES.
-Qué bueno que escribiste. Te hago un par de preguntas antes de seguir.
-
-[Lead por YouTube]
-Hola [NOMBRE], vi que llegaste por el video de [TEMA].
-Lo pudiste ver? Te hago un par de preguntas mientras tanto.`},
-  calB1:{phase:"Calificación · Bloque 1",title:"Marca y producto",role:"manu",
-    what:"Bloque más importante. No preguntar qué producto es — preguntar si es consumible y si tiene ciclo. La pregunta de blanco/negro al final, suavizada como operativa.",
-    rule:"Una pregunta por mensaje. Esperar respuesta.\nSi no tiene marca todavía → no califica → nurture.\nSi el producto no es consumible → no califica → nurture.\nSi está en negro → no descalifica solo, el setter decide.",
-    text:`Tenés una marca propia o todavía la estás armando?
-
-[Tiene marca — continuar]
-El producto que vendés, es algo que el cliente consume y necesita reponer, o es de uso único?
-
-[Es consumible — continuar]
-Cuando alguien te compra, cada cuánto más o menos necesita volver a comprarte?
-
-Cuánto tiempo llevas vendiéndolo?
-
-Y una pregunta de operativa: ya estás facturando las ventas o todavía estás evaluando cómo formalizarlo?`},
-  calB2:{phase:"Calificación · Bloque 2",title:"Los números del negocio",role:"manu",
-    what:"Pedir los números clave sin presionar. Aclarar que no hace falta exactitud. Son los datos para hacer la matemática en la llamada.",
-    rule:"No presionar si el número es vago — una idea alcanza.\nRegistrar: facturación/mes · margen/pedido · % recompra.\nSi el margen es muy bajo o no sabe → no descalifica, el setter necesita más contexto.",
-    text:`Cuánto estás facturando por mes hoy, más o menos?
-
-Y de eso que entra, cuánto te queda después de descontar el producto, el envío y la publicidad?
-
-De todos los que te compraron, cuántos volvieron a comprarte?
-No hace falta el número exacto, una idea alcanza.`},
-  calB3:{phase:"Calificación · Bloque 3",title:"El canal de venta",role:"manu",
-    what:"Una sola pregunta. Identificar si tiene tienda propia o depende de plataformas (MercadoLibre). Dato clave para el subavatar S3.",
-    rule:"Tienda propia (Tiendanube / Shopify) → S1 o S2\nSolo MercadoLibre sin tienda propia → S3 → pregunta adicional\nS3 → preguntar si está pensando en armar tienda propia",
-    text:`Por dónde estás vendiendo hoy — tienda propia, Mercado Libre, o alguna combinación?
-
-[Solo MercadoLibre — S3]
-Y pensaste en armar algo por fuera de MercadoLibre para no depender del algoritmo?`},
-  calB4:{phase:"Calificación · Bloque 4",title:"La situación — dolor y consecuencia",role:"manu",
-    what:"Las preguntas de dolor, reformuladas para que emerjan naturalmente de la conversación. No agresivas. Escuchar y registrar pain_phrase textual.",
-    rule:"No hacer las 4 juntas. Ir de a una según lo que el lead va contando.\nLa última (consecuencia en 6 meses) es opcional — usar solo si el dolor no quedó claro.\nRegistrar pain_phrase textual — la frase exacta que usa el lead.",
-    text:`Qué es lo que más te complica hoy con el negocio?
-
-[Esperar — dejar que describa]
-
-Cómo lo intentaste resolver hasta ahora?
-
-[Si probó algo]
-Y qué resultado tuvo?
-
-Probaste alguna vez algo para que los clientes vuelvan solos?
-Cómo te fue?
-
-[Si el dolor no quedó claro — opcional]
-Si en 6 meses las cosas siguen como están, cómo lo ves?`},
-  calDec:{phase:"Calificación · Decisión",title:"¿Califica? — 3 cierres posibles",role:"manu",
-    what:"Con las respuestas de los 4 bloques, el setter evalúa y aplica el tag correspondiente en ManyChat para activar la siguiente secuencia.",
-    rule:`✅ CALIFICA — notificar setter inmediatamente:
-Vende consumible con ciclo de reposición ≤30 días
-Capital disponible (o cerca de tenerlo)
-Tiene producto activo y vende hoy
-
-⚠️ PENDIENTE — setter decide:
-Blanco/negro: está evaluando formalizar → no descalifica solo
-Señales mixtas, respuestas vagas o capital no confirmado
-Tag: pendiente-setter
-
-❌ NO CALIFICA — nurture automático:
-Producto sin recurrencia (ropa, tecnología, arte, servicios)
-No tiene producto activo todavía
-Capital insuficiente y sin perspectiva de tenerlo
-
----
-MENSAJES DE CIERRE:
-
-[Califica → pitch a llamada]
-Gracias por contarme todo eso.
-Con lo que me dijiste tiene sentido que hablemos.
-Manu trabaja con marcas de consumible que quieren armar suscripciones y vos encajás.
-Te queda mejor esta semana o la próxima?
-
-[No califica por producto]
-Gracias por la info. Para ser directo: lo que hace Manu aplica a marcas con producto consumible que se repone — si el cliente necesita volver a comprar.
-Por ahora no encaja, pero si eso cambia avisáme.
-
-[No califica por capital]
-Entiendo la situación. Lo que hace Manu requiere una inversión que hoy no la tenés disponible.
-No tiene sentido forzar algo que no está en el momento correcto.
-Cuando estés en mejor posición me mandás un mensaje.`},
-  mcSetupQual:{phase:"ManyChat · Regla de calificación",title:"Regla de calificación",role:"auto",
-    rule:"La regla aplica igual para reel y bio. YouTube va directo al setter sin pasar por ManyChat. En caso de duda → marcar pendiente y dejar que el setter decida.",
-    setup:`CALIFICADO — notificar setter inmediatamente:
-✅ Vende consumible con ciclo de reposición ≤30 días
-✅ Tiene tienda online propia (Tiendanube, Shopify, otra)
-✅ Tiene algún capital para invertir (si no lo menciona, no descalificar)
-
-NO CALIFICADO — flujo de nurture automático:
-❌ Vende producto sin recurrencia (ropa, tecnología, arte, servicios)
-❌ No tiene producto todavía — solo idea
-❌ Vende solo en MercadoLibre sin tienda propia y no quiere salir
-❌ No responde en 48 horas
-
-NURTURE AUTOMÁTICO (si no califica):
-• Tag: "no-calificado-[fecha]"
-• Agregar a secuencia pasiva (1 pieza/semana de contenido de Manu)
-• No enviar más preguntas de calificación durante 30 días
-
-PENDIENTE — setter decide manualmente:
-• Responde pero señales mixtas
-• Tiene consumible pero sin tienda propia y está evaluando
-• Tag: "pendiente-setter" → setter revisa y califica o descarta`}
-};
-
-const RL={auto:'ManyChat / Auto',setter:'Setter',closer:'Closer',manu:'Manu',yt:'YouTube'};
-const RC={auto:'b-auto',setter:'b-setter',closer:'b-closer',manu:'b-manu',yt:'b-yt'};
-
-const FC={
-  'l1-entry':'--ig','l1-mc':'--mc',
-  'l2-entry':'--bio','l2-mc':'--bio',
-  'l3-entry':'--yt','l3-wa':'--yt',
-  'f-setter':'--setter',
-  'f-s1-reel':'--ig','f-s1-bio':'--bio','f-s1-yt':'--yt',
-  'f-s2':'--setting','f-s3':'--setting',
-  'f-s4':'--setting','f-s5':'--setting','f-s6':'--setting',
-  'f-pcdec':'--precall','f-push':'--precall','f-soft':'--nutri',
-  'f-espera-dec':'--nutri','f-espera-short':'--nutri','f-espera-long':'--nutri',
-  'f-llamada':'--llamada','f-cierre':'--cierre','f-trk':'--trk',
-  'f-mc':'--mc',
-  'f-tags':'--mc',
-  'f-cal':'--setting'
-};
-
-const WIRE_DEFS=[
-  {from:'l1-entry',  fromSide:'right',to:'l1-mc',       toSide:'left',  ca:'--ig',     cb:'--mc'},
-  {from:'l2-entry',  fromSide:'right',to:'l2-mc',       toSide:'left',  ca:'--bio',    cb:'--bio'},
-  {from:'l3-entry',  fromSide:'right',to:'l3-wa',       toSide:'left',  ca:'--yt',     cb:'--yt'},
-  {from:'l1-mc',     fromSide:'right',to:'f-setter',    toSide:'left',  ca:'--mc',     cb:'--setter',toPort:0.25},
-  {from:'l2-mc',     fromSide:'right',to:'f-setter',    toSide:'left',  ca:'--bio',    cb:'--setter',toPort:0.5},
-  {from:'l3-wa',     fromSide:'right',to:'f-setter',    toSide:'left',  ca:'--yt',     cb:'--setter',toPort:0.75},
-  {from:'f-setter',  fromSide:'right',to:'f-s1-reel',   toSide:'left',  ca:'--setter', cb:'--ig',   fromPort:0.3},
-  {from:'f-setter',  fromSide:'right',to:'f-s1-bio',    toSide:'left',  ca:'--setter', cb:'--bio',  fromPort:0.5},
-  {from:'f-setter',  fromSide:'right',to:'f-s1-yt',     toSide:'left',  ca:'--setter', cb:'--yt',   fromPort:0.7},
-  {from:'f-s1-reel', fromSide:'right',to:'f-s2',        toSide:'left',  ca:'--ig',     cb:'--setting',toPort:0.3},
-  {from:'f-s1-bio',  fromSide:'right',to:'f-s2',        toSide:'left',  ca:'--bio',    cb:'--setting',toPort:0.5},
-  {from:'f-s1-yt',   fromSide:'right',to:'f-s2',        toSide:'left',  ca:'--yt',     cb:'--setting',toPort:0.7},
-  {from:'f-s2',      fromSide:'right',to:'f-s3',        toSide:'left',  ca:'--setting',cb:'--setting'},
-  {from:'f-s3',      fromSide:'right',to:'f-s4',        toSide:'left',  ca:'--setting',cb:'--setting'},
-  {from:'f-s4',      fromSide:'right',to:'f-s5',        toSide:'left',  ca:'--setting',cb:'--setting'},
-  {from:'f-s5',      fromSide:'right',to:'f-s6',        toSide:'left',  ca:'--setting',cb:'--setting'},
-  {from:'f-s6',      fromSide:'right',to:'f-pcdec',     toSide:'left',  ca:'--setting',cb:'--precall'},
-  {from:'f-pcdec',   fromSide:'right',to:'f-push',      toSide:'left',  ca:'--precall',cb:'--precall',fromPort:0.3},
-  {from:'f-pcdec',   fromSide:'right',to:'f-soft',      toSide:'left',  ca:'--precall',cb:'--nutri',  fromPort:0.7},
-  {from:'f-push',    fromSide:'right',to:'f-espera-dec',toSide:'left',  ca:'--precall',cb:'--nutri',  toPort:0.3},
-  {from:'f-soft',    fromSide:'right',to:'f-espera-dec',toSide:'left',  ca:'--nutri',  cb:'--nutri',  toPort:0.7},
-  {from:'f-espera-dec',fromSide:'right',to:'f-espera-short',toSide:'left',ca:'--nutri',cb:'--nutri',  fromPort:0.3},
-  {from:'f-espera-dec',fromSide:'right',to:'f-espera-long', toSide:'left',ca:'--nutri',cb:'--nutri',  fromPort:0.7},
-  {from:'f-espera-short',fromSide:'right',to:'f-llamada',   toSide:'left',ca:'--nutri',cb:'--llamada',toPort:0.3},
-  {from:'f-espera-long', fromSide:'right',to:'f-llamada',   toSide:'left',ca:'--nutri',cb:'--llamada',toPort:0.7},
-  {from:'f-llamada', fromSide:'right',to:'f-cierre',    toSide:'left',  ca:'--llamada',cb:'--cierre'},
-  {from:'f-cierre',  fromSide:'right',to:'f-trk',       toSide:'left',  ca:'--cierre', cb:'--trk'},
+{
+const LINK='https://app.genesisecom.com/lp/producto?utm_source=instagram&utm_medium=dm&utm_campaign=setter&utm_content=[PALABRA]&utm_term=[ID DE CONTACTO]';
+
+/* Cada etapa: id, título, columna, fila, tarjetas. Cada tarjeta: id, título, bajada, quién, estado, etiquetas, detalle. */
+const F=[
+{id:'entradas',n:'Entradas',t:'1. Por dónde entra',c:0,r:0,nd:[
+ {id:'reel',t:'Reel',s:'Comenta la palabra y sigue la cuenta',w:'mc',g:['entrada-reel'],d:{
+  que:'La persona comenta la palabra del reel. Le llega un privado, se le pide que siga la cuenta y recién ahí recibe el recurso. Es el mismo recorrido que ya tienen armado los reels de prueba en la plataforma.',
+  li:['Una palabra por reel, nunca repetida.','Las palabras de arranque (OFERTA, CREATIVOS) traen gente que está empezando: suelen terminar en la app.','Las palabras de marca (CUENTA, PISO, CICLO, TRATAMIENTO, CPA) traen gente que ya vende: suelen terminar en llamada.'],
+  re:'La respuesta del reel tiene que salir por ManyChat. Si sale por Zernio, la persona recibe el recurso pero no queda con etiqueta y el setter no la encuentra en los filtros.'}},
+ {id:'historia',t:'Historia',s:'Responde la historia con la palabra',w:'mc',g:['entrada-historia'],d:{
+  que:'Usa el disparador de respuesta a historias de ManyChat, separado del de reels, para que el canal quede bien registrado.'}},
+ {id:'bio',t:'Bio',s:'Escribe SUSCRIPCIONES',w:'mc',g:['entrada-bio'],d:{
+  que:'La palabra SUSCRIPCIONES vive solo en la bio. Si la usás también en un reel, la bio deja de medirse.'}},
+ {id:'yt',t:'YouTube',s:'Link que abre Instagram con el mensaje ya escrito',w:'mc',g:['entrada-yt'],d:{
+  que:'En la descripción y en el comentario fijado va un link distinto por video. La persona lo toca, se abre el chat con el texto puesto y solo aprieta enviar.',
+  tx:[['Link para el video de Herbora','https://ig.me/m/manudomzz?text=YT-HERBORA']],
+  li:['Un código por video: YT-HERBORA, YT-LOPO, YT-BASE, YT-CHURN, YT-MATE, YT-ARG, YT-MENTORIA, YT-GONZA, YT-SUSCRIP, YT-PISO.','Probá cada link desde otra cuenta, en celular, el día que lo cargás.']}},
+ {id:'sinorigen',t:'Escribe sin palabra',s:'No sabemos de dónde vino',w:'setter',g:['sin-origen'],d:{
+  que:'Pasa cuando alguien escuchó a Manu y escribió directo. El setter pregunta una sola vez y pone la etiqueta de entrada que corresponda.',
+  tx:[['Preguntar el origen','Buenas! Una pregunta para ubicarme: me venías siguiendo de antes o llegaste por algún video?']]}}]},
+
+{id:'manychat',n:'ManyChat',t:'2. ManyChat responde solo',c:1,r:0,nd:[
+ {id:'registra',t:'Etiqueta y registra',s:'Canal, pieza y palabra',w:'mc',st:'falta',g:['entrada-reel','entrada-historia','entrada-bio','entrada-yt'],d:{
+  que:'En el mismo segundo pone la etiqueta de entrada, guarda tres campos y le avisa a Genesis Platform.',
+  li:['entry_channel: ig_reel, ig_historia, ig_bio o youtube.','entry_content_id: qué reel o qué video.','entry_keyword: la palabra que escribió.'],
+  re:'El aviso a la plataforma hoy no entra. Llegaron solo dos, el 21/11, y se rechazaron por venir sin el header X-Genesis-Secret. Por eso el orgánico figura en cero.'}},
+ {id:'recurso',t:'Manda el recurso',s:'Lo que prometió el video',w:'mc',g:['recurso-enviado'],d:{
+  que:'Entrega primero, pregunta después. El recurso sale con su link y sin pedir nada más que el seguimiento.',
+  tx:[['Entrega','Acá está lo que te prometí: [LINK]\n\nMiralo tranquilo.']]}},
+ {id:'primera',t:'Hace la primera pregunta',s:'Vende hoy o está por arrancar',w:'mc',g:['respondio-calificacion'],d:{
+  que:'Es la pregunta que parte el camino en dos: los que ya venden y los que todavía no. Cuando contesta, ManyChat pone la etiqueta y el setter la ve en su filtro.',
+  tx:[['Primera pregunta','Contame una cosa así te mando lo que te sirve: ya estás vendiendo algo o estás por arrancar?']],
+  re:'Si no contesta en 24 horas, un solo mensaje más. Después no se insiste: sigue viendo contenido.'}}]},
+
+{id:'setteo',n:'Setteo',t:'3. El setter califica en el chat',c:2,r:0,nd:[
+ {id:'toma',t:'Toma la conversación',s:'En menos de 20 minutos',w:'setter',g:['pendiente-setter'],d:{
+  que:'El setter trabaja en el inbox de ManyChat, desde la cuenta de Manu. Filtra por #respondio-calificacion y agarra lo más nuevo primero.',
+  li:['Una pregunta por mensaje.','Reacciona a lo que contestó antes de preguntar lo siguiente.','Si la charla queda a medias, pone #pendiente-setter.'],
+  re:'La meta es contestar en menos de 20 minutos. Pasado el día, la charla se enfría.'}},
+ {id:'yavende',t:'Si ya vende',s:'Canal, recompra, capital y qué le pesa',w:'setter',d:{
+  que:'Las dueñas y los dueños de marca no quieren decir qué producto venden por miedo a que se lo copien. Por eso se pregunta cómo se compra, no qué es.',
+  tx:[['Por dónde vende','Buenísimo. Y por dónde vendés hoy, tienda propia, Mercado Libre o los dos?'],
+   ['Recompra, sin pedir el producto','No hace falta que me digas qué es. Es algo que la gente vuelve a comprar cuando se le termina, o se compra una sola vez?'],
+   ['Qué le pesa','Y hoy qué es lo que más te cuesta: que entre gente nueva, o que lo que entra te deje plata?'],
+   ['Capital','Última y te digo cómo lo veo: para mover esto los próximos meses, con cuánto contás más o menos? Con un rango me alcanza.']],
+  li:['Anotá con sus palabras lo que le pesa. El closer abre la llamada con esa frase.','Guardá en los campos vende_hoy, recompra, capital y dolor.']}},
+ {id:'arranca',t:'Si está por arrancar',s:'Producto, compu y plata para probar',w:'setter',st:'prop',d:{
+  que:'Esta rama antes terminaba en un recurso gratis. Ahora se le hacen tres preguntas para saber si la app le sirve de verdad.',
+  tx:[['Tipo de producto','Dale. Ya tenés un producto en mente o todavía estás viendo qué vender? Es algo físico?'],
+   ['Compu','Y tenés una computadora para trabajar, o hacés todo del celular?'],
+   ['Plata para la prueba','Te la hago derecho: probar un producto con anuncios sale unos 240 dólares en 4 días, más el producto. Hoy llegás a eso o todavía no?']],
+  re:'Los USD 240 salen de las landings: 3 conceptos con un CPA de USD 20 durante 4 días.'}}]},
+
+{id:'salidas',n:'Salidas',t:'4. Cinco salidas posibles',c:3,r:0,nd:[
+ {id:'s-os',t:'Llamada: apunta a OS',s:'Vende físico y tiene USD 5.000 o más',w:'setter',g:['calificado'],d:{
+  que:'Es la regla que ya usa la plataforma: vende hoy y tiene capital para OS. Va directo al puente y a la agenda.'}},
+ {id:'s-closer',t:'Llamada: decide el closer',s:'Vende físico y tiene entre USD 2.000 y 5.000',w:'setter',st:'prop',g:['calificado'],d:{
+  que:'Entra a la misma llamada. El closer decide en vivo si es OS o Lite.',
+  re:'El setter nunca nombra Lite ni da precios de OS por chat. El piso de USD 2.000 es una propuesta mía: es lo que cuesta Lite. Por debajo de eso la llamada no tiene qué ofrecer.'}},
+ {id:'s-manu',t:'Pasa a Manu',s:'Más de USD 500 por día en Meta',w:'manu',g:['pasa-a-manu'],d:{
+  que:'Marcas grandes. No se les ofrece nada por chat: el setter le avisa a Manu y Manu decide.'}},
+ {id:'s-gratis',t:'Recurso gratis',s:'Digital, servicios, sin compu o sin plata para probar',w:'setter',g:['no-calificado'],d:{
+  que:'La app sirve solo para productos físicos y corre en una computadora. Venderle a alguien que no la puede usar termina en reembolso.',
+  tx:[['Cierre honesto','Gracias por contarme. Te soy sincero: hoy no te vendería nada, no te serviría.\n\nMirate este video, que es justo para donde estás: [LINK]\n\nCuando eso cambie me escribís por acá y lo vemos.']]}},
+ {id:'s-app',t:'La app',s:'Arranca de cero, o vende con menos de USD 2.000',w:'setter',st:'prop',g:['low-ticket'],d:{
+  que:'El camino nuevo. La persona empieza hoy por 49 dólares, prueba su producto y vuelve a la llamada cuando tiene con qué.',
+  li:['También va acá quien califica pero rechaza la llamada dos veces.','Nunca se la ofrezcas primero a alguien que califica para llamada.']}}]},
+
+{id:'agenda',n:'Agenda',t:'5. Puente y agenda',c:4,r:0,nd:[
+ {id:'puente',t:'Le devuelve su problema',s:'Con sus palabras y un consejo útil',w:'setter',d:{
+  que:'Antes de proponer la llamada, el setter muestra que entendió y deja algo que sirva.',
+  tx:[['Puente','Te entiendo. Si cada mes arrancás de cero con gente nueva, cuando Meta sube el costo te quedás sin margen.\n\nLo primero que miraría es cuántos de los que ya te compraron volvieron a comprar. Ahí está la plata que ya pagaste por conseguir.']]}},
+ {id:'propone',t:'Propone la llamada',s:'Con dos opciones de día',w:'setter',g:['llamada-propuesta'],d:{
+  que:'Una sola propuesta, clara, con la salida fácil.',
+  tx:[['Propuesta','Por lo que me contás tiene sentido que lo veamos en una llamada con el equipo. Son 45 minutos, miramos tus números y salís sabiendo qué harías primero.\n\nSi no te sirve, te quedás con eso y listo. Te queda mejor el [DÍA] o el [DÍA]?'],
+   ['Si duda','Obvio, pensalo. Qué es lo que te hace ruido, el tiempo, la plata o si aplica a lo tuyo?'],
+   ['Seguimiento a las 48 h, uno solo','Te dejo este caso, que se parece bastante a lo tuyo: [LINK]\n\nSi después de verlo querés que lo charlemos, decime y buscamos un día.']]}},
+ {id:'agendado',t:'Queda agendada',s:'WhatsApp, mail y fecha',w:'setter',g:['call-agendada'],d:{
+  que:'El setter carga la cita en el calendario de GoHighLevel y completa el campo fecha_call. Recién acá se pide el WhatsApp.',
+  re:'Nunca antes de 2 días. Ese tiempo se usa para que llegue habiendo visto los recursos. A la persona se le dice qué días hay, sin explicarle por qué.'}}]},
+
+{id:'previa',n:'Previa',t:'6. Antes de la llamada',c:5,r:0,nd:[
+ {id:'filtro',t:'Llamada corta o directo al grupo',s:'Según cuánto contó en el chat',w:'setter',d:{
+  que:'Si completó la calificación y contó su problema con números, va directo al grupo. Si agendó rápido y falta información, el setter llama 10 a 15 minutos.',
+  tx:[['Apertura de la llamada corta','Hola [NOMBRE], soy [SETTER], del equipo de Manu. Te llamo cortito por la reunión del [DÍA]. Tenés 10 minutos?\n\nEsta todavía no es la reunión. Quiero entender bien tu caso para que la aproveches.']],
+  li:['Quien viene de la app no necesita la llamada corta: el equipo ya tiene sus números.']}},
+ {id:'grupo',t:'Grupo de WhatsApp',s:'Setter, closer y la persona',w:'setter',d:{
+  que:'El setter arma el grupo y presenta al closer con el resumen del caso. Así la persona no tiene que contar todo de nuevo.',
+  tx:[['Presentación en el grupo','[NOMBRE], te presento a [CLOSER], que es con quien vas a hablar el [DÍA] a las [HORA].\n\n[CLOSER], [NOMBRE] vende por [CANAL] y hoy lo que más le pesa es [SUS PALABRAS].']]}},
+ {id:'recursos',t:'Tres recursos en dos días',s:'Uno por momento, nunca todos juntos',w:'closer',d:{
+  li:['Día 0: el video de cómo funciona.','Día 1: un caso parecido al suyo.','Día 2: algo que responda justo lo que le pesa, y que traiga tres números a mano: cuánto factura, qué margen le queda y cuántos vuelven a comprar.'],
+  re:'Si viene de la app, el tercer recurso es su propio test: que tenga abierto el dashboard.'}},
+ {id:'record',t:'Recordatorios',s:'24 h, 3 h y 10 minutos antes',w:'closer',g:['no-show','reagendar'],d:{
+  tx:[['24 horas antes','[NOMBRE], mañana a las [HORA] hablamos. Pudiste ver el caso que te mandé? Qué te pareció?'],
+   ['10 minutos antes','En 10 arrancamos. Te dejo el link: [LINK]'],
+   ['No apareció','[NOMBRE], te esperamos y no llegaste, espero que esté todo bien. Te sirve el [DÍA] o el [DÍA]?']],
+  re:'Al segundo faltazo no se agenda más. Vuelve al chat del setter.'}}]},
+
+{id:'llamada',n:'Llamada',t:'7. Llamada con el closer',c:6,r:0,nd:[
+ {id:'ficha',t:'Lee la ficha',s:'Dos fichas distintas según de dónde viene',w:'closer',d:{
+  h:'Si viene del chat',li:['Entrada, palabra y video.','Por dónde vende, recompra y capital.','Lo que más le pesa, textual.','Qué recursos vio.'],
+  h2:'Si viene de la app',l2:['Producto y CPA de equilibrio.','En qué paso está y qué dio el test.','Plan que paga y desde cuándo.','Si ya vendía cuando compró.']}},
+ {id:'abre',t:'Abre con su caso',s:'La persona pone los números',w:'closer',d:{
+  tx:[['Viene del chat','Hola [NOMBRE], soy [CLOSER]. [SETTER] me contó que vendés por [CANAL] y que hoy lo que más te pesa es [SUS PALABRAS]. Sigue siendo eso?'],
+   ['Viene de la app','Hola [NOMBRE], soy [CLOSER]. Estuve mirando tu test: tu CPA de equilibrio es [X] y el concepto que mejor anduvo fue [CONCEPTO]. Contame cómo lo viste vos.'],
+   ['La cuenta','Si 300 personas te compraran todos los meses con el margen que tenés hoy, cuánta plata sería?']],
+  re:'Los números los dice la persona. El closer pregunta y espera.'}},
+ {id:'oferta',t:'Ofrece OS primero',s:'USD 5.000, 4 meses',w:'closer',d:{
+  que:'Genesis OS siempre va primero. Genesis Lite, USD 2.000, aparece solo dentro de la llamada y solo si el capital es el freno real.',
+  li:['OS en un pago: USD 5.000.','OS en 2 pagos: 2 de USD 2.850.','OS en 3 pagos: 3 de USD 2.000.','Lite: USD 2.000.'],
+  re:'Si no califica para OS y todavía no probó el producto, Lite. Si ya vende y le da el capital, OS.'}},
+ {id:'carga',t:'Carga el resultado',s:'El mismo día, siempre',w:'closer',g:['call-realizada'],d:{
+  que:'Vino o no vino, qué se ofreció, qué contestó y cuánto pagó. Se carga en Agendas.',
+  re:'En diciembre hay 31 llamadas agendadas y ninguna con la asistencia cargada. Sin ese dato no se puede saber qué entrada trae clientes.'}}]},
+
+{id:'despues',n:'Después',t:'8. Qué pasa después',c:7,r:0,nd:[
+ {id:'d-os',t:'Entró a OS',s:'Arranca el onboarding',w:'closer',g:['cliente-os'],d:{que:'Pago confirmado, se carga como cliente y arranca el onboarding de siempre. Deja de recibir mensajes del setter.',
+  re:'Si pagaba la app, hay que decidir si se le descuenta de OS lo que ya pagó.'}},
+ {id:'d-lite',t:'Entró a Lite',s:'Cuando valida, vuelve a hablarse de OS',w:'closer',g:['cliente-lite'],d:{que:'El paso natural de Lite es producto validado y después OS.'}},
+ {id:'d-no',t:'No cerró, pero sirve',s:'Sigue en la app o entra a la app',w:'closer',st:'prop',g:['no-cerro-seguimiento'],d:{
+  que:'Antes quedaba en espera. Ahora tiene dónde seguir: si ya paga la app, el setter la vuelve a acompañar. Si no, se le ofrece.',
+  tx:[['Vuelta después de la llamada','[NOMBRE], me contó [CLOSER] que por ahora no era el momento, todo bien.\n\nPara no quedarte frenado, podés ir probando el producto con el Test Builder. Son 49 dólares cada 4 semanas y lo cancelás cuando quieras. Te paso el link?']],
+  li:['Un seguimiento del closer a las 24 h, uno solo.','Después se vuelve a hablar de la llamada solo si aparece una señal nueva: validó, empezó a vender, juntó el capital.']}},
+ {id:'d-fin',t:'No cerró y no sirve',s:'Se archiva con el motivo',w:'closer',g:['no-cerro-definitivo'],d:{que:'Queda el motivo anotado. No se le escribe más.'}}]},
+
+{id:'ads',n:'Anuncios',t:'A. Anuncios de la app',c:2,r:1,app:1,nd:[
+ {id:'a-ads',t:'10 anuncios de Manu',s:'Cada uno va a la landing que repite su mensaje',w:'sis',d:{
+  que:'Es la entrada paga. No pasa por ManyChat: la persona va del anuncio a la landing y compra sola.',
+  li:['Anuncios 2, 3 y 6 van a la landing con video.','Anuncios 1, 5 y 8 van a la landing del dolor.','Anuncios 4, 7, 9 y 10 van a la de venta directa.']}},
+ {id:'a-dm',t:'Comentarios y mensajes del anuncio',s:'Los contesta el setter',w:'setter',st:'prop',g:['entrada-anuncio'],d:{
+  que:'Quien pregunta en un anuncio está a un paso de comprar. Se contesta la duda y se manda el link, sin pasar por la calificación larga.',
+  re:'Si cuenta que ya vende y tiene capital, se lo pasa a la etapa 3.'}}]},
+
+{id:'pago',n:'Pago',t:'B. Landing y pago',c:3,r:1,app:1,nd:[
+ {id:'p-link',t:'El setter ofrece y manda el link',s:'Con precio y requisitos a la vista',w:'setter',g:['lt-link-enviado'],d:{
+  que:'Es el único precio que el setter da por chat.',
+  tx:[['Ofrecer la app','Por lo que me contás, una llamada hoy no te sirve: estás un paso antes. Lo que te falta es saber si el producto vende, antes de ponerle más plata.\n\nPara eso armamos el Test Builder. Son 13 agentes de IA que te dejan la prueba armada con 3 conceptos, y al cuarto día sabés si vende, si seguís o si no, y por qué.\n\nSale 49 dólares cada 4 semanas y lo cancelás cuando quieras. Aparte necesitás tu cuenta de Claude y lo que pongas en anuncios. Te paso el link?'],
+   ['Mandar el link','Acá lo tenés: '+LINK+'\n\nUn detalle: lo podés pagar del celular, pero la app se instala en una computadora. Te llega un mail para seguir desde ahí. Si algo te traba me escribís por acá.'],
+   ['Si no compró en 24 h, uno solo','Pudiste verlo? Si te quedó alguna duda tirámela y la vemos.']],
+  re:'El final del link lleva la palabra y el ID de contacto de ManyChat. Así, cuando compra, en el admin se ve que vino del chat y de qué video.'}},
+ {id:'p-land',t:'Landing',s:'Video, dolor o venta directa',w:'sis',st:'ok',d:{
+  que:'Las landings están publicadas y miden visita, llegada a la oferta y clic en comprar. Desde el chat se manda la de venta directa, porque la persona ya sabe de qué se trata.',
+  li:['/lp/vsl, /lp/vsl2 y /lp/vsl3: video.','/lp/digital: el dolor.','/lp/producto: venta directa.']}},
+ {id:'p-pago',t:'Pago en Whop',s:'USD 49 o USD 78 cada 4 semanas',w:'sis',st:'ok',g:['lt-compro'],d:{
+  li:['Base, USD 49: Fast Roadmap, 13 agentes, calculadora, tracker, plantillas y contactos.','Completo, USD 78: suma Genesis AI, buscador de anuncios de otros países y Funnel Hacking.','Garantía de 45 días.'],
+  que:'La compra, las renovaciones, los pagos rechazados y las bajas quedan registradas solas en la plataforma. La etiqueta #lt-compro en ManyChat la pone el setter a mano.',
+  re:'El pago guarda el mail, pero no el teléfono. Sin WhatsApp, el setter no puede escribirle a quien compró desde un anuncio.'}},
+ {id:'p-extra',t:'Extras al comprar',s:'Swipe, plan completo, revisión, clase, baúl',w:'sis',st:'falta',d:{
+  que:'Hoy el pago cobra solo el plan. Estos extras están propuestos en el documento del 21/12 y no están armados.',
+  li:['En el checkout: swipe de anuncios, USD 27.','Pasar al plan completo, USD 29 más cada 4 semanas.','Revisión de tu test por el equipo, USD 197. Si dice que no, solo la oferta por USD 97.','Suscripciones, clase y simulador, USD 147.','Baúl de agentes de OS, USD 247.'],
+  re:'Si armás uno solo, que sea la revisión de USD 197: es la que termina en una charla con el equipo.'}}]},
+
+{id:'acceso',n:'Primer resultado',t:'C. Acceso y primer resultado',c:4,r:1,app:1,nd:[
+ {id:'c-mail',t:'Mail para seguir en la compu',s:'Sale apenas paga',w:'sis',st:'ok',d:{
+  que:'Lleva el link para crear la contraseña y bajar la app en Windows o Mac, y un WhatsApp de ayuda. Está armado en la plataforma: confirmá que el envío esté prendido.'}},
+ {id:'c-hola',t:'Bienvenida del setter',s:'El mismo día, pide el WhatsApp',w:'setter',st:'prop',d:{
+  que:'El setter pasa de vender a acompañar. Si vino del chat, le escribe por el mismo Instagram.',
+  tx:[['Bienvenida','Buenísimo, ya te vi adentro. Desde ahora te doy una mano con la app.\n\nPudiste instalarla en la compu? Si se te traba algo con Claude o con Meta, mandame captura y lo vemos.'],
+   ['Pedir el WhatsApp','Pasame tu WhatsApp así te sigo por ahí, que es más fácil para mandarte videos.']]}},
+ {id:'c-vic',t:'Cuatro victorias en 9 días',s:'La primera, dentro de las 48 h',w:'sis',st:'prop',d:{
+  li:['Día 0: Claude, Meta y píxel conectados.','Día 1, victoria 1: producto elegido y validado.','Día 2, victoria 2: oferta armada y CPA de equilibrio calculado.','Días 3 a 5, victoria 3: marca, tienda y campaña lista, en pausa.','Días 5 a 9, victoria 4: prende la campaña y al cuarto día tiene el veredicto.'],
+  re:'Meta: que 8 de cada 10 lleguen a la primera victoria en 48 horas. Quien no la logra es quien pide la baja.'}}]},
+
+{id:'coach',n:'Señales',t:'D. Señales para la llamada',c:5,r:1,app:1,nd:[
+ {id:'g-traba',t:'Se trabó',s:'No activó, no descargó, no la usó',w:'setter',st:'ok',d:{
+  que:'El admin ya marca estas alertas por persona. El setter las revisa una vez por día y ayuda. Acá no se vende nada.',
+  li:['Pagó y no activó la cuenta en 1 hora.','Activó y no descargó en 24 horas.','Descargó y no la usó en 48 horas.','Le rechazaron el pago.','Lleva 10 días sin entrar.'],
+  tx:[['No la instaló','Hola [NOMBRE], soy [SETTER], de Genesis. Vi que todavía no abriste la app. Qué te frenó, la instalación o el tiempo?\n\nSi es la instalación lo hacemos juntos ahora, son 10 minutos.'],
+   ['Campaña lista sin prender','Tenés la campaña lista hace dos días. Qué te frena para prenderla?\n\nSi es el presupuesto lo charlamos y vemos con cuánto tiene sentido arrancar.']]}},
+ {id:'g-avanza',t:'Avanzó',s:'Producto validado, oferta con CPA',w:'setter',d:{
+  tx:[['Primera victoria','Vi que ya validaste el producto, buenísimo. Qué elegiste?\n\nLo próximo es la oferta. Ahí sale cuánto podés pagar por venta sin perder plata.'],
+   ['Ver si ya vende','Una pregunta para ayudarte mejor: esto lo arrancás de cero o ya venías vendiendo algo?']]}},
+ {id:'g-senal',t:'Señal de llamada',s:'Validó, ya vende o pidió ayuda',w:'setter',st:'prop',g:['lt-senal-llamada'],d:{
+  que:'Alcanza con una de estas tres para proponer la llamada.',
+  li:['El test validó un concepto.','Ya vende hoy y tiene capital.','Compró la revisión de su test, cuando exista.'],
+  tx:[['Proponer la llamada','Lo que tenés en el dashboard es justo el momento en que conviene escalar con alguien al lado.\n\nTe propongo una llamada con el equipo para mirar tus números y ver el próximo paso. Te queda mejor el [DÍA] o el [DÍA]?']],
+  re:'No se le dan precios de OS por chat, no se inventa apuro y no se prometen resultados.'}},
+ {id:'g-noval',t:'No validó',s:'Prueba otro concepto y sigue',w:'setter',d:{
+  tx:[['Seguir probando','Que no haya vendido también te dice algo: el Analista te marcó en qué parte se corta.\n\nQuerés que veamos cuál de los otros dos conceptos probás ahora?']],
+  re:'Si tiene capital y ganas, puede ir igual a la llamada: el closer ve si es Lite.'}},
+ {id:'g-baja',t:'Pidió la baja o la garantía',s:'Se pregunta el motivo y se resuelve',w:'setter',g:['lt-baja'],d:{
+  tx:[['Preguntar el motivo','Dale, lo vemos. Contame qué pasó así lo resolvemos: no la pudiste usar, no era lo que esperabas o es la plata?']],
+  re:'Las condiciones escritas de la garantía todavía no están. Hasta que estén, estos casos los decide Manu.'}}]}
 ];
 
-// ═══════════════════════════
-// CANVAS
-// ═══════════════════════════
-const vp=document.getElementById('vp');
-const world=document.getElementById('world');
-let tx=60,ty=60,sc=0.5;
+/* Flechas: [desde tarjeta o etapa, lado, hasta, lado, texto, color] */
+const W=[
+['entradas','r','manychat','l','','mc'],['manychat','r','setteo','l','contesta','mc'],['setteo','r','salidas','l','','setter'],
+['s-os','r','puente','l','califica','setter'],['agenda','r','previa','l','agendó','setter'],['previa','r','llamada','l','','closer'],['llamada','r','despues','l','','closer'],
+['salidas','b','pago','t','todavía no le sirve una llamada: va a la app','app'],['ads','r','pago','l','compra sola','app'],['pago','r','acceso','l','pagó','app'],['acceso','r','coach','l','','app'],
+['coach','t','previa','b','tiene con qué: agenda la llamada','app'],['despues','b','coach','r','no cerró: vuelve con el setter y sigue en la app','closer']];
 
-function setT(x,y,s){
-  tx=x;ty=y;sc=s;
-  world.style.transform=`translate(${x}px,${y}px) scale(${s})`;
-  // move dot grid with canvas
-  const gs=24*s;
-  const ox=((x%gs)+gs)%gs, oy=((y%gs)+gs)%gs;
-  vp.style.backgroundPosition=`${ox}px ${oy}px`;
-  vp.style.backgroundSize=`${gs}px ${gs}px`;
-  drawWires();drawMinimap();
+const TG=[
+['La pone ManyChat al entrar','Una sola por persona. Dice de dónde vino.',[
+ ['entrada-reel','Comentó la palabra de un reel'],['entrada-historia','Respondió una historia'],['entrada-bio','Escribió SUSCRIPCIONES'],['entrada-yt','Llegó con un código YT-'],['entrada-anuncio','Escribió por un anuncio de la app']]],
+['La pone ManyChat durante la charla','Le muestran al setter a quién le toca.',[
+ ['recurso-enviado','Ya recibió lo que prometía el video'],['respondio-calificacion','Contestó la primera pregunta. Es el filtro principal del setter'],['lt-link-enviado','Se le mandó el link de la app con la respuesta rápida']]],
+['La pone el setter al calificar','Una sola de las cuatro salidas. Al ponerla, se saca #pendiente-setter.',[
+ ['sin-origen','Escribió sin palabra. Se saca cuando contesta de dónde vino'],['pendiente-setter','La charla quedó a medias'],['calificado','Va a la llamada, con cualquiera de los dos rangos de capital'],['pasa-a-manu','Marca grande, la toma Manu'],['low-ticket','Va a la app'],['no-calificado','No le sirve ni la llamada ni la app hoy']]],
+['La pone el setter hasta la llamada','',[
+ ['llamada-propuesta','Se le propuso y todavía no eligió día'],['call-agendada','Tiene fecha y hora. Completar fecha_call'],['reagendar','Hay que moverle el día'],['no-show','No apareció']]],
+['La pone el setter con quien compró la app','Solo para quien tiene chat en ManyChat. A los que compraron desde un anuncio se los sigue desde el admin.',[
+ ['lt-compro','Pagó. Se saca #lt-link-enviado'],['lt-senal-llamada','Validó, ya vende o pidió ayuda: proponerle la llamada'],['lt-baja','Canceló o pidió la garantía']]],
+['La pone el closer después de la llamada','Si el closer no entra a ManyChat, la pone el setter con lo que cargó en Agendas.',[
+ ['call-realizada','La llamada se hizo'],['cliente-os','Pagó Genesis OS'],['cliente-lite','Pagó Genesis Lite'],['no-cerro-seguimiento','No cerró, sigue en la app o vuelve más adelante'],['no-cerro-definitivo','No sirve, se archiva']]]
+];
+const CF=[['entry_channel','ig_reel, ig_historia, ig_bio, youtube o anuncio','ManyChat'],['entry_content_id','Qué reel o video: yt-herbora, reel-oferta','ManyChat'],['entry_keyword','La palabra que escribió','ManyChat'],['vende_hoy','Sí o no','Setter'],['recompra','Vuelve a comprar, o una sola vez','Setter'],['capital','Menos de 2.000, 2.000 a 5.000, 5.000 o más','Setter'],['dolor','Lo que más le pesa, textual','Setter'],['lt_plan','49 o 78','Setter'],['fecha_call','Día y hora','Setter']];
+
+const MC=[
+['Crear las etiquetas y los campos','Copiá los nombres tal cual están en la sección Etiquetas. Si alguno cambia una letra, los filtros dejan de andar.'],
+['Un flujo por reel','Comentario con la palabra, privado, pedido de seguir la cuenta, recurso y primera pregunta.',['Poné #entrada-reel y guardá entry_channel, entry_content_id y entry_keyword en el primer paso.','En la ficha del reel, en la plataforma, elegí ManyChat como quien responde. Si queda Zernio, contestan los dos o la persona entra sin etiqueta.']],
+['Un flujo para historias, uno para la bio y uno por video de YouTube','Mismo cuerpo, cambia el disparador.',['Historia: respuesta a historia con la palabra.','Bio: mensaje que contiene SUSCRIPCIONES.','YouTube: mensaje que contiene YT- y el código del video.']],
+['Marcar cuando contesta','Después de la primera pregunta, cualquier respuesta pone #respondio-calificacion, apaga la automatización y deja la charla para el setter.'],
+['Avisar a la plataforma','Solicitud externa por POST, al final del registro.',['Dirección: el endpoint ingest/palabra de Genesis Platform.','Header X-Genesis-Secret con el secreto. Es lo que falta hoy.','Cuerpo: nombre, instagram, keyword, canal y content_url.','Prueba: escribí la palabra desde otra cuenta y fijate que aparezca en Orgánico, Leads.']],
+['Respuesta rápida con el link de la app','Un flujo corto que el setter dispara desde el chat. Manda el link y pone #lt-link-enviado.',['En el link, reemplazá [PALABRA] por el campo entry_keyword y [ID DE CONTACTO] por la variable de ID de contacto de ManyChat.']],
+['Cuatro filtros guardados para el setter','En este orden, todos los días.',['Contestar ahora: #respondio-calificacion sin salida asignada.','Retomar: #pendiente-setter y #llamada-propuesta.','App sin comprar: #lt-link-enviado con más de 24 horas.','Proponer llamada: #lt-senal-llamada.']],
+['Mensajes después de 24 horas','Instagram limita los mensajes automáticos a las 24 horas del último mensaje de la persona. Los seguimientos de 48 horas los manda el setter a mano desde el inbox. Confirmá en ManyChat hasta cuántos días te deja.']
+];
+
+const SG=[
+['Pagó y no activó la cuenta','Alerta del admin, 1 hora','Mandarle de nuevo el mail de acceso'],
+['Activó y no descargó','Alerta del admin, 24 horas','Recordarle que es en la compu y pasarle el link'],
+['Descargó y no la usó','Alerta del admin, 48 horas','Ofrecer 10 minutos para instalarla juntos'],
+['Claude o Meta sin conectar','Ficha de la persona, conexiones','Pedir captura y resolver'],
+['Terminó un paso','Ficha de la persona, paso actual','Felicitar y preguntar qué eligió'],
+['Campaña lista sin prender en 48 horas','Ficha de la persona, paso actual','Preguntar qué la frena'],
+['Terminó el test','Ficha de la persona; el veredicto hay que preguntarlo','Validó: llamada. No validó: próximo concepto'],
+['Pago rechazado','Alerta del admin','Avisar y pasar el link para actualizar la tarjeta'],
+['10 días sin entrar','Alerta del admin','Un mensaje corto, sin vender'],
+['Baja, reembolso o contracargo','Alerta del admin','Preguntar el motivo y anotarlo']];
+
+const PD=[
+['Frena el proceso hoy','Sin esto, el mapa funciona a medias.',[
+ ['ManyChat no le avisa a la plataforma','Llegaron solo dos avisos, el 21/11, y se rechazaron por venir sin el header X-Genesis-Secret. El orgánico figura en cero.'],
+ ['No tenemos el teléfono de quien compra','El registro de la compra guarda solo el mail. Sumá una pregunta en el checkout de Whop o en la página donde crea la contraseña.'],
+ ['El setter no ve a los compradores','Las alertas y las fichas del admin las ve solo quien tiene acceso total. Hace falta una vista para el setter o que alguien le pase la lista cada mañana.'],
+ ['Las llamadas no tienen resultado cargado','31 agendadas en diciembre, 0 con asistencia.']]],
+['Lo decidís vos','Puse una propuesta en el mapa para que no quede vacío.',[
+ ['Desde qué capital se da una llamada','Propongo USD 2.000, lo que cuesta Lite. Más bajo llena la agenda, más alto manda más gente a la app.'],
+ ['Quién acompaña a los compradores','Propongo que sea el mismo setter mientras haya pocos. Con volumen, otra persona.'],
+ ['Si el closer entra a ManyChat','Define quién pone las etiquetas de después de la llamada.'],
+ ['Si se descuenta lo pagado en la app al entrar a OS','Ayuda a cerrar y cuesta poco.'],
+ ['Las condiciones escritas de la garantía','Los anuncios prometen devolver la plata a los 45 días y no dicen con qué requisitos.'],
+ ['Si la app también se ofrece a la gente de la clase que no califica','En la del 15/12 fueron 139 de 207 registros. Sería el mismo camino B, C y D.']]],
+['Se arma después','Mejora los números, pero no hace falta para arrancar.',[
+ ['Revisión del test por USD 197','El primer extra que conviene. Falta definir quién la hace y cuántas por semana.'],
+ ['El resto de los extras','Swipe, plan completo con un clic, clase de suscripciones y baúl. Falta confirmar qué permite Whop.'],
+ ['Que las alertas le lleguen solas al setter','Hoy hay que entrar al admin a mirarlas.']]]
+];
+const $=(q,e=document)=>e.querySelector(q),$$=(q,e=document)=>[...e.querySelectorAll(q)];
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const TD={};TG.forEach(g=>g[2].forEach(([k,v])=>TD[k]=v));
+const tag=k=>`<span class="tag" title="${esc(TD[k]||'')}">#${k}</span>`;
+const rt=s=>esc(s).replace(/#([a-z][a-z0-9]*(?:-[a-z0-9]+)+)/g,(m,k)=>TD[k]?tag(k):m);
+const WHO={mc:'ManyChat, solo',setter:'Setter',closer:'Closer',sis:'Plataforma',manu:'Manu'},ST={ok:'Ya existe',prop:'Propuesta',falta:'Falta armar'};
+const N=F.flatMap(f=>f.nd.map(n=>({...n,f})));
+const meta=(n,tags)=>`<span class="who w-${n.w}">${WHO[n.w]}</span>${n.st?`<span class="st st-${n.st}">${ST[n.st]}</span>`:''}${tags?(n.g||[]).map(tag).join(''):''}`;
+const frame=f=>`<section class="fr${f.app?' app':''}" data-f="${f.id}"><h2>${f.t}</h2>${f.nd.map(n=>`<button class="nd" data-n="${n.id}"><b>${n.t}</b><span class="s">${n.s}</span><span class="meta">${meta(n,1)}</span></button>`).join('')}</section>`;
+const key=`<div class="key"><h2>Dos caminos que terminan en la misma llamada</h2><p>Quien ya vende y tiene capital agenda con el closer. Quien todavía no, entra a la app por USD 49, prueba su producto y vuelve a la llamada cuando tiene resultados.</p><dl><dt>Arriba</dt><dd>El chat de Instagram, etapas 1 a 8.</dd><dt>Abajo</dt><dd>La app, etapas A a D.</dd><dt>Tocá una tarjeta</dt><dd>Se abre el detalle con reglas y guiones.</dd></dl></div>`;
+const msg=([l,t])=>`<div class="msg"><header><span>${esc(l)}</span><button class="cp">Copiar</button></header><div class="tx">${esc(t)}</div></div>`;
+const ul=a=>`<ul>${a.map(x=>`<li>${rt(x)}</li>`).join('')}</ul>`;
+const detail=d=>(d.que?`<p>${rt(d.que)}</p>`:'')+(d.li?(d.h?`<h3>${d.h}</h3>`:'')+ul(d.li):'')+(d.l2?`<h3>${d.h2}</h3>`+ul(d.l2):'')+(d.re?`<div class="rule">${rt(d.re)}</div>`:'')+(d.tx?`<h3>Guiones</h3>`+d.tx.map(msg).join(''):'');
+const tb=(h,rows,c='')=>`<table class="stack ${c}"><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((x,i)=>`<td${i?` data-l="${h[i]}"`:''}>${x}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+const sec=(t,p,b)=>`<section class="sec"><h3>${t}</h3>${p?`<p>${rt(p)}</p>`:''}${b}</section>`;
+const steps=a=>`<ol class="steps">${a.map(([t,p,l])=>`<li><b>${t}</b><p>${rt(p)}</p>${l?ul(l):''}</li>`).join('')}</ol>`;
+const m=(x)=>`<span class="${x<0?'neg':'pos'}">${x<0?'−':'+'}${Math.abs(x).toLocaleString('es-AR')}</span>`;
+
+const V={
+mapa:['Mapa',()=>`<div id="ls" class="show">${key}${F.filter(f=>!f.r).map(frame).join('')}<p class="nx">Desde la etapa 4, quien no va a la llamada sigue acá.</p>${F.filter(f=>f.r).map(frame).join('')}<p class="nx">Con una señal, vuelve a la etapa 6 y tiene su llamada.</p></div>`],
+etiquetas:['Etiquetas',()=>`<div class="vw"><h2>Qué etiqueta va en cada momento</h2><p class="in">Cada persona lleva una de entrada y una de salida. Las demás dicen en qué momento está.</p>${TG.map(([t,p,r])=>sec(t,p,tb(['Etiqueta','Cuándo'],r.map(([k,v])=>[tag(k),rt(v)])))).join('')}${sec('Campos que se completan','No son etiquetas: guardan el dato para el closer y para medir.',tb(['Campo','Qué lleva','Quién'],CF.map(r=>[`<span class="tag">${r[0]}</span>`,r[1],r[2]])))}</div>`],
+guiones:['Guiones',()=>`<div class="vw"><h2>Todos los mensajes, en orden</h2><p class="in">Escritos como habla Manu. Lo que está entre corchetes se reemplaza. Hasta que compra, salen desde la cuenta de Manu.</p>${F.map(f=>{const x=f.nd.filter(n=>n.d.tx);return x.length?sec(f.t,'',`<div class="gd">${x.flatMap(n=>n.d.tx).map(msg).join('')}</div>`):''}).join('')}</div>`],
+manychat:['ManyChat',()=>`<div class="vw"><h2>Qué armar en ManyChat</h2><p class="in">En este orden. Cada paso deja listo el siguiente.</p><div class="sec">${steps(MC)}</div>${sec('Link de la app para el setter','Con esto cada compra queda atada al chat y al video de donde vino.',`<div class="path">${esc(LINK)}</div>`)}</div>`],
+compradores:['Compradores',()=>`<div class="vw"><h2>La rutina diaria con quien compró</h2><p class="in">ManyChat no sabe qué pasa adentro de la app. El admin sí: cada mañana se mira ahí y se escribe.</p><div class="sec">${tb(['Qué pasó','Dónde se ve hoy','Qué hace el setter'],SG)}</div>${sec('Cuándo proponer la llamada','Con una alcanza. Se marca #lt-senal-llamada y se propone el mismo día.',ul(['El test validó un concepto.','Ya vende hoy y tiene capital.','Compró la revisión de su test, cuando exista.']))}</div>`],
+numeros:['Números',()=>`<div class="vw"><h2>La app paga el anuncio, la llamada deja la ganancia</h2><p class="in">Cuentas del documento del 21/12. Suponen que 6 de cada 10 eligen el plan de 49 y 4 el de 78. Todavía no son resultados.</p>
+<div class="big"><div class="a"><strong>USD 60,60</strong><span>deja hoy cada comprador el primer día, solo con los planes</span></div><div><strong>USD 114,64</strong><span>dejaría si se arman los extras y se venden como se espera</span></div><div><strong>USD 5.000</strong><span>entran con una venta de Genesis OS</span></div></div>
+${sec('Qué queda cada 100 compradores','Según cuánto cueste conseguir cada uno con anuncios, en dólares. No descuenta la comisión de Whop, reembolsos ni comisiones del equipo.',tb(['Costo por comprador','Hoy, solo planes','Con los extras','Hoy, más una venta de OS'],[60,100,150].map(c=>['USD '+c,m(6060-c*100),m(11464-c*100),m(6060-c*100+5000)]),'n'))}
+${sec('Por qué el chat importa tanto','',`<p>Una venta de la app que sale del chat no paga anuncio: los USD 49 o 78 entran enteros. Con anuncios, hoy el primer día empata recién si cada comprador cuesta USD 60 o menos.</p>`)}
+${sec('Qué mirar cada semana','',tb(['Número','Cómo sale','Para qué sirve'],[['Respuestas','Contestaron la primera pregunta, sobre palabras recibidas','Si es bajo, el recurso o la pregunta no enganchan'],['Reparto de salidas','Cuántos van a llamada, a la app y a recurso gratis','Muestra qué gente trae cada palabra'],['Compra desde el chat','Compraron, sobre links de la app enviados','Si es bajo, revisar el mensaje o a quién se lo mandamos'],['Primera victoria en 48 h','Compradores con producto validado, sobre compradores','Meta: 8 de cada 10'],['Compradores que llegan a llamada','Llamadas de gente de la app, sobre compradores','Dice si la app alimenta a OS'],['Asistencia','Vinieron, sobre agendadas','Si baja dos semanas seguidas, revisar la previa'],['Llamadas cada 100 palabras','Llamadas hechas por 100 dividido palabras','El número principal para comparar reels y videos']]))}</div>`],
+pendientes:['Pendientes',()=>`<div class="vw"><h2>Qué falta para que funcione entero</h2><p class="in">Revisado contra la plataforma el 30/12.</p>${PD.map(([t,p,r])=>sec(t,p,steps(r))).join('')}</div>`]
+};
+const nv=$('#nv'),mn=$('#mn'),vp=$('#vp'),wd=$('#world'),bar=$('#bar'),pn=$('#pn');
+nv.innerHTML=Object.entries(V).map(([k,v])=>`<a href="#${k}">${v[0]}</a>`).join('');
+let cur=null,sc=1,tx=0,ty=0,ready=false,size={w:1,h:1};
+function show(){
+ const h=location.hash.slice(1),k=V[h]?h:'mapa';closeP();cur=k;
+ $$('a',nv).forEach(a=>{const on=a.hash==='#'+k;on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on)nv.scrollLeft=a.offsetLeft-nv.clientWidth/2+a.offsetWidth/2});
+ mn.innerHTML=V[k][1]();const mp=k==='mapa';vp.hidden=bar.hidden=!mp;
+ if(mp&&innerWidth>820){$('#ls').classList.remove('show');build()}
+ scrollTo(0,0);
 }
-
-function fr(id){return document.getElementById(id)}
-function rect(id){
-  const el=fr(id);if(!el) return null;
-  return{x:parseFloat(el.style.left)||0,y:parseFloat(el.style.top)||0,w:el.offsetWidth,h:el.offsetHeight};
+/* lienzo */
+const COL=460,GAP=250;
+function build(){
+ if(!ready){wd.insertAdjacentHTML('beforeend',F.map(frame).join('')+key);
+  bar.innerHTML=`<div><button data-go="*">Todo</button>${F.map(f=>`<button data-go="${f.id}">${f.n}</button>`).join('')}</div><div><button data-z="-1" aria-label="Alejar">−</button><button data-z="1" aria-label="Acercar">+</button></div>`;ready=true}
+ place();document.fonts?.ready.then(()=>{place()});fit();
 }
-function anchor(id,side,pf){
-  const r=rect(id);if(!r) return null;
-  const f=pf!==undefined?pf:0.5;
-  if(side==='right') return{x:r.x+r.w,y:r.y+r.h*f};
-  if(side==='left')  return{x:r.x,    y:r.y+r.h*f};
-  if(side==='top')   return{x:r.x+r.w*f,y:r.y};
-  if(side==='bottom')return{x:r.x+r.w*f,y:r.y+r.h};
-  return null;
+const el=id=>$(`[data-f="${id}"]`,wd)||$(`[data-n="${id}"]`,wd);
+function box(e){const f=e.closest('.fr'),x=f.offsetLeft,y=f.offsetTop;return{x,y,w:f.offsetWidth,h:f.offsetHeight,cy:e===f?y+Math.min(70,f.offsetHeight/2):y+f.clientTop+e.offsetTop+e.offsetHeight/2}}
+function place(){
+ const top=Math.max(...F.filter(f=>!f.r).map(f=>el(f.id).offsetHeight)),y2=top+GAP;let H=0;
+ F.forEach(f=>{const e=el(f.id);e.style.left=f.c*COL+'px';e.style.top=(f.r?y2:0)+'px';H=Math.max(H,(f.r?y2:0)+e.offsetHeight)});
+ const k=$('.key',wd);k.style.left='0px';k.style.top=y2+'px';
+ size={w:7*COL+340,h:H};wires();
 }
-
-// ═══════════════════════════
-// LAYOUT
-// ═══════════════════════════
-function pl(id,x,y){const el=fr(id);if(el){el.style.left=x+'px';el.style.top=y+'px';}}
-function gh(id){return fr(id)?.offsetHeight||220}
-function gw(id){return fr(id)?.offsetWidth||280}
-
-function layout(){
-  const GH=60, GV=30;
-  const hL1=Math.max(gh('l1-entry'),gh('l1-mc'));
-  const hL2=Math.max(gh('l2-entry'),gh('l2-mc'));
-  const hL3=Math.max(gh('l3-entry'),gh('l3-wa'));
-  const X0=100;
-  const y1=60, y2=y1+hL1+50, y3=y2+hL2+50;
-
-  pl('l1-entry',X0,y1); pl('l1-mc',X0+gw('l1-entry')+GH,y1);
-  pl('l2-entry',X0,y2); pl('l2-mc',X0+gw('l2-entry')+GH,y2);
-  pl('l3-entry',X0,y3); pl('l3-wa',X0+gw('l3-entry')+GH,y3);
-
-  const PAD=20,LPAD=70;
-  const rm=Math.max(X0+gw('l1-entry')+GH+gw('l1-mc'),X0+gw('l2-entry')+GH+gw('l2-mc'),X0+gw('l3-entry')+GH+gw('l3-wa'));
-  setStrip('ls1','lt1',X0-LPAD,y1-PAD,rm-X0+LPAD+PAD,hL1+PAD*2,'var(--ig)');
-  setStrip('ls2','lt2',X0-LPAD,y2-PAD,rm-X0+LPAD+PAD,hL2+PAD*2,'var(--bio)');
-  setStrip('ls3','lt3',X0-LPAD,y3-PAD,rm-X0+LPAD+PAD,hL3+PAD*2,'var(--yt)');
-
-  const totalH=(y3+hL3)-y1;
-  const cy=y1+totalH/2;
-  const sx=rm+110;
-  pl('f-setter',sx,cy-gh('f-setter')/2);
-
-  let stepX=sx+gw('f-setter')+GH;
-  const aptIds=['f-s1-reel','f-s1-bio','f-s1-yt'];
-  const aptH=aptIds.reduce((s,id)=>s+gh(id),0)+GV*(aptIds.length-1);
-  let ay=cy-aptH/2;
-  aptIds.forEach(id=>{pl(id,stepX,ay);ay+=gh(id)+GV;});
-  stepX+=Math.max(...aptIds.map(gw))+GH;
-  ['f-s2','f-s3','f-s4','f-s5','f-s6'].forEach(id=>{
-    pl(id,stepX,cy-gh(id)/2);
-    stepX+=gw(id)+GH;
-  });
-
-  const pcdecX=stepX;
-  pl('f-pcdec',pcdecX,cy-gh('f-pcdec')/2);
-  const branchX=pcdecX+gw('f-pcdec')+GH;
-  pl('f-push',branchX,cy-gh('f-push')-GV);
-  pl('f-soft',branchX,cy+GV);
-
-  const esperaDecX=branchX+Math.max(gw('f-push'),gw('f-soft'))+GH;
-  pl('f-espera-dec',esperaDecX,cy-gh('f-espera-dec')/2);
-
-  const espBranchX=esperaDecX+gw('f-espera-dec')+GH;
-  pl('f-espera-short',espBranchX,cy-gh('f-espera-short')-GV);
-  pl('f-espera-long',espBranchX,cy+GV);
-
-  let cx=espBranchX+Math.max(gw('f-espera-short'),gw('f-espera-long'))+GH;
-  ['f-llamada','f-cierre','f-trk'].forEach(id=>{
-    pl(id,cx,cy-gh(id)/2);
-    cx+=gw(id)+GH;
-  });
-
-  // ManyChat setup frame + tags reference below the entry lanes
-  const mcRow=y3+Math.max(gh('l3-entry'),gh('l3-wa'))+90;
-  pl('f-mc',X0, mcRow);
-  pl('f-tags',X0+gw('f-mc')+60, mcRow);
-  pl('f-cal', X0+gw('f-mc')+60+gw('f-tags')+60, mcRow);
-  drawWires();drawMinimap();
+function path(p){let d=`M${p[0]}`;const r=16;for(let i=1;i<p.length;i++){const[a,b,c]=[p[i-1],p[i],p[i+1]];if(!c){d+=`L${b}`;break}
+ const s=(u,v)=>{const L=Math.hypot(v[0]-u[0],v[1]-u[1])||1,q=Math.min(r,L/2);return[u[0]+(v[0]-u[0])*q/L,u[1]+(v[1]-u[1])*q/L]};d+=`L${s(b,a)}Q${b} ${s(b,c)}`}return d}
+function wires(){
+ $$('.lb',wd).forEach(x=>x.remove());let o='',lb='';
+ W.forEach(([a,s,b,t,l,c])=>{const A=box(el(a)),B=box(el(b));let p,L,mw=110;
+  if(s==='r'){const x1=A.x+A.w,x2=B.x-4,mx=(x1+x2)/2;p=Math.abs(A.cy-B.cy)<2?[[x1,A.cy],[x2,A.cy]]:[[x1,A.cy],[mx,A.cy],[mx,B.cy],[x2,B.cy]];L=[mx,(A.cy+B.cy)/2]}
+  else if(t==='r'){const x=A.x+A.w/2,y=B.y+B.h/3;p=[[x,A.y+A.h],[x,y],[B.x+B.w+4,y]];L=[(x+B.x+B.w)/2,y];mw=260}
+  else{const x=A.x+A.w/2,up=s==='t',y1=up?A.y-104:A.y+A.h,y2=up?B.y+B.h+4:B.y-60;p=[[x,y1],[x,y2]];L=[x,(y1+y2)/2];mw=230}
+  const[e,q]=[p.at(-1),p.at(-2)],g=Math.atan2(e[1]-q[1],e[0]-q[0])*180/Math.PI;
+  o+=`<path d="${path(p)}" fill="none" stroke="var(--${c})" stroke-width="3"/><path d="M0 0L-13 -8L-13 8Z" fill="var(--${c})" transform="translate(${e}) rotate(${g})"/>`;
+  if(l)lb+=`<div class="lb" style="left:${L[0]}px;top:${L[1]}px;--mw:${mw}px">${l}</div>`});
+ $('#wires').innerHTML=o;wd.insertAdjacentHTML('beforeend',lb);
 }
-
-function setStrip(sid,lid,x,y,w,h,color){
-  const s=fr(sid),l=fr(lid);
-  if(s){s.style.left=x+'px';s.style.top=y+'px';s.style.width=w+'px';s.style.height=h+'px';}
-  if(l){
-    l.style.left=(x+10)+'px';
-    l.style.top=(y+h/2-8)+'px';
-  }
-}
-
-// ═══════════════════════════
-// WIRES
-// ═══════════════════════════
-function drawWires(){
-  const svg=document.getElementById('wires');
-  svg.innerHTML='';
-  const st=getComputedStyle(document.documentElement);
-  const frames=[...document.querySelectorAll('.frame')];
-  let mw=0,mh=0;
-  frames.forEach(f=>{
-    const r=parseFloat(f.style.left||0)+f.offsetWidth;
-    const b=parseFloat(f.style.top||0)+f.offsetHeight;
-    if(r>mw)mw=r;if(b>mh)mh=b;
-  });
-  svg.setAttribute('width',mw+200);svg.setAttribute('height',mh+200);
-  const defs=document.createElementNS('http://www.w3.org/2000/svg','defs');
-  svg.appendChild(defs);
-
-  WIRE_DEFS.forEach((w,i)=>{
-    const a=anchor(w.from,w.fromSide,w.fromPort),b=anchor(w.to,w.toSide,w.toPort);
-    if(!a||!b) return;
-    const c1=st.getPropertyValue(w.ca).trim()||'#555';
-    const c2=st.getPropertyValue(w.cb).trim()||'#555';
-
-    // Gradient
-    const gid='wg'+i;
-    const g=document.createElementNS('http://www.w3.org/2000/svg','linearGradient');
-    g.setAttribute('id',gid);g.setAttribute('gradientUnits','userSpaceOnUse');
-    g.setAttribute('x1',a.x);g.setAttribute('y1',a.y);g.setAttribute('x2',b.x);g.setAttribute('y2',b.y);
-    const s1=document.createElementNS('http://www.w3.org/2000/svg','stop');
-    s1.setAttribute('offset','0%');s1.setAttribute('stop-color',c1);
-    const s2=document.createElementNS('http://www.w3.org/2000/svg','stop');
-    s2.setAttribute('offset','100%');s2.setAttribute('stop-color',c2);
-    g.appendChild(s1);g.appendChild(s2);defs.appendChild(g);
-
-    // Arrow
-    const mid=document.createElementNS('http://www.w3.org/2000/svg','marker');
-    const mId='ma'+i;
-    mid.setAttribute('id',mId);mid.setAttribute('markerWidth','8');mid.setAttribute('markerHeight','8');
-    mid.setAttribute('refX','6');mid.setAttribute('refY','3');mid.setAttribute('orient','auto');
-    const poly=document.createElementNS('http://www.w3.org/2000/svg','polygon');
-    poly.setAttribute('points','0 0, 7 3, 0 6');
-    poly.setAttribute('fill',c2);poly.setAttribute('fill-opacity','0.75');
-    mid.appendChild(poly);defs.appendChild(mid);
-
-    // Path
-    const dx=Math.abs(b.x-a.x),dy=Math.abs(b.y-a.y);
-    const ctrl=Math.max(dx*.52,dy*.38,45);
-    const cx1=a.x+ctrl,cy1=a.y;
-    const cx2=b.x-ctrl,cy2=b.y;
-    const d=`M${a.x},${a.y} C${cx1},${cy1} ${cx2},${cy2} ${b.x},${b.y}`;
-    const path=document.createElementNS('http://www.w3.org/2000/svg','path');
-    path.setAttribute('d',d);
-    path.setAttribute('stroke',`url(#${gid})`);
-    path.setAttribute('stroke-width','2.5');
-    path.setAttribute('fill','none');
-    path.setAttribute('stroke-opacity','0.55');
-    path.setAttribute('marker-end',`url(#${mId})`);
-    svg.appendChild(path);
-  });
-}
-
-// ═══════════════════════════
-// PAN & ZOOM
-// ═══════════════════════════
-let dragging=false,px=0,py=0,stx=0,sty=0;
-const MIN=.07,MAX=2.2;
-
-vp.addEventListener('pointerdown',e=>{
-  if(e.target.closest('.node,.tbtn,#panel,#stepper,#mm')) return;
-  dragging=true;px=e.clientX;py=e.clientY;stx=tx;sty=ty;
-  vp.classList.add('dragging');vp.setPointerCapture(e.pointerId);
-});
-vp.addEventListener('pointermove',e=>{if(!dragging) return;setT(stx+(e.clientX-px),sty+(e.clientY-py),sc);});
-vp.addEventListener('pointerup',()=>{dragging=false;vp.classList.remove('dragging');});
-vp.addEventListener('wheel',e=>{
-  e.preventDefault();
-  const f=e.deltaY<0?1.09:1/1.09,ns=Math.max(MIN,Math.min(MAX,sc*f));
-  setT(e.clientX-(e.clientX-tx)*(ns/sc),e.clientY-(e.clientY-ty)*(ns/sc),ns);
-},{passive:false});
-
-let tc2=[],ld=0;
-vp.addEventListener('touchstart',e=>{tc2=[...e.touches];if(e.touches.length===2)ld=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);},{passive:true});
-vp.addEventListener('touchmove',e=>{
-  if(e.touches.length===2){e.preventDefault();
-    const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);
-    const f=d/ld;ld=d;
-    const mx=(e.touches[0].clientX+e.touches[1].clientX)/2,my=(e.touches[0].clientY+e.touches[1].clientY)/2;
-    const ns=Math.max(MIN,Math.min(MAX,sc*f));
-    setT(mx-(mx-tx)*(ns/sc),my-(my-ty)*(ns/sc),ns);}
-},{passive:false});
-
-// ═══════════════════════════
-// NAV
-// ═══════════════════════════
-function animTo(tx2,ty2,sc2){
-  const dur=360,start=performance.now(),sx=tx,sy=ty,ss=sc;
-  function step(now){
-    const t=Math.min(1,(now-start)/dur),e=1-Math.pow(1-t,3);
-    setT(sx+(tx2-sx)*e,sy+(ty2-sy)*e,ss+(sc2-ss)*e);
-    if(t<1)requestAnimationFrame(step);
-  }requestAnimationFrame(step);
-}
-function goFrame(id){
-  const el=fr(id);if(!el) return;
-  const vw=vp.offsetWidth,vh=vp.offsetHeight;
-  const ns=Math.max(MIN,Math.min(.92,Math.min((vw-80)/el.offsetWidth,(vh-120)/el.offsetHeight)));
-  const fl=parseFloat(el.style.left)||0,ft=parseFloat(el.style.top)||0;
-  animTo(vw/2-(fl+el.offsetWidth/2)*ns,vh/2-(ft+el.offsetHeight/2)*ns,ns);
-}
-function fitAll(){
-  const frames=[...document.querySelectorAll('.frame,.lane-strip')].filter(f=>f.offsetWidth>0);
-  if(!frames.length) return;
-  const xs=frames.map(f=>parseFloat(f.style.left)||0);
-  const ys=frames.map(f=>parseFloat(f.style.top)||0);
-  const minX=Math.min(...xs),minY=Math.min(...ys);
-  const maxX=Math.max(...frames.map((f,i)=>xs[i]+f.offsetWidth));
-  const maxY=Math.max(...frames.map((f,i)=>ys[i]+f.offsetHeight));
-  const vw=vp.offsetWidth,vh=vp.offsetHeight;
-  const fsc=Math.max(MIN,Math.min(.55,(vw-80)/(maxX-minX),(vh-130)/(maxY-minY)));
-  animTo(vw/2-(minX+(maxX-minX)/2)*fsc,vh/2-(minY+(maxY-minY)/2)*fsc,fsc);
-}
-
-// ═══════════════════════════
-// STEPPER
-// ═══════════════════════════
-let STEPS=[],cur=0;
-function buildSteps(){
-  STEPS=[];
-  const order=['l1-entry','l1-mc','l2-entry','l2-mc','l3-entry','l3-wa',
-               'f-setter',
-               'f-s1-reel','f-s1-bio','f-s1-yt',
-               'f-s2','f-s3','f-s4','f-s5','f-s6',
-               'f-pcdec','f-push','f-soft',
-               'f-espera-dec','f-espera-short','f-espera-long',
-               'f-llamada','f-cierre','f-trk',
-               'f-mc','f-tags','f-cal'];
-  order.forEach(id=>{
-    const f=fr(id);if(!f) return;
-    f.querySelectorAll('.node').forEach(n=>STEPS.push({el:n,frame:f,ex:n.dataset.ex}));
-  });
-  STEPS.forEach((s,i)=>s.el.dataset.step=i);
-  document.getElementById('step-txt').textContent=`1/${STEPS.length}`;
-}
-function goStep(i){
-  if(!STEPS.length) return;
-  cur=Math.max(0,Math.min(STEPS.length-1,i));
-  document.getElementById('step-txt').textContent=`${cur+1}/${STEPS.length}`;
-  const s=STEPS[cur];goFrame(s.frame.id);
-  setTimeout(()=>openPanel(s.ex),350);
-}
-function nextStep(){goStep(cur+1);}
-function prevStep(){goStep(cur-1);}
-
-// ═══════════════════════════
-// PANEL
-// ═══════════════════════════
-const panel=document.getElementById('panel');
-const panelBody=document.getElementById('panel-body');
-
-function renderText(str){
-  if(!str) return '';
-  return str
-    .replace(/\n/g,'<br>')
-    .replace(/#([\w-]+)/g,'<span class="tag-chip">$1</span>');
-}
-function openPanel(key){
-  if(!key) return;
-  const ex=EX[key];if(!ex) return;
-  const node=document.querySelector(`[data-ex="${key}"]`);
-  const f=node?.closest('.frame');
-  if(f) panel.style.setProperty('--pc',`var(${FC[f.id]||'--setter'})`);
-  document.getElementById('panel-phase').textContent=ex.phase||'';
-  document.getElementById('panel-title').textContent=ex.title||'';
-  const rEl=document.getElementById('panel-role');
-  rEl.innerHTML=ex.role?`<span class="badge ${RC[ex.role]||'b-setter'}" style="font-size:11px;padding:3px 9px">${RL[ex.role]||ex.role}</span>`:'';
-  let html='';
-  if(ex.trigger) html+=`<h4>Tag en ManyChat</h4><div style="margin-bottom:8px"><span class="tag-chip">${ex.trigger}</span></div>`;
-  if(ex.what) html+=`<h4>¿Qué es?</h4><p>${renderText(ex.what)}</p>`;
-  if(ex.rule) html+=`<h4>Regla</h4><div class="rule">${renderText(ex.rule)}</div>`;
-  if(ex.setup) html+=`<h4>Configuración</h4><div class="script">${renderText(ex.setup)}</div>`;
-  if(ex.text) html+=`<h4>Script / Mensaje</h4><div class="script">${renderText(ex.text)}</div>`;
-  panelBody.innerHTML=html;
-  panel.classList.add('open');
-}
-
-document.getElementById('close-btn').addEventListener('click',()=>panel.classList.remove('open'));
-document.addEventListener('click',e=>{
-  const n=e.target.closest('.node');if(n?.dataset.ex) openPanel(n.dataset.ex);
-});
-document.addEventListener('keydown',e=>{
-  if((e.key==='Enter'||e.key===' ')&&e.target.closest('.node')){e.preventDefault();openPanel(e.target.closest('.node').dataset.ex);}
-  if(e.key==='Escape') panel.classList.remove('open');
-  if(e.key==='ArrowRight') nextStep();
-  if(e.key==='ArrowLeft') prevStep();
-});
-
-// ═══════════════════════════
-// MINIMAP
-// ═══════════════════════════
-function drawMinimap(){
-  const mmEl=document.getElementById('mm');
-  const canvas=document.getElementById('mm-canvas');
-  const ctx=canvas.getContext('2d');
-  const DPR=window.devicePixelRatio||1;
-  const W=mmEl.offsetWidth*DPR,H=mmEl.offsetHeight*DPR;
-  canvas.width=W;canvas.height=H;
-  const frames=[...document.querySelectorAll('.frame')].filter(f=>f.offsetWidth>0);
-  const strips=[...document.querySelectorAll('.lane-strip')].filter(s=>s.offsetWidth>0);
-  if(!frames.length) return;
-  const all=[...frames,...strips];
-  const xs=all.map(f=>parseFloat(f.style.left)||0);
-  const ys=all.map(f=>parseFloat(f.style.top)||0);
-  const minX=Math.min(...xs),minY=Math.min(...ys);
-  const maxX=Math.max(...all.map((f,i)=>xs[i]+f.offsetWidth));
-  const maxY=Math.max(...all.map((f,i)=>ys[i]+f.offsetHeight));
-  const ww=maxX-minX||1,wh=maxY-minY||1;
-  const msc=Math.min(W/ww,H/wh)*.86;
-  const ox=(W-ww*msc)/2,oy=(H-wh*msc)/2;
-  ctx.clearRect(0,0,W,H);
-  const st=getComputedStyle(document.documentElement);
-  frames.forEach(f=>{
-    const cv=FC[f.id]||'--fg3';
-    const color=st.getPropertyValue(cv).trim()||'#555';
-    const x=(parseFloat(f.style.left||0)-minX)*msc+ox;
-    const y=(parseFloat(f.style.top||0)-minY)*msc+oy;
-    ctx.fillStyle=color+'25';ctx.strokeStyle=color+'70';ctx.lineWidth=.8;
-    ctx.beginPath();ctx.roundRect(x,y,f.offsetWidth*msc,f.offsetHeight*msc,2);ctx.fill();ctx.stroke();
-  });
-  const vw=vp.offsetWidth,vh=vp.offsetHeight;
-  const vx=(-tx/sc-minX)*msc+ox,vy=(-ty/sc-minY)*msc+oy;
-  ctx.strokeStyle='rgba(255,255,255,.5)';ctx.lineWidth=1.5;
-  ctx.strokeRect(vx,vy,(vw/sc)*msc,(vh/sc)*msc);
-}
-
-document.getElementById('mm').addEventListener('click',e=>{
-  const r=document.getElementById('mm').getBoundingClientRect();
-  const mx=(e.clientX-r.left)/r.width,my=(e.clientY-r.top)/r.height;
-  const frames=[...document.querySelectorAll('.frame,.lane-strip')].filter(f=>f.offsetWidth>0);
-  if(!frames.length) return;
-  const xs=frames.map(f=>parseFloat(f.style.left)||0),ys=frames.map(f=>parseFloat(f.style.top)||0);
-  const minX=Math.min(...xs),minY=Math.min(...ys);
-  const maxX=Math.max(...frames.map((f,i)=>xs[i]+f.offsetWidth));
-  const maxY=Math.max(...frames.map((f,i)=>ys[i]+f.offsetHeight));
-  animTo(vp.offsetWidth/2-(minX+(maxX-minX)*mx)*sc,vp.offsetHeight/2-(minY+(maxY-minY)*my)*sc,sc);
-});
-
-// ═══════════════════════════
-// INIT
-// ═══════════════════════════
-window.addEventListener('load',()=>{
-  layout();buildSteps();
-  setTimeout(fitAll,150);
-});
-window.addEventListener('resize',()=>{drawWires();drawMinimap();});
-</script>
+const paint=()=>{wd.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`;wd.style.setProperty('--k',Math.min(1.75,Math.max(1,.72/sc)))};
+const mark=k=>$$('[data-go]',bar).forEach(b=>b.classList.toggle('on',b.dataset.go===k));
+function fit(){const w=vp.clientWidth,h=vp.clientHeight-80;sc=Math.min((w-60)/size.w,(h-70)/(size.h+60));tx=(w-size.w*sc)/2;ty=60*sc+24+(h-(size.h+60)*sc-24)/2;paint();mark('*')}
+function go(id){if(id==='*')return fit();const b=box(el(id)),w=vp.clientWidth-(pn.classList.contains('open')?pn.offsetWidth:0),h=vp.clientHeight-80;sc=Math.max(.62,Math.min(1.1,(h-90)/(b.h+50)));tx=w/2-(b.x+b.w/2)*sc;ty=Math.max(74,(h-b.h*sc)/2+24)-b.y*sc;paint();mark(id)}
+function zoom(f,x,y){const n=Math.min(1.8,Math.max(.18,sc*f));tx=x-(x-tx)*n/sc;ty=y-(y-ty)*n/sc;sc=n;paint()}
+vp.addEventListener('wheel',e=>{e.preventDefault();const r=vp.getBoundingClientRect();zoom(Math.exp(-Math.max(-60,Math.min(60,e.deltaY))*.004),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+const pt=new Map();let moved=0;
+vp.addEventListener('pointerdown',e=>{if(e.button)return;pt.set(e.pointerId,[e.clientX,e.clientY]);moved=0});
+addEventListener('pointermove',e=>{const o=pt.get(e.pointerId);if(!o)return;const c=[e.clientX,e.clientY];
+ if(pt.size===2){const q=[...pt].find(([i])=>i!==e.pointerId)[1],D=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]),r=vp.getBoundingClientRect();zoom(D(c,q)/(D(o,q)||1),(c[0]+q[0])/2-r.left,(c[1]+q[1])/2-r.top);moved=9}
+ else{moved+=Math.abs(c[0]-o[0])+Math.abs(c[1]-o[1]);tx+=c[0]-o[0];ty+=c[1]-o[1];if(moved>5)vp.classList.add('drag');paint()}
+ pt.set(e.pointerId,c)});
+for(const x of['pointerup','pointercancel'])addEventListener(x,e=>{pt.delete(e.pointerId);vp.classList.remove('drag')});
+bar.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;b.dataset.go?go(b.dataset.go):zoom(b.dataset.z>0?1.25:.8,vp.clientWidth/2,vp.clientHeight/2)});
+/* panel */
+let at=-1,back=null;
+function openP(id){at=N.findIndex(n=>n.id===id);const n=N[at];$('#pp').textContent=n.f.t;$('#pt').textContent=n.t;$('#pm').innerHTML=meta(n,1);$('#pb').innerHTML=detail(n.d);$('#pb').scrollTop=0;
+ $('#pv').disabled=!at;$('#nx').disabled=at===N.length-1;pn.classList.add('open');$$('.nd').forEach(b=>b.classList.toggle('on',b.dataset.n===id))}
+function closeP(){if(!pn.classList.contains('open'))return;pn.classList.remove('open');$$('.nd.on').forEach(b=>b.classList.remove('on'));back?.focus?.({preventScroll:true})}
+function step(d){const n=N[at+d];if(!n)return;openP(n.id);if(innerWidth>820)go(n.f.id)}
+document.addEventListener('click',async e=>{
+ const n=e.target.closest('.nd');if(n&&(moved<6||!e.detail)){back=n;openP(n.dataset.n);if(innerWidth>820&&vp.contains(n)){const r=n.getBoundingClientRect(),lim=innerWidth-pn.offsetWidth-24;if(r.right>lim||sc<.6)go(N[at].f.id)}return}
+ const c=e.target.closest('.cp');if(c){const t=c.closest('.msg').querySelector('.tx');try{await navigator.clipboard.writeText(t.textContent);c.textContent='Copiado'}catch{getSelection().selectAllChildren(t);c.textContent='Seleccionado'}setTimeout(()=>c.textContent='Copiar',1600)}});
+$('#px').onclick=closeP;$('#pv').onclick=()=>step(-1);$('#nx').onclick=()=>step(1);
+addEventListener('keydown',e=>{if(e.key==='Escape')closeP();if(pn.classList.contains('open')&&e.key==='ArrowRight')step(1);if(pn.classList.contains('open')&&e.key==='ArrowLeft')step(-1)});
+addEventListener('hashchange',show);let rw=innerWidth;addEventListener('resize',()=>{if(cur!=='mapa')return;if((rw>820)!==(innerWidth>820))show();else if(innerWidth>820)fit();rw=innerWidth});
+show();
+}</script></body></html>

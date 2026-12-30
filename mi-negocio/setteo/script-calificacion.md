@@ -1,3 +1,5 @@
+> **Reemplazado el 30/12/2026.** Los guiones vigentes están en `mi-negocio/funnel/proceso-ventas-organico.html`, sección Guiones. Este archivo queda como banco de preguntas: no usar sus cierres, porque mandan a un recurso gratis a gente que ahora puede entrar a la app.
+
 # Script de calificación — Setteo desde @manudomzz
 
 Versión 1, 02-dic-2026.
