@@ -10,7 +10,7 @@ Dos caminos que terminan en la misma llamada. Quien ya vende y tiene capital age
 
 - **1. Apertura** (Etapa 2): Contesta y dice si ya vende o arranca de cero
 - **2. Descubrir** (Etapa 3): Sabés su perfil: breakeven, tratamiento, importador o arranca
-- **3. Problema y consecuencia** (Etapa 3): Ve cuánto le cuesta seguir igual, con lo que contó
+- **3. Consecuencia y urgencia** (Etapa 3): Ve lo que le cuesta seguir igual y dice por qué lo quiere resolver ahora
 - **4. Solución** (Etapa 5): Se reconoce en un caso y se lleva un consejo útil
 - **5. Propuesta y agenda** (Etapa 5): Dice que sí y elige entre dos días
 - **6. Previa** (Etapa 6): Llega habiendo visto los recursos, y el closer sabe cuáles
@@ -22,8 +22,9 @@ Dos caminos que terminan en la misma llamada. Quien ya vende y tiene capital age
 | Si ya vende o está por arrancar | Elegir el camino | Chat, paso 1 |
 | Qué es lo que más le cuesta | Con esa frase abre el closer | Chat, paso 2 |
 | Si se termina y le vuelven a comprar | Si la suscripción aplica | Chat, paso 2 |
+| Para cuándo lo quiere | No agendar a quien solo está mirando | Chat, paso 3 |
+| Por qué lo quiere ahora | Su urgencia: vuelve en la propuesta y en el día 6 | Chat, paso 3 |
 | Capital, con tres rangos | Elegir entre llamada y app | Chat, paso 3 |
-| Para cuándo lo quiere | No agendar a quien solo está mirando | Chat, paso 5 |
 | Quién decide | Que estén todos en la llamada | Chat, ya agendada |
 | Cuánto factura y por dónde vende | Que el closer llegue con el caso visto | Chat, ya agendada |
 | Si ya probó vender algo | Elegir el plan de la app | Chat, si arranca |
@@ -40,6 +41,7 @@ Dos caminos que terminan en la misma llamada. Quien ya vende y tiene capital age
 
 ## Lo que no se dice nunca
 
+- **Quedan pocos lugares, es solo por hoy, sube el precio**: La urgencia es la de la persona. No la creamos nosotros
 - **El equipo de Manu, o Manu dice**: Por Instagram habla Manu, en primera persona. El setter se presenta recién por WhatsApp
 - **Te ofrezco**: Suena a vendedor y corta la charla
 - **Tengo un curso o un programa**: La persona se cierra antes de confiar
@@ -172,7 +174,7 @@ Quien escribe MRR contesta tres preguntas cortas y recién ahí recibe el recurs
 **Qué hace el setter después**
 
 - Entra cuando ya recibió el recurso, con las respuestas guardadas en la ficha. No repite ninguna de esas preguntas.
-- Si ya vende, sigue en el paso 3. Si está por arrancar, sigue con la plata para la prueba.
+- Si ya vende, sigue en el paso 3. Si está por arrancar, sigue con su urgencia y después la plata para la prueba.
 - Si se cortó en la mitad, a los 30 minutos le aparece igual en su filtro.
 
 Nota: #respondio-calificacion va al final, junto con el recurso. Si se pone antes, el setter y ManyChat contestan a la vez.
@@ -255,7 +257,7 @@ Cada entrada tiene su propio mensaje, porque no llega igual quien comentó un re
 - Cuando contesta, ManyChat pone la etiqueta y el setter la ve en su filtro.
 - Quien viene de la bio o de YouTube suele llegar más decidido: el setter puede ir más rápido.
 
-Nota: Si nunca tocó el primer botón, no se le puede mandar otro mensaje: Instagram deja uno solo por comentario. Si llegó a contestar algo y se cortó, a las 24 horas lo retoma el setter con algo útil. Los guiones están en la etapa 3, en Si deja de contestar.
+Nota: Si nunca tocó el primer botón, no se le puede mandar otro mensaje: Instagram deja uno solo por comentario. Si llegó a contestar algo y se cortó, a las 24 horas lo retoma el setter con algo útil. Los guiones están en la etapa 3, en Nutrición hasta agenda o checkout.
 
 **Guion: Desde un reel**
 
@@ -419,7 +421,7 @@ Se afirma con lo que contó, no se pregunta. Lo hace: Setter.
 No se le pregunta si quiere cambiar. Se le muestra lo que le cuesta seguir igual, con lo que contó, y se espera a que reaccione. Va sobre lo que le queda y no sobre lo que factura: quien vende mucho y empata no siente que le falte vender.
 
 - Se usa solo lo que la persona dijo. Si no lo contó, va la última versión.
-- El capital va con los tres rangos: se contesta fácil y no muestra ningún precio.
+- Cuando reacciona, sigue su urgencia, en la próxima tarjeta.
 
 **Guion: Si contó que no le queda plata**
 
@@ -445,17 +447,13 @@ No se le pregunta si quiere cambiar. Se le muestra lo que le cuesta seguir igual
 >
 > Un año más así son doce arranques. Lo habías visto así?
 
-**Guion: Capital, cuando ya reaccionó**
-
-> Última y te digo qué haría yo. Contando producto, anuncios y ayuda, hoy estás por debajo de 2.000 dólares, entre 2.000 y 5.000, o arriba de 5.000?
-
 #### Pasos 2 y 3, si está por arrancar
 
-Si ya probó, qué lo frena y plata para probar. Lo hace: Setter. Estado: Propuesta.
+Si ya probó, qué lo frena, su urgencia y la plata. Lo hace: Setter. Estado: Propuesta.
 
-Son tres preguntas y la recomendación. La segunda depende de lo que contestó en la primera.
+Primero si ya probó, después qué lo frena. Antes de hablar de plata va su urgencia, que está en la próxima tarjeta. Con eso se le recomienda el plan.
 
-- Justo o cómodo define el plan. Todavía no: recurso gratis.
+- Justo o cómodo define el plan. Todavía no llega: entra en la nutrición, con destino a la app.
 - La computadora se pregunta después, cuando acepta el link.
 
 Nota: Los USD 240 son la regla de Manu, con un CPA de equilibrio de USD 20. La página no da un monto: dice que depende del producto. Por eso siempre va el "unos".
@@ -486,33 +484,122 @@ Nota: Los USD 240 son la regla de Manu, con un CPA de equilibrio de USD 20. La p
 
 > Es un producto físico o algo digital?
 
-#### Si deja de contestar
+#### Su urgencia: por qué ahora
 
-Cada seguimiento trae algo que le sirva. Lo hace: Setter. Etiquetas: #pendiente-setter.
+La dice la persona, no la inventamos. Lo hace: Setter.
 
-Vale para cualquier paso. Un seguimiento deja de servir cuando la persona siente que la perseguís para venderle.
+El motivo para entrar ahora tiene que salir de su boca. Se le pregunta para cuándo lo quiere y qué lo movió, se anota textual y se usa después al proponer. Nada de cupos, bonos con fecha ni precios que vencen.
 
-- Si todavía no le diste nada útil, primero un recurso o una respuesta a una historia suya.
+**Qué se anota**
+
+- para_cuando: ahora, una fecha o más adelante.
+- motivo: por qué lo quiere, con sus palabras. Se usa en la propuesta y en el día 6.
+
+**Según lo que conteste**
+
+- Lo quiere ahora: sigue a la propuesta, llamada o app.
+- Más adelante: no se lo apura. Entra en la nutrición y se retoma con lo que dijo que tenía que pasar.
+
+Nota: Si ya contó el motivo sin que se lo pregunten, no se vuelve a preguntar. El capital va con tres rangos: se contesta fácil y no muestra ningún precio.
+
+**Guion: Para cuándo lo quiere**
+
+> Esto lo querés resolver ahora o lo estás mirando para más adelante?
+
+**Guion: Si dice ahora**
+
+> Buenísimo. Qué pasó que lo querés resolver ahora?
+
+**Guion: Si contesta algo general**
+
+> Te entiendo. Y si de acá a tres meses sigue igual, qué te cambia a vos?
+
+**Guion: Si dice más adelante**
+
+> Dale, todo bien. Qué tendría que pasar para que sea el momento?
+
+**Guion: Si está por arrancar**
+
+> Y para cuándo te gustaría tenerlo vendiendo?
+
+**Guion: Si está por arrancar: qué hay atrás**
+
+> Buenísimo. Qué cambiaría para vos si lo lográs?
+
+**Guion: Capital, solo si ya vende y al final**
+
+> Última y te digo qué haría yo. Contando producto, anuncios y ayuda, hoy estás por debajo de 2.000 dólares, entre 2.000 y 5.000, o arriba de 5.000?
+
+#### Nutrición hasta agenda o checkout
+
+Días 2, 4, 6 y 14 para quien no avanzó. Lo hace: Setter. Etiquetas: #pendiente-setter.
+
+Entra quien dejó de contestar, quien lo mira para más adelante y quien todavía no junta la plata. Cada mensaje deja algo útil, y el del día 6 vuelve a proponer con el motivo que dio la persona. Los días se cuentan desde su último mensaje: si contesta, se frena la secuencia y sigue la charla.
+
+**A dónde lleva**
+
+- Vende y tiene USD 2.000 o más: a la agenda.
+- Arranca de cero, o vende con menos: al checkout de la app.
+- Dio una fecha: se le escribe ese día, no antes. Si cae después de los 7 días, pedile el WhatsApp mientras la charla está viva.
+
+**Reglas**
+
+- Los manda el setter a mano desde el inbox. A las 24 horas de su último mensaje se cortan los automáticos, y a los 7 días Instagram no deja escribir más.
+- En proximo_contacto va el día del mensaje que sigue, así aparece en el filtro Retomar.
 - Nunca un "ahí va" seco.
-- El tercero es el que mejor anda según tu documento. Usalo solo si ya le propusiste la llamada.
+- El del día 14 sale del WhatsApp de Manu, y solo si la persona ya dejó el suyo.
 
-Nota: Uno a los 2 días y otro antes del día 7, porque después Instagram no deja escribirle. El del día 14 va por WhatsApp, solo si ya lo tenés.
+Nota: Después del día 14 no se insiste más. Sigue viendo contenido, y si vuelve a escribir se retoma donde quedó.
 
-**Guion: Si contó algo y dejó de contestar**
+**Guion: Día 2: algo sobre lo que le pesa**
 
 > Te dejo este video, que habla de lo que me contaste de [SUS PALABRAS]: [LINK]
 >
 > Es eso lo que te está pasando o va por otro lado?
 
-**Guion: Si ya habían charlado, señalando un mensaje suyo**
+**Guion: Día 2: si no llegó a contar nada**
 
-> Me quedé pensando en esto que me dijiste. Lo pudiste mover o sigue igual?
+> Te dejo este video, que es de lo que más me preguntan: [LINK]
+>
+> Qué fue lo que te hizo escribirme?
+
+**Guion: Día 4: un caso parecido**
+
+> Me acordé de vos con este caso, arrancó en un punto parecido al tuyo: [LINK]
+>
+> Qué es lo primero que cambiarías en lo tuyo después de verlo?
+
+**Guion: Día 6: a la agenda, con su motivo**
+
+> Me quedé con algo que me dijiste, que querías resolver [SUS PALABRAS] porque [SU MOTIVO].
+>
+> Si sigue siendo así, lo vemos con tus números en una llamada. Te queda mejor el [DÍA] o el [DÍA]?
+
+**Guion: Día 6: al checkout, con su motivo**
+
+> Me quedé con algo que me dijiste, que querías [SU MOTIVO].
+>
+> Si sigue siendo así, el primer paso es probar el producto. Por lo que me contaste, a vos te sirve el plan de [49 o 78]. Te paso el link?
+
+**Guion: Día 6: si nunca dio un motivo**
+
+> Qué te gustaría que fuera distinto en lo tuyo de acá a tres meses?
+
+**Guion: Día 14, por WhatsApp**
+
+> Buenas [NOMBRE], hace un par de semanas me contaste que querías resolver [SUS PALABRAS]. Lo pudiste mover o sigue igual?
+
+**Guion: Si todavía no junta la plata**
+
+> Tranqui, no arranques apurado. Mientras tanto pasá tu idea por estas 7 preguntas, así cuando arranques vas con un producto que tenga sentido: https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR
+>
+> Para cuándo pensás que podés llegar?
 
 **Guion: Si se enfrió después de proponerle la llamada**
 
 > Capaz estás pensando que primero tenés que ordenar los números.
 >
-> Para eso es la llamada, los miramos juntos. Te queda mejor el [DÍA] o el [DÍA]?
+> Para eso es la llamada, los mirás con [CLOSER]. Te queda mejor el [DÍA] o el [DÍA]?
 
 ### 4. Cinco salidas posibles
 
@@ -538,9 +625,11 @@ Marcas grandes. No se les ofrece nada por chat: el setter le avisa a Manu y Manu
 
 #### Recurso gratis
 
-Digital, servicios, sin compu o sin plata para probar. Lo hace: Setter. Etiquetas: #no-calificado.
+Digital, servicios o sin computadora. Lo hace: Setter. Etiquetas: #no-calificado.
 
-La app sirve solo para productos físicos y corre en una computadora. Venderle a alguien que no la puede usar termina en reembolso.
+La app sirve solo para productos físicos y corre en una computadora. Venderle a alguien que no la puede usar termina en reembolso. Es el único caso que no va ni a la agenda ni al checkout.
+
+- A quien todavía no junta la plata no se lo cierra acá: va a La app y entra en la nutrición.
 
 **Guion: Cierre honesto**
 
@@ -556,7 +645,8 @@ Arranca de cero, o vende con menos de USD 2.000. Lo hace: Setter. Estado: Propue
 
 El camino nuevo. La persona entra con el plan de 49 o el de 78, prueba su producto y vuelve a la llamada cuando tiene con qué. Cuál le recomendás se decide en la etapa B.
 
-- También va acá quien califica pero rechaza la llamada dos veces.
+- También va acá quien todavía no llega a la plata de la prueba: entra en la nutrición hasta que pueda.
+- También quien califica pero rechaza la llamada dos veces.
 - Nunca se la ofrezcas primero a alguien que califica para llamada.
 - Quien arranca de cero con más de USD 3.000 también va a la app, hasta que Manu decida si le damos llamada.
 
@@ -608,18 +698,14 @@ Como un favor, con mejor y peor caso. Lo hace: Setter. Etiquetas: #llamada-propu
 
 Primero el sí, después el día. Siempre dos opciones concretas: nunca se pregunta cuándo puede.
 
-- Si lo mira para más adelante, no se agenda: le mandás un recurso y le preguntás qué tendría que pasar para arrancar.
+- Se propone cuando ya dijo por qué lo quiere resolver ahora. Si lo mira para más adelante, no se agenda: entra en la nutrición.
 - Las llamadas donde esto se descubre al final no cierran.
 
 Nota: Si es una marca más grande o desconfía, antes de proponer mandale el video de cómo funciona y charlalo.
 
-**Guion: Para cuándo lo quiere**
-
-> Esto lo querés resolver ahora o lo estás mirando para más adelante?
-
 **Guion: Propuesta**
 
-> Lo que podemos hacer, si le ves sentido, es una llamada para ver cómo quedaría esto en tu marca. La hacés con [CLOSER], que trabaja conmigo en esto. Son 45 minutos y miran qué más te está frenando.
+> Me dijiste que lo querés resolver ahora porque [SU MOTIVO]. Lo que podemos hacer, si le ves sentido, es una llamada para ver cómo quedaría esto en tu marca. La hacés con [CLOSER], que trabaja conmigo en esto. Son 45 minutos y miran qué más te está frenando.
 >
 > En el mejor de los casos lo arman juntos. En el peor, te vas sabiendo qué harías primero. Te parece?
 
@@ -627,7 +713,7 @@ Nota: Si es una marca más grande o desconfía, antes de proponer mandale el vid
 
 > Genial. Te queda mejor el [DÍA] o el [DÍA]?
 
-**Guion: Seguimiento a las 48 h**
+**Guion: Si no eligió día, a las 48 h**
 
 > Te dejo este video, que va justo a lo que me contaste de [SUS PALABRAS]: [LINK]
 >
@@ -1440,6 +1526,8 @@ Nota: Las condiciones escritas de la garantía todavía no están. Hasta que est
 - perfil: Breakeven, tratamiento, importador o arranca (Setter)
 - ya_probo: Si arranca: ya probó vender o es lo primero (ManyChat o setter)
 - para_cuando: Ahora o más adelante (Setter)
+- motivo: Por qué lo quiere resolver ahora, textual (Setter)
+- proximo_contacto: Día del próximo mensaje de la nutrición (Setter)
 - decide: La persona sola o con alguien más (Setter)
 - antiguedad: Hace cuánto vende (Setter)
 - canal_venta: Tienda propia, Mercado Libre o los dos (Setter)

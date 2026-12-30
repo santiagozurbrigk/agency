@@ -149,7 +149,7 @@ const F=[
    ['Entrega: está por arrancar','Lo de la suscripción viene después. Primero hay que elegir un producto que la gente vuelva a comprar.\n\nPara eso te sirve esto, son las 7 preguntas que me hago antes de testear uno: https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR\n\nYa tenés alguno en mente para pasarlo por ahí?'],
    ['Recordatorio a las 3 horas, uno solo','Me falta un dato para mandarte el que te sirve.\n\nYa tenés una marca vendiendo o estás por arrancar?']],
   h:'Botones de cada pregunta',li:['Apertura: Ya vendo / Estoy por arrancar.','Qué le cuesta: No me queda margen / No vuelven a comprar / Vender más. También puede escribirlo.','Recompra: Se vuelve a comprar / Una sola compra.','Si ya probó: Ya probé / Sería lo primero.','Qué lo frena: No sé qué vender / Perder la plata.'],
-  h2:'Qué hace el setter después',l2:['Entra cuando ya recibió el recurso, con las respuestas guardadas en la ficha. No repite ninguna de esas preguntas.','Si ya vende, sigue en el paso 3. Si está por arrancar, sigue con la plata para la prueba.','Si se cortó en la mitad, a los 30 minutos le aparece igual en su filtro.'],
+  h2:'Qué hace el setter después',l2:['Entra cuando ya recibió el recurso, con las respuestas guardadas en la ficha. No repite ninguna de esas preguntas.','Si ya vende, sigue en el paso 3. Si está por arrancar, sigue con su urgencia y después la plata para la prueba.','Si se cortó en la mitad, a los 30 minutos le aparece igual en su filtro.'],
   re:'#respondio-calificacion va al final, junto con el recurso. Si se pone antes, el setter y ManyChat contestan a la vez.'}},
  {id:'primera',t:'Paso 1: abre según por dónde entró',s:'Y pregunta si ya vende o está por arrancar',w:'mc',g:['respondio-calificacion'],d:{
   que:'Cada entrada tiene su propio mensaje, porque no llega igual quien comentó un reel que quien ya vio un video entero. El de la bio está aparte, en la tarjeta de MRR. La pregunta del final es la misma: separa a los que ya venden de los que todavía no.',
@@ -158,7 +158,7 @@ const F=[
    ['Desde YouTube','Hola [NOMBRE], cómo andás? Vi que venís del video de [TEMA].\n\nContame en qué punto estás así te mando lo que sigue: ya estás vendiendo algo o estás por arrancar?'],
    ['Playbook, 30 minutos después de entregarlo','Te digo por qué parte del playbook te conviene empezar.\n\nYa estás vendiendo o estás por arrancar?']],
   li:['Todos van con dos botones: Ya vendo y Estoy por arrancar. Tocar es más fácil que escribir.','Cuando contesta el del playbook, el setter cumple: le dice la parte exacta según su caso.','El del playbook reemplaza al seguimiento que sale hoy, que termina sin preguntar nada. En ese flujo no va el mensaje de reel, así la pregunta se hace una sola vez.','Cuando contesta, ManyChat pone la etiqueta y el setter la ve en su filtro.','Quien viene de la bio o de YouTube suele llegar más decidido: el setter puede ir más rápido.'],
-  re:'Si nunca tocó el primer botón, no se le puede mandar otro mensaje: Instagram deja uno solo por comentario. Si llegó a contestar algo y se cortó, a las 24 horas lo retoma el setter con algo útil. Los guiones están en la etapa 3, en Si deja de contestar.'}}]},
+  re:'Si nunca tocó el primer botón, no se le puede mandar otro mensaje: Instagram deja uno solo por comentario. Si llegó a contestar algo y se cortó, a las 24 horas lo retoma el setter con algo útil. Los guiones están en la etapa 3, en Nutrición hasta agenda o checkout.'}}]},
 
 {id:'setteo',n:'Setteo',t:'3. El setter conversa en el chat',c:2,r:0,nd:[
  {id:'toma',t:'Toma la conversación',s:'En menos de 20 minutos',w:'setter',g:['pendiente-setter'],d:{
@@ -199,26 +199,44 @@ const F=[
   tx:[['Si contó que no le queda plata','O sea que vendés todos los meses y a fin de mes no te queda.\n\nUn año más así son doce meses trabajando para empatar. Ese es el costo de dejarlo como está. Lo habías visto así?'],
    ['Si contó que no le vuelven a comprar','O sea que cuando el producto funciona, perdés al cliente.\n\nUn año más así es salir a pagar gente nueva todos los meses para vender lo mismo. Lo habías visto así?'],
    ['Si contó que depende del stock','O sea que cuando se termina el stock se termina la venta.\n\nUn año más así es volver a empezar con cada compra que traés. Lo habías visto así?'],
-   ['Si no contó nada de eso','Hoy cada día 1 arrancás de cero y volvés a pagar por conseguir gente, cuando ya tenés gente que te compró.\n\nUn año más así son doce arranques. Lo habías visto así?'],
-   ['Capital, cuando ya reaccionó','Última y te digo qué haría yo. Contando producto, anuncios y ayuda, hoy estás por debajo de 2.000 dólares, entre 2.000 y 5.000, o arriba de 5.000?']],
-  li:['Se usa solo lo que la persona dijo. Si no lo contó, va la última versión.','El capital va con los tres rangos: se contesta fácil y no muestra ningún precio.']}},
- {id:'arranca',t:'Pasos 2 y 3, si está por arrancar',s:'Si ya probó, qué lo frena y plata para probar',w:'setter',st:'prop',d:{
-  que:'Son tres preguntas y la recomendación. La segunda depende de lo que contestó en la primera.',
+   ['Si no contó nada de eso','Hoy cada día 1 arrancás de cero y volvés a pagar por conseguir gente, cuando ya tenés gente que te compró.\n\nUn año más así son doce arranques. Lo habías visto así?']],
+  li:['Se usa solo lo que la persona dijo. Si no lo contó, va la última versión.','Cuando reacciona, sigue su urgencia, en la próxima tarjeta.']}},
+ {id:'arranca',t:'Pasos 2 y 3, si está por arrancar',s:'Si ya probó, qué lo frena, su urgencia y la plata',w:'setter',st:'prop',d:{
+  que:'Primero si ya probó, después qué lo frena. Antes de hablar de plata va su urgencia, que está en la próxima tarjeta. Con eso se le recomienda el plan.',
   tx:[['Si ya probó','Dale. Y ya probaste vender algo o esto sería lo primero?'],
    ['Si ya probó y no vendió','Cuando lo apagaste, supiste por qué no vendió?'],
    ['Si es lo primero que hace','Qué es lo que más te frena, no saber qué vender o perder la plata?'],
    ['Plata para la prueba','Te la hago derecho: probar un producto son unos 240 dólares de anuncios en 4 días, según el producto. Aparte van el producto, la tienda y la app.\n\nHoy llegás justo, llegás cómodo o todavía no?'],
    ['Producto, solo si no quedó claro','Ya tenés decidido qué vender o todavía lo estás buscando? No me digas qué es, solo si ya lo elegiste.'],
    ['Si dudás de que sea físico','Es un producto físico o algo digital?']],
-  li:['Justo o cómodo define el plan. Todavía no: recurso gratis.','La computadora se pregunta después, cuando acepta el link.'],
+  li:['Justo o cómodo define el plan. Todavía no llega: entra en la nutrición, con destino a la app.','La computadora se pregunta después, cuando acepta el link.'],
   re:'Los USD 240 son la regla de Manu, con un CPA de equilibrio de USD 20. La página no da un monto: dice que depende del producto. Por eso siempre va el "unos".'}},
- {id:'segui',t:'Si deja de contestar',s:'Cada seguimiento trae algo que le sirva',w:'setter',g:['pendiente-setter'],d:{
-  que:'Vale para cualquier paso. Un seguimiento deja de servir cuando la persona siente que la perseguís para venderle.',
-  tx:[['Si contó algo y dejó de contestar','Te dejo este video, que habla de lo que me contaste de [SUS PALABRAS]: [LINK]\n\nEs eso lo que te está pasando o va por otro lado?'],
-   ['Si ya habían charlado, señalando un mensaje suyo','Me quedé pensando en esto que me dijiste. Lo pudiste mover o sigue igual?'],
-   ['Si se enfrió después de proponerle la llamada','Capaz estás pensando que primero tenés que ordenar los números.\n\nPara eso es la llamada, los miramos juntos. Te queda mejor el [DÍA] o el [DÍA]?']],
-  li:['Si todavía no le diste nada útil, primero un recurso o una respuesta a una historia suya.','Nunca un "ahí va" seco.','El tercero es el que mejor anda según tu documento. Usalo solo si ya le propusiste la llamada.'],
-  re:'Uno a los 2 días y otro antes del día 7, porque después Instagram no deja escribirle. El del día 14 va por WhatsApp, solo si ya lo tenés.'}}]},
+ {id:'urge',t:'Su urgencia: por qué ahora',s:'La dice la persona, no la inventamos',w:'setter',d:{
+  que:'El motivo para entrar ahora tiene que salir de su boca. Se le pregunta para cuándo lo quiere y qué lo movió, se anota textual y se usa después al proponer. Nada de cupos, bonos con fecha ni precios que vencen.',
+  tx:[['Para cuándo lo quiere','Esto lo querés resolver ahora o lo estás mirando para más adelante?'],
+   ['Si dice ahora','Buenísimo. Qué pasó que lo querés resolver ahora?'],
+   ['Si contesta algo general','Te entiendo. Y si de acá a tres meses sigue igual, qué te cambia a vos?'],
+   ['Si dice más adelante','Dale, todo bien. Qué tendría que pasar para que sea el momento?'],
+   ['Si está por arrancar','Y para cuándo te gustaría tenerlo vendiendo?'],
+   ['Si está por arrancar: qué hay atrás','Buenísimo. Qué cambiaría para vos si lo lográs?'],
+   ['Capital, solo si ya vende y al final','Última y te digo qué haría yo. Contando producto, anuncios y ayuda, hoy estás por debajo de 2.000 dólares, entre 2.000 y 5.000, o arriba de 5.000?']],
+  h:'Qué se anota',li:['para_cuando: ahora, una fecha o más adelante.','motivo: por qué lo quiere, con sus palabras. Se usa en la propuesta y en el día 6.'],
+  h2:'Según lo que conteste',l2:['Lo quiere ahora: sigue a la propuesta, llamada o app.','Más adelante: no se lo apura. Entra en la nutrición y se retoma con lo que dijo que tenía que pasar.'],
+  re:'Si ya contó el motivo sin que se lo pregunten, no se vuelve a preguntar. El capital va con tres rangos: se contesta fácil y no muestra ningún precio.'}},
+ {id:'segui',t:'Nutrición hasta agenda o checkout',s:'Días 2, 4, 6 y 14 para quien no avanzó',w:'setter',g:['pendiente-setter'],d:{
+  que:'Entra quien dejó de contestar, quien lo mira para más adelante y quien todavía no junta la plata. Cada mensaje deja algo útil, y el del día 6 vuelve a proponer con el motivo que dio la persona. Los días se cuentan desde su último mensaje: si contesta, se frena la secuencia y sigue la charla.',
+  tx:[['Día 2: algo sobre lo que le pesa','Te dejo este video, que habla de lo que me contaste de [SUS PALABRAS]: [LINK]\n\nEs eso lo que te está pasando o va por otro lado?'],
+   ['Día 2: si no llegó a contar nada','Te dejo este video, que es de lo que más me preguntan: [LINK]\n\nQué fue lo que te hizo escribirme?'],
+   ['Día 4: un caso parecido','Me acordé de vos con este caso, arrancó en un punto parecido al tuyo: [LINK]\n\nQué es lo primero que cambiarías en lo tuyo después de verlo?'],
+   ['Día 6: a la agenda, con su motivo','Me quedé con algo que me dijiste, que querías resolver [SUS PALABRAS] porque [SU MOTIVO].\n\nSi sigue siendo así, lo vemos con tus números en una llamada. Te queda mejor el [DÍA] o el [DÍA]?'],
+   ['Día 6: al checkout, con su motivo','Me quedé con algo que me dijiste, que querías [SU MOTIVO].\n\nSi sigue siendo así, el primer paso es probar el producto. Por lo que me contaste, a vos te sirve el plan de [49 o 78]. Te paso el link?'],
+   ['Día 6: si nunca dio un motivo','Qué te gustaría que fuera distinto en lo tuyo de acá a tres meses?'],
+   ['Día 14, por WhatsApp','Buenas [NOMBRE], hace un par de semanas me contaste que querías resolver [SUS PALABRAS]. Lo pudiste mover o sigue igual?'],
+   ['Si todavía no junta la plata','Tranqui, no arranques apurado. Mientras tanto pasá tu idea por estas 7 preguntas, así cuando arranques vas con un producto que tenga sentido: https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR\n\nPara cuándo pensás que podés llegar?'],
+   ['Si se enfrió después de proponerle la llamada','Capaz estás pensando que primero tenés que ordenar los números.\n\nPara eso es la llamada, los mirás con [CLOSER]. Te queda mejor el [DÍA] o el [DÍA]?']],
+  h:'A dónde lleva',li:['Vende y tiene USD 2.000 o más: a la agenda.','Arranca de cero, o vende con menos: al checkout de la app.','Dio una fecha: se le escribe ese día, no antes. Si cae después de los 7 días, pedile el WhatsApp mientras la charla está viva.'],
+  h2:'Reglas',l2:['Los manda el setter a mano desde el inbox. A las 24 horas de su último mensaje se cortan los automáticos, y a los 7 días Instagram no deja escribir más.','En proximo_contacto va el día del mensaje que sigue, así aparece en el filtro Retomar.','Nunca un "ahí va" seco.','El del día 14 sale del WhatsApp de Manu, y solo si la persona ya dejó el suyo.'],
+  re:'Después del día 14 no se insiste más. Sigue viendo contenido, y si vuelve a escribir se retoma donde quedó.'}}]},
 
 {id:'salidas',n:'Salidas',t:'4. Cinco salidas posibles',c:3,r:0,nd:[
  {id:'s-os',t:'Llamada: apunta a OS',s:'Vende físico y tiene USD 5.000 o más',w:'setter',g:['calificado'],d:{
@@ -228,12 +246,13 @@ const F=[
   re:'El setter nunca nombra Lite ni da precios de OS por chat. Lite cuesta USD 2.000: por debajo de eso la llamada no tiene qué ofrecer.'}},
  {id:'s-manu',t:'Pasa a Manu',s:'Más de USD 500 por día en Meta',w:'manu',g:['pasa-a-manu'],d:{
   que:'Marcas grandes. No se les ofrece nada por chat: el setter le avisa a Manu y Manu decide.'}},
- {id:'s-gratis',t:'Recurso gratis',s:'Digital, servicios, sin compu o sin plata para probar',w:'setter',g:['no-calificado'],d:{
-  que:'La app sirve solo para productos físicos y corre en una computadora. Venderle a alguien que no la puede usar termina en reembolso.',
+ {id:'s-gratis',t:'Recurso gratis',s:'Digital, servicios o sin computadora',w:'setter',g:['no-calificado'],d:{
+  que:'La app sirve solo para productos físicos y corre en una computadora. Venderle a alguien que no la puede usar termina en reembolso. Es el único caso que no va ni a la agenda ni al checkout.',
+  li:['A quien todavía no junta la plata no se lo cierra acá: va a La app y entra en la nutrición.'],
   tx:[['Cierre honesto','Gracias por contarme. Te soy sincero: hoy no te vendería nada, no te serviría.\n\nMirate este video, que es justo para donde estás: [LINK]\n\nCuando eso cambie me escribís por acá y lo vemos.']]}},
  {id:'s-app',t:'La app',s:'Arranca de cero, o vende con menos de USD 2.000',w:'setter',st:'prop',g:['low-ticket'],d:{
   que:'El camino nuevo. La persona entra con el plan de 49 o el de 78, prueba su producto y vuelve a la llamada cuando tiene con qué. Cuál le recomendás se decide en la etapa B.',
-  li:['También va acá quien califica pero rechaza la llamada dos veces.','Nunca se la ofrezcas primero a alguien que califica para llamada.','Quien arranca de cero con más de USD 3.000 también va a la app, hasta que Manu decida si le damos llamada.']}}]},
+  li:['También va acá quien todavía no llega a la plata de la prueba: entra en la nutrición hasta que pueda.','También quien califica pero rechaza la llamada dos veces.','Nunca se la ofrezcas primero a alguien que califica para llamada.','Quien arranca de cero con más de USD 3.000 también va a la app, hasta que Manu decida si le damos llamada.']}}]},
 
 {id:'agenda',n:'Agenda',t:'5. Solución y agenda',c:4,r:0,nd:[
  {id:'puente',t:'Paso 4: muestra que hay salida',s:'Un caso igual, un consejo útil y una pregunta',w:'setter',d:{
@@ -245,11 +264,10 @@ const F=[
   re:'El único caso con suscripción es el de Manu. El de los chicos copiados es real y se cuenta sin decir la marca y sin mezclarlo con suscripciones. El 40% de margen queda afuera hasta que Manu lo confirme. Del método se cuenta qué harías, nunca el paso a paso.'}},
  {id:'propone',t:'Paso 5: propone la llamada',s:'Como un favor, con mejor y peor caso',w:'setter',g:['llamada-propuesta'],d:{
   que:'Primero el sí, después el día. Siempre dos opciones concretas: nunca se pregunta cuándo puede.',
-  tx:[['Para cuándo lo quiere','Esto lo querés resolver ahora o lo estás mirando para más adelante?'],
-   ['Propuesta','Lo que podemos hacer, si le ves sentido, es una llamada para ver cómo quedaría esto en tu marca. La hacés con [CLOSER], que trabaja conmigo en esto. Son 45 minutos y miran qué más te está frenando.\n\nEn el mejor de los casos lo arman juntos. En el peor, te vas sabiendo qué harías primero. Te parece?'],
+  tx:[['Propuesta','Me dijiste que lo querés resolver ahora porque [SU MOTIVO]. Lo que podemos hacer, si le ves sentido, es una llamada para ver cómo quedaría esto en tu marca. La hacés con [CLOSER], que trabaja conmigo en esto. Son 45 minutos y miran qué más te está frenando.\n\nEn el mejor de los casos lo arman juntos. En el peor, te vas sabiendo qué harías primero. Te parece?'],
    ['Cuando dice que sí','Genial. Te queda mejor el [DÍA] o el [DÍA]?'],
-   ['Seguimiento a las 48 h','Te dejo este video, que va justo a lo que me contaste de [SUS PALABRAS]: [LINK]\n\nSi te hace sentido lo vemos con tus números. Te queda mejor el [DÍA] o el [DÍA]?']],
-  li:['Si lo mira para más adelante, no se agenda: le mandás un recurso y le preguntás qué tendría que pasar para arrancar.','Las llamadas donde esto se descubre al final no cierran.'],
+   ['Si no eligió día, a las 48 h','Te dejo este video, que va justo a lo que me contaste de [SUS PALABRAS]: [LINK]\n\nSi te hace sentido lo vemos con tus números. Te queda mejor el [DÍA] o el [DÍA]?']],
+  li:['Se propone cuando ya dijo por qué lo quiere resolver ahora. Si lo mira para más adelante, no se agenda: entra en la nutrición.','Las llamadas donde esto se descubre al final no cierran.'],
   re:'Si es una marca más grande o desconfía, antes de proponer mandale el video de cómo funciona y charlalo.'}},
  {id:'objec',t:'Si pone una objeción',s:'No se discute: se devuelve con una pregunta',w:'setter',d:{
   que:'Son las de tu documento, pasadas a la voz de Manu. Todas terminan en pregunta para no perder el hilo.',
@@ -459,7 +477,7 @@ const TG=[
 ['La pone el closer después de la llamada','Si el closer no entra a ManyChat, la pone el setter con lo que cargó en Agendas.',[
  ['call-realizada','La llamada se hizo'],['cliente-os','Pagó Genesis OS'],['cliente-lite','Pagó Genesis Lite'],['no-cerro-seguimiento','No cerró, sigue en la app o vuelve más adelante'],['no-cerro-definitivo','No sirve, se archiva']]]
 ];
-const CF=[['entry_channel','ig_reel, ig_historia, ig_bio, ig_seguidor, youtube o anuncio','ManyChat'],['entry_content_id','Qué reel o video: yt-herbora, reel-oferta','ManyChat'],['entry_keyword','La palabra que escribió','ManyChat'],['vende_hoy','Sí o no, según el botón que tocó','ManyChat'],['perfil','Breakeven, tratamiento, importador o arranca','Setter'],['ya_probo','Si arranca: ya probó vender o es lo primero','ManyChat o setter'],['para_cuando','Ahora o más adelante','Setter'],['decide','La persona sola o con alguien más','Setter'],['antiguedad','Hace cuánto vende','Setter'],['canal_venta','Tienda propia, Mercado Libre o los dos','Setter'],['facturacion','Cuánto factura hoy por mes','Setter'],['objetivo','A cuánto quiere llegar por mes','Setter'],['margen','Qué le queda después de producto, envío y anuncios','Setter'],['vuelven','Cuántos volvieron a comprar','Setter'],['papeles','Si factura y si el producto lleva registro','Setter'],['previa','Con llamada corta o sin llamada','Setter'],['recompra','Vuelve a comprar, o una sola vez','ManyChat o setter'],['capital','Menos de 2.000, 2.000 a 5.000, 5.000 o más','Setter'],['dolor','Lo que más le pesa, textual','ManyChat o setter'],['lt_recomendado','49 o 78, el que le recomendaste','ManyChat'],['lt_plan','49 o 78, el que paga hoy','Setter'],['fecha_call','Día y hora','Setter']];
+const CF=[['entry_channel','ig_reel, ig_historia, ig_bio, ig_seguidor, youtube o anuncio','ManyChat'],['entry_content_id','Qué reel o video: yt-herbora, reel-oferta','ManyChat'],['entry_keyword','La palabra que escribió','ManyChat'],['vende_hoy','Sí o no, según el botón que tocó','ManyChat'],['perfil','Breakeven, tratamiento, importador o arranca','Setter'],['ya_probo','Si arranca: ya probó vender o es lo primero','ManyChat o setter'],['para_cuando','Ahora o más adelante','Setter'],['motivo','Por qué lo quiere resolver ahora, textual','Setter'],['proximo_contacto','Día del próximo mensaje de la nutrición','Setter'],['decide','La persona sola o con alguien más','Setter'],['antiguedad','Hace cuánto vende','Setter'],['canal_venta','Tienda propia, Mercado Libre o los dos','Setter'],['facturacion','Cuánto factura hoy por mes','Setter'],['objetivo','A cuánto quiere llegar por mes','Setter'],['margen','Qué le queda después de producto, envío y anuncios','Setter'],['vuelven','Cuántos volvieron a comprar','Setter'],['papeles','Si factura y si el producto lleva registro','Setter'],['previa','Con llamada corta o sin llamada','Setter'],['recompra','Vuelve a comprar, o una sola vez','ManyChat o setter'],['capital','Menos de 2.000, 2.000 a 5.000, 5.000 o más','Setter'],['dolor','Lo que más le pesa, textual','ManyChat o setter'],['lt_recomendado','49 o 78, el que le recomendaste','ManyChat'],['lt_plan','49 o 78, el que paga hoy','Setter'],['fecha_call','Día y hora','Setter']];
 
 const MC=[
 ['Crear las etiquetas y los campos','Copiá los nombres tal cual están en la sección Etiquetas. El # no se escribe: es solo para reconocerlas acá. Si alguno cambia una letra, los filtros dejan de andar.'],
@@ -469,7 +487,7 @@ const MC=[
 ['Avisar a la plataforma','Solicitud externa por POST, al final del registro.',['Dirección: el endpoint ingest/palabra de Genesis Platform.','Header X-Genesis-Secret con el secreto. Es lo que falta hoy.','Cuerpo: nombre, instagram, keyword, canal y content_url.','Prueba: escribí la palabra desde otra cuenta y fijate que aparezca en Orgánico, Leads.']],
 ['Dos respuestas rápidas, una por plan','El setter dispara la del plan que recomendó. Manda el mensaje con el link y pone #lt-link-enviado.',['La del 49 guarda lt_recomendado en 49. La del 78, en 78.','En el link, reemplazá [PALABRA] por el campo entry_keyword y [ID DE CONTACTO] por la variable de ID de contacto de ManyChat.']],
 ['Una respuesta rápida por guion','Cargá los pasos 2 a 5, los seguimientos y las objeciones con el mismo nombre que tienen en la sección Guiones. Así el setter contesta en segundos y no improvisa en nombre de Manu.'],
-['Cuatro filtros guardados para el setter','En este orden, todos los días.',['Contestar ahora: #respondio-calificacion sin salida asignada.','Retomar: #pendiente-setter y #llamada-propuesta.','App sin comprar: #lt-link-enviado con más de 24 horas.','Proponer llamada: #lt-senal-llamada.']],
+['Cuatro filtros guardados para el setter','En este orden, todos los días.',['Contestar ahora: #respondio-calificacion sin salida asignada.','Retomar: #pendiente-setter o #llamada-propuesta, con proximo_contacto de hoy o de antes.','App sin comprar: #lt-link-enviado con más de 24 horas.','Proponer llamada: #lt-senal-llamada.']],
 ['Mensajes después de 24 horas','Instagram limita los mensajes automáticos a las 24 horas del último mensaje de la persona. Los seguimientos los manda el setter a mano desde el inbox. Confirmá en ManyChat hasta cuántos días te deja.']
 ];
 
@@ -496,7 +514,7 @@ const PD=[
  ['Revisar a dónde llevan los anuncios de la app','/lp/digital y /lp/producto ya no existen y mandan al login. Todos tienen que ir a /lp/vsl3.'],
  ['Las llamadas no tienen resultado cargado','31 agendadas en diciembre, 0 con asistencia.']]],
 ['Lo decidís vos','Puse una propuesta en el mapa para que no quede vacío.',[
- ['Cuántas veces se insiste','Propongo a los 2 días, antes del día 7 y a los 14 por WhatsApp, siempre con algo útil.'],
+ ['Cuántas veces se insiste','Propongo los días 2, 4 y 6 por Instagram y el 14 por WhatsApp, siempre con algo útil.'],
  ['Desde qué capital se da una llamada','Propongo USD 2.000, lo que cuesta Lite. De las 31 llamadas de diciembre, 15 son de personas que habían declarado menos de USD 1.000 de ahorro.'],
  ['Si arranca de cero con más de USD 3.000','Hoy va a la app. Se puede probar darle llamada, si además lo quiere resolver ahora.'],
  ['Los códigos de YouTube con nombres','La persona ve el código escrito en su mensaje. Los que parecen nombres de clientes conviene cambiarlos por el tema del video, en el link y en ManyChat a la vez.'],
@@ -504,7 +522,7 @@ const PD=[
  ['Quién acompaña a los compradores','Propongo que sea el mismo setter mientras haya pocos. Con volumen, otra persona.'],
  ['Si el closer entra a ManyChat','Define quién pone las etiquetas de después de la llamada.'],
  ['Si se descuenta lo pagado en la app al entrar a OS','Ayuda a cerrar y cuesta poco.'],
- ['Qué hacer con el video de la landing','Los dos videos editados el 29/12 nombran solo el plan de 78 y dicen que el precio dura 48 horas. Si se venden los dos planes y el precio no cambia, hay que cortar esas partes.'],
+ ['Qué hacer con el video de la landing','Los dos videos editados el 29/12 nombran solo el plan de 78 y dicen que el precio dura 48 horas. Hay que cortar esas partes: se venden los dos planes, y la urgencia es la de la persona, no una que ponemos nosotros.'],
  ['Las condiciones escritas de la garantía','La página dice que si en 45 días no llegó, se devuelve lo que pagó. No aclara desde cuándo se cuenta ni cómo se demuestra.'],
  ['Si la app también se ofrece a la gente de la clase que no califica','En la del 15/12 fueron 139 de 207 registros. Sería el mismo camino B, C y D.']]],
 ['Hace falta para la previa','Sin esto, el paso 6 queda a medias.',[
@@ -521,7 +539,7 @@ const PD=[
 const SP=[
 ['1. Apertura','Contesta y dice si ya vende o arranca de cero','Etapa 2'],
 ['2. Descubrir','Sabés su perfil: breakeven, tratamiento, importador o arranca','Etapa 3'],
-['3. Problema y consecuencia','Ve cuánto le cuesta seguir igual, con lo que contó','Etapa 3'],
+['3. Consecuencia y urgencia','Ve lo que le cuesta seguir igual y dice por qué lo quiere resolver ahora','Etapa 3'],
 ['4. Solución','Se reconoce en un caso y se lleva un consejo útil','Etapa 5'],
 ['5. Propuesta y agenda','Dice que sí y elige entre dos días','Etapa 5'],
 ['6. Previa','Llega habiendo visto los recursos, y el closer sabe cuáles','Etapa 6']];
@@ -529,8 +547,9 @@ const PQ=[
 ['Si ya vende o está por arrancar','Elegir el camino','Chat, paso 1'],
 ['Qué es lo que más le cuesta','Con esa frase abre el closer','Chat, paso 2'],
 ['Si se termina y le vuelven a comprar','Si la suscripción aplica','Chat, paso 2'],
+['Para cuándo lo quiere','No agendar a quien solo está mirando','Chat, paso 3'],
+['Por qué lo quiere ahora','Su urgencia: vuelve en la propuesta y en el día 6','Chat, paso 3'],
 ['Capital, con tres rangos','Elegir entre llamada y app','Chat, paso 3'],
-['Para cuándo lo quiere','No agendar a quien solo está mirando','Chat, paso 5'],
 ['Quién decide','Que estén todos en la llamada','Chat, ya agendada'],
 ['Cuánto factura y por dónde vende','Que el closer llegue con el caso visto','Chat, ya agendada'],
 ['Si ya probó vender algo','Elegir el plan de la app','Chat, si arranca'],
@@ -544,7 +563,7 @@ const PQ=[
 ['Si ya factura las ventas','Lo que falta ordenar antes de crecer','Llamada corta'],
 ['Qué probó y cómo le fue','Qué no hay que volver a ofrecerle','Llamada corta'],
 ['Qué hace si en 6 meses sigue igual','Que lo diga con sus palabras','Llamada corta']];
-const NO=[['El equipo de Manu, o Manu dice','Por Instagram habla Manu, en primera persona. El setter se presenta recién por WhatsApp'],
+const NO=[['Quedan pocos lugares, es solo por hoy, sube el precio','La urgencia es la de la persona. No la creamos nosotros'],['El equipo de Manu, o Manu dice','Por Instagram habla Manu, en primera persona. El setter se presenta recién por WhatsApp'],
 ['Te ofrezco','Suena a vendedor y corta la charla'],
 ['Tengo un curso o un programa','La persona se cierra antes de confiar'],
 ['Cuándo podés?','Siempre van dos opciones concretas'],

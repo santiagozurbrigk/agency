@@ -11,13 +11,14 @@ REGLAS
 - No toques plan, pagos, usuarios ni conexiones de la cuenta.
 - Si te pide contraseña, código o clave, frená y avisame. Los cargo yo.
 - Todo lo que sale por Instagram lo dice Manu en primera persona. Ningún mensaje nombra a un equipo, a un setter ni a "Manu" como si fuera otro. Si encontrás uno que lo haga en los flujos actuales, mostrámelo.
+- Ningún mensaje mete urgencia nuestra: nada de cupos, bonos con fecha ni precios que vencen. Si encontrás uno en los flujos actuales, mostrámelo.
 - Copiá los textos tal cual, sin emojis ni signos de apertura de pregunta. [NOMBRE] es la variable del primer nombre.
 - Si algo no existe o se llama distinto, decímelo. No inventes un reemplazo.
 
 CAMBIO 1. ETIQUETAS Y CAMPOS
 Creá solo los que falten, con el nombre exacto y sin #.
 Etiquetas: entrada-reel, entrada-historia, entrada-bio, entrada-yt, entrada-anuncio, entrada-seguidor, recurso-enviado, respondio-calificacion, sin-origen, pendiente-setter, calificado, pasa-a-manu, low-ticket, no-calificado, llamada-propuesta, call-agendada, reagendar, no-show, lt-link-enviado, lt-compro, lt-senal-llamada, lt-baja, call-realizada, cliente-os, cliente-lite, no-cerro-seguimiento, no-cerro-definitivo.
-Campos de contacto, tipo texto: entry_channel, entry_content_id, entry_keyword, vende_hoy, perfil, ya_probo, para_cuando, decide, antiguedad, canal_venta, facturacion, objetivo, margen, vuelven, papeles, previa, recompra, capital, dolor, lt_recomendado, lt_plan, fecha_call.
+Campos de contacto, tipo texto: entry_channel, entry_content_id, entry_keyword, vende_hoy, perfil, ya_probo, para_cuando, motivo, decide, antiguedad, canal_venta, facturacion, objetivo, margen, vuelven, papeles, previa, recompra, capital, dolor, lt_recomendado, lt_plan, fecha_call. Además, proximo_contacto, tipo fecha.
 
 BLOQUE COMÚN, "PREGUNTA INICIAL"
 Lo usan los cambios 3 a 6. El 2 tiene sus propias preguntas. La pregunta va siempre con dos botones:
@@ -134,13 +135,13 @@ CAMBIO 7. RESPUESTAS GUARDADAS PARA EL INBOX
 Con el mismo nombre y texto que tienen en el archivo adjunto. Primero estas:
 - 3A. Link del de 49 y 3B. Link del de 78. Si se puede, que al usarlas pongan lt-link-enviado y guarden lt_recomendado en 49 o en 78. En el link, [PALABRA] es el campo entry_keyword y [ID DE CONTACTO] es el ID de contacto de ManyChat.
 - Los guiones de los pasos 2 a 5 de la etapa 3 y la etapa 5.
-- Las objeciones y los seguimientos.
+- Las objeciones y la nutrición, con el día en el nombre (Día 2, Día 4, Día 6). La nutrición la manda el setter a mano: no armes una secuencia automática. El Día 14 no se carga, va por WhatsApp.
 - Los de la etapa 6 no van: son para WhatsApp y teléfono.
 Mostrame las primeras cinco antes de seguir con el resto.
 
 CAMBIO 8. FILTROS DEL INBOX
 - Contestar ahora: tiene respondio-calificacion y no tiene calificado, low-ticket, no-calificado, pasa-a-manu ni pendiente-setter.
-- Retomar: tiene pendiente-setter o llamada-propuesta.
+- Retomar: tiene pendiente-setter o llamada-propuesta, y proximo_contacto es hoy o una fecha anterior. Si el filtro no permite fechas, avisame.
 - App sin comprar: tiene lt-link-enviado y no tiene lt-compro.
 - Proponer llamada: tiene lt-senal-llamada.
 
