@@ -29,8 +29,14 @@ Los tres ponen respondio-calificacion y no mandan nada más: sigue una persona. 
 
 CAMBIO 2. BIO, ES LO URGENTE
 La bio dice: DM "MRR" para el paso a paso. Hoy quien lo escribe no recibe nada. Primero contesta tres preguntas y recién ahí recibe el recurso, según lo que contó.
-- Disparador: mensaje directo, regla "Message is", con: MRR, MRR!, MRR., "MRR", hola MRR, DM MRR, SUSCRIPCIONES.
-- Al entrar: etiqueta entrada-bio, entry_channel = ig_bio, entry_keyword = MRR.
+- Disparador: mensaje directo, regla "Message is". Cargá todas estas, separadas:
+  - Bien escrita: MRR, MRR!, MRR., "MRR"
+  - Con error: MMR, MMR!, MMR., "MMR", MR, RMR, MRRR, MMRR, MMMR, NRR, MRE, MRT, M R R, M M R, M.R.R, M.M.R
+  - Con algo adelante o atrás: hola MRR, hola MMR, buenas MRR, buenas MMR, DM MRR, DM MMR, quiero MRR, quiero MMR, MRR porfa, MMR porfa
+  - La palabra anterior: SUSCRIPCIONES, SUSCRIPCION, SUSCRIPCIÓN
+- No uses "Message contains": Manu habla de MRR con clientes y el flujo saltaría en medio de esas charlas. Si no entran todas las palabras en una regla, sumá otra regla igual en el mismo flujo.
+- Si la persona ya tiene la etiqueta entrada-bio, no arranques de nuevo: puede haber escrito MMR y después corregirse.
+- Al entrar: etiqueta entrada-bio, entry_channel = ig_bio, entry_keyword = MRR, la haya escrito como la haya escrito.
 
 Pregunta 1. Botones: Ya tengo mi ecom (situacion = marca, sigue en 2A), Estoy testeando (situacion = testeando, sigue en 2B) y Estoy de 0 (situacion = cero, sigue en 2C). El texto va así, en minúscula y sin corregir. Si escribe en vez de tocar un botón, poné respondio-calificacion y frená el flujo: sigue una persona.
 como andass? ya te paso el paso a paso, te hago 3 preguntas rapidas asi te mando el que te sirve

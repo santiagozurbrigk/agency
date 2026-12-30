@@ -77,9 +77,13 @@ Usa el disparador de respuesta a historias de ManyChat, separado del de reels, p
 
 #### Bio
 
-Escribe MRR. Lo hace: ManyChat, solo. Etiquetas: #entrada-bio.
+Escribe MRR, MMR o parecido. Lo hace: ManyChat, solo. Etiquetas: #entrada-bio.
 
 La bio dice: DM "MRR" para el paso a paso. Antes de mandarlo, ManyChat hace tres preguntas para elegir qué le sirve. La palabra MRR vive solo en la bio. Si la usás también en un reel o una historia, la bio deja de medirse.
+
+- Los errores de tipeo también entran: MMR, MR, MRRR, NRR, M R R y con saludo adelante. En la práctica MMR se escribe casi tanto como MRR.
+- En entry_keyword se guarda siempre MRR, la escriban como la escriban.
+- Si escribe la palabra dos veces, el flujo no arranca de nuevo.
 
 Nota: Antes la palabra era SUSCRIPCIONES. Dejala activa unas semanas en el mismo flujo, por si alguien la escribe todavía.
 
@@ -1598,7 +1602,7 @@ Nota: Las condiciones escritas de la garantía todavía no están. Hasta que est
 
 - #entrada-reel: Comentó la palabra de un reel
 - #entrada-historia: Respondió una historia
-- #entrada-bio: Escribió MRR
+- #entrada-bio: Escribió MRR o una variante
 - #entrada-yt: Llegó con un código YT-
 - #entrada-anuncio: Escribió por un anuncio de la app
 - #entrada-seguidor: Contestó la bienvenida a nuevos seguidores
