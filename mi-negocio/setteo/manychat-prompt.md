@@ -18,23 +18,24 @@ REGLAS
 CAMBIO 1. ETIQUETAS Y CAMPOS
 Creá solo los que falten, con el nombre exacto y sin #.
 Etiquetas: entrada-reel, entrada-historia, entrada-bio, entrada-yt, entrada-anuncio, entrada-seguidor, recurso-enviado, respondio-calificacion, sin-origen, pendiente-setter, calificado, pasa-a-manu, low-ticket, no-calificado, llamada-propuesta, call-agendada, reagendar, no-show, lt-link-enviado, lt-compro, lt-senal-llamada, lt-baja, call-realizada, cliente-os, cliente-lite, no-cerro-seguimiento, no-cerro-definitivo.
-Campos de contacto, tipo texto: entry_channel, entry_content_id, entry_keyword, vende_hoy, perfil, ya_probo, para_cuando, motivo, decide, antiguedad, canal_venta, facturacion, objetivo, margen, vuelven, papeles, previa, recompra, capital, dolor, lt_recomendado, lt_plan, fecha_call. Además, proximo_contacto, tipo fecha.
+Campos de contacto, tipo texto: entry_channel, entry_content_id, entry_keyword, situacion, tuvo_ventas, busca, apunta_a, perfil, ya_probo, para_cuando, motivo, decide, antiguedad, canal_venta, facturacion, objetivo, margen, vuelven, papeles, previa, recompra, capital, dolor, lt_recomendado, lt_plan, fecha_call. Además, proximo_contacto, tipo fecha.
 
 BLOQUE COMÚN, "PREGUNTA INICIAL"
-Lo usan los cambios 3 a 6. El 2 tiene sus propias preguntas. La pregunta va siempre con dos botones:
-- Ya vendo: guarda vende_hoy = si.
-- Estoy por arrancar: guarda vende_hoy = no.
-Los dos ponen respondio-calificacion y no mandan nada más: sigue una persona. Si contesta escribiendo en vez de tocar, también tiene que quedar con respondio-calificacion. Si ese bloque no lo permite, decime qué opciones hay.
+Lo usan los cambios 3 a 6. El 2 tiene sus propias preguntas. La pregunta va siempre con tres botones:
+- Ya vendo: guarda situacion = marca.
+- Estoy testeando: guarda situacion = testeando.
+- Arranco de cero: guarda situacion = cero.
+Los tres ponen respondio-calificacion y no mandan nada más: sigue una persona. Si contesta escribiendo en vez de tocar, también tiene que quedar con respondio-calificacion. Si ese bloque no lo permite, decime qué opciones hay.
 
 CAMBIO 2. BIO, ES LO URGENTE
 La bio dice: DM "MRR" para el paso a paso. Hoy quien lo escribe no recibe nada. Primero contesta tres preguntas y recién ahí recibe el recurso, según lo que contó.
 - Disparador: mensaje directo, regla "Message is", con: MRR, MRR!, MRR., "MRR", hola MRR, DM MRR, SUSCRIPCIONES.
 - Al entrar: etiqueta entrada-bio, entry_channel = ig_bio, entry_keyword = MRR.
 
-Pregunta 1. Botones: Ya vendo (vende_hoy = si, sigue en 2A) y Estoy por arrancar (vende_hoy = no, sigue en 2B).
+Pregunta 1. Botones: Ya vendo (situacion = marca, sigue en 2A), Estoy testeando (situacion = testeando, sigue en 2B) y Arranco de cero (situacion = cero, sigue en 2C).
 Buenas [NOMBRE], cómo andás? Te paso el paso a paso. Son tres preguntas rápidas, así te mando el que te sirve a vos.
 
-Ya tenés una marca vendiendo o estás por arrancar?
+Ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 Pregunta 2A. Botones: No me queda margen, No vuelven a comprar, Vender más. También tiene que aceptar que escriba. Guardá la respuesta en dolor y seguí en 3A.
 Buenísimo. Y hoy qué es lo que más te está costando con la marca? Tocá una o contame con tus palabras.
@@ -42,13 +43,21 @@ Buenísimo. Y hoy qué es lo que más te está costando con la marca? Tocá una 
 Pregunta 3A. Botones: Se vuelve a comprar (recompra = si) y Una sola compra (recompra = no).
 Última. Sin que me digas qué vendés: es algo que se termina y te vuelven a comprar, o es de una sola compra?
 
-Pregunta 2B. Botones: Ya probé (ya_probo = si) y Sería lo primero (ya_probo = no). Los dos siguen en 3B.
+Pregunta 2B. Botones: Ya tuve ventas (tuvo_ventas = si) y Todavía nada (tuvo_ventas = no). Los dos siguen en 3B.
+Dale. Y cómo te viene yendo con lo que testeás: ya tuviste ventas o todavía nada?
+
+Pregunta 3B. Botones: La oferta, Los anuncios y El producto. También tiene que aceptar que escriba. Guardá la respuesta en dolor.
+Última. Qué es lo que más te está trabando? Tocá una o contame con tus palabras.
+
+Pregunta 2C. Botones: Ya probé (ya_probo = si) y Sería lo primero (ya_probo = no). Los dos siguen en 3C.
 Dale. Y ya probaste vender algo o esto sería lo primero?
 
-Pregunta 3B. Botones: No sé qué vender y Perder la plata. Guardá la respuesta en dolor.
+Pregunta 3C. Botones: No sé qué vender y Perder la plata. Guardá la respuesta en dolor.
 Última. Qué es lo que más te frena, no saber qué vender o perder la plata?
 
 Entregas. Sale una sola:
+
+Si ya vende:
 
 E1. recompra = si, y dolor es No me queda margen o algo que escribió:
 Listo, este es el que te sirve: pasar tu marca a suscripción en 4 semanas, con lo que ya tenés: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
@@ -76,7 +85,16 @@ El paso a paso es para productos que se vuelven a comprar. Te lo dejo igual, as�
 
 Querés seguir con lo que vendés o sumar algo que te vuelvan a comprar todos los meses?
 
-E5. Estoy por arrancar, cualquiera sea la respuesta de 3B:
+Si está testeando, cualquiera sea la respuesta:
+
+E5.
+Antes de ponerle más plata, pasá tu producto por esto. Son las 7 preguntas que me hago antes de testear uno: https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR
+
+Muchas veces el problema no es el anuncio, es el producto. En cuál te dio que no?
+
+Si arranca de cero, cualquiera sea la respuesta:
+
+E6.
 Lo de la suscripción viene después. Primero hay que elegir un producto que la gente vuelva a comprar.
 
 Para eso te sirve esto, son las 7 preguntas que me hago antes de testear uno: https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR
@@ -89,47 +107,47 @@ Ya tenés alguno en mente para pasarlo por ahí?
 - Si no contestó ninguna, a las 3 horas mandá este recordatorio, una sola vez, con los botones de la pregunta 1:
 Me falta un dato para mandarte el que te sirve.
 
-Ya tenés una marca vendiendo o estás por arrancar?
-- El link de E5 tiene que abrirse sin iniciar sesión. Probalo en una ventana de incógnito. Si pide cuenta, dejá el flujo en borrador y avisame.
+Ya tenés una marca vendiendo, estás testeando o arrancás de cero?
+- El link de E5 y E6 tiene que abrirse sin iniciar sesión. Probalo en una ventana de incógnito. Si pide cuenta, dejá el flujo en borrador y avisame.
 
 CAMBIO 3. PLAYBOOK
 Es el flujo que manda "Tengo listo el playbook completo de email marketing" con el botón Pasámelo.
 - Al entrar: entrada-reel, entry_channel = ig_reel, entry_keyword = la palabra del reel, entry_content_id = el nombre del reel.
 - Al entregar el playbook: recurso-enviado.
-- El mensaje de los 30 minutos, que hoy dice "Y que onda? Avisame si pudiste verlo", se reemplaza por este, con los dos botones:
+- El mensaje de los 30 minutos, que hoy dice "Y que onda? Avisame si pudiste verlo", se reemplaza por este, con los tres botones:
 Te digo por qué parte del playbook te conviene empezar.
 
-Ya estás vendiendo o estás por arrancar?
+Hoy ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 CAMBIO 4. NUEVOS SEGUIDORES
 Es el mensaje automático que agradece por seguir la cuenta.
 - Acciones: entrada-seguidor y entry_channel = ig_seguidor, solo si la persona no tiene otra etiqueta que empiece con entrada-.
 - Que no le salga a quien ya tiene recurso-enviado.
-- Texto nuevo, con los dos botones:
+- Texto nuevo, con los tres botones:
 Buenas [NOMBRE], gracias por seguirme. Te quiero mandar algo que te sirva de verdad.
 
-Ya estás vendiendo o estás por arrancar?
+Hoy ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 CAMBIO 5. LOS DEMÁS REELS
 En cada flujo de reel activo:
 - Las mismas etiquetas y campos del cambio 3.
 - Si la palabra solo funciona como comentario, sumala también como mensaje directo con "Message is". Alguien escribió "Creativos" por privado y no recibió nada.
 - Revisá el paso que pide seguir la cuenta: a una persona que ya la seguía no la reconoció y nunca recibió el recurso. Decime cómo está armado antes de cambiarlo.
-- Después de entregar el recurso, este mensaje con los dos botones:
+- Después de entregar el recurso, este mensaje con los tres botones:
 Hola [NOMBRE], cómo andás? Vi que pediste [RECURSO].
 
-Tengo varias cosas según tu caso, así que contame en qué punto estás y te mando lo que más te sirva: ya estás vendiendo algo o estás por arrancar?
+Tengo varias cosas según tu caso, así que contame en qué punto estás y te mando lo que más te sirva: ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 CAMBIO 6. HISTORIAS Y YOUTUBE
 Si ya hay flujos, completalos. Si no, creá uno para cada uno.
 - Historias: disparador de respuesta a historia con la palabra que yo te diga. Etiqueta entrada-historia, entry_channel = ig_historia. Mensaje:
 Hola [NOMBRE], cómo andás? Vi que respondiste la historia.
 
-Contame en qué punto estás así te mando algo que te sirva: ya estás vendiendo algo o estás por arrancar?
+Contame en qué punto estás así te mando algo que te sirva: ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 - YouTube: mensaje directo que contiene YT-. Etiqueta entrada-yt, entry_channel = youtube, y entry_content_id = el texto que escribió la persona. Mensaje:
 Hola [NOMBRE], cómo andás? Vi que venís de un video de YouTube.
 
-Contame en qué punto estás así te mando lo que sigue: ya estás vendiendo algo o estás por arrancar?
+Contame en qué punto estás así te mando lo que sigue: ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 CAMBIO 7. RESPUESTAS GUARDADAS PARA EL INBOX
 Con el mismo nombre y texto que tienen en el archivo adjunto. Primero estas:

@@ -8,9 +8,9 @@ Dos caminos que terminan en la misma llamada. Quien ya vende y tiene capital age
 
 ## Los 6 pasos del setteo
 
-- **1. Apertura** (Etapa 2): Contesta y dice si ya vende o arranca de cero
+- **1. Apertura** (Etapa 2): Contesta y dice si ya vende, está testeando o arranca de cero
 - **2. Descubrir** (Etapa 3): Sabés su perfil: breakeven, tratamiento, importador o arranca
-- **3. Consecuencia y urgencia** (Etapa 3): Ve lo que le cuesta seguir igual y dice por qué lo quiere resolver ahora
+- **3. Consecuencia, urgencia y destino** (Etapa 3): Dice por qué lo quiere ahora, qué busca y con qué cuenta. Ya sabés si va a llamada o a la app
 - **4. Solución** (Etapa 5): Se reconoce en un caso y se lleva un consejo útil
 - **5. Propuesta y agenda** (Etapa 5): Dice que sí y elige entre dos días
 - **6. Previa** (Etapa 6): Llega habiendo visto los recursos, y el closer sabe cuáles
@@ -19,12 +19,14 @@ Dos caminos que terminan en la misma llamada. Quien ya vende y tiene capital age
 
 | Pregunta | Para qué | Dónde se hace |
 |---|---|---|
-| Si ya vende o está por arrancar | Elegir el camino | Chat, paso 1 |
+| Si ya vende, está testeando o arranca de cero | Elegir el camino | Chat, paso 1 |
 | Qué es lo que más le cuesta | Con esa frase abre el closer | Chat, paso 2 |
 | Si se termina y le vuelven a comprar | Si la suscripción aplica | Chat, paso 2 |
 | Para cuándo lo quiere | No agendar a quien solo está mirando | Chat, paso 3 |
 | Por qué lo quiere ahora | Su urgencia: vuelve en la propuesta y en el día 6 | Chat, paso 3 |
-| Capital, con tres rangos | Elegir entre llamada y app | Chat, paso 3 |
+| Qué busca: herramienta, guía o armarlo juntos | Elegir entre app, Lite y OS | Chat, paso 3 |
+| Capital, con tres rangos | Elegir entre llamada y app, y entre Lite y OS | Chat, paso 3 |
+| Cómo le va con los testeos y qué lo traba | Entender por qué no vende | Chat, si testea |
 | Quién decide | Que estén todos en la llamada | Chat, ya agendada |
 | Cuánto factura y por dónde vende | Que el closer llegue con el caso visto | Chat, ya agendada |
 | Si ya probó vender algo | Elegir el plan de la app | Chat, si arranca |
@@ -100,7 +102,7 @@ Mensaje automático de bienvenida. Lo hace: ManyChat, solo. Estado: Propuesta. E
 
 Ya sale hoy, pero sin etiqueta y sin decir para qué se pregunta. Así la persona tiene un motivo para contestar y alcanza con tocar un botón.
 
-- Botones: Ya vendo y Estoy por arrancar.
+- Botones: Ya vendo, Estoy testeando y Arranco de cero.
 - Para saber si mejora, mandá mitad el de hoy y mitad este, en los mismos días. Hacen falta unas 150 personas por versión para estar seguros.
 
 Nota: A quien pidió un recurso en el mismo día no le mandes también este.
@@ -109,7 +111,7 @@ Nota: A quien pidió un recurso en el mismo día no le mandes también este.
 
 > Buenas [NOMBRE], gracias por seguirme. Te quiero mandar algo que te sirva de verdad.
 >
-> Ya estás vendiendo o estás por arrancar?
+> Hoy ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 #### Escribe sin palabra
 
@@ -143,7 +145,7 @@ Lo que prometió el video. Lo hace: ManyChat, solo. Etiquetas: #recurso-enviado.
 
 Entrega primero, pregunta después. El recurso sale con su link y sin pedir nada más que el seguimiento.
 
-Nota: En el playbook, la mayoría se queda en el primer botón. Este texto cambia el botón Pasámelo por dos: Ya vendo y Estoy por arrancar. Si anda mejor, la pregunta ya queda contestada y no hace falta el seguimiento.
+Nota: En el playbook, la mayoría se queda en el primer botón. Este texto cambia el botón Pasámelo por tres: Ya vendo, Estoy testeando y Arranco de cero. Si anda mejor, la pregunta ya queda contestada y no hace falta el seguimiento.
 
 **Guion: Entrega**
 
@@ -155,7 +157,7 @@ Nota: En el playbook, la mayoría se queda en el primer botón. Este texto cambi
 
 > Acá tengo el playbook de [TEMA] que pediste. Te lo mando y te digo por qué parte empezar.
 >
-> Ya estás vendiendo o estás por arrancar?
+> Hoy ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 #### Bio: pregunta antes de mandar
 
@@ -165,7 +167,9 @@ Quien escribe MRR contesta tres preguntas cortas y recién ahí recibe el recurs
 
 **Botones de cada pregunta**
 
-- Apertura: Ya vendo / Estoy por arrancar.
+- Apertura: Ya vendo / Estoy testeando / Arranco de cero.
+- Cómo le va: Ya tuve ventas / Todavía nada.
+- Qué lo traba: La oferta / Los anuncios / El producto. También puede escribirlo.
 - Qué le cuesta: No me queda margen / No vuelven a comprar / Vender más. También puede escribirlo.
 - Recompra: Se vuelve a comprar / Una sola compra.
 - Si ya probó: Ya probé / Sería lo primero.
@@ -174,7 +178,7 @@ Quien escribe MRR contesta tres preguntas cortas y recién ahí recibe el recurs
 **Qué hace el setter después**
 
 - Entra cuando ya recibió el recurso, con las respuestas guardadas en la ficha. No repite ninguna de esas preguntas.
-- Si ya vende, sigue en el paso 3. Si está por arrancar, sigue con su urgencia y después la plata para la prueba.
+- Si ya vende o está testeando, sigue en el paso 3: consecuencia, su urgencia y qué busca. Si arranca de cero, sigue con su urgencia y la plata para la prueba.
 - Si se cortó en la mitad, a los 30 minutos le aparece igual en su filtro.
 
 Nota: #respondio-calificacion va al final, junto con el recurso. Si se pone antes, el setter y ManyChat contestan a la vez.
@@ -183,7 +187,7 @@ Nota: #respondio-calificacion va al final, junto con el recurso. Si se pone ante
 
 > Buenas [NOMBRE], cómo andás? Te paso el paso a paso. Son tres preguntas rápidas, así te mando el que te sirve a vos.
 >
-> Ya tenés una marca vendiendo o estás por arrancar?
+> Ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 **Guion: 2. Si ya vende: qué le cuesta**
 
@@ -223,15 +227,29 @@ Nota: #respondio-calificacion va al final, junto con el recurso. Si se pone ante
 >
 > Querés seguir con lo que vendés o sumar algo que te vuelvan a comprar todos los meses?
 
-**Guion: 2. Si está por arrancar: si ya probó**
+**Guion: 2. Si está testeando: cómo le va**
+
+> Dale. Y cómo te viene yendo con lo que testeás: ya tuviste ventas o todavía nada?
+
+**Guion: 3. Si está testeando: qué lo traba**
+
+> Última. Qué es lo que más te está trabando? Tocá una o contame con tus palabras.
+
+**Guion: Entrega: está testeando**
+
+> Antes de ponerle más plata, pasá tu producto por esto. Son las 7 preguntas que me hago antes de testear uno: https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR
+>
+> Muchas veces el problema no es el anuncio, es el producto. En cuál te dio que no?
+
+**Guion: 2. Si arranca de cero: si ya probó**
 
 > Dale. Y ya probaste vender algo o esto sería lo primero?
 
-**Guion: 3. Si está por arrancar: qué lo frena**
+**Guion: 3. Si arranca de cero: qué lo frena**
 
 > Última. Qué es lo que más te frena, no saber qué vender o perder la plata?
 
-**Guion: Entrega: está por arrancar**
+**Guion: Entrega: arranca de cero**
 
 > Lo de la suscripción viene después. Primero hay que elegir un producto que la gente vuelva a comprar.
 >
@@ -243,15 +261,15 @@ Nota: #respondio-calificacion va al final, junto con el recurso. Si se pone ante
 
 > Me falta un dato para mandarte el que te sirve.
 >
-> Ya tenés una marca vendiendo o estás por arrancar?
+> Ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 #### Paso 1: abre según por dónde entró
 
-Y pregunta si ya vende o está por arrancar. Lo hace: ManyChat, solo. Etiquetas: #respondio-calificacion.
+Y pregunta si ya vende, está testeando o arranca de cero. Lo hace: ManyChat, solo. Etiquetas: #respondio-calificacion.
 
-Cada entrada tiene su propio mensaje, porque no llega igual quien comentó un reel que quien ya vio un video entero. El de la bio está aparte, en la tarjeta de MRR. La pregunta del final es la misma: separa a los que ya venden de los que todavía no.
+Cada entrada tiene su propio mensaje, porque no llega igual quien comentó un reel que quien ya vio un video entero. El de la bio está aparte, en la tarjeta de MRR. La pregunta del final es la misma y separa en tres: marca, testeando o de cero. De eso depende a dónde va.
 
-- Todos van con dos botones: Ya vendo y Estoy por arrancar. Tocar es más fácil que escribir.
+- Todos van con tres botones: Ya vendo, Estoy testeando y Arranco de cero. Tocar es más fácil que escribir.
 - Cuando contesta el del playbook, el setter cumple: le dice la parte exacta según su caso.
 - El del playbook reemplaza al seguimiento que sale hoy, que termina sin preguntar nada. En ese flujo no va el mensaje de reel, así la pregunta se hace una sola vez.
 - Cuando contesta, ManyChat pone la etiqueta y el setter la ve en su filtro.
@@ -263,25 +281,25 @@ Nota: Si nunca tocó el primer botón, no se le puede mandar otro mensaje: Insta
 
 > Hola [NOMBRE], cómo andás? Vi que pediste [RECURSO].
 >
-> Tengo varias cosas según tu caso, así que contame en qué punto estás y te mando lo que más te sirva: ya estás vendiendo algo o estás por arrancar?
+> Tengo varias cosas según tu caso, así que contame en qué punto estás y te mando lo que más te sirva: ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 **Guion: Desde una historia**
 
 > Hola [NOMBRE], cómo andás? Vi que respondiste la historia de [TEMA].
 >
-> Contame en qué punto estás así te mando algo que te sirva: ya estás vendiendo algo o estás por arrancar?
+> Contame en qué punto estás así te mando algo que te sirva: ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 **Guion: Desde YouTube**
 
 > Hola [NOMBRE], cómo andás? Vi que venís del video de [TEMA].
 >
-> Contame en qué punto estás así te mando lo que sigue: ya estás vendiendo algo o estás por arrancar?
+> Contame en qué punto estás así te mando lo que sigue: ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 **Guion: Playbook, 30 minutos después de entregarlo**
 
 > Te digo por qué parte del playbook te conviene empezar.
 >
-> Ya estás vendiendo o estás por arrancar?
+> Hoy ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 ### 3. El setter conversa en el chat
 
@@ -308,13 +326,13 @@ Nota: Pasados los 20 minutos la respuesta cae fuerte. Entre el primer mensaje y 
 
 > La app sale 49 dólares cada 4 semanas, y la completa 78. Es para probar un producto con anuncios. La mentoría es otra cosa y va aparte.
 >
-> Vos ya vendés o estás por arrancar?
+> Vos ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 **Guion: Si cree que los 49 son la mentoría**
 
 > El de 49 es la app, con las clases y los agentes que te arman el testeo. La mentoría es aparte.
 >
-> Vos ya vendés o arrancás de cero?
+> Vos ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 #### Paso 2: descubre, si ya vende
 
@@ -414,6 +432,30 @@ Nota: Todavía no está definido qué recibe el importador dentro de OS. Hasta q
 
 > Qué te hizo pensar en cambiar?
 
+#### Paso 2: descubre, si está testeando
+
+Cómo le va, qué lo traba y si se recompra. Lo hace: Setter. Estado: Propuesta.
+
+Ya puso plata en anuncios pero todavía no vende todos los meses. Es el único de los tres que puede ir a los dos lados: a la app o a una llamada.
+
+Nota: Sigue con la consecuencia, su urgencia y la tarjeta Qué busca y con qué cuenta. Ahí se decide.
+
+**Guion: Cómo le viene yendo**
+
+> Dale. Y cómo te viene yendo con lo que testeás: ya tuviste ventas o todavía nada?
+
+**Guion: Qué lo traba**
+
+> Y qué es lo que más te está trabando hoy?
+
+**Guion: Si contesta algo general**
+
+> Te entiendo. El último que apagaste, supiste por qué no vendió?
+
+**Guion: Recompra, sin pedir el producto**
+
+> Sin que me digas qué es: lo que estás probando se termina y te lo vuelven a comprar, o es de una sola compra?
+
 #### Paso 3: le muestra lo que cuesta seguir igual
 
 Se afirma con lo que contó, no se pregunta. Lo hace: Setter.
@@ -441,17 +483,23 @@ No se le pregunta si quiere cambiar. Se le muestra lo que le cuesta seguir igual
 >
 > Un año más así es volver a empezar con cada compra que traés. Lo habías visto así?
 
+**Guion: Si está testeando**
+
+> O sea que venís poniendo plata en testeos y cuando apagás no sabés qué fue lo que falló.
+>
+> Así el próximo arranca con la misma duda que el anterior. Lo habías visto así?
+
 **Guion: Si no contó nada de eso**
 
 > Hoy cada día 1 arrancás de cero y volvés a pagar por conseguir gente, cuando ya tenés gente que te compró.
 >
 > Un año más así son doce arranques. Lo habías visto así?
 
-#### Pasos 2 y 3, si está por arrancar
+#### Pasos 2 y 3, si arranca de cero
 
 Si ya probó, qué lo frena, su urgencia y la plata. Lo hace: Setter. Estado: Propuesta.
 
-Primero si ya probó, después qué lo frena. Antes de hablar de plata va su urgencia, que está en la próxima tarjeta. Con eso se le recomienda el plan.
+Primero si ya probó, después qué lo frena. Antes de hablar de plata va su urgencia, que está en la próxima tarjeta. Con eso se le recomienda el plan. Quien arranca de cero va siempre a la app, tenga la plata que tenga.
 
 - Justo o cómodo define el plan. Todavía no llega: entra en la nutrición, con destino a la app.
 - La computadora se pregunta después, cuando acepta el link.
@@ -497,10 +545,10 @@ El motivo para entrar ahora tiene que salir de su boca. Se le pregunta para cuá
 
 **Según lo que conteste**
 
-- Lo quiere ahora: sigue a la propuesta, llamada o app.
+- Lo quiere ahora: sigue con qué busca y con qué cuenta. Si arranca de cero, con la plata para la prueba.
 - Más adelante: no se lo apura. Entra en la nutrición y se retoma con lo que dijo que tenía que pasar.
 
-Nota: Si ya contó el motivo sin que se lo pregunten, no se vuelve a preguntar. El capital va con tres rangos: se contesta fácil y no muestra ningún precio.
+Nota: Si ya contó el motivo sin que se lo pregunten, no se vuelve a preguntar.
 
 **Guion: Para cuándo lo quiere**
 
@@ -518,15 +566,45 @@ Nota: Si ya contó el motivo sin que se lo pregunten, no se vuelve a preguntar. 
 
 > Dale, todo bien. Qué tendría que pasar para que sea el momento?
 
-**Guion: Si está por arrancar**
+**Guion: Si arranca de cero**
 
 > Y para cuándo te gustaría tenerlo vendiendo?
 
-**Guion: Si está por arrancar: qué hay atrás**
+**Guion: Si arranca de cero: qué hay atrás**
 
 > Buenísimo. Qué cambiaría para vos si lo lográs?
 
-**Guion: Capital, solo si ya vende y al final**
+#### Qué busca y con qué cuenta
+
+Las dos preguntas que definen el destino. Lo hace: Setter.
+
+Va con quien ya vende y con quien está testeando. Con lo que busca, lo que tiene y su urgencia ya se sabe si va a una llamada o a la app.
+
+**Si ya vende: llamada**
+
+- USD 5.000 o más: apunta a OS.
+- Entre USD 2.000 y 5.000: apunta a Lite.
+- Si por plata le da OS pero quiere hacerlo por su cuenta, se le avisa al closer: puede ser Lite.
+- Menos de USD 2.000: va a la app hasta que junte. Lite cuesta eso y la llamada no tendría qué ofrecerle.
+
+**Si está testeando: llamada solo con las tres**
+
+- Tiene USD 2.000 o más.
+- Lo quiere resolver ahora.
+- Busca que lo acompañen, no una herramienta.
+- Con las tres va a llamada, apuntando a Lite. Si falta una, va a la app.
+
+Nota: En apunta_a va OS, Lite o app: es lo primero que mira el closer. El capital va con tres rangos, así se contesta fácil y no muestra ningún precio. A la persona nunca se le nombra Lite ni OS por chat.
+
+**Guion: Qué busca, si está testeando**
+
+> Y qué te serviría más: una herramienta para armar los testeos por tu cuenta, o que alguien te acompañe mientras armás la marca?
+
+**Guion: Qué busca, si ya vende**
+
+> Y qué preferís: implementarlo vos con alguien que te guíe, o que lo armemos juntos adentro de tu marca?
+
+**Guion: Capital, siempre al final**
 
 > Última y te digo qué haría yo. Contando producto, anuncios y ayuda, hoy estás por debajo de 2.000 dólares, entre 2.000 y 5.000, o arriba de 5.000?
 
@@ -538,8 +616,8 @@ Entra quien dejó de contestar, quien lo mira para más adelante y quien todaví
 
 **A dónde lleva**
 
-- Vende y tiene USD 2.000 o más: a la agenda.
-- Arranca de cero, o vende con menos: al checkout de la app.
+- Ya vende y tiene USD 2.000 o más, o está testeando y califica: a la agenda.
+- Arranca de cero, o no califica para llamada: al checkout de la app.
 - Dio una fecha: se le escribe ese día, no antes. Si cae después de los 7 días, pedile el WhatsApp mientras la charla está viva.
 
 **Reglas**
@@ -601,21 +679,32 @@ Nota: Después del día 14 no se insiste más. Sigue viendo contenido, y si vuel
 >
 > Para eso es la llamada, los mirás con [CLOSER]. Te queda mejor el [DÍA] o el [DÍA]?
 
-### 4. Cinco salidas posibles
+### 4. A dónde va cada uno
 
-#### Llamada: apunta a OS
+#### Marca: llamada para OS
 
-Vende físico y tiene USD 5.000 o más. Lo hace: Setter. Etiquetas: #calificado.
+Ya vende y tiene USD 5.000 o más. Lo hace: Setter. Etiquetas: #calificado.
 
 Es la regla que ya usa la plataforma: vende hoy y tiene capital para OS. Va directo al puente y a la agenda.
 
-#### Llamada: decide el closer
+#### Marca: llamada para Lite
 
-Vende físico y tiene entre USD 2.000 y 5.000. Lo hace: Setter. Estado: Propuesta. Etiquetas: #calificado.
+Ya vende y tiene entre USD 2.000 y 5.000. Lo hace: Setter. Etiquetas: #calificado.
 
-Entra a la misma llamada. El closer decide en vivo si es OS o Lite.
+Entra a la misma llamada, apuntando a Lite. Si en la llamada aparece que le da para OS, el closer lo sube.
 
 Nota: El setter nunca nombra Lite ni da precios de OS por chat. Lite cuesta USD 2.000: por debajo de eso la llamada no tiene qué ofrecer.
+
+#### Testeando: llamada para Lite
+
+Solo si tiene plata, apuro propio y busca ayuda. Lo hace: Setter. Etiquetas: #calificado.
+
+Está testeando, tiene USD 2.000 o más, lo quiere resolver ahora y busca que lo acompañen. Tienen que darse las tres cosas.
+
+- Lite es grupal, dura 3 meses y lo implementa la persona con guía. Por eso le sirve a quien está armando.
+- Si falta una de las tres, va a la app. Cuando valida un producto, vuelve a la llamada.
+
+Nota: No se le ofrece OS: todavía no tiene una marca vendiendo para trabajar adentro.
 
 #### Pasa a Manu
 
@@ -641,14 +730,15 @@ La app sirve solo para productos físicos y corre en una computadora. Venderle a
 
 #### La app
 
-Arranca de cero, o vende con menos de USD 2.000. Lo hace: Setter. Estado: Propuesta. Etiquetas: #low-ticket.
+Arranca de cero, o testea y no califica. Lo hace: Setter. Etiquetas: #low-ticket.
 
-El camino nuevo. La persona entra con el plan de 49 o el de 78, prueba su producto y vuelve a la llamada cuando tiene con qué. Cuál le recomendás se decide en la etapa B.
+Es el low ticket, Genesis AI. La persona entra con el plan de 49 o el de 78, prueba su producto y vuelve a la llamada cuando tiene con qué. Cuál le recomendás se decide en la etapa B.
 
 - También va acá quien todavía no llega a la plata de la prueba: entra en la nutrición hasta que pueda.
 - También quien califica pero rechaza la llamada dos veces.
 - Nunca se la ofrezcas primero a alguien que califica para llamada.
-- Quien arranca de cero con más de USD 3.000 también va a la app, hasta que Manu decida si le damos llamada.
+- Quien arranca de cero va siempre acá, aunque tenga plata para Lite.
+- Quien ya vende pero tiene menos de USD 2.000 también entra acá, hasta que junte.
 
 ### 5. Solución y agenda
 
@@ -703,11 +793,17 @@ Primero el sí, después el día. Siempre dos opciones concretas: nunca se pregu
 
 Nota: Si es una marca más grande o desconfía, antes de proponer mandale el video de cómo funciona y charlalo.
 
-**Guion: Propuesta**
+**Guion: Propuesta, si ya vende**
 
 > Me dijiste que lo querés resolver ahora porque [SU MOTIVO]. Lo que podemos hacer, si le ves sentido, es una llamada para ver cómo quedaría esto en tu marca. La hacés con [CLOSER], que trabaja conmigo en esto. Son 45 minutos y miran qué más te está frenando.
 >
 > En el mejor de los casos lo arman juntos. En el peor, te vas sabiendo qué harías primero. Te parece?
+
+**Guion: Propuesta, si está testeando**
+
+> Me dijiste que lo querés resolver ahora porque [SU MOTIVO], y que te serviría tener a alguien al lado. Lo que podemos hacer, si le ves sentido, es una llamada para ver qué está fallando en tus testeos. La hacés con [CLOSER], que trabaja conmigo en esto. Son 45 minutos.
+>
+> En el mejor de los casos salís con un plan y con quién armarlo. En el peor, te vas sabiendo qué corregir antes del próximo testeo. Te parece?
 
 **Guion: Cuando dice que sí**
 
@@ -1115,18 +1211,18 @@ Nota: Los números los dice la persona. El closer pregunta y espera.
 
 > Si 300 personas te compraran todos los meses con el margen que tenés hoy, cuánta plata sería?
 
-#### Ofrece OS primero
+#### Ofrece según la ficha
 
-USD 5.000, 4 meses. Lo hace: Closer.
+OS o Lite, según apunta_a. Lo hace: Closer.
 
-Genesis OS siempre va primero. Genesis Lite, USD 2.000, aparece solo dentro de la llamada y solo si el capital es el freno real.
+A quien ya vende y tiene el capital, OS primero: son 4 meses y se arma con la persona adentro de su marca. Lite aparece solo dentro de la llamada: 3 meses, grupal, lo implementa la persona con guía.
 
 - OS en un pago: USD 5.000.
 - OS en 2 pagos: 2 de USD 2.850.
 - OS en 3 pagos: 3 de USD 2.000.
 - Lite: USD 2.000.
 
-Nota: Si no califica para OS y todavía no probó el producto, Lite. Si ya vende y le da el capital, OS.
+Nota: Si está testeando, Lite directo: no se le ofrece OS para bajar después. Si ya vende y le da el capital, OS. Si ya vende y el capital es el freno real, Lite.
 
 #### Carga el resultado
 
@@ -1208,7 +1304,7 @@ Se le cuentan los dos planes y se le recomienda uno. No hace falta preguntar nad
 
 **Va el de 78**
 
-- Ya vende, o ya probó productos y no le funcionó. Necesita ver qué hacen las marcas que venden y tener a quién preguntarle.
+- Está testeando y no le funciona, o ya vende. Necesita ver qué hacen las marcas que venden y tener a quién preguntarle.
 - Todavía busca qué vender y llega cómodo a la prueba. Con Ad Radar ve qué se está vendiendo afuera.
 
 Nota: Si dudás, el de 49: después puede pasar al de 78. Nunca le mandes los dos planes sin decirle cuál le conviene.
@@ -1233,7 +1329,7 @@ Son los únicos precios que el setter da por chat.
 
 Nota: Si no quiere el de 78, se le ofrece el de 49. Al revés no se insiste: el que eligió el de 49 se lleva el de 49. El link va directo a los planes y lleva la palabra, el contacto y qué plan le recomendaste.
 
-**Guion: 1. Si está por arrancar**
+**Guion: 1. Si arranca de cero**
 
 > Por lo que me contás, te falta saber si el producto vende antes de ponerle más plata.
 >
@@ -1241,7 +1337,15 @@ Nota: Si no quiere el de 78, se le ofrece el de 49. Al revés no se insiste: el 
 >
 > A vos te conviene el de [49 o 78], porque [SUS PALABRAS]. Te mando el link?
 
-**Guion: 1. Si ya vende**
+**Guion: 1. Si está testeando**
+
+> Por lo que me contás, lo que te falta es saber qué falló antes de probar otro.
+>
+> Para eso está la app: 13 agentes de IA te dejan la prueba armada, y cuando termina te dicen por qué funcionó o por qué no. Hay un plan de 49 y uno de 78 dólares cada 4 semanas, y los cancelás cuando quieras.
+>
+> A vos te conviene el de [49 o 78], porque [SUS PALABRAS]. Te mando el link?
+
+**Guion: 1. Si ya vende y todavía no junta para la llamada**
 
 > Por lo que me contás, antes de una llamada te conviene probar anuncios nuevos sin gastar de más.
 >
@@ -1404,7 +1508,7 @@ Producto validado, oferta con CPA. Lo hace: Setter.
 
 **Guion: Ver si ya vende, solo si compró desde un anuncio**
 
-> Una pregunta para ayudarte mejor: esto lo arrancás de cero o ya venías vendiendo algo?
+> Una pregunta para ayudarte mejor: ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 #### Señal de llamada
 
@@ -1491,7 +1595,7 @@ Nota: Las condiciones escritas de la garantía todavía no están. Hasta que est
 
 - #sin-origen: Escribió sin palabra. Se saca cuando contesta de dónde vino
 - #pendiente-setter: La charla quedó a medias
-- #calificado: Va a la llamada, con cualquiera de los dos rangos de capital
+- #calificado: Va a la llamada. En apunta_a dice si es para OS o para Lite
 - #pasa-a-manu: Marca grande, la toma Manu
 - #low-ticket: Va a la app
 - #no-calificado: No le sirve ni la llamada ni la app hoy
@@ -1522,9 +1626,12 @@ Nota: Las condiciones escritas de la garantía todavía no están. Hasta que est
 - entry_channel: ig_reel, ig_historia, ig_bio, ig_seguidor, youtube o anuncio (ManyChat)
 - entry_content_id: Qué reel o video: yt-herbora, reel-oferta (ManyChat)
 - entry_keyword: La palabra que escribió (ManyChat)
-- vende_hoy: Sí o no, según el botón que tocó (ManyChat)
+- situacion: Marca, testeando o cero, según el botón que tocó (ManyChat)
 - perfil: Breakeven, tratamiento, importador o arranca (Setter)
-- ya_probo: Si arranca: ya probó vender o es lo primero (ManyChat o setter)
+- tuvo_ventas: Si está testeando: ya tuvo ventas o todavía nada (ManyChat o setter)
+- busca: Hacerlo por su cuenta, que lo guíen o que lo armen juntos (Setter)
+- apunta_a: OS, Lite o app (Setter)
+- ya_probo: Si arranca de cero: ya probó vender o es lo primero (ManyChat o setter)
 - para_cuando: Ahora o más adelante (Setter)
 - motivo: Por qué lo quiere resolver ahora, textual (Setter)
 - proximo_contacto: Día del próximo mensaje de la nutrición (Setter)
