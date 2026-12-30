@@ -40,6 +40,7 @@ Dos caminos que terminan en la misma llamada. Quien ya vende y tiene capital age
 
 ## Lo que no se dice nunca
 
+- **El equipo de Manu, o Manu dice**: Por Instagram habla Manu, en primera persona. El setter se presenta recién por WhatsApp
 - **Te ofrezco**: Suena a vendedor y corta la charla
 - **Tengo un curso o un programa**: La persona se cierra antes de confiar
 - **Cuándo podés?**: Siempre van dos opciones concretas
@@ -286,12 +287,18 @@ Nota: Si nunca tocó el primer botón, no se le puede mandar otro mensaje: Insta
 
 En menos de 20 minutos. Lo hace: Setter. Etiquetas: #pendiente-setter.
 
-El setter trabaja en el inbox de ManyChat, desde la cuenta de Manu. Filtra por #respondio-calificacion y agarra lo más nuevo primero. No vende ni diagnostica: abre la charla, encuentra lo que duele, muestra que hay salida y agenda.
+Por Instagram la persona habla con Manu: todo va en primera persona y nunca se nombra a un equipo ni a un setter. El setter trabaja en el inbox de ManyChat, desde la cuenta de Manu. Filtra por #respondio-calificacion y agarra lo más nuevo primero. No vende ni diagnostica: abre la charla, encuentra lo que duele, muestra que hay salida y agenda.
 
 - Una pregunta por mensaje, corta.
 - Reacciona a lo que contestó antes de preguntar lo siguiente.
 - Cada mensaje termina en una pregunta o en una propuesta.
 - Si la charla queda a medias, pone #pendiente-setter.
+
+**Si pregunta "sos vos, Manu?"**
+
+- El setter no contesta eso por escrito. Le avisa a Manu en el momento.
+- Manu le manda un audio corto por el mismo chat, con el nombre de la persona y algo que haya contado.
+- Después el setter sigue la charla desde ahí.
 
 Nota: Pasados los 20 minutos la respuesta cae fuerte. Entre el primer mensaje y la agenda no deberían pasar más de 3 o 4 días.
 
@@ -300,10 +307,6 @@ Nota: Pasados los 20 minutos la respuesta cae fuerte. Entre el primer mensaje y 
 > La app sale 49 dólares cada 4 semanas, y la completa 78. Es para probar un producto con anuncios. La mentoría es otra cosa y va aparte.
 >
 > Vos ya vendés o estás por arrancar?
-
-**Guion: Sos vos, Manu?**
-
-> Te contesta el equipo de Manu desde su cuenta. Lo que te cuento sale de sus marcas. Seguimos?
 
 **Guion: Si cree que los 49 son la mentoría**
 
@@ -616,9 +619,9 @@ Nota: Si es una marca más grande o desconfía, antes de proponer mandale el vid
 
 **Guion: Propuesta**
 
-> Lo que podemos hacer, si le ves sentido, es una llamada con el equipo para ver cómo quedaría esto en tu marca. Son 45 minutos y miramos qué más te está frenando.
+> Lo que podemos hacer, si le ves sentido, es una llamada para ver cómo quedaría esto en tu marca. La hacés con [CLOSER], que trabaja conmigo en esto. Son 45 minutos y miran qué más te está frenando.
 >
-> En el mejor de los casos lo armamos juntos. En el peor, te vas sabiendo qué harías primero. Te parece?
+> En el mejor de los casos lo arman juntos. En el peor, te vas sabiendo qué harías primero. Te parece?
 
 **Guion: Cuando dice que sí**
 
@@ -784,7 +787,7 @@ Nota: La llamada va entre 2 y 4 días después. Menos no alcanza para que vea lo
 
 **Guion: WhatsApp**
 
-> Pasame tu WhatsApp y te confirmo todo por ahí.
+> Pasame tu WhatsApp. Te escribe [SETTER], que trabaja conmigo, y te confirma todo por ahí.
 
 ### 6. Paso 6: antes de la llamada
 
@@ -808,7 +811,7 @@ Nota: Como en el chat ahora se pregunta menos, la mayoría va a pasar por la lla
 
 El interés está en su punto más alto. Lo hace: Setter.
 
-El mensaje sale en el momento, no al otro día.
+El mensaje sale en el momento, no al otro día. Por WhatsApp y por teléfono la persona ya habla con otro, así que el setter se presenta con su nombre. Manu lo anticipó en el chat al pedirle el número.
 
 Nota: El audio lo graba Manu. Puede ser uno solo que sirva para todos.
 
@@ -846,7 +849,7 @@ Sirve para completar lo que falta y que llegue con ganas de ver los recursos. No
 
 **Guion: 2. Completar los números**
 
-> En el chat me dijiste que facturás [DATO]. Hace cuánto que venís con la marca, y a cuánto te gustaría llegar?
+> Vi en el chat que facturás [DATO]. Hace cuánto que venís con la marca, y a cuánto te gustaría llegar?
 >
 > Cada cuánto más o menos necesitan de nuevo lo que vendés?
 >
@@ -862,7 +865,7 @@ Sirve para completar lo que falta y que llegue con ganas de ver los recursos. No
 
 **Guion: 3. Profundizar**
 
-> Me dijiste que lo que más te cuesta es [SUS PALABRAS]. Hace cuánto venís con eso?
+> Vi que lo que más te cuesta es [SUS PALABRAS]. Hace cuánto venís con eso?
 >
 > Probaste algo para resolverlo? Cómo te fue?
 >
@@ -886,7 +889,7 @@ Sirve para completar lo que falta y que llegue con ganas de ver los recursos. No
 
 **Guion: 7. Confirmar el capital**
 
-> En el chat me dijiste que contás con [RANGO] para mover esto. Es más o menos así?
+> Vi en el chat que contás con [RANGO] para mover esto. Es más o menos así?
 >
 > Te pregunto para que lleguen a la reunión con tu situación clara.
 
@@ -1016,7 +1019,7 @@ Nota: Los números los dice la persona. El closer pregunta y espera.
 
 **Guion: Viene del chat**
 
-> Hola [NOMBRE], soy [CLOSER]. [SETTER] me contó que vendés por [CANAL] y que hoy lo que más te pesa es [SUS PALABRAS]. Sigue siendo eso?
+> Hola [NOMBRE], soy [CLOSER]. Ya estuve viendo tu caso: vendés por [CANAL] y hoy lo que más te pesa es [SUS PALABRAS]. Sigue siendo eso?
 
 **Guion: Viene de la app**
 
@@ -1333,7 +1336,7 @@ Nota: No se le dan precios de OS por chat, no se inventa apuro y no se prometen 
 
 > Lo que tenés en el dashboard es justo el momento en que conviene escalar con alguien al lado.
 >
-> Te propongo una llamada con el equipo para mirar tus números y ver el próximo paso. Te queda mejor el [DÍA] o el [DÍA]?
+> Te propongo una llamada con [CLOSER], que trabaja conmigo en esto, para mirar tus números y ver el próximo paso. Te queda mejor el [DÍA] o el [DÍA]?
 
 #### Pasar del 49 al 78
 

@@ -10,6 +10,7 @@ REGLAS
 - No le escribas a ninguna persona real ni mandes envíos masivos.
 - No toques plan, pagos, usuarios ni conexiones de la cuenta.
 - Si te pide contraseña, código o clave, frená y avisame. Los cargo yo.
+- Todo lo que sale por Instagram lo dice Manu en primera persona. Ningún mensaje nombra a un equipo, a un setter ni a "Manu" como si fuera otro. Si encontrás uno que lo haga en los flujos actuales, mostrámelo.
 - Copiá los textos tal cual, sin emojis ni signos de apertura de pregunta. [NOMBRE] es la variable del primer nombre.
 - Si algo no existe o se llama distinto, decímelo. No inventes un reemplazo.
 
@@ -134,6 +135,7 @@ Con el mismo nombre y texto que tienen en el archivo adjunto. Primero estas:
 - 3A. Link del de 49 y 3B. Link del de 78. Si se puede, que al usarlas pongan lt-link-enviado y guarden lt_recomendado en 49 o en 78. En el link, [PALABRA] es el campo entry_keyword y [ID DE CONTACTO] es el ID de contacto de ManyChat.
 - Los guiones de los pasos 2 a 5 de la etapa 3 y la etapa 5.
 - Las objeciones y los seguimientos.
+- Los de la etapa 6 no van: son para WhatsApp y teléfono.
 Mostrame las primeras cinco antes de seguir con el resto.
 
 CAMBIO 8. FILTROS DEL INBOX

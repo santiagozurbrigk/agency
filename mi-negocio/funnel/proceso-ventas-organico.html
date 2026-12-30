@@ -162,11 +162,11 @@ const F=[
 
 {id:'setteo',n:'Setteo',t:'3. El setter conversa en el chat',c:2,r:0,nd:[
  {id:'toma',t:'Toma la conversación',s:'En menos de 20 minutos',w:'setter',g:['pendiente-setter'],d:{
-  que:'El setter trabaja en el inbox de ManyChat, desde la cuenta de Manu. Filtra por #respondio-calificacion y agarra lo más nuevo primero. No vende ni diagnostica: abre la charla, encuentra lo que duele, muestra que hay salida y agenda.',
+  que:'Por Instagram la persona habla con Manu: todo va en primera persona y nunca se nombra a un equipo ni a un setter. El setter trabaja en el inbox de ManyChat, desde la cuenta de Manu. Filtra por #respondio-calificacion y agarra lo más nuevo primero. No vende ni diagnostica: abre la charla, encuentra lo que duele, muestra que hay salida y agenda.',
   tx:[['Cuánto sale? Si todavía no sabés en qué está','La app sale 49 dólares cada 4 semanas, y la completa 78. Es para probar un producto con anuncios. La mentoría es otra cosa y va aparte.\n\nVos ya vendés o estás por arrancar?'],
-   ['Sos vos, Manu?','Te contesta el equipo de Manu desde su cuenta. Lo que te cuento sale de sus marcas. Seguimos?'],
    ['Si cree que los 49 son la mentoría','El de 49 es la app, con las clases y los agentes que te arman el testeo. La mentoría es aparte.\n\nVos ya vendés o arrancás de cero?']],
   li:['Una pregunta por mensaje, corta.','Reacciona a lo que contestó antes de preguntar lo siguiente.','Cada mensaje termina en una pregunta o en una propuesta.','Si la charla queda a medias, pone #pendiente-setter.'],
+  h2:'Si pregunta "sos vos, Manu?"',l2:['El setter no contesta eso por escrito. Le avisa a Manu en el momento.','Manu le manda un audio corto por el mismo chat, con el nombre de la persona y algo que haya contado.','Después el setter sigue la charla desde ahí.'],
   re:'Pasados los 20 minutos la respuesta cae fuerte. Entre el primer mensaje y la agenda no deberían pasar más de 3 o 4 días.'}},
  {id:'yavende',t:'Paso 2: descubre, si ya vende',s:'Qué le cuesta y si se recompra',w:'setter',d:{
   que:'Primero lo que le pesa, después el resto. No hace falta saber cuánto factura ni a cuánto quiere llegar para que cuente su problema. Nunca se pregunta qué producto vende: tienen miedo de que se lo copien.',
@@ -246,7 +246,7 @@ const F=[
  {id:'propone',t:'Paso 5: propone la llamada',s:'Como un favor, con mejor y peor caso',w:'setter',g:['llamada-propuesta'],d:{
   que:'Primero el sí, después el día. Siempre dos opciones concretas: nunca se pregunta cuándo puede.',
   tx:[['Para cuándo lo quiere','Esto lo querés resolver ahora o lo estás mirando para más adelante?'],
-   ['Propuesta','Lo que podemos hacer, si le ves sentido, es una llamada con el equipo para ver cómo quedaría esto en tu marca. Son 45 minutos y miramos qué más te está frenando.\n\nEn el mejor de los casos lo armamos juntos. En el peor, te vas sabiendo qué harías primero. Te parece?'],
+   ['Propuesta','Lo que podemos hacer, si le ves sentido, es una llamada para ver cómo quedaría esto en tu marca. La hacés con [CLOSER], que trabaja conmigo en esto. Son 45 minutos y miran qué más te está frenando.\n\nEn el mejor de los casos lo arman juntos. En el peor, te vas sabiendo qué harías primero. Te parece?'],
    ['Cuando dice que sí','Genial. Te queda mejor el [DÍA] o el [DÍA]?'],
    ['Seguimiento a las 48 h','Te dejo este video, que va justo a lo que me contaste de [SUS PALABRAS]: [LINK]\n\nSi te hace sentido lo vemos con tus números. Te queda mejor el [DÍA] o el [DÍA]?']],
   li:['Si lo mira para más adelante, no se agenda: le mandás un recurso y le preguntás qué tendría que pasar para arrancar.','Las llamadas donde esto se descubre al final no cierran.'],
@@ -285,7 +285,7 @@ const F=[
   tx:[['Quién decide','Listo, [DÍA] a las [HORA]. La marca la manejás vos o hay alguien más que tenga que estar en la llamada?'],
    ['Cuánto factura','Así llegamos con tu caso visto: cuánto estás facturando por mes, más o menos?'],
    ['Por dónde vende','Y por dónde vendés hoy, tienda propia, Mercado Libre o los dos?'],
-   ['WhatsApp','Pasame tu WhatsApp y te confirmo todo por ahí.']],
+   ['WhatsApp','Pasame tu WhatsApp. Te escribe [SETTER], que trabaja conmigo, y te confirma todo por ahí.']],
   li:['De a una, después de que eligió el día. Contesta más fácil cuando ya sabe para qué es.','Si deciden entre dos, la llamada se agenda con los dos.'],
   que:'El setter carga la cita en el calendario de GoHighLevel y completa el campo fecha_call. Recién acá se pide el WhatsApp.',
   re:'La llamada va entre 2 y 4 días después. Menos no alcanza para que vea los recursos, más y se enfría.'}}]},
@@ -296,20 +296,20 @@ const F=[
   h2:'Sin llamada (Soft)',l2:['Contó su caso en el chat, con números, y ya vio algún recurso.','Viene de la app: el equipo ya tiene sus datos.'],
   re:'Como en el chat ahora se pregunta menos, la mayoría va a pasar por la llamada corta. Llamar a quien ya contó todo lo satura. No llamar a quien agendó frío hace que el closer tenga que explicar en lugar de cerrar.'}},
  {id:'inmed',t:'Apenas agenda',s:'El interés está en su punto más alto',w:'setter',d:{
-  que:'El mensaje sale en el momento, no al otro día.',
+  que:'El mensaje sale en el momento, no al otro día. Por WhatsApp y por teléfono la persona ya habla con otro, así que el setter se presenta con su nombre. Manu lo anticipó en el chat al pedirle el número.',
   tx:[['Con llamada corta, desde el número del setter','Hola [NOMBRE], soy [SETTER], del equipo de Manu. Ya te anoté para el [DÍA] a las [HORA].\n\nTe voy a llamar un ratito antes para entender bien tu caso. En breve te contacto.'],
    ['Sin llamada, desde el número de Manu','Buenas [NOMBRE], ya quedó tu reunión para el [DÍA] a las [HORA].\n\nTe mando un audio con los próximos pasos así sabés cómo seguimos.']],
   re:'El audio lo graba Manu. Puede ser uno solo que sirva para todos.'}},
  {id:'corta',t:'Llamada corta',s:'10 a 15 minutos, solo si va con llamada',w:'setter',d:{
   que:'Sirve para completar lo que falta y que llegue con ganas de ver los recursos. No es para cerrar.',
   tx:[['1. Apertura','Hola [NOMBRE], cómo andás? Soy [SETTER], del equipo de Manu.\n\nContame algo antes de arrancar: qué fue lo que te hizo agendar?\n\n[dejar hablar]\n\nBuenísimo. Te aclaro algo: esta todavía no es la reunión. Son 10 minutos para conocer tu caso y ver entre los dos si tiene sentido avanzar. Estás con tiempo?'],
-   ['2. Completar los números','En el chat me dijiste que facturás [DATO]. Hace cuánto que venís con la marca, y a cuánto te gustaría llegar?\n\nCada cuánto más o menos necesitan de nuevo lo que vendés?\n\nDe lo que entra, cuánto te queda después del producto, el envío y la publicidad?\n\nDe todos los que te compraron, cuántos volvieron? Una idea me alcanza.'],
+   ['2. Completar los números','Vi en el chat que facturás [DATO]. Hace cuánto que venís con la marca, y a cuánto te gustaría llegar?\n\nCada cuánto más o menos necesitan de nuevo lo que vendés?\n\nDe lo que entra, cuánto te queda después del producto, el envío y la publicidad?\n\nDe todos los que te compraron, cuántos volvieron? Una idea me alcanza.'],
    ['2. Producto y papeles','Es algo que se toma o se aplica en el cuerpo? No hace falta que me digas qué es, pregunto por los registros.\n\nY ya estás facturando las ventas o todavía estás viendo cómo formalizarlo?'],
-   ['3. Profundizar','Me dijiste que lo que más te cuesta es [SUS PALABRAS]. Hace cuánto venís con eso?\n\nProbaste algo para resolverlo? Cómo te fue?\n\nY en el día a día cómo te pega?'],
+   ['3. Profundizar','Vi que lo que más te cuesta es [SUS PALABRAS]. Hace cuánto venís con eso?\n\nProbaste algo para resolverlo? Cómo te fue?\n\nY en el día a día cómo te pega?'],
    ['4. Consecuencia','Si de acá a seis meses sigue igual, qué hacés: seguís bancándolo o lo cortás?'],
    ['5. Qué hacemos, en una frase','Sin meterme en el detalle: trabajamos adentro de tu marca para que el que ya te compró vuelva a comprar solo, sin tocar lo que hoy funciona.\n\nEl cómo te va a quedar más claro con un caso que conmigo por teléfono.'],
    ['6. Dejarle la tarea','Te voy a mandar 3 cosas al grupo: un video de cómo funciona, un caso parecido al tuyo y algo sobre [SUS PALABRAS].\n\nMiralas antes del [DÍA], porque en la reunión arrancamos desde ahí y vamos directo a tu caso.'],
-   ['7. Confirmar el capital','En el chat me dijiste que contás con [RANGO] para mover esto. Es más o menos así?\n\nTe pregunto para que lleguen a la reunión con tu situación clara.'],
+   ['7. Confirmar el capital','Vi en el chat que contás con [RANGO] para mover esto. Es más o menos así?\n\nTe pregunto para que lleguen a la reunión con tu situación clara.'],
    ['8A. Si va','Por lo que me contaste, para mí tiene sentido que hablen. Te confirmo el [DÍA] a las [HORA].\n\nCuento con vos, o me avisás con tiempo si se te cruza algo?\n\nTe sumo ahora al grupo de WhatsApp. Avisame si te llegó.'],
    ['8B. Si no va','[NOMBRE], te soy honesto. Para lo que hacemos y el momento en el que estás, hoy no te conviene esta reunión. Prefiero decírtelo antes que hacerte perder tiempo.\n\nLa libero, y te escribo por el chat con algo que te sirve más para donde estás.']],
   li:['No se da precio ni se explica el método completo.','Si sale 8B y vende productos físicos, el paso que sigue es la app.','Si pregunta el precio: lo vemos en la reunión, cuando tengamos tu caso claro.']}},
@@ -337,7 +337,7 @@ const F=[
   h:'Si viene del chat',li:['Entrada, palabra y video.','Perfil, antigüedad y por dónde vende.','Cuánto factura hoy y a cuánto quiere llegar.','Margen, cuántos vuelven a comprar y si factura.','Capital.','Lo que más le pesa, textual, y qué probó antes.','Qué recursos vio.'],
   h2:'Si viene de la app',l2:['Producto y CPA de equilibrio.','En qué paso está y qué dio el test.','Plan que paga y desde cuándo.','Si ya vendía cuando compró.']}},
  {id:'abre',t:'Abre con su caso',s:'La persona pone los números',w:'closer',d:{
-  tx:[['Viene del chat','Hola [NOMBRE], soy [CLOSER]. [SETTER] me contó que vendés por [CANAL] y que hoy lo que más te pesa es [SUS PALABRAS]. Sigue siendo eso?'],
+  tx:[['Viene del chat','Hola [NOMBRE], soy [CLOSER]. Ya estuve viendo tu caso: vendés por [CANAL] y hoy lo que más te pesa es [SUS PALABRAS]. Sigue siendo eso?'],
    ['Viene de la app','Hola [NOMBRE], soy [CLOSER]. Estuve mirando tu test: tu CPA de equilibrio es [X] y el concepto que mejor anduvo fue [CONCEPTO]. Contame cómo lo viste vos.'],
    ['La cuenta','Si 300 personas te compraran todos los meses con el margen que tenés hoy, cuánta plata sería?']],
   re:'Los números los dice la persona. El closer pregunta y espera.'}},
@@ -422,7 +422,7 @@ const F=[
  {id:'g-senal',t:'Señal de llamada',s:'Validó, ya vende o pidió ayuda',w:'setter',st:'prop',g:['lt-senal-llamada'],d:{
   que:'Alcanza con una de estas tres para proponer la llamada.',
   li:['El test validó un concepto.','Ya vende hoy y tiene capital.','Compró la revisión de su test, cuando exista.'],
-  tx:[['Proponer la llamada','Lo que tenés en el dashboard es justo el momento en que conviene escalar con alguien al lado.\n\nTe propongo una llamada con el equipo para mirar tus números y ver el próximo paso. Te queda mejor el [DÍA] o el [DÍA]?']],
+  tx:[['Proponer la llamada','Lo que tenés en el dashboard es justo el momento en que conviene escalar con alguien al lado.\n\nTe propongo una llamada con [CLOSER], que trabaja conmigo en esto, para mirar tus números y ver el próximo paso. Te queda mejor el [DÍA] o el [DÍA]?']],
   re:'No se le dan precios de OS por chat, no se inventa apuro y no se prometen resultados.'}},
  {id:'g-pasa',t:'Pasar del 49 al 78',s:'Cuando le falta lo que trae el completo',w:'setter',st:'prop',d:{
   que:'Se ofrece cuando la persona lo necesita, no el día que compró.',
@@ -544,7 +544,7 @@ const PQ=[
 ['Si ya factura las ventas','Lo que falta ordenar antes de crecer','Llamada corta'],
 ['Qué probó y cómo le fue','Qué no hay que volver a ofrecerle','Llamada corta'],
 ['Qué hace si en 6 meses sigue igual','Que lo diga con sus palabras','Llamada corta']];
-const NO=[
+const NO=[['El equipo de Manu, o Manu dice','Por Instagram habla Manu, en primera persona. El setter se presenta recién por WhatsApp'],
 ['Te ofrezco','Suena a vendedor y corta la charla'],
 ['Tengo un curso o un programa','La persona se cierra antes de confiar'],
 ['Cuándo podés?','Siempre van dos opciones concretas'],
