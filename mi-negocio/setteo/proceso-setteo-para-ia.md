@@ -10,7 +10,7 @@ Dos caminos que terminan en la misma llamada. Quien ya vende y tiene capital age
 
 - **1. Apertura** (Etapa 2): Contesta y dice si ya vende o arranca de cero
 - **2. Descubrir** (Etapa 3): Sabés su perfil: breakeven, tratamiento, importador o arranca
-- **3. Problema y consecuencia** (Etapa 3): Ve cuánto le cuesta seguir igual, con sus propios números
+- **3. Problema y consecuencia** (Etapa 3): Ve cuánto le cuesta seguir igual, con lo que contó
 - **4. Solución** (Etapa 5): Se reconoce en un caso y se lleva un consejo útil
 - **5. Propuesta y agenda** (Etapa 5): Dice que sí y elige entre dos días
 - **6. Previa** (Etapa 6): Llega habiendo visto los recursos, y el closer sabe cuáles
@@ -19,19 +19,24 @@ Dos caminos que terminan en la misma llamada. Quien ya vende y tiene capital age
 
 | Pregunta | Para qué | Dónde se hace |
 |---|---|---|
-| Si tiene marca y hace cuánto | Saber en qué momento está | Chat, paso 2 |
-| Por dónde vende | Distinguir marca propia de importador | Chat, paso 2 |
-| Si se recompra y cada cuánto | Si la suscripción aplica | Chat, paso 2 |
-| Cuánto factura hoy | Dónde está | Chat, paso 3 |
-| A cuánto quiere llegar | Dónde quiere estar | Chat, paso 3 |
-| Qué es lo que más le cuesta | Con esa frase abre el closer | Chat, paso 3 |
-| Capital | Elegir entre llamada y app | Chat, paso 3 |
+| Si ya vende o está por arrancar | Elegir el camino | Chat, paso 1 |
+| Qué es lo que más le cuesta | Con esa frase abre el closer | Chat, paso 2 |
+| Si se termina y le vuelven a comprar | Si la suscripción aplica | Chat, paso 2 |
+| Capital, con tres rangos | Elegir entre llamada y app | Chat, paso 3 |
+| Para cuándo lo quiere | No agendar a quien solo está mirando | Chat, paso 5 |
+| Quién decide | Que estén todos en la llamada | Chat, ya agendada |
+| Cuánto factura y por dónde vende | Que el closer llegue con el caso visto | Chat, ya agendada |
+| Si ya probó vender algo | Elegir el plan de la app | Chat, si arranca |
+| Si llega justo, cómodo o no llega a la prueba | Elegir el plan de la app | Chat, si arranca |
+| Si tiene computadora | La app se instala ahí | Chat, cuando acepta la app |
+| Hace cuánto vende y a cuánto quiere llegar | La distancia entre hoy y su objetivo | Llamada corta |
+| Cada cuánto lo necesitan de nuevo | Cada cuánto se repetiría el cobro | Llamada corta |
 | Margen | La cuenta de la llamada | Llamada corta |
 | Cuántos volvieron a comprar | La cuenta de la llamada | Llamada corta |
 | Si es algo que se toma o se aplica | Registros que puede necesitar | Llamada corta |
 | Si ya factura las ventas | Lo que falta ordenar antes de crecer | Llamada corta |
 | Qué probó y cómo le fue | Qué no hay que volver a ofrecerle | Llamada corta |
-| Cómo se ve en 6 meses si sigue igual | Que lo diga con sus palabras | Llamada corta |
+| Qué hace si en 6 meses sigue igual | Que lo diga con sus palabras | Llamada corta |
 
 ## Lo que no se dice nunca
 
@@ -84,15 +89,34 @@ En la descripción y en el comentario fijado va un link distinto por video. La p
 
 > https://ig.me/m/manudomzz?text=YT-HERBORA
 
+#### Nuevo seguidor
+
+Mensaje automático de bienvenida. Lo hace: ManyChat, solo. Estado: Propuesta. Etiquetas: #entrada-seguidor.
+
+Ya sale hoy, pero sin etiqueta y sin decir para qué se pregunta. Así la persona tiene un motivo para contestar y alcanza con tocar un botón.
+
+- Botones: Ya vendo y Estoy por arrancar.
+- Para saber si mejora, mandá mitad el de hoy y mitad este, en los mismos días. Hacen falta unas 150 personas por versión para estar seguros.
+
+Nota: A quien pidió un recurso en el mismo día no le mandes también este.
+
+**Guion: Bienvenida**
+
+> Buenas [NOMBRE], gracias por seguirme. Te quiero mandar algo que te sirva de verdad.
+>
+> Ya estás vendiendo o estás por arrancar?
+
 #### Escribe sin palabra
 
 No sabemos de dónde vino. Lo hace: Setter. Etiquetas: #sin-origen.
 
 Pasa cuando alguien escuchó a Manu y escribió directo. El setter pregunta una sola vez y pone la etiqueta de entrada que corresponda.
 
+Nota: Dice de dónde vino y también qué le interesó, así el setter ya sabe por dónde seguir.
+
 **Guion: Preguntar el origen**
 
-> Buenas! Una pregunta para ubicarme: me venías siguiendo de antes o llegaste por algún video?
+> Buenas! Qué viste que te dieron ganas de escribirme?
 
 ### 2. ManyChat responde solo
 
@@ -114,11 +138,19 @@ Lo que prometió el video. Lo hace: ManyChat, solo. Etiquetas: #recurso-enviado.
 
 Entrega primero, pregunta después. El recurso sale con su link y sin pedir nada más que el seguimiento.
 
+Nota: En el playbook, la mayoría se queda en el primer botón. Este texto cambia el botón Pasámelo por dos: Ya vendo y Estoy por arrancar. Si anda mejor, la pregunta ya queda contestada y no hace falta el seguimiento.
+
 **Guion: Entrega**
 
 > Acá está lo que te prometí: [LINK]
 >
 > Empezá por la primera parte, que es la que más te va a servir.
+
+**Guion: Playbook: botón para probar contra el de hoy**
+
+> Acá tengo el playbook de [TEMA] que pediste. Te lo mando y te digo por qué parte empezar.
+>
+> Ya estás vendiendo o estás por arrancar?
 
 #### Paso 1: abre según por dónde entró
 
@@ -126,11 +158,13 @@ Y pregunta si ya vende o está por arrancar. Lo hace: ManyChat, solo. Etiquetas:
 
 Cada entrada tiene su propio mensaje, porque no llega igual quien comentó un reel que quien ya vio un video entero. La pregunta del final es la misma: separa a los que ya venden de los que todavía no.
 
+- Todos van con dos botones: Ya vendo y Estoy por arrancar. Tocar es más fácil que escribir.
+- Cuando contesta el del playbook, el setter cumple: le dice la parte exacta según su caso.
 - El del playbook reemplaza al seguimiento que sale hoy, que termina sin preguntar nada. En ese flujo no va el mensaje de reel, así la pregunta se hace una sola vez.
 - Cuando contesta, ManyChat pone la etiqueta y el setter la ve en su filtro.
 - Quien viene de la bio o de YouTube suele llegar más decidido: el setter puede ir más rápido.
 
-Nota: Si no contesta en 24 horas, lo retoma el setter con algo útil. Los guiones están en la etapa 3, en Si deja de contestar.
+Nota: Si nunca tocó el primer botón, no se le puede mandar otro mensaje: Instagram deja uno solo por comentario. Si llegó a contestar algo y se cortó, a las 24 horas lo retoma el setter con algo útil. Los guiones están en la etapa 3, en Si deja de contestar.
 
 **Guion: Desde un reel**
 
@@ -158,7 +192,9 @@ Nota: Si no contesta en 24 horas, lo retoma el setter con algo útil. Los guione
 
 **Guion: Playbook, 30 minutos después de entregarlo**
 
-> Pudiste verlo? Contame así te paso lo que te sirve: ya estás vendiendo o arrancás de cero?
+> Te digo por qué parte del playbook te conviene empezar.
+>
+> Ya estás vendiendo o estás por arrancar?
 
 ### 3. El setter conversa en el chat
 
@@ -175,6 +211,16 @@ El setter trabaja en el inbox de ManyChat, desde la cuenta de Manu. Filtra por #
 
 Nota: Pasados los 20 minutos la respuesta cae fuerte. Entre el primer mensaje y la agenda no deberían pasar más de 3 o 4 días.
 
+**Guion: Cuánto sale? Si todavía no sabés en qué está**
+
+> La app sale 49 dólares cada 4 semanas, y la completa 78. Es para probar un producto con anuncios. La mentoría es otra cosa y va aparte.
+>
+> Vos ya vendés o estás por arrancar?
+
+**Guion: Sos vos, Manu?**
+
+> Te contesta el equipo de Manu desde su cuenta. Lo que te cuento sale de sus marcas. Seguimos?
+
 **Guion: Si cree que los 49 son la mentoría**
 
 > El de 49 es la app, con las clases y los agentes que te arman el testeo. La mentoría es aparte.
@@ -183,9 +229,9 @@ Nota: Pasados los 20 minutos la respuesta cae fuerte. Entre el primer mensaje y 
 
 #### Paso 2: descubre, si ya vende
 
-Hace cuánto, por dónde y si se recompra. Lo hace: Setter.
+Qué le cuesta y si se recompra. Lo hace: Setter.
 
-Las dueñas y los dueños de marca no quieren decir qué producto venden por miedo a que se lo copien. Por eso se pregunta cómo se compra, no qué es.
+Primero lo que le pesa, después el resto. No hace falta saber cuánto factura ni a cuánto quiere llegar para que cuente su problema. Nunca se pregunta qué producto vende: tienen miedo de que se lo copien.
 
 **Con esto ya sabés qué perfil es**
 
@@ -193,115 +239,165 @@ Las dueñas y los dueños de marca no quieren decir qué producto venden por mie
 - Tratamiento: vende algo para una afección y la persona corta cuando mejora.
 - Importador: vende por Mercado Libre o trae productos, y con cada stock vuelve a empezar.
 
-Nota: Guardalo en el campo perfil. Define la pregunta del paso 3, el consejo del paso 4 y los recursos antes de la llamada.
+Nota: Si ya contó algo sin que se lo pregunten, esa pregunta se saltea. Anotá textual lo que le pesa: el closer abre la llamada con esa frase.
 
-**Guion: Marca y antigüedad**
+**Guion: Lo que más le pesa**
 
-> Buenísimo. Es marca propia? Hace cuánto que venís con eso?
+> Buenísimo. Y hoy qué es lo que más te está costando con la marca?
 
-**Guion: Por dónde vende**
+**Guion: Si contesta algo general, como vender más**
 
-> Y por dónde vendés hoy, tienda propia, Mercado Libre o los dos?
+> Te entiendo. Cuándo fue la última vez que te pasó y qué hiciste?
+
+**Guion: Si cuenta un gasto puntual**
+
+> Cuánto se te va por mes en eso, más o menos?
 
 **Guion: Recompra, sin pedir el producto**
 
-> No hace falta que me digas qué es. Es algo que la gente vuelve a comprar cuando se le termina, o se compra una sola vez?
+> Sin que me digas qué vendés: es algo que se termina y te vuelven a comprar, o es de una sola compra?
 
-**Guion: Si se recompra**
+**Guion: Si es de una sola compra**
 
-> Y cada cuánto más o menos lo necesitan de nuevo?
+> Querés seguir con eso o sumar algo que te vuelvan a comprar todos los meses?
 
-#### Paso 3: a cuánto está y a cuánto quiere llegar
+**Guion: Solo si dice que vende fuerte o quiere escalar**
 
-La distancia entre las dos es lo que mueve la charla. Lo hace: Setter.
+> Y en anuncios cuánto estás metiendo por día, más o menos?
 
-Son los dos números que sostienen todo lo que sigue. Después, lo que más le pesa, dicho con sus palabras.
+**Guion: Solo si nombra otra mentoría**
 
-- De las tres últimas va una sola, la de su perfil.
-- Anotá textual lo que le pesa. El closer abre la llamada con esa frase.
-- Si no quiere dar números, no insistas: seguí con lo que le pesa.
+> Qué fue lo que te faltó esa vez?
 
-**Guion: A cuánto está hoy**
+#### Paso 2: si contestó corto
 
-> Más o menos cuánto estás facturando por mes? No hace falta que sea exacto.
+Una sola pregunta más, la de su perfil. Lo hace: Setter.
 
-**Guion: A cuánto quiere llegar**
+Va solo si lo que contó no alcanza para entender qué le pasa. Se elige una, la que más se parece a lo que dijo.
 
-> Y a cuánto te gustaría llegar?
+Nota: Todavía no está definido qué recibe el importador dentro de OS. Hasta que Manu lo defina, el setter no se lo promete.
 
-**Guion: Qué le pesa**
+**Guion: Breakeven, habla de días malos**
 
-> Qué es lo que más te está costando hoy para llegar ahí?
+> Cuándo fue la última semana buena que tuviste?
 
-**Guion: Si es breakeven**
+**Guion: Breakeven, vende pero está sobreviviendo**
 
-> En los meses que Meta no anda bien, cuánto se te cae la facturación?
+> De lo que vendés, hoy te queda algo o estás empatando?
 
-**Guion: Si es tratamiento**
+**Guion: Breakeven, no sabe a dónde se va la plata**
 
-> Cuando la persona termina el tratamiento, sigue comprando o ahí se corta?
+> Sabés en qué se te va, o llegás a fin de mes y no aparece?
 
-**Guion: Si es importador**
+**Guion: Breakeven, un día malo lo deja en pérdida**
 
-> Si un mes no te entra stock o Mercado Libre te baja la publicación, cuánto de lo que vendés se frena?
+> Cuando tenés un día malo, qué hacés: apagás o aguantás?
+
+**Guion: Tratamiento, compran una vez y no vuelven**
+
+> Cuando a alguien le funciona, te vuelve a comprar o lo perdés ahí?
+
+**Guion: Tratamiento, le tiene fe al producto**
+
+> Los que lo terminan qué te dicen?
+
+**Guion: Tratamiento, no lo puede sostener**
+
+> Arranca bien y se cae, o nunca llegó a arrancar?
+
+**Guion: Tratamiento, duda si le sirve la suscripción**
+
+> Cuánto tiempo lo tiene que usar para notar el cambio?
+
+**Guion: Importador, cansancio de probar productos**
+
+> Qué fue lo que te cansó?
+
+**Guion: Importador, siente que se estancó**
+
+> Querés seguir con lo que vendés o armar algo tuyo?
+
+**Guion: Importador, depende del stock**
+
+> Cuando se te termina el stock, qué pasa con las ventas?
+
+**Guion: Importador, quiere cambiar de rubro**
+
+> Qué te hizo pensar en cambiar?
 
 #### Paso 3: le muestra lo que cuesta seguir igual
 
-Se afirma con sus números, no se pregunta. Lo hace: Setter.
+Se afirma con lo que contó, no se pregunta. Lo hace: Setter.
 
-No se le pregunta si quiere cambiar. Se le muestra la cuenta y se espera a que reaccione.
+No se le pregunta si quiere cambiar. Se le muestra lo que le cuesta seguir igual, con lo que contó, y se espera a que reaccione. Va sobre lo que le queda y no sobre lo que factura: quien vende mucho y empata no siente que le falte vender.
 
-Nota: La cuenta sale de lo que dijo la persona. Si algún número no lo dio, no se inventa: va la segunda versión.
+- Se usa solo lo que la persona dijo. Si no lo contó, va la última versión.
+- El capital va con los tres rangos: se contesta fácil y no muestra ningún precio.
 
-**Guion: Con sus números**
+**Guion: Si contó que no le queda plata**
 
-> O sea que hoy estás en [HOY] y querés llegar a [OBJETIVO]. Son [DIFERENCIA] por mes que no están entrando.
+> O sea que vendés todos los meses y a fin de mes no te queda.
 >
-> Un año más igual son [DIFERENCIA x 12]. Ese es el costo de dejarlo como está. Lo habías visto así?
+> Un año más así son doce meses trabajando para empatar. Ese es el costo de dejarlo como está. Lo habías visto así?
 
-**Guion: Si no dio números**
+**Guion: Si contó que no le vuelven a comprar**
 
-> Fijate que el problema no es este mes. Cada día 1 arrancás de cero y volvés a pagar por conseguir gente, cuando ya tenés gente que te compró.
+> O sea que cuando el producto funciona, perdés al cliente.
+>
+> Un año más así es salir a pagar gente nueva todos los meses para vender lo mismo. Lo habías visto así?
+
+**Guion: Si contó que depende del stock**
+
+> O sea que cuando se termina el stock se termina la venta.
+>
+> Un año más así es volver a empezar con cada compra que traés. Lo habías visto así?
+
+**Guion: Si no contó nada de eso**
+
+> Hoy cada día 1 arrancás de cero y volvés a pagar por conseguir gente, cuando ya tenés gente que te compró.
 >
 > Un año más así son doce arranques. Lo habías visto así?
 
 **Guion: Capital, cuando ya reaccionó**
 
-> Última y te digo cómo lo veo: para mover esto los próximos meses, con cuánto contás más o menos? Con un rango me alcanza.
+> Última y te digo qué haría yo. Contando producto, anuncios y ayuda, hoy estás por debajo de 2.000 dólares, entre 2.000 y 5.000, o arriba de 5.000?
 
 #### Pasos 2 y 3, si está por arrancar
 
-Qué busca, producto, compu y plata para probar. Lo hace: Setter. Estado: Propuesta.
+Si ya probó, qué lo frena y plata para probar. Lo hace: Setter. Estado: Propuesta.
 
-Mismo recorrido, con otras preguntas. Además de lo que busca, hay que saber si la app le sirve de verdad.
+Son tres preguntas y la recomendación. La segunda depende de lo que contestó en la primera.
 
-Nota: Los USD 240 salen de las landings: 3 conceptos con un CPA de USD 20 durante 4 días.
+- Justo o cómodo define el plan. Todavía no: recurso gratis.
+- La computadora se pregunta después, cuando acepta el link.
 
-**Guion: Dónde está hoy**
+Nota: Los USD 240 son la regla de Manu, con un CPA de equilibrio de USD 20. La página no da un monto: dice que depende del producto. Por eso siempre va el "unos".
 
-> Dale. Y hoy de qué estás viviendo?
+**Guion: Si ya probó**
 
-**Guion: Qué busca**
+> Dale. Y ya probaste vender algo o esto sería lo primero?
 
-> Qué te llamó la atención de vender online?
+**Guion: Si ya probó y no vendió**
 
-**Guion: Tipo de producto**
+> Cuando lo apagaste, supiste por qué no vendió?
 
-> Ya tenés un producto en mente o todavía estás viendo qué vender? Es algo físico?
+**Guion: Si es lo primero que hace**
 
-**Guion: Lo que cuesta seguir igual**
-
-> Lo caro de arrancar no es la prueba. Es comprar stock de algo que no sabés si se vende, o pasarte seis meses mirando videos sin salir.
->
-> Te pasó algo de eso?
-
-**Guion: Compu**
-
-> Y tenés una computadora para trabajar, o hacés todo del celular?
+> Qué es lo que más te frena, no saber qué vender o perder la plata?
 
 **Guion: Plata para la prueba**
 
-> Te la hago derecho: probar un producto con anuncios sale unos 240 dólares en 4 días, más el producto. Hoy llegás a eso o todavía no?
+> Te la hago derecho: probar un producto son unos 240 dólares de anuncios en 4 días, según el producto. Aparte van el producto, la tienda y la app.
+>
+> Hoy llegás justo, llegás cómodo o todavía no?
+
+**Guion: Producto, solo si no quedó claro**
+
+> Ya tenés decidido qué vender o todavía lo estás buscando? No me digas qué es, solo si ya lo elegiste.
+
+**Guion: Si dudás de que sea físico**
+
+> Es un producto físico o algo digital?
 
 #### Si deja de contestar
 
@@ -311,21 +407,21 @@ Vale para cualquier paso. Un seguimiento deja de servir cuando la persona siente
 
 - Si todavía no le diste nada útil, primero un recurso o una respuesta a una historia suya.
 - Nunca un "ahí va" seco.
-- El tercero es el que mejor anda según tu documento. Usalo cuando ya hubo charla.
+- El tercero es el que mejor anda según tu documento. Usalo solo si ya le propusiste la llamada.
 
-Nota: Tu documento no pone un tope. Propongo hasta tres, separados por unos días. Después sigue viendo contenido.
+Nota: Uno a los 2 días y otro antes del día 7, porque después Instagram no deja escribirle. El del día 14 va por WhatsApp, solo si ya lo tenés.
 
-**Guion: Si dejó de contestar al principio**
+**Guion: Si contó algo y dejó de contestar**
 
-> Encontré este video que va justo para el punto en el que estás: [LINK]
+> Te dejo este video, que habla de lo que me contaste de [SUS PALABRAS]: [LINK]
 >
-> Lo que cuenta en la primera parte te pasa a vos también?
+> Es eso lo que te está pasando o va por otro lado?
 
 **Guion: Si ya habían charlado, señalando un mensaje suyo**
 
 > Me quedé pensando en esto que me dijiste. Lo pudiste mover o sigue igual?
 
-**Guion: Si se enfrió: nombrar la objeción antes que la persona**
+**Guion: Si se enfrió después de proponerle la llamada**
 
 > Capaz estás pensando que primero tenés que ordenar los números.
 >
@@ -345,7 +441,7 @@ Vende físico y tiene entre USD 2.000 y 5.000. Lo hace: Setter. Estado: Propuest
 
 Entra a la misma llamada. El closer decide en vivo si es OS o Lite.
 
-Nota: El setter nunca nombra Lite ni da precios de OS por chat. El piso de USD 2.000 es una propuesta mía: es lo que cuesta Lite. Por debajo de eso la llamada no tiene qué ofrecer.
+Nota: El setter nunca nombra Lite ni da precios de OS por chat. Lite cuesta USD 2.000: por debajo de eso la llamada no tiene qué ofrecer.
 
 #### Pasa a Manu
 
@@ -375,6 +471,7 @@ El camino nuevo. La persona entra con el plan de 49 o el de 78, prueba su produc
 
 - También va acá quien califica pero rechaza la llamada dos veces.
 - Nunca se la ofrezcas primero a alguien que califica para llamada.
+- Quien arranca de cero con más de USD 3.000 también va a la app, hasta que Manu decida si le damos llamada.
 
 ### 5. Solución y agenda
 
@@ -384,13 +481,13 @@ Un caso igual, un consejo útil y una pregunta. Lo hace: Setter.
 
 Va recién después de que reaccionó a la cuenta. Tres movimientos en orden: alguien que estaba igual, qué harías primero en su caso, y chequear que lo sigue.
 
-Nota: El único caso con suscripción es el de Manu. El de los chicos copiados es real y se cuenta sin decir la marca y sin mezclarlo con suscripciones. Del método se cuenta qué harías, nunca el paso a paso.
+Nota: El único caso con suscripción es el de Manu. El de los chicos copiados es real y se cuenta sin decir la marca y sin mezclarlo con suscripciones. El 40% de margen queda afuera hasta que Manu lo confirme. Del método se cuenta qué harías, nunca el paso a paso.
 
 **Guion: Breakeven**
 
 > Te entiendo, yo estaba igual. Facturaba 60 millones por mes y cada día 1 arrancaba de cero.
 >
-> Armé un sistema para que el que ya compró vuelva solo, lo fui puliendo, y hoy tengo 3.943 suscriptores activos acá en Argentina.
+> En mis marcas la primera venta deja muy poco. La segunda deja mucho más, porque a ese cliente ya no lo tengo que volver a pagar. Hoy tengo más de 4.000 suscriptores activos, acá en Argentina.
 >
 > En tu caso lo primero que miraría es cuántos de los que ya te compraron volvieron. Esa gente ya la pagaste. Ves cómo te podría servir a vos?
 
@@ -398,7 +495,7 @@ Nota: El único caso con suscripción es el de Manu. El de los chicos copiados e
 
 > Te entiendo. Con un tratamiento, cuando la persona mejora deja de comprar, y vos tenés que salir a buscar otra.
 >
-> Yo venía de la compra única y hoy tengo 3.943 suscriptores activos.
+> Yo venía de la compra única y hoy tengo más de 4.000 suscriptores activos.
 >
 > En tu caso lo primero que miraría es qué necesita esa persona después, para mantener el resultado. Ahí está la segunda compra. Ves cómo te podría servir a vos?
 
@@ -414,7 +511,7 @@ Nota: El único caso con suscripción es el de Manu. El de los chicos copiados e
 
 > Me hacés acordar a unos chicos que llegaron igual. Tenían siete competidores pautando lo mismo y les habían copiado la página y los anuncios.
 >
-> Nos metimos en la marca, la relanzamos y quedaron en 40% de margen.
+> Nos metimos en la marca y en los números con ellos, y la relanzamos.
 >
 > En tu caso lo primero que miraría es la oferta, que es lo que te pueden copiar en dos días. Ves cómo te podría servir a vos?
 
@@ -424,7 +521,14 @@ Como un favor, con mejor y peor caso. Lo hace: Setter. Etiquetas: #llamada-propu
 
 Primero el sí, después el día. Siempre dos opciones concretas: nunca se pregunta cuándo puede.
 
+- Si lo mira para más adelante, no se agenda: le mandás un recurso y le preguntás qué tendría que pasar para arrancar.
+- Las llamadas donde esto se descubre al final no cierran.
+
 Nota: Si es una marca más grande o desconfía, antes de proponer mandale el video de cómo funciona y charlalo.
+
+**Guion: Para cuándo lo quiere**
+
+> Esto lo querés resolver ahora o lo estás mirando para más adelante?
 
 **Guion: Propuesta**
 
@@ -458,7 +562,7 @@ Nota: Si no llega al capital de verdad, no se insiste con la llamada: va a la ap
 
 **Guion: Estoy cómodo así**
 
-> Te entiendo. Te pregunto para tener claridad: me dijiste que querías llegar a [OBJETIVO]. Cómo pensás llegar desde donde estás hoy?
+> Te entiendo. Te pregunto para tener claridad: me dijiste que lo que más te cuesta es [SUS PALABRAS]. Cómo pensás resolverlo desde donde estás hoy?
 
 **Guion: Lo consulto con mi pareja o mi socio**
 
@@ -470,11 +574,11 @@ Nota: Si no llega al capital de verdad, no se insiste con la llamada: va a la ap
 >
 > Más allá de la plata, lo que te conté te sirve?
 
-**Guion: Cuánto sale**
+**Guion: Cuánto sale la mentoría**
 
-> Depende de qué necesite tu marca, por eso lo vemos en la llamada. Tirarte un número suelto ahora no te sirve.
+> Por acá no paso ese número, porque cambia según si la marca ya vende o hay que armarla. Te aviso que es bastante más que la app, así no te hago perder tiempo.
 >
-> Te queda mejor el [DÍA] o el [DÍA]?
+> Con eso en mente, querés que lo veamos en una llamada?
 
 **Guion: Lo veo y te escribo**
 
@@ -494,13 +598,109 @@ Nota: Si no llega al capital de verdad, no se insiste con la llamada: va a la ap
 >
 > Vos qué estás buscando resolver?
 
+#### Más objeciones
+
+Las que aparecen en las llamadas de venta. Lo hace: Setter.
+
+Salen del análisis de las llamadas. La regla es la misma: no se discute y se termina en pregunta.
+
+- Si ya pagó otra mentoría, no se habla mal de nadie. Lo que contesta va textual al closer.
+- A quien lo intenta por su cuenta se le contesta con un recurso y se le vuelve a escribir en unos días.
+
+Nota: La garantía de la app es otra cosa: el setter repite lo que dice la página y no agrega condiciones.
+
+**Guion: En Argentina no se suscribe nadie**
+
+> Te entiendo. Hoy tengo más de 4.000 suscriptores activos, acá en Argentina.
+>
+> Qué es lo que más ruido te hace, el débito automático o que tu cliente no se enganche?
+
+**Guion: Mi producto no es para suscripción**
+
+> Puede ser. Cuánto tiempo lo tiene que usar alguien para que le funcione?
+
+**Guion: Si contesta dos o tres meses**
+
+> Entonces cada cliente ya necesita más de una unidad. Eso lo vemos con tu caso en la llamada. Te queda mejor el [DÍA] o el [DÍA]?
+
+**Guion: Se suscriben por el descuento y se dan de baja**
+
+> Pasa cuando lo único que les das es el descuento.
+>
+> A vos hoy cuántos te vuelven a comprar sin que hagas nada?
+
+**Guion: No quiero romper lo que me funciona**
+
+> Haría lo mismo. La suscripción va al lado de la compra única, lo que hoy vendés no se toca.
+>
+> Qué parte te preocupa que se rompa?
+
+**Guion: Ya pagué una mentoría y no me sirvió**
+
+> Me lo dicen seguido. Qué fue lo que te faltó esa vez?
+
+**Guion: Primero junto plata con un producto y después armo la marca**
+
+> Te entiendo. Y ese producto, cuando deja de vender, qué te queda?
+
+**Guion: Primero lo intento por mi cuenta**
+
+> Dale, buenísimo. Por dónde vas a empezar?
+
+**Guion: Mandame el diagnóstico por acá**
+
+> Sin tus números te mandaría algo genérico. Contame qué es lo que más te pesa y te digo qué miraría primero.
+
+**Guion: Cuánta plata necesito además de la app**
+
+> Depende de tu producto. Como referencia, unos 240 dólares en anuncios, más el producto, la tienda y tu cuenta de Claude. Hoy llegás a eso?
+
+**Guion: Vendo solo por Mercado Libre**
+
+> Sirve igual como punto de partida. Querés seguir solo ahí o armar algo tuyo?
+
+**Guion: No entiendo nada de Meta**
+
+> La campaña te la dejan armada los agentes, vos la revisás y la prendés. Sin tu ok no se gasta nada.
+>
+> Qué es lo que más te traba, la parte técnica o poner la plata?
+
+**Guion: Me garantizás resultados? (mentoría)**
+
+> No, y desconfiá del que te lo prometa. Depende del producto, de los números y de lo que hagas vos.
+>
+> Qué necesitarías ver para decidir con tranquilidad?
+
+**Guion: No es el momento**
+
+> Todo bien. Qué tendría que pasar para que sí lo sea?
+
 #### Queda agendada
 
-WhatsApp, mail y fecha. Lo hace: Setter. Etiquetas: #call-agendada.
+Con quién viene, números y WhatsApp. Lo hace: Setter. Etiquetas: #call-agendada.
 
 El setter carga la cita en el calendario de GoHighLevel y completa el campo fecha_call. Recién acá se pide el WhatsApp.
 
+- De a una, después de que eligió el día. Contesta más fácil cuando ya sabe para qué es.
+- Si deciden entre dos, la llamada se agenda con los dos.
+
 Nota: La llamada va entre 2 y 4 días después. Menos no alcanza para que vea los recursos, más y se enfría.
+
+**Guion: Quién decide**
+
+> Listo, [DÍA] a las [HORA]. La marca la manejás vos o hay alguien más que tenga que estar en la llamada?
+
+**Guion: Cuánto factura**
+
+> Así llegamos con tu caso visto: cuánto estás facturando por mes, más o menos?
+
+**Guion: Por dónde vende**
+
+> Y por dónde vendés hoy, tienda propia, Mercado Libre o los dos?
+
+**Guion: WhatsApp**
+
+> Pasame tu WhatsApp y te confirmo todo por ahí.
 
 ### 6. Paso 6: antes de la llamada
 
@@ -518,7 +718,7 @@ Según cuánto contó antes de agendar. Lo hace: Setter.
 - Contó su caso en el chat, con números, y ya vio algún recurso.
 - Viene de la app: el equipo ya tiene sus datos.
 
-Nota: Llamar a quien ya contó todo lo satura. No llamar a quien agendó frío hace que el closer tenga que explicar en lugar de cerrar.
+Nota: Como en el chat ahora se pregunta menos, la mayoría va a pasar por la llamada corta. Llamar a quien ya contó todo lo satura. No llamar a quien agendó frío hace que el closer tenga que explicar en lugar de cerrar.
 
 #### Apenas agenda
 
@@ -562,7 +762,9 @@ Sirve para completar lo que falta y que llegue con ganas de ver los recursos. No
 
 **Guion: 2. Completar los números**
 
-> En el chat me dijiste que [DATO]. Cómo viene eso hoy?
+> En el chat me dijiste que facturás [DATO]. Hace cuánto que venís con la marca, y a cuánto te gustaría llegar?
+>
+> Cada cuánto más o menos necesitan de nuevo lo que vendés?
 >
 > De lo que entra, cuánto te queda después del producto, el envío y la publicidad?
 >
@@ -584,7 +786,7 @@ Sirve para completar lo que falta y que llegue con ganas de ver los recursos. No
 
 **Guion: 4. Consecuencia**
 
-> Si esto sigue como me contás, cómo te ves en 6 meses?
+> Si de acá a seis meses sigue igual, qué hacés: seguís bancándolo o lo cortás?
 
 **Guion: 5. Qué hacemos, en una frase**
 
@@ -783,14 +985,14 @@ Sigue en la app o entra a la app. Lo hace: Closer. Estado: Propuesta. Etiquetas:
 
 Antes quedaba en espera. Ahora tiene dónde seguir: si ya paga la app, el setter la vuelve a acompañar. Si no, se le ofrece.
 
-- Un seguimiento del closer a las 24 h, uno solo.
+- El closer lo sigue por WhatsApp a los 2, 7 y 14 días, siempre con algo útil.
 - Después se vuelve a hablar de la llamada solo si aparece una señal nueva: validó, empezó a vender, juntó el capital.
 
 **Guion: Vuelta después de la llamada**
 
 > [NOMBRE], me contó [CLOSER] que por ahora no era el momento, todo bien.
 >
-> Para no quedarte frenado, podés seguir con la app. A vos que ya vendés te recomiendo el plan completo, de 78 dólares cada 4 semanas: suma la IA que te responde con lo que Manu aplica en sus marcas, y ves qué anuncios están escalando afuera.
+> Para no quedarte frenado, podés seguir con la app. A vos que ya vendés te recomiendo el plan completo, de 78 dólares cada 4 semanas: suma la IA que te responde con lo que aplico en mis marcas, y ves qué anuncios están escalando afuera.
 >
 > Si querés arrancar más liviano está el de 49. Los dos los cancelás cuando quieras. Te paso el link?
 
@@ -828,7 +1030,7 @@ Se le cuentan los dos planes y se le recomienda uno. No hace falta preguntar nad
 
 **Va el de 49**
 
-- Llega justo a los USD 240 de la prueba. La plata le rinde más en anuncios.
+- Llega justo a la plata de la prueba. Gana siempre, aunque también cumpla algo del de 78: le rinde más en anuncios.
 - Arranca de cero y ya eligió el producto. Solo le falta salir a probarlo.
 
 **Va el de 78**
@@ -858,45 +1060,45 @@ Son los únicos precios que el setter da por chat.
 
 Nota: Si no quiere el de 78, se le ofrece el de 49. Al revés no se insiste: el que eligió el de 49 se lleva el de 49. El link va directo a los planes y lleva la palabra, el contacto y qué plan le recomendaste.
 
-**Guion: 1. Ofrecer la app**
+**Guion: 1. Si está por arrancar**
 
-> Por lo que me contás, una llamada hoy no te sirve: estás un paso antes. Lo que te falta es saber si el producto vende, antes de ponerle más plata.
+> Por lo que me contás, te falta saber si el producto vende antes de ponerle más plata.
 >
-> Para eso armamos el Test Builder. Son 13 agentes de IA que te dejan la prueba armada con 3 conceptos, y al cuarto día sabés si vende, si seguís o si no, y por qué.
+> Para eso está la app: 13 agentes de IA te dejan la prueba armada, con la campaña lista para que la prendas vos. Hay un plan de 49 y uno de 78 dólares cada 4 semanas, y los cancelás cuando quieras.
 >
-> Hay un plan de 49 y uno de 78 dólares cada 4 semanas, y los cancelás cuando quieras. Te digo cuál te conviene a vos?
+> A vos te conviene el de [49 o 78], porque [SUS PALABRAS]. Te mando el link?
 
-**Guion: 2A. Recomendar el de 49**
+**Guion: 1. Si ya vende**
 
-> Para vos, el de 49. Me contaste que [SUS PALABRAS], y con ese ya armás la prueba completa. La diferencia te rinde más en anuncios.
+> Por lo que me contás, antes de una llamada te conviene probar anuncios nuevos sin gastar de más.
 >
-> Aparte necesitás tu cuenta de Claude y lo que pongas en anuncios. Si más adelante necesitás el completo, te pasás.
+> Para eso está la app: 13 agentes de IA te dejan la prueba armada, con la campaña lista para que la prendas vos. Hay un plan de 49 y uno de 78 dólares cada 4 semanas, y los cancelás cuando quieras.
 >
-> Te mando el link?
+> A vos te conviene el de 78: me contaste que [SUS PALABRAS], y con ese [LO QUE SE LO RESUELVE]. Te mando el link?
 
-**Guion: 2B. Recomendar el de 78**
+**Guion: 2. Cuando dice que sí**
 
-> Para vos, el de 78. Me contaste que [SUS PALABRAS]. Con ese [LO QUE SE LO RESUELVE], y además armás la prueba completa.
->
-> Aparte necesitás tu cuenta de Claude y lo que pongas en anuncios.
->
-> Te mando el link?
+> Dale. La app se instala en una computadora, Windows o Mac. Tenés una?
 
 **Guion: 3A. Link del de 49**
 
-> Acá lo tenés: https://app.genesisecom.com/lp/vsl3?utm_source=instagram&utm_medium=dm&utm_campaign=setter-49&utm_content=[PALABRA]&utm_term=[ID DE CONTACTO]#oferta
+> Acá lo tenés: https://app.genesisecom.com/lp/vsl3?t=2&utm_source=instagram&utm_medium=dm&utm_campaign=setter-49&utm_content=[PALABRA]&utm_term=[ID DE CONTACTO]#oferta
 >
-> Te abre en los planes, dejá marcado el primero, el de 49. Lo podés pagar del celular, pero la app se instala en una computadora. Te llega un mail para seguir desde ahí. Si algo te traba me escribís por acá.
+> Te abre en los planes, dejá marcado el primero, el de 49. Aparte necesitás tu cuenta de Claude y lo que pongas en anuncios.
+>
+> Te llega un mail para seguir desde ahí. Si algo te traba me escribís por acá.
 
 **Guion: 3B. Link del de 78**
 
-> Acá lo tenés: https://app.genesisecom.com/lp/vsl3?utm_source=instagram&utm_medium=dm&utm_campaign=setter-78&utm_content=[PALABRA]&utm_term=[ID DE CONTACTO]#oferta
+> Acá lo tenés: https://app.genesisecom.com/lp/vsl3?t=2&utm_source=instagram&utm_medium=dm&utm_campaign=setter-78&utm_content=[PALABRA]&utm_term=[ID DE CONTACTO]#oferta
 >
-> Ojo que te abre con el de 49 marcado: tocá Plan completo antes de pagar. Lo podés pagar del celular, pero la app se instala en una computadora. Te llega un mail para seguir desde ahí. Si algo te traba me escribís por acá.
+> Ojo que te abre con el de 49 marcado: tocá Plan completo antes de pagar. Aparte necesitás tu cuenta de Claude y lo que pongas en anuncios.
+>
+> Te llega un mail para seguir desde ahí. Si algo te traba me escribís por acá.
 
 **Guion: Si le parece caro el de 78**
 
-> Arrancá con el de 49 y listo. Tenés las clases y los 13 agentes, que es lo que necesitás para probar. Si después te hace falta lo otro, te pasás.
+> Arrancá con el de 49 y listo. Tenés las 21 clases, los 13 agentes y los contactos, que es lo que necesitás para probar. Si después te hace falta lo otro, te pasás.
 >
 > Te mando el link?
 
@@ -918,7 +1120,9 @@ Video de Manu y los dos planes. Lo hace: Plataforma. Estado: Ya existe.
 
 Muestra el video, los dos planes y el botón de pago. Guarda de dónde vino la persona y lo pasa a la compra.
 
-- /lp/vsl3: la vigente, con el video de Manu cargado. Es la que manda el setter. Siempre abre con el plan de 49 marcado.
+- /lp/vsl3?t=2: la vigente, con el video de Manu cargado. Es la que manda el setter. Siempre abre con el plan de 49 marcado.
+- Es para marcas de producto físico, sobre todo consumibles. Para digital o servicios, no.
+- Los resultados que muestra son de alumnos con mentoría y la página aclara que no son típicos. No se usan por chat como resultados de la app.
 - /lp/vsl y /lp/vsl2: abren, pero el lugar del video está vacío.
 - /lp/producto y /lp/digital: ya no existen, mandan al login del campus.
 
@@ -930,9 +1134,10 @@ USD 49 o USD 78 cada 4 semanas. Lo hace: Plataforma. Estado: Ya existe. Etiqueta
 
 La compra, las renovaciones, los pagos rechazados y las bajas quedan registradas solas en la plataforma. La etiqueta #lt-compro en ManyChat la pone el setter a mano.
 
-- Para arrancar, USD 49: Fast Roadmap (21 clases), Test Builder (13 agentes), contactos del rubro y calculadora de CPA.
-- Plan completo, USD 78: suma Genesis AI, Ad Radar (15 búsquedas por día) y Funnel Hacking.
-- Los dos: garantía de $5.000.000 en 45 días, se cancela cuando quiera.
+- Para arrancar, USD 49: Fast Roadmap (21 clases), Test Builder (13 agentes de IA) y contactos para fabricar y registrar la marca.
+- Plan completo, USD 78: suma Genesis AI, Ad Radar (24 anuncios por búsqueda y 15 búsquedas por día) y Funnel Hacking.
+- Los dos: garantía de $5.000.000 de pesos en 45 días o se devuelve lo que pagó. Se cancela cuando quiera, desde la cuenta de Whop.
+- Aparte, siempre: cuenta de Claude, producto, tienda, herramientas y anuncios.
 
 Nota: El pago guarda el mail, pero no el teléfono. Sin WhatsApp, el setter no puede escribirle a quien compró desde un anuncio.
 
@@ -1000,7 +1205,9 @@ El admin ya marca estas alertas por persona. El setter las revisa una vez por d�
 - Le rechazaron el pago.
 - Lleva 10 días sin entrar.
 
-**Guion: No la instaló**
+Nota: El setter se presenta solo por WhatsApp. Si escribe por el mismo Instagram, la charla ya venía de antes: va sin el "soy".
+
+**Guion: No la instaló, por WhatsApp**
 
 > Hola [NOMBRE], soy [SETTER], de Genesis. Vi que todavía no abriste la app. Qué te frenó, la instalación o el tiempo?
 >
@@ -1022,7 +1229,7 @@ Producto validado, oferta con CPA. Lo hace: Setter.
 >
 > Lo próximo es la oferta. Ahí sale cuánto podés pagar por venta sin perder plata.
 
-**Guion: Ver si ya vende**
+**Guion: Ver si ya vende, solo si compró desde un anuncio**
 
 > Una pregunta para ayudarte mejor: esto lo arrancás de cero o ya venías vendiendo algo?
 
@@ -1064,7 +1271,7 @@ Nota: Si compra el de 78 sin cancelar el de 49, paga los dos: USD 127. El setter
 
 **Guion: Hacer el cambio sin pagar doble**
 
-> Entrá acá y elegí Plan completo, con el mismo mail: https://app.genesisecom.com/lp/vsl3?utm_source=instagram&utm_medium=dm&utm_campaign=setter-78&utm_content=[PALABRA]&utm_term=[ID DE CONTACTO]#oferta
+> Entrá acá y elegí Plan completo, con el mismo mail: https://app.genesisecom.com/lp/vsl3?t=2&utm_source=instagram&utm_medium=dm&utm_campaign=setter-78&utm_content=[PALABRA]&utm_term=[ID DE CONTACTO]#oferta
 >
 > Apenas te confirme, entrá a tu cuenta de Whop y cancelá el de 49, así no te cobran los dos. Avisame cuando esté y lo reviso.
 
@@ -1099,6 +1306,7 @@ Nota: Las condiciones escritas de la garantía todavía no están. Hasta que est
 - #entrada-bio: Escribió SUSCRIPCIONES
 - #entrada-yt: Llegó con un código YT-
 - #entrada-anuncio: Escribió por un anuncio de la app
+- #entrada-seguidor: Contestó la bienvenida a nuevos seguidores
 
 **La pone ManyChat durante la charla**
 
@@ -1138,11 +1346,14 @@ Nota: Las condiciones escritas de la garantía todavía no están. Hasta que est
 
 ## Campos que se guardan de cada persona
 
-- entry_channel: ig_reel, ig_historia, ig_bio, youtube o anuncio (ManyChat)
+- entry_channel: ig_reel, ig_historia, ig_bio, ig_seguidor, youtube o anuncio (ManyChat)
 - entry_content_id: Qué reel o video: yt-herbora, reel-oferta (ManyChat)
 - entry_keyword: La palabra que escribió (ManyChat)
 - vende_hoy: Sí o no (Setter)
 - perfil: Breakeven, tratamiento, importador o arranca (Setter)
+- ya_probo: Si arranca: ya probó vender o es lo primero (Setter)
+- para_cuando: Ahora o más adelante (Setter)
+- decide: La persona sola o con alguien más (Setter)
 - antiguedad: Hace cuánto vende (Setter)
 - canal_venta: Tienda propia, Mercado Libre o los dos (Setter)
 - facturacion: Cuánto factura hoy por mes (Setter)
