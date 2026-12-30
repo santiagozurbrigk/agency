@@ -96,7 +96,7 @@ td{padding:13px 14px 13px 0;border-bottom:1px solid var(--line);vertical-align:t
 <aside id="pn" aria-label="Detalle"><div class="hd"><small id="pp"></small><h2 id="pt"></h2><div class="meta" id="pm"></div></div><button id="px" aria-label="Cerrar">×</button><div id="pb" class="d"></div><div id="pf"><button class="btn" id="pv">Anterior</button><button class="btn" id="nx">Siguiente</button></div></aside>
 <script>
 {
-const LINK='https://app.genesisecom.com/lp/producto?utm_source=instagram&utm_medium=dm&utm_campaign=setter&utm_content=[PALABRA]&utm_term=[ID DE CONTACTO]';
+const LINK='https://app.genesisecom.com/lp/vsl3?utm_source=instagram&utm_medium=dm&utm_campaign=setter&utm_content=[PALABRA]&utm_term=[ID DE CONTACTO]';
 
 /* Cada etapa: id, título, columna, fila, tarjetas. Cada tarjeta: id, título, bajada, quién, estado, etiquetas, detalle. */
 const F=[
@@ -222,9 +222,9 @@ const F=[
  {id:'d-fin',t:'No cerró y no sirve',s:'Se archiva con el motivo',w:'closer',g:['no-cerro-definitivo'],d:{que:'Queda el motivo anotado. No se le escribe más.'}}]},
 
 {id:'ads',n:'Anuncios',t:'A. Anuncios de la app',c:2,r:1,app:1,nd:[
- {id:'a-ads',t:'10 anuncios de Manu',s:'Cada uno va a la landing que repite su mensaje',w:'sis',d:{
+ {id:'a-ads',t:'10 anuncios de Manu',s:'Llevan a la landing de la app',w:'sis',d:{
   que:'Es la entrada paga. No pasa por ManyChat: la persona va del anuncio a la landing y compra sola.',
-  li:['Anuncios 2, 3 y 6 van a la landing con video.','Anuncios 1, 5 y 8 van a la landing del dolor.','Anuncios 4, 7, 9 y 10 van a la de venta directa.']}},
+  re:'El plan original mandaba siete de los diez a /lp/digital y /lp/producto, que ya no existen. Revisá en Meta que todos apunten a /lp/vsl3: si no, la persona cae en el login.'}},
  {id:'a-dm',t:'Comentarios y mensajes del anuncio',s:'Los contesta el setter',w:'setter',st:'prop',g:['entrada-anuncio'],d:{
   que:'Quien pregunta en un anuncio está a un paso de comprar. Se contesta la duda y se manda el link, sin pasar por la calificación larga.',
   re:'Si cuenta que ya vende y tiene capital, se lo pasa a la etapa 3.'}}]},
@@ -236,11 +236,11 @@ const F=[
    ['Mandar el link','Acá lo tenés: '+LINK+'\n\nUn detalle: lo podés pagar del celular, pero la app se instala en una computadora. Te llega un mail para seguir desde ahí. Si algo te traba me escribís por acá.'],
    ['Si no compró en 24 h, uno solo','Pudiste verlo? Si te quedó alguna duda tirámela y la vemos.']],
   re:'El final del link lleva la palabra y el ID de contacto de ManyChat. Así, cuando compra, en el admin se ve que vino del chat y de qué video.'}},
- {id:'p-land',t:'Landing',s:'Video, dolor o venta directa',w:'sis',st:'ok',d:{
-  que:'Las landings están publicadas y miden visita, llegada a la oferta y clic en comprar. Desde el chat se manda la de venta directa, porque la persona ya sabe de qué se trata.',
-  li:['/lp/vsl, /lp/vsl2 y /lp/vsl3: video.','/lp/digital: el dolor.','/lp/producto: venta directa.']}},
+ {id:'p-land',t:'Landing',s:'Video de Manu y los dos planes',w:'sis',st:'ok',d:{
+  que:'Muestra el video, los dos planes y el botón de pago. Guarda de dónde vino la persona y lo pasa a la compra.',
+  li:['/lp/vsl3: la vigente, con el video de Manu cargado. Es la que manda el setter.','/lp/vsl y /lp/vsl2: abren, pero el lugar del video está vacío.','/lp/producto y /lp/digital: ya no existen, mandan al login del campus.'],re:'Los dos videos editados el 29/12 ofrecen solo el plan de 78 y dicen que el precio dura 48 horas. La página ofrece 49 y 78 y no pone límite. Hay que emparejarlos.'}},
  {id:'p-pago',t:'Pago en Whop',s:'USD 49 o USD 78 cada 4 semanas',w:'sis',st:'ok',g:['lt-compro'],d:{
-  li:['Base, USD 49: Fast Roadmap, 13 agentes, calculadora, tracker, plantillas y contactos.','Completo, USD 78: suma Genesis AI, buscador de anuncios de otros países y Funnel Hacking.','Garantía de 45 días.'],
+  li:['Para arrancar, USD 49: Fast Roadmap (21 clases), Test Builder (13 agentes), contactos del rubro y calculadora de CPA.','Plan completo, USD 78: suma Genesis AI, Ad Radar (15 búsquedas por día) y Funnel Hacking.','Los dos: garantía de $5.000.000 en 45 días, se cancela cuando quiera.'],
   que:'La compra, las renovaciones, los pagos rechazados y las bajas quedan registradas solas en la plataforma. La etiqueta #lt-compro en ManyChat la pone el setter a mano.',
   re:'El pago guarda el mail, pero no el teléfono. Sin WhatsApp, el setter no puede escribirle a quien compró desde un anuncio.'}},
  {id:'p-extra',t:'Extras al comprar',s:'Swipe, plan completo, revisión, clase, baúl',w:'sis',st:'falta',d:{
@@ -332,12 +332,14 @@ const PD=[
  ['ManyChat no le avisa a la plataforma','Llegaron solo dos avisos, el 21/11, y se rechazaron por venir sin el header X-Genesis-Secret. El orgánico figura en cero.'],
  ['No tenemos el teléfono de quien compra','El registro de la compra guarda solo el mail. Sumá una pregunta en el checkout de Whop o en la página donde crea la contraseña.'],
  ['El setter no ve a los compradores','Las alertas y las fichas del admin las ve solo quien tiene acceso total. Hace falta una vista para el setter o que alguien le pase la lista cada mañana.'],
+ ['Revisar a dónde llevan los anuncios de la app','/lp/digital y /lp/producto ya no existen y mandan al login. Todos tienen que ir a /lp/vsl3.'],
  ['Las llamadas no tienen resultado cargado','31 agendadas en diciembre, 0 con asistencia.']]],
 ['Lo decidís vos','Puse una propuesta en el mapa para que no quede vacío.',[
  ['Desde qué capital se da una llamada','Propongo USD 2.000, lo que cuesta Lite. Más bajo llena la agenda, más alto manda más gente a la app.'],
  ['Quién acompaña a los compradores','Propongo que sea el mismo setter mientras haya pocos. Con volumen, otra persona.'],
  ['Si el closer entra a ManyChat','Define quién pone las etiquetas de después de la llamada.'],
  ['Si se descuenta lo pagado en la app al entrar a OS','Ayuda a cerrar y cuesta poco.'],
+ ['Si el precio de 78 dura 48 horas o no','Los dos videos editados el 29/12 lo dicen, la página no. Tampoco nombran el plan de 49, que es el que ofrece el setter.'],
  ['Las condiciones escritas de la garantía','Los anuncios prometen devolver la plata a los 45 días y no dicen con qué requisitos.'],
  ['Si la app también se ofrece a la gente de la clase que no califica','En la del 15/12 fueron 139 de 207 registros. Sería el mismo camino B, C y D.']]],
 ['Se arma después','Mejora los números, pero no hace falta para arrancar.',[
