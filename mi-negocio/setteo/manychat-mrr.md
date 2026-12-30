@@ -1,6 +1,6 @@
 Sos mi asistente para armar un flujo en ManyChat. Usá el navegador de mi computadora, donde ya tengo la sesión abierta. La cuenta de Instagram es @manudomzz.
 
-Vas a crear un solo flujo nuevo, con el nombre "MRR". Dejalo completo en borrador para que yo lo retoque ahí mismo.
+Vas a crear un solo flujo nuevo, con el nombre "BIO - MRR". Es lo único que hay que configurar: no armes ni cambies nada más. Dejalo completo en borrador para que yo lo retoque ahí mismo.
 
 REGLAS
 - Antes de crearlo, fijate si ya hay un flujo o una palabra clave con MRR, MMR o SUSCRIPCIONES. Si hay, mostrámelo y esperá mi OK.
@@ -17,22 +17,20 @@ REGLAS
 
 ANTES DEL FLUJO
 Creá solo lo que falte, con el nombre exacto y sin #.
-- Etiquetas: entrada-bio, entrada-historia, recurso-enviado, respondio-calificacion.
+- Etiquetas: entrada-bio, recurso-enviado, respondio-calificacion.
 - Campos de contacto, tipo texto: entry_channel, entry_keyword, situacion, tuvo_ventas, ya_probo, dolor, recompra.
 
 EL FLUJO
-La bio dice: DM "MRR" para el paso a paso. También llega gente que manda la palabra respondiendo una historia. Hoy quien la escribe no recibe nada automático. Primero contesta tres preguntas y recién ahí recibe el recurso, según lo que contó.
-- Dos entradas al mismo flujo, con la misma lista de palabras:
-  - Mensaje directo, regla "Message is": etiqueta entrada-bio, entry_channel = ig_bio.
-  - Respuesta a una historia: etiqueta entrada-historia, entry_channel = ig_historia.
-  Si en un solo flujo no se puede distinguir por dónde entró, armá una automatización corta por entrada que ponga eso y después mande a las preguntas.
+La bio dice: DM "MRR" para el paso a paso. Hoy quien la escribe no recibe nada automático. Primero contesta tres preguntas y recién ahí recibe el recurso, según lo que contó.
+- Disparador: mensaje directo, regla "Message is".
+- Al entrar: etiqueta entrada-bio, entry_channel = ig_bio.
 - Palabras, cargalas separadas:
   - Bien escrita: MRR, MRR!, MRR., "MRR"
   - Con error: MMR, MMR!, MMR., "MMR", MR, RMR, MRRR, MMRR, MMMR, NRR, MRE, MRT, M R R, M M R, M.R.R, M.M.R
   - Con algo adelante o atrás: hola MRR, hola MMR, buenas MRR, buenas MMR, DM MRR, DM MMR, quiero MRR, quiero MMR, MRR porfa, MMR porfa
   - La palabra anterior: SUSCRIPCIONES, SUSCRIPCION, SUSCRIPCIÓN
 - No uses "Message contains": Manu habla de MRR con clientes y el flujo saltaría en medio de esas charlas. Si no entran todas las palabras en una regla, sumá otra regla igual.
-- En las dos entradas guardá entry_keyword = MRR, la haya escrito como la haya escrito. Si la persona ya tenía entry_keyword = MRR, no arranques de nuevo: puede haber escrito MMR y después corregirse.
+- Guardá entry_keyword = MRR, la haya escrito como la haya escrito. Si la persona ya tenía entry_keyword = MRR, no arranques de nuevo: puede haber escrito MMR y después corregirse.
 - Los textos van así, en minúscula, sin tildes y sin corregir. Cada renglón separado por una línea en blanco es un mensaje aparte, con 2 o 3 segundos entre uno y otro. Los botones van en el último.
 
 Pregunta 1. Botones: Ya tengo mi ecom (situacion = marca, sigue en 2A), Estoy testeando (situacion = testeando, sigue en 2B) y Estoy de 0 (situacion = cero, sigue en 2C). Si escribe en vez de tocar un botón, poné respondio-calificacion y frená el flujo: sigue una persona.
@@ -141,5 +139,5 @@ CUANDO TERMINES
 Mostrame el flujo entero, camino por camino. Con mi OK lo publicás y yo lo pruebo desde otra cuenta, que nunca haya escrito MRR:
 1. Escribo MRR y toco Ya tengo mi ecom.
 2. Desde otra cuenta escribo MMR y toco Estoy de 0.
-3. Desde otra más respondo una historia con MMR y toco Estoy testeando.
-Si no tengo tantas cuentas, después de cada prueba sacale a la mía las etiquetas entrada-bio, entrada-historia, recurso-enviado y respondio-calificacion, y vaciale los campos del flujo. Solo a la cuenta que yo te diga.
+3. Desde otra más escribo hola MMR y toco Estoy testeando.
+Si no tengo tantas cuentas, después de cada prueba sacale a la mía las etiquetas entrada-bio, recurso-enviado y respondio-calificacion, y vaciale los campos del flujo. Solo a la cuenta que yo te diga.
