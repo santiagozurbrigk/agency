@@ -27,85 +27,113 @@ Lo usan los cambios 3, 5 y 6. El 2 tiene sus propias preguntas y el 4 queda con 
 - Arranco de cero: guarda situacion = cero.
 Los tres ponen respondio-calificacion y no mandan nada más: sigue una persona. Si contesta escribiendo en vez de tocar, también tiene que quedar con respondio-calificacion. Si ese bloque no lo permite, decime qué opciones hay.
 
-CAMBIO 2. BIO, ES LO URGENTE
-La bio dice: DM "MRR" para el paso a paso. Hoy quien lo escribe no recibe nada. Primero contesta tres preguntas y recién ahí recibe el recurso, según lo que contó.
-- Disparador: mensaje directo, regla "Message is". Cargá todas estas, separadas:
+CAMBIO 2. MRR, ES LO URGENTE
+La bio dice: DM "MRR" para el paso a paso. También llega gente que manda la palabra respondiendo una historia. Hoy quien la escribe no recibe nada automático. Primero contesta tres preguntas y recién ahí recibe el recurso, según lo que contó.
+- Dos entradas al mismo flujo, con la misma lista de palabras:
+  - Mensaje directo, regla "Message is": etiqueta entrada-bio, entry_channel = ig_bio.
+  - Respuesta a una historia: etiqueta entrada-historia, entry_channel = ig_historia.
+  Si en un solo flujo no se puede distinguir por dónde entró, armá una automatización corta por entrada que ponga eso y después mande a las preguntas.
+- Palabras, cargalas separadas:
   - Bien escrita: MRR, MRR!, MRR., "MRR"
   - Con error: MMR, MMR!, MMR., "MMR", MR, RMR, MRRR, MMRR, MMMR, NRR, MRE, MRT, M R R, M M R, M.R.R, M.M.R
   - Con algo adelante o atrás: hola MRR, hola MMR, buenas MRR, buenas MMR, DM MRR, DM MMR, quiero MRR, quiero MMR, MRR porfa, MMR porfa
   - La palabra anterior: SUSCRIPCIONES, SUSCRIPCION, SUSCRIPCIÓN
-- No uses "Message contains": Manu habla de MRR con clientes y el flujo saltaría en medio de esas charlas. Si no entran todas las palabras en una regla, sumá otra regla igual en el mismo flujo.
-- Si la persona ya tiene la etiqueta entrada-bio, no arranques de nuevo: puede haber escrito MMR y después corregirse.
-- Al entrar: etiqueta entrada-bio, entry_channel = ig_bio, entry_keyword = MRR, la haya escrito como la haya escrito.
+- No uses "Message contains": Manu habla de MRR con clientes y el flujo saltaría en medio de esas charlas. Si no entran todas las palabras en una regla, sumá otra regla igual.
+- En las dos entradas guardá entry_keyword = MRR, la haya escrito como la haya escrito. Si la persona ya tenía entry_keyword = MRR, no arranques de nuevo: puede haber escrito MMR y después corregirse.
+- Los textos van así, en minúscula, sin tildes y sin corregir. Cada renglón separado por una línea en blanco es un mensaje aparte, con 2 o 3 segundos entre uno y otro. Los botones van en el último.
 
-Pregunta 1. Botones: Ya tengo mi ecom (situacion = marca, sigue en 2A), Estoy testeando (situacion = testeando, sigue en 2B) y Estoy de 0 (situacion = cero, sigue en 2C). El texto va así, en minúscula y sin corregir. Si escribe en vez de tocar un botón, poné respondio-calificacion y frená el flujo: sigue una persona.
+Pregunta 1. Botones: Ya tengo mi ecom (situacion = marca, sigue en 2A), Estoy testeando (situacion = testeando, sigue en 2B) y Estoy de 0 (situacion = cero, sigue en 2C). Si escribe en vez de tocar un botón, poné respondio-calificacion y frená el flujo: sigue una persona.
 como andass? ya te paso el paso a paso, te hago 3 preguntas rapidas asi te mando el que te sirve
 
 vos ya tenes tu ecom o estas de 0??
 
 Pregunta 2A. Botones: No me queda margen, No vuelven a comprar, Vender más. También tiene que aceptar que escriba. Guardá la respuesta en dolor y seguí en 3A.
-Buenísimo. Y hoy qué es lo que más te está costando con la marca? Tocá una o contame con tus palabras.
+buenisimo
+
+y hoy que es lo que mas te esta costando con la marca?
 
 Pregunta 3A. Botones: Se vuelve a comprar (recompra = si) y Una sola compra (recompra = no).
-Última. Sin que me digas qué vendés: es algo que se termina y te vuelven a comprar, o es de una sola compra?
+entiendo
+
+ultima, sin que me digas que vendes: es algo que se termina y te vuelven a comprar, o es de una sola compra?
 
 Pregunta 2B. Botones: Ya tuve ventas (tuvo_ventas = si) y Todavía nada (tuvo_ventas = no). Los dos siguen en 3B.
-Dale. Y cómo te viene yendo con lo que testeás: ya tuviste ventas o todavía nada?
+dale
+
+y como te viene yendo con lo que testeas? ya tuviste ventas o todavia nada
 
 Pregunta 3B. Botones: La oferta, Los anuncios y El producto. También tiene que aceptar que escriba. Guardá la respuesta en dolor.
-Última. Qué es lo que más te está trabando? Tocá una o contame con tus palabras.
+okey
+
+y que es lo que mas te esta trabando?
 
 Pregunta 2C. Botones: Ya probé (ya_probo = si) y Sería lo primero (ya_probo = no). Los dos siguen en 3C.
-Dale. Y ya probaste vender algo o esto sería lo primero?
+entiendo
 
-Pregunta 3C. Botones: No sé qué vender y Perder la plata. Guardá la respuesta en dolor.
-Última. Qué es lo que más te frena, no saber qué vender o perder la plata?
+ya probaste vender algo o seria lo primero?
+
+Pregunta 3C. Botones: No sé qué vender, Perder la plata y Que no me funcione. También tiene que aceptar que escriba. Guardá la respuesta en dolor.
+okey
+
+y que es lo que te frena para arrancar?
 
 Entregas. Sale una sola:
 
 Si ya vende:
 
 E1. recompra = si, y dolor es No me queda margen o algo que escribió:
-Listo, este es el que te sirve: pasar tu marca a suscripción en 4 semanas, con lo que ya tenés: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+listo, este es el que te sirve: como pasar tu marca a suscripcion en 4 semanas con lo que ya tenes
 
-Tocá Recorrido y mirá primero el paso 2. Ahí se arma la oferta, que es de donde sale lo que te queda.
+https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
 
-Se ve mejor en la compu. Querés que te diga cómo lo haría en tu caso?
+toca Recorrido y mira primero el paso 2, ahi se arma la oferta, que es de donde sale lo que te queda
+
+se ve mejor en la compu. queres que te diga como lo haria en tu caso?
 
 E2. recompra = si, y dolor es No vuelven a comprar:
-Listo, este es el que te sirve: pasar tu marca a suscripción en 4 semanas, con lo que ya tenés: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+listo, este es el que te sirve: como pasar tu marca a suscripcion en 4 semanas con lo que ya tenes
 
-Tocá Recorrido y mirá primero el paso 6. Es qué hacer con alguien desde el día que te compra, para que vuelva.
+https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
 
-Se ve mejor en la compu. Querés que te diga cómo lo haría en tu caso?
+toca Recorrido y mira primero el paso 6, es que hacer con alguien desde el dia que te compra para que vuelva
+
+se ve mejor en la compu. queres que te diga como lo haria en tu caso?
 
 E3. recompra = si, y dolor es Vender más:
-Listo, este es el que te sirve: pasar tu marca a suscripción en 4 semanas, con lo que ya tenés: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+listo, este es el que te sirve: como pasar tu marca a suscripcion en 4 semanas con lo que ya tenes
 
-Tocá Recorrido y mirá primero el paso 3. Es venderle a los que ya te compraron, que es lo más barato que hay.
+https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
 
-Se ve mejor en la compu. Querés que te diga cómo lo haría en tu caso?
+toca Recorrido y mira primero el paso 3, es venderle a los que ya te compraron, que es lo mas barato que hay
+
+se ve mejor en la compu. queres que te diga como lo haria en tu caso?
 
 E4. recompra = no:
-El paso a paso es para productos que se vuelven a comprar. Te lo dejo igual, así ves cómo funciona: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+el paso a paso es para productos que se vuelven a comprar, te lo dejo igual asi ves como funciona
 
-Querés seguir con lo que vendés o sumar algo que te vuelvan a comprar todos los meses?
+https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+
+queres seguir con lo que vendes o sumar algo que te vuelvan a comprar todos los meses?
 
 Si está testeando, cualquiera sea la respuesta:
 
 E5.
-Antes de ponerle más plata, pasá tu producto por esto. Son las 7 preguntas que me hago antes de testear uno: https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR
+antes de ponerle mas plata pasa tu producto por esto, son las 7 preguntas que me hago yo antes de testear uno
 
-Muchas veces el problema no es el anuncio, es el producto. En cuál te dio que no?
+https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR
+
+muchas veces el problema no es el anuncio, es el producto. en cual te dio que no?
 
 Si arranca de cero, cualquiera sea la respuesta:
 
 E6.
-Lo de la suscripción viene después. Primero hay que elegir un producto que la gente vuelva a comprar.
+te entiendo, nos pasa a todos
 
-Para eso te sirve esto, son las 7 preguntas que me hago antes de testear uno: https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR
+lo de la suscripcion viene despues, primero va el producto. son las 7 preguntas que me hago yo antes de testear uno
 
-Ya tenés alguno en mente para pasarlo por ahí?
+https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR
+
+ya tenes alguno en mente?
 
 - Con la entrega: etiquetas recurso-enviado y respondio-calificacion. Después no se manda nada más: sigue una persona.
 - No pongas respondio-calificacion antes, porque el setter escribiría mientras el flujo sigue preguntando.
@@ -146,6 +174,7 @@ Hola [NOMBRE], cómo andás? Vi que pediste [RECURSO].
 Tengo varias cosas según tu caso, así que contame en qué punto estás y te mando lo que más te sirva: ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
 CAMBIO 6. HISTORIAS Y YOUTUBE
+Si la palabra de la historia es MRR o una variante, no va por acá: usa el flujo del cambio 2.
 Si ya hay flujos, completalos. Si no, creá uno para cada uno.
 - Historias: disparador de respuesta a historia con la palabra que yo te diga. Etiqueta entrada-historia, entry_channel = ig_historia. Mensaje:
 Hola [NOMBRE], cómo andás? Vi que respondiste la historia.

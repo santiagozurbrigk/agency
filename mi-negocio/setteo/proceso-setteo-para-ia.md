@@ -73,13 +73,13 @@ Nota: La respuesta del reel tiene que salir por ManyChat. Si sale por Zernio, la
 
 Responde la historia con la palabra. Lo hace: ManyChat, solo. Etiquetas: #entrada-historia.
 
-Usa el disparador de respuesta a historias de ManyChat, separado del de reels, para que el canal quede bien registrado.
+Usa el disparador de respuesta a historias de ManyChat, separado del de reels, para que el canal quede bien registrado. Si la palabra es MRR o una variante, va a las mismas tres preguntas que la bio.
 
 #### Bio
 
 Escribe MRR, MMR o parecido. Lo hace: ManyChat, solo. Etiquetas: #entrada-bio.
 
-La bio dice: DM "MRR" para el paso a paso. Antes de mandarlo, ManyChat hace tres preguntas para elegir qué le sirve. La palabra MRR vive solo en la bio. Si la usás también en un reel o una historia, la bio deja de medirse.
+La bio dice: DM "MRR" para el paso a paso. Antes de mandarlo, ManyChat hace tres preguntas para elegir qué le sirve. También llega gente que la manda respondiendo una historia: hace el mismo recorrido, pero con #entrada-historia, así se mide aparte.
 
 - Los errores de tipeo también entran: MMR, MR, MRRR, NRR, M R R y con saludo adelante. En la práctica MMR se escribe casi tanto como MRR.
 - En entry_keyword se guarda siempre MRR, la escriban como la escriban.
@@ -167,7 +167,7 @@ Nota: En el playbook, la mayoría se queda en el primer botón. Este texto cambi
 >
 > Hoy ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
-#### Bio: pregunta antes de mandar
+#### MRR: pregunta antes de mandar
 
 Tres preguntas y recibe lo que le sirve. Lo hace: ManyChat, solo. Estado: Falta armar. Etiquetas: #recurso-enviado, #respondio-calificacion.
 
@@ -181,7 +181,7 @@ Quien escribe MRR contesta tres preguntas cortas y recién ahí recibe el recurs
 - Qué le cuesta: No me queda margen / No vuelven a comprar / Vender más. También puede escribirlo.
 - Recompra: Se vuelve a comprar / Una sola compra.
 - Si ya probó: Ya probé / Sería lo primero.
-- Qué lo frena: No sé qué vender / Perder la plata.
+- Qué lo frena: No sé qué vender / Perder la plata / Que no me funcione. También puede escribirlo.
 
 **Qué hace el setter después**
 
@@ -199,71 +199,95 @@ Nota: #respondio-calificacion va al final, junto con el recurso. Si se pone ante
 
 **Guion: 2. Si ya vende: qué le cuesta**
 
-> Buenísimo. Y hoy qué es lo que más te está costando con la marca? Tocá una o contame con tus palabras.
+> buenisimo
+>
+> y hoy que es lo que mas te esta costando con la marca?
 
 **Guion: 3. Si ya vende: recompra**
 
-> Última. Sin que me digas qué vendés: es algo que se termina y te vuelven a comprar, o es de una sola compra?
+> entiendo
+>
+> ultima, sin que me digas que vendes: es algo que se termina y te vuelven a comprar, o es de una sola compra?
 
 **Guion: Entrega: no le queda margen, o escribió otra cosa**
 
-> Listo, este es el que te sirve: pasar tu marca a suscripción en 4 semanas, con lo que ya tenés: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+> listo, este es el que te sirve: como pasar tu marca a suscripcion en 4 semanas con lo que ya tenes
 >
-> Tocá Recorrido y mirá primero el paso 2. Ahí se arma la oferta, que es de donde sale lo que te queda.
+> https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
 >
-> Se ve mejor en la compu. Querés que te diga cómo lo haría en tu caso?
+> toca Recorrido y mira primero el paso 2, ahi se arma la oferta, que es de donde sale lo que te queda
+>
+> se ve mejor en la compu. queres que te diga como lo haria en tu caso?
 
 **Guion: Entrega: no le vuelven a comprar**
 
-> Listo, este es el que te sirve: pasar tu marca a suscripción en 4 semanas, con lo que ya tenés: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+> listo, este es el que te sirve: como pasar tu marca a suscripcion en 4 semanas con lo que ya tenes
 >
-> Tocá Recorrido y mirá primero el paso 6. Es qué hacer con alguien desde el día que te compra, para que vuelva.
+> https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
 >
-> Se ve mejor en la compu. Querés que te diga cómo lo haría en tu caso?
+> toca Recorrido y mira primero el paso 6, es que hacer con alguien desde el dia que te compra para que vuelva
+>
+> se ve mejor en la compu. queres que te diga como lo haria en tu caso?
 
 **Guion: Entrega: quiere vender más**
 
-> Listo, este es el que te sirve: pasar tu marca a suscripción en 4 semanas, con lo que ya tenés: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+> listo, este es el que te sirve: como pasar tu marca a suscripcion en 4 semanas con lo que ya tenes
 >
-> Tocá Recorrido y mirá primero el paso 3. Es venderle a los que ya te compraron, que es lo más barato que hay.
+> https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
 >
-> Se ve mejor en la compu. Querés que te diga cómo lo haría en tu caso?
+> toca Recorrido y mira primero el paso 3, es venderle a los que ya te compraron, que es lo mas barato que hay
+>
+> se ve mejor en la compu. queres que te diga como lo haria en tu caso?
 
 **Guion: Entrega: es de una sola compra**
 
-> El paso a paso es para productos que se vuelven a comprar. Te lo dejo igual, así ves cómo funciona: https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+> el paso a paso es para productos que se vuelven a comprar, te lo dejo igual asi ves como funciona
 >
-> Querés seguir con lo que vendés o sumar algo que te vuelvan a comprar todos los meses?
+> https://claude.ai/artifact/UWdokPpLb9w1SfZxjyrksQ
+>
+> queres seguir con lo que vendes o sumar algo que te vuelvan a comprar todos los meses?
 
 **Guion: 2. Si está testeando: cómo le va**
 
-> Dale. Y cómo te viene yendo con lo que testeás: ya tuviste ventas o todavía nada?
+> dale
+>
+> y como te viene yendo con lo que testeas? ya tuviste ventas o todavia nada
 
 **Guion: 3. Si está testeando: qué lo traba**
 
-> Última. Qué es lo que más te está trabando? Tocá una o contame con tus palabras.
+> okey
+>
+> y que es lo que mas te esta trabando?
 
 **Guion: Entrega: está testeando**
 
-> Antes de ponerle más plata, pasá tu producto por esto. Son las 7 preguntas que me hago antes de testear uno: https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR
+> antes de ponerle mas plata pasa tu producto por esto, son las 7 preguntas que me hago yo antes de testear uno
 >
-> Muchas veces el problema no es el anuncio, es el producto. En cuál te dio que no?
+> https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR
+>
+> muchas veces el problema no es el anuncio, es el producto. en cual te dio que no?
 
 **Guion: 2. Si arranca de cero: si ya probó**
 
-> Dale. Y ya probaste vender algo o esto sería lo primero?
+> entiendo
+>
+> ya probaste vender algo o seria lo primero?
 
 **Guion: 3. Si arranca de cero: qué lo frena**
 
-> Última. Qué es lo que más te frena, no saber qué vender o perder la plata?
+> okey
+>
+> y que es lo que te frena para arrancar?
 
 **Guion: Entrega: arranca de cero**
 
-> Lo de la suscripción viene después. Primero hay que elegir un producto que la gente vuelva a comprar.
+> te entiendo, nos pasa a todos
 >
-> Para eso te sirve esto, son las 7 preguntas que me hago antes de testear uno: https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR
+> lo de la suscripcion viene despues, primero va el producto. son las 7 preguntas que me hago yo antes de testear uno
 >
-> Ya tenés alguno en mente para pasarlo por ahí?
+> https://claude.ai/artifact/QanXpujSPZCth4mKLtByAR
+>
+> ya tenes alguno en mente?
 
 **Guion: Recordatorio a las 3 horas, uno solo**
 
@@ -319,7 +343,8 @@ Por Instagram la persona habla con Manu: todo va en primera persona y nunca se n
 
 **Cómo se conversa**
 
-- Una pregunta por mensaje, corta.
+- Escribí como en la Charla modelo: mensajes de una línea, de a dos o tres.
+- Una sola pregunta por vez.
 - Reacciona a lo que contestó antes de preguntar lo siguiente.
 - Cada mensaje termina en una pregunta o en una propuesta.
 - Si la charla queda a medias, pone #pendiente-setter.
@@ -334,7 +359,9 @@ Nota: Pasados los 20 minutos la respuesta cae fuerte. Entre el primer mensaje y 
 
 **Guion: Si dice que ya tiene ecom**
 
-> Buenísimo. Y ya vendés todos los meses o todavía estás testeando?
+> Buenisimo
+>
+> Y ya vendes todos los meses o todavia estas testeando?
 
 **Guion: Si tiene un negocio pero no aclara dónde vende**
 
@@ -356,6 +383,85 @@ Nota: Pasados los 20 minutos la respuesta cae fuerte. Entre el primer mensaje y 
 >
 > Vos ya tenés una marca vendiendo, estás testeando o arrancás de cero?
 
+#### Charla modelo
+
+Así suena Manu cuando escribe. Lo hace: Setter.
+
+Sale de una charla real de Manu, que pasó de la palabra MRR al sí de la llamada en 14 minutos. Es el tono y el orden para copiar. Los demás guiones son para cuando la charla se va por otro lado.
+
+**Por qué funciona**
+
+- Mensajes de una línea, de a dos o tres seguidos. Cada renglón separado del guion se manda como un mensaje aparte.
+- Primero reacciona con una palabra (Entiendo, Okey, Excelentee) y después pregunta.
+- No manda la lista de funciones ni explica el método.
+- Pregunta qué le llamó la atención: la persona dice sola por qué confía, y recién ahí se propone.
+
+**Qué le sumamos**
+
+- El paso 7: en esa charla no se preguntó para cuándo lo quiere.
+- La plata, antes de proponer. Si va a llamada, el capital con tres rangos. Si arranca de cero, la plata para la prueba.
+- El link del calendario listo para mandarlo apenas dice que sí.
+
+Nota: Se copia el estilo, no la frase exacta: si la persona no habló de miedo, no se le habla de miedo.
+
+**Guion: 1. Saluda y espera**
+
+> [NOMBRE] queridoo
+>
+> Como va
+
+**Guion: 2. Lo ubica**
+
+> Excelentee
+>
+> Ya venis haciendo algo de ecom? o todavia 0
+
+**Guion: 3. Qué lo frena**
+
+> Entiendo
+>
+> Que es lo que te frena?
+
+**Guion: 4. Le da la razón y lo mueve**
+
+> Yy, siempre esta el miedo
+>
+> Pero es lo que te tiene que mover para poder arrancar
+
+**Guion: 5. Le muestra dónde queda si sigue igual**
+
+> Mira, lo que veo yo por lo que me contas es que si seguis frenandote por [LO QUE LO FRENA] vas a seguir siempre en el mismo lugar
+>
+> Obvio que te entiendo, nos pasa a todos
+>
+> Pero es la barrera a romper
+
+**Guion: 6. Que diga por qué Manu**
+
+> Y que fue lo que te llamo la atencion de mi?
+
+**Guion: 7. Para cuándo**
+
+> Perfecto, bien ahi que notes eso
+>
+> Y para cuando te gustaria tenerlo andando?
+
+**Guion: 8. Propone la llamada, si califica**
+
+> Te re banco la actitud
+>
+> Si queres podes tener una llamada con mi mano derecha, se llama [CLOSER], asi le preguntas todo lo que quieras sobre Genesis y como laburamos
+
+**Guion: 8. Propone la app, si arranca de cero**
+
+> Te re banco la actitud
+>
+> Mira, para donde estas hoy yo arrancaria por la app. Tiene 13 agentes de IA que te arman la prueba, asi ves si el producto vende antes de ponerle mas plata
+>
+> Hay un plan de 49 y uno de 78 dolares cada 4 semanas, lo cancelas cuando quieras
+>
+> Por lo que me contaste a vos te sirve el de [49 o 78], te paso el link?
+
 #### Paso 2: descubre, si ya vende
 
 Qué le cuesta y si se recompra. Lo hace: Setter.
@@ -372,7 +478,9 @@ Nota: Si ya contó algo sin que se lo pregunten, esa pregunta se saltea. Anotá 
 
 **Guion: Lo que más le pesa**
 
-> Buenísimo. Y hoy qué es lo que más te está costando con la marca?
+> Buenisimo
+>
+> Y hoy que es lo que mas te esta costando con la marca?
 
 **Guion: Si contesta algo general, como vender más**
 
@@ -464,11 +572,15 @@ Nota: Sigue con la consecuencia, su urgencia y la tarjeta Qué busca y con qué 
 
 **Guion: Cómo le viene yendo**
 
-> Dale. Y cómo te viene yendo con lo que testeás: ya tuviste ventas o todavía nada?
+> Dale
+>
+> Y como te viene yendo con lo que testeas? ya tuviste ventas o todavia nada
 
 **Guion: Qué lo traba**
 
-> Y qué es lo que más te está trabando hoy?
+> Okey
+>
+> Y que es lo que mas te esta trabando?
 
 **Guion: Si contesta algo general**
 
@@ -511,6 +623,14 @@ No se le pregunta si quiere cambiar. Se le muestra lo que le cuesta seguir igual
 >
 > Así el próximo arranca con la misma duda que el anterior. Lo habías visto así?
 
+**Guion: Si arranca de cero**
+
+> Mira, lo que veo yo por lo que me contas es que si seguis frenandote por [LO QUE LO FRENA] vas a seguir siempre en el mismo lugar
+>
+> Obvio que te entiendo, nos pasa a todos
+>
+> Pero es la barrera a romper
+
 **Guion: Si no contó nada de eso**
 
 > Hoy cada día 1 arrancás de cero y volvés a pagar por conseguir gente, cuando ya tenés gente que te compró.
@@ -530,7 +650,9 @@ Nota: Los USD 240 son la regla de Manu, con un CPA de equilibrio de USD 20. La p
 
 **Guion: Si ya probó**
 
-> Dale. Y ya probaste vender algo o esto sería lo primero?
+> Entiendo
+>
+> Y ya probaste vender algo o seria lo primero?
 
 **Guion: Si ya probó y no vendió**
 
@@ -538,13 +660,15 @@ Nota: Los USD 240 son la regla de Manu, con un CPA de equilibrio de USD 20. La p
 
 **Guion: Si es lo primero que hace**
 
-> Qué es lo que más te frena, no saber qué vender o perder la plata?
+> Okey
+>
+> Y que es lo que te frena para arrancar?
 
 **Guion: Plata para la prueba**
 
-> Te la hago derecho: probar un producto son unos 240 dólares de anuncios en 4 días, según el producto. Aparte van el producto, la tienda y la app.
+> Te la hago derecho: probar un producto son unos 240 dolares de anuncios en 4 dias, segun el producto. Aparte van el producto, la tienda y la app
 >
-> Hoy llegás justo, llegás cómodo o todavía no?
+> Hoy llegas justo, llegas comodo o todavia no?
 
 **Guion: Producto, solo si no quedó claro**
 
@@ -572,13 +696,19 @@ El motivo para entrar ahora tiene que salir de su boca. Se le pregunta para cuá
 
 Nota: Si ya contó el motivo sin que se lo pregunten, no se vuelve a preguntar.
 
+**Guion: Qué le llamó la atención de Manu**
+
+> Y que fue lo que te llamo la atencion de mi?
+
 **Guion: Para cuándo lo quiere**
 
-> Esto lo querés resolver ahora o lo estás mirando para más adelante?
+> Y esto lo queres resolver ahora o lo estas mirando para mas adelante?
 
 **Guion: Si dice ahora**
 
-> Buenísimo. Qué pasó que lo querés resolver ahora?
+> Buenisimo
+>
+> Que paso que lo queres resolver ahora?
 
 **Guion: Si contesta algo general**
 
@@ -590,7 +720,7 @@ Nota: Si ya contó el motivo sin que se lo pregunten, no se vuelve a preguntar.
 
 **Guion: Si arranca de cero**
 
-> Y para cuándo te gustaría tenerlo vendiendo?
+> Y para cuando te gustaria tenerlo andando?
 
 **Guion: Si arranca de cero: qué hay atrás**
 
@@ -620,15 +750,17 @@ Nota: En apunta_a va OS, Lite o app: es lo primero que mira el closer. El capita
 
 **Guion: Qué busca, si está testeando**
 
-> Y qué te serviría más: una herramienta para armar los testeos por tu cuenta, o que alguien te acompañe mientras armás la marca?
+> Y que te serviria mas? una herramienta para armar los testeos por tu cuenta, o que alguien te acompañe mientras armas la marca
 
 **Guion: Qué busca, si ya vende**
 
-> Y qué preferís: implementarlo vos con alguien que te guíe, o que lo armemos juntos adentro de tu marca?
+> Y que preferis? implementarlo vos con alguien que te guie, o que lo armemos juntos adentro de tu marca
 
 **Guion: Capital, siempre al final**
 
-> Última y te digo qué haría yo. Contando producto, anuncios y ayuda, hoy estás por debajo de 2.000 dólares, entre 2.000 y 5.000, o arriba de 5.000?
+> Ultima y te digo que haria yo
+>
+> Contando producto, anuncios y ayuda, hoy estas por debajo de 2.000 dolares, entre 2.000 y 5.000, o arriba de 5.000?
 
 #### Nutrición hasta agenda o checkout
 
@@ -808,7 +940,7 @@ Nota: El único caso con suscripción es el de Manu. El de los chicos copiados e
 
 Como un favor, con mejor y peor caso. Lo hace: Setter. Etiquetas: #llamada-propuesta.
 
-Primero el sí, después el día. Siempre dos opciones concretas: nunca se pregunta cuándo puede.
+Primero el sí, después el calendario, en el momento. Si no elige, dos días concretos: nunca se pregunta cuándo puede.
 
 - Se propone cuando ya dijo por qué lo quiere resolver ahora. Si lo mira para más adelante, no se agenda: entra en la nutrición.
 - Las llamadas donde esto se descubre al final no cierran.
@@ -817,19 +949,33 @@ Nota: Si es una marca más grande o desconfía, antes de proponer mandale el vid
 
 **Guion: Propuesta, si ya vende**
 
-> Me dijiste que lo querés resolver ahora porque [SU MOTIVO]. Lo que podemos hacer, si le ves sentido, es una llamada para ver cómo quedaría esto en tu marca. La hacés con [CLOSER], que trabaja conmigo en esto. Son 45 minutos y miran qué más te está frenando.
+> Me dijiste que lo queres resolver ahora porque [SU MOTIVO]
 >
-> En el mejor de los casos lo arman juntos. En el peor, te vas sabiendo qué harías primero. Te parece?
+> Si queres podes tener una llamada con mi mano derecha, se llama [CLOSER], y miran como quedaria esto en tu marca
+>
+> Son 45 minutos. En el peor de los casos te vas sabiendo que harias primero. Te parece?
 
 **Guion: Propuesta, si está testeando**
 
-> Me dijiste que lo querés resolver ahora porque [SU MOTIVO], y que te serviría tener a alguien al lado. Lo que podemos hacer, si le ves sentido, es una llamada para ver qué está fallando en tus testeos. La hacés con [CLOSER], que trabaja conmigo en esto. Son 45 minutos.
+> Te re banco la actitud
 >
-> En el mejor de los casos salís con un plan y con quién armarlo. En el peor, te vas sabiendo qué corregir antes del próximo testeo. Te parece?
+> Me dijiste que lo queres resolver ahora porque [SU MOTIVO]
+>
+> Si queres podes tener una llamada con mi mano derecha, se llama [CLOSER], y miran que esta fallando en tus testeos
+>
+> Son 45 minutos. En el peor de los casos te vas sabiendo que corregir antes del proximo. Te parece?
 
 **Guion: Cuando dice que sí**
 
-> Genial. Te queda mejor el [DÍA] o el [DÍA]?
+> Dale, aca tenes su calendario: [LINK DEL CALENDARIO]
+>
+> Elegi el dia que mejor te quede y avisame, asi le cuento de vos
+
+**Guion: Si no eligió en el día**
+
+> Pudiste ver el calendario?
+>
+> Te queda mejor el [DÍA] o el [DÍA]?
 
 **Guion: Si no eligió día, a las 48 h**
 
@@ -1353,19 +1499,23 @@ Nota: Si no quiere el de 78, se le ofrece el de 49. Al revés no se insiste: el 
 
 **Guion: 1. Si arranca de cero**
 
-> Por lo que me contás, te falta saber si el producto vende antes de ponerle más plata.
+> Te re banco la actitud
 >
-> Para eso está la app: 13 agentes de IA te dejan la prueba armada, con la campaña lista para que la prendas vos. Hay un plan de 49 y uno de 78 dólares cada 4 semanas, y los cancelás cuando quieras.
+> Mira, para donde estas hoy yo arrancaria por la app. Tiene 13 agentes de IA que te arman la prueba, asi ves si el producto vende antes de ponerle mas plata
 >
-> A vos te conviene el de [49 o 78], porque [SUS PALABRAS]. Te mando el link?
+> Hay un plan de 49 y uno de 78 dolares cada 4 semanas, lo cancelas cuando quieras
+>
+> Por lo que me contaste a vos te sirve el de [49 o 78], te paso el link?
 
 **Guion: 1. Si está testeando**
 
-> Por lo que me contás, lo que te falta es saber qué falló antes de probar otro.
+> Mira, lo que te falta hoy es saber que fallo antes de probar otro
 >
-> Para eso está la app: 13 agentes de IA te dejan la prueba armada, y cuando termina te dicen por qué funcionó o por qué no. Hay un plan de 49 y uno de 78 dólares cada 4 semanas, y los cancelás cuando quieras.
+> Para eso esta la app: tiene 13 agentes de IA que te arman la prueba, y cuando termina te dicen por que funciono o por que no
 >
-> A vos te conviene el de [49 o 78], porque [SUS PALABRAS]. Te mando el link?
+> Hay un plan de 49 y uno de 78 dolares cada 4 semanas, lo cancelas cuando quieras
+>
+> Por lo que me contaste a vos te sirve el de [49 o 78], te paso el link?
 
 **Guion: 1. Si ya vende y todavía no junta para la llamada**
 
