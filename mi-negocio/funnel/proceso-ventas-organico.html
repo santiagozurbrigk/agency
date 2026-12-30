@@ -96,7 +96,8 @@ td{padding:13px 14px 13px 0;border-bottom:1px solid var(--line);vertical-align:t
 <aside id="pn" aria-label="Detalle"><div class="hd"><small id="pp"></small><h2 id="pt"></h2><div class="meta" id="pm"></div></div><button id="px" aria-label="Cerrar">×</button><div id="pb" class="d"></div><div id="pf"><button class="btn" id="pv">Anterior</button><button class="btn" id="nx">Siguiente</button></div></aside>
 <script>
 {
-const LINK='https://app.genesisecom.com/lp/vsl3?utm_source=instagram&utm_medium=dm&utm_campaign=setter&utm_content=[PALABRA]&utm_term=[ID DE CONTACTO]';
+const LK=n=>'https://app.genesisecom.com/lp/vsl3?utm_source=instagram&utm_medium=dm&utm_campaign=setter-'+n+'&utm_content=[PALABRA]&utm_term=[ID DE CONTACTO]';
+const L49=LK(49)+'#oferta',L78=LK(78)+'#oferta';
 
 /* Cada etapa: id, título, columna, fila, tarjetas. Cada tarjeta: id, título, bajada, quién, estado, etiquetas, detalle. */
 const F=[
@@ -161,7 +162,7 @@ const F=[
   que:'La app sirve solo para productos físicos y corre en una computadora. Venderle a alguien que no la puede usar termina en reembolso.',
   tx:[['Cierre honesto','Gracias por contarme. Te soy sincero: hoy no te vendería nada, no te serviría.\n\nMirate este video, que es justo para donde estás: [LINK]\n\nCuando eso cambie me escribís por acá y lo vemos.']]}},
  {id:'s-app',t:'La app',s:'Arranca de cero, o vende con menos de USD 2.000',w:'setter',st:'prop',g:['low-ticket'],d:{
-  que:'El camino nuevo. La persona empieza hoy por 49 dólares, prueba su producto y vuelve a la llamada cuando tiene con qué.',
+  que:'El camino nuevo. La persona entra con el plan de 49 o el de 78, prueba su producto y vuelve a la llamada cuando tiene con qué. Cuál le recomendás se decide en la etapa B.',
   li:['También va acá quien califica pero rechaza la llamada dos veces.','Nunca se la ofrezcas primero a alguien que califica para llamada.']}}]},
 
 {id:'agenda',n:'Agenda',t:'5. Puente y agenda',c:4,r:0,nd:[
@@ -217,7 +218,7 @@ const F=[
  {id:'d-lite',t:'Entró a Lite',s:'Cuando valida, vuelve a hablarse de OS',w:'closer',g:['cliente-lite'],d:{que:'El paso natural de Lite es producto validado y después OS.'}},
  {id:'d-no',t:'No cerró, pero sirve',s:'Sigue en la app o entra a la app',w:'closer',st:'prop',g:['no-cerro-seguimiento'],d:{
   que:'Antes quedaba en espera. Ahora tiene dónde seguir: si ya paga la app, el setter la vuelve a acompañar. Si no, se le ofrece.',
-  tx:[['Vuelta después de la llamada','[NOMBRE], me contó [CLOSER] que por ahora no era el momento, todo bien.\n\nPara no quedarte frenado, podés ir probando el producto con el Test Builder. Son 49 dólares cada 4 semanas y lo cancelás cuando quieras. Te paso el link?']],
+  tx:[['Vuelta después de la llamada','[NOMBRE], me contó [CLOSER] que por ahora no era el momento, todo bien.\n\nPara no quedarte frenado, podés seguir con la app. A vos que ya vendés te recomiendo el plan completo, de 78 dólares cada 4 semanas: suma la IA que te responde con lo que Manu aplica en sus marcas, y ves qué anuncios están escalando afuera.\n\nSi querés arrancar más liviano está el de 49. Los dos los cancelás cuando quieras. Te paso el link?']],
   li:['Un seguimiento del closer a las 24 h, uno solo.','Después se vuelve a hablar de la llamada solo si aparece una señal nueva: validó, empezó a vender, juntó el capital.']}},
  {id:'d-fin',t:'No cerró y no sirve',s:'Se archiva con el motivo',w:'closer',g:['no-cerro-definitivo'],d:{que:'Queda el motivo anotado. No se le escribe más.'}}]},
 
@@ -230,15 +231,25 @@ const F=[
   re:'Si cuenta que ya vende y tiene capital, se lo pasa a la etapa 3.'}}]},
 
 {id:'pago',n:'Pago',t:'B. Landing y pago',c:3,r:1,app:1,nd:[
- {id:'p-link',t:'El setter ofrece y manda el link',s:'Con precio y requisitos a la vista',w:'setter',g:['lt-link-enviado'],d:{
-  que:'Es el único precio que el setter da por chat.',
-  tx:[['Ofrecer la app','Por lo que me contás, una llamada hoy no te sirve: estás un paso antes. Lo que te falta es saber si el producto vende, antes de ponerle más plata.\n\nPara eso armamos el Test Builder. Son 13 agentes de IA que te dejan la prueba armada con 3 conceptos, y al cuarto día sabés si vende, si seguís o si no, y por qué.\n\nSale 49 dólares cada 4 semanas y lo cancelás cuando quieras. Aparte necesitás tu cuenta de Claude y lo que pongas en anuncios. Te paso el link?'],
-   ['Mandar el link','Acá lo tenés: '+LINK+'\n\nUn detalle: lo podés pagar del celular, pero la app se instala en una computadora. Te llega un mail para seguir desde ahí. Si algo te traba me escribís por acá.'],
+ {id:'p-elige',t:'Elige qué plan recomendar',s:'49 o 78, según lo que ya contó',w:'setter',st:'prop',d:{
+  que:'Se le cuentan los dos planes y se le recomienda uno. No hace falta preguntar nada nuevo: alcanza con lo que contestó en la etapa 3. Seguí este orden y frená en el primero que se cumpla.',
+  h:'Va el de 49',li:['Llega justo a los USD 240 de la prueba. La plata le rinde más en anuncios.','Arranca de cero y ya eligió el producto. Solo le falta salir a probarlo.'],
+  h2:'Va el de 78',l2:['Ya vende, o ya probó productos y no le funcionó. Necesita ver qué hacen las marcas que venden y tener a quién preguntarle.','Todavía busca qué vender y llega cómodo a la prueba. Con Ad Radar ve qué se está vendiendo afuera.'],
+  re:'Si dudás, el de 49: después puede pasar al de 78. Nunca le mandes los dos planes sin decirle cuál le conviene.'}},
+ {id:'p-link',t:'Ofrece los dos y recomienda uno',s:'Con precio y requisitos a la vista',w:'setter',g:['lt-link-enviado'],d:{
+  que:'Son los únicos precios que el setter da por chat.',
+  tx:[['1. Ofrecer la app','Por lo que me contás, una llamada hoy no te sirve: estás un paso antes. Lo que te falta es saber si el producto vende, antes de ponerle más plata.\n\nPara eso armamos el Test Builder. Son 13 agentes de IA que te dejan la prueba armada con 3 conceptos, y al cuarto día sabés si vende, si seguís o si no, y por qué.\n\nHay un plan de 49 y uno de 78 dólares cada 4 semanas, y los cancelás cuando quieras. Te digo cuál te conviene a vos?'],
+   ['2A. Recomendar el de 49','Para vos, el de 49. Con ese ya armás la prueba completa, y la diferencia te rinde más en anuncios.\n\nTrae las 21 clases, los 13 agentes y los contactos para fabricar y registrar. Aparte necesitás tu cuenta de Claude y lo que pongas en anuncios.\n\nSi más adelante necesitás el completo, te pasás. Te mando el link?'],
+   ['2B. Recomendar el de 78','Para vos, el de 78. Trae todo lo del de 49, que son las 21 clases, los 13 agentes y los contactos, y suma dos cosas que te van a servir.\n\nUna IA que te responde con todo lo que aplico en mis marcas. Y ves qué anuncios están escalando en otros países y cómo vende cada marca, así no arrancás adivinando.\n\nAparte necesitás tu cuenta de Claude y lo que pongas en anuncios. Te mando el link?'],
+   ['3A. Link del de 49','Acá lo tenés: '+L49+'\n\nTe abre en los planes, dejá marcado el primero, el de 49. Lo podés pagar del celular, pero la app se instala en una computadora. Te llega un mail para seguir desde ahí. Si algo te traba me escribís por acá.'],
+   ['3B. Link del de 78','Acá lo tenés: '+L78+'\n\nOjo que te abre con el de 49 marcado: tocá Plan completo antes de pagar. Lo podés pagar del celular, pero la app se instala en una computadora. Te llega un mail para seguir desde ahí. Si algo te traba me escribís por acá.'],
+   ['Si le parece caro el de 78','Arrancá con el de 49 y listo. Tenés las clases y los 13 agentes, que es lo que necesitás para probar. Si después te hace falta lo otro, te pasás.'],
+   ['Si pregunta la diferencia','Los dos te arman la prueba completa. El de 78 suma la IA que te responde dudas y las herramientas para ver qué venden otras marcas y con qué anuncios.'],
    ['Si no compró en 24 h, uno solo','Pudiste verlo? Si te quedó alguna duda tirámela y la vemos.']],
-  re:'El final del link lleva la palabra y el ID de contacto de ManyChat. Así, cuando compra, en el admin se ve que vino del chat y de qué video.'}},
+  re:'Si no quiere el de 78, se le ofrece el de 49. Al revés no se insiste: el que eligió el de 49 se lleva el de 49. El link va directo a los planes y lleva la palabra, el contacto y qué plan le recomendaste.'}},
  {id:'p-land',t:'Landing',s:'Video de Manu y los dos planes',w:'sis',st:'ok',d:{
   que:'Muestra el video, los dos planes y el botón de pago. Guarda de dónde vino la persona y lo pasa a la compra.',
-  li:['/lp/vsl3: la vigente, con el video de Manu cargado. Es la que manda el setter.','/lp/vsl y /lp/vsl2: abren, pero el lugar del video está vacío.','/lp/producto y /lp/digital: ya no existen, mandan al login del campus.'],re:'Los dos videos editados el 29/12 ofrecen solo el plan de 78 y dicen que el precio dura 48 horas. La página ofrece 49 y 78 y no pone límite. Hay que emparejarlos.'}},
+  li:['/lp/vsl3: la vigente, con el video de Manu cargado. Es la que manda el setter. Siempre abre con el plan de 49 marcado.','/lp/vsl y /lp/vsl2: abren, pero el lugar del video está vacío.','/lp/producto y /lp/digital: ya no existen, mandan al login del campus.'],re:'Los dos videos editados el 29/12 ofrecen solo el plan de 78 y dicen que el precio dura 48 horas. La página ofrece los dos y no pone límite. Mientras no se corrija, el setter manda el link directo a los planes.'}},
  {id:'p-pago',t:'Pago en Whop',s:'USD 49 o USD 78 cada 4 semanas',w:'sis',st:'ok',g:['lt-compro'],d:{
   li:['Para arrancar, USD 49: Fast Roadmap (21 clases), Test Builder (13 agentes), contactos del rubro y calculadora de CPA.','Plan completo, USD 78: suma Genesis AI, Ad Radar (15 búsquedas por día) y Funnel Hacking.','Los dos: garantía de $5.000.000 en 45 días, se cancela cuando quiera.'],
   que:'La compra, las renovaciones, los pagos rechazados y las bajas quedan registradas solas en la plataforma. La etiqueta #lt-compro en ManyChat la pone el setter a mano.',
@@ -273,6 +284,12 @@ const F=[
   li:['El test validó un concepto.','Ya vende hoy y tiene capital.','Compró la revisión de su test, cuando exista.'],
   tx:[['Proponer la llamada','Lo que tenés en el dashboard es justo el momento en que conviene escalar con alguien al lado.\n\nTe propongo una llamada con el equipo para mirar tus números y ver el próximo paso. Te queda mejor el [DÍA] o el [DÍA]?']],
   re:'No se le dan precios de OS por chat, no se inventa apuro y no se prometen resultados.'}},
+ {id:'g-pasa',t:'Pasar del 49 al 78',s:'Cuando le falta lo que trae el completo',w:'setter',st:'prop',d:{
+  que:'Se ofrece cuando la persona lo necesita, no el día que compró.',
+  li:['Pregunta seguido dudas del método que contesta Genesis AI.','No le validó y no sabe qué producto o qué anuncio probar ahora.','Quiere ver cómo vende otra marca.'],
+  tx:[['Ofrecer el cambio','Por lo que me venís preguntando te conviene el plan completo. Suma la IA que te responde en el momento con lo que Manu aplica en sus marcas, y ves qué anuncios están escalando afuera para elegir el próximo.\n\nSon 78 en lugar de 49. Querés que te pase cómo hacerlo?'],
+   ['Hacer el cambio sin pagar doble','Entrá acá y elegí Plan completo, con el mismo mail: '+L78+'\n\nApenas te confirme, entrá a tu cuenta de Whop y cancelá el de 49, así no te cobran los dos. Avisame cuando esté y lo reviso.']],
+  re:'Si compra el de 78 sin cancelar el de 49, paga los dos: USD 127. El setter revisa que haya quedado uno solo. Y si ya hay señal de llamada, va la llamada y no el cambio de plan.'}},
  {id:'g-noval',t:'No validó',s:'Prueba otro concepto y sigue',w:'setter',d:{
   tx:[['Seguir probando','Que no haya vendido también te dice algo: el Analista te marcó en qué parte se corta.\n\nQuerés que veamos cuál de los otros dos conceptos probás ahora?']],
   re:'Si tiene capital y ganas, puede ir igual a la llamada: el closer ve si es Lite.'}},
@@ -302,7 +319,7 @@ const TG=[
 ['La pone el closer después de la llamada','Si el closer no entra a ManyChat, la pone el setter con lo que cargó en Agendas.',[
  ['call-realizada','La llamada se hizo'],['cliente-os','Pagó Genesis OS'],['cliente-lite','Pagó Genesis Lite'],['no-cerro-seguimiento','No cerró, sigue en la app o vuelve más adelante'],['no-cerro-definitivo','No sirve, se archiva']]]
 ];
-const CF=[['entry_channel','ig_reel, ig_historia, ig_bio, youtube o anuncio','ManyChat'],['entry_content_id','Qué reel o video: yt-herbora, reel-oferta','ManyChat'],['entry_keyword','La palabra que escribió','ManyChat'],['vende_hoy','Sí o no','Setter'],['recompra','Vuelve a comprar, o una sola vez','Setter'],['capital','Menos de 2.000, 2.000 a 5.000, 5.000 o más','Setter'],['dolor','Lo que más le pesa, textual','Setter'],['lt_plan','49 o 78','Setter'],['fecha_call','Día y hora','Setter']];
+const CF=[['entry_channel','ig_reel, ig_historia, ig_bio, youtube o anuncio','ManyChat'],['entry_content_id','Qué reel o video: yt-herbora, reel-oferta','ManyChat'],['entry_keyword','La palabra que escribió','ManyChat'],['vende_hoy','Sí o no','Setter'],['recompra','Vuelve a comprar, o una sola vez','Setter'],['capital','Menos de 2.000, 2.000 a 5.000, 5.000 o más','Setter'],['dolor','Lo que más le pesa, textual','Setter'],['lt_recomendado','49 o 78, el que le recomendaste','ManyChat'],['lt_plan','49 o 78, el que paga hoy','Setter'],['fecha_call','Día y hora','Setter']];
 
 const MC=[
 ['Crear las etiquetas y los campos','Copiá los nombres tal cual están en la sección Etiquetas. Si alguno cambia una letra, los filtros dejan de andar.'],
@@ -310,7 +327,7 @@ const MC=[
 ['Un flujo para historias, uno para la bio y uno por video de YouTube','Mismo cuerpo, cambia el disparador.',['Historia: respuesta a historia con la palabra.','Bio: mensaje que contiene SUSCRIPCIONES.','YouTube: mensaje que contiene YT- y el código del video.']],
 ['Marcar cuando contesta','Después de la primera pregunta, cualquier respuesta pone #respondio-calificacion, apaga la automatización y deja la charla para el setter.'],
 ['Avisar a la plataforma','Solicitud externa por POST, al final del registro.',['Dirección: el endpoint ingest/palabra de Genesis Platform.','Header X-Genesis-Secret con el secreto. Es lo que falta hoy.','Cuerpo: nombre, instagram, keyword, canal y content_url.','Prueba: escribí la palabra desde otra cuenta y fijate que aparezca en Orgánico, Leads.']],
-['Respuesta rápida con el link de la app','Un flujo corto que el setter dispara desde el chat. Manda el link y pone #lt-link-enviado.',['En el link, reemplazá [PALABRA] por el campo entry_keyword y [ID DE CONTACTO] por la variable de ID de contacto de ManyChat.']],
+['Dos respuestas rápidas, una por plan','El setter dispara la del plan que recomendó. Manda el mensaje con el link y pone #lt-link-enviado.',['La del 49 guarda lt_recomendado en 49. La del 78, en 78.','En el link, reemplazá [PALABRA] por el campo entry_keyword y [ID DE CONTACTO] por la variable de ID de contacto de ManyChat.']],
 ['Cuatro filtros guardados para el setter','En este orden, todos los días.',['Contestar ahora: #respondio-calificacion sin salida asignada.','Retomar: #pendiente-setter y #llamada-propuesta.','App sin comprar: #lt-link-enviado con más de 24 horas.','Proponer llamada: #lt-senal-llamada.']],
 ['Mensajes después de 24 horas','Instagram limita los mensajes automáticos a las 24 horas del último mensaje de la persona. Los seguimientos de 48 horas los manda el setter a mano desde el inbox. Confirmá en ManyChat hasta cuántos días te deja.']
 ];
@@ -320,6 +337,7 @@ const SG=[
 ['Activó y no descargó','Alerta del admin, 24 horas','Recordarle que es en la compu y pasarle el link'],
 ['Descargó y no la usó','Alerta del admin, 48 horas','Ofrecer 10 minutos para instalarla juntos'],
 ['Claude o Meta sin conectar','Ficha de la persona, conexiones','Pedir captura y resolver'],
+['Paga los dos planes a la vez','Whop, suscripciones de esa persona','Pedirle que cancele el de 49 en Whop'],
 ['Terminó un paso','Ficha de la persona, paso actual','Felicitar y preguntar qué eligió'],
 ['Campaña lista sin prender en 48 horas','Ficha de la persona, paso actual','Preguntar qué la frena'],
 ['Terminó el test','Ficha de la persona; el veredicto hay que preguntarlo','Validó: llamada. No validó: próximo concepto'],
@@ -339,12 +357,13 @@ const PD=[
  ['Quién acompaña a los compradores','Propongo que sea el mismo setter mientras haya pocos. Con volumen, otra persona.'],
  ['Si el closer entra a ManyChat','Define quién pone las etiquetas de después de la llamada.'],
  ['Si se descuenta lo pagado en la app al entrar a OS','Ayuda a cerrar y cuesta poco.'],
- ['Si el precio de 78 dura 48 horas o no','Los dos videos editados el 29/12 lo dicen, la página no. Tampoco nombran el plan de 49, que es el que ofrece el setter.'],
+ ['Qué hacer con el video de la landing','Los dos videos editados el 29/12 nombran solo el plan de 78 y dicen que el precio dura 48 horas. Si se venden los dos planes y el precio no cambia, hay que cortar esas partes.'],
  ['Las condiciones escritas de la garantía','Los anuncios prometen devolver la plata a los 45 días y no dicen con qué requisitos.'],
  ['Si la app también se ofrece a la gente de la clase que no califica','En la del 15/12 fueron 139 de 207 registros. Sería el mismo camino B, C y D.']]],
 ['Se arma después','Mejora los números, pero no hace falta para arrancar.',[
  ['Revisión del test por USD 197','El primer extra que conviene. Falta definir quién la hace y cuántas por semana.'],
  ['El resto de los extras','Swipe, plan completo con un clic, clase de suscripciones y baúl. Falta confirmar qué permite Whop.'],
+ ['Que el link abra con el plan elegido','Hoy la landing siempre abre con el de 49 marcado. Con un cambio chico, el link del de 78 abriría con ese plan.'],
  ['Que las alertas le lleguen solas al setter','Hoy hay que entrar al admin a mirarlas.']]]
 ];
 const $=(q,e=document)=>e.querySelector(q),$$=(q,e=document)=>[...e.querySelectorAll(q)];
@@ -356,7 +375,7 @@ const WHO={mc:'ManyChat, solo',setter:'Setter',closer:'Closer',sis:'Plataforma',
 const N=F.flatMap(f=>f.nd.map(n=>({...n,f})));
 const meta=(n,tags)=>`<span class="who w-${n.w}">${WHO[n.w]}</span>${n.st?`<span class="st st-${n.st}">${ST[n.st]}</span>`:''}${tags?(n.g||[]).map(tag).join(''):''}`;
 const frame=f=>`<section class="fr${f.app?' app':''}" data-f="${f.id}"><h2>${f.t}</h2>${f.nd.map(n=>`<button class="nd" data-n="${n.id}"><b>${n.t}</b><span class="s">${n.s}</span><span class="meta">${meta(n,1)}</span></button>`).join('')}</section>`;
-const key=`<div class="key"><h2>Dos caminos que terminan en la misma llamada</h2><p>Quien ya vende y tiene capital agenda con el closer. Quien todavía no, entra a la app por USD 49, prueba su producto y vuelve a la llamada cuando tiene resultados.</p><dl><dt>Arriba</dt><dd>El chat de Instagram, etapas 1 a 8.</dd><dt>Abajo</dt><dd>La app, etapas A a D.</dd><dt>Tocá una tarjeta</dt><dd>Se abre el detalle con reglas y guiones.</dd></dl></div>`;
+const key=`<div class="key"><h2>Dos caminos que terminan en la misma llamada</h2><p>Quien ya vende y tiene capital agenda con el closer. Quien todavía no, entra a la app con el plan de USD 49 o el de 78, prueba su producto y vuelve a la llamada cuando tiene resultados.</p><dl><dt>Arriba</dt><dd>El chat de Instagram, etapas 1 a 8.</dd><dt>Abajo</dt><dd>La app, etapas A a D.</dd><dt>Tocá una tarjeta</dt><dd>Se abre el detalle con reglas y guiones.</dd></dl></div>`;
 const msg=([l,t])=>`<div class="msg"><header><span>${esc(l)}</span><button class="cp">Copiar</button></header><div class="tx">${esc(t)}</div></div>`;
 const ul=a=>`<ul>${a.map(x=>`<li>${rt(x)}</li>`).join('')}</ul>`;
 const detail=d=>(d.que?`<p>${rt(d.que)}</p>`:'')+(d.li?(d.h?`<h3>${d.h}</h3>`:'')+ul(d.li):'')+(d.l2?`<h3>${d.h2}</h3>`+ul(d.l2):'')+(d.re?`<div class="rule">${rt(d.re)}</div>`:'')+(d.tx?`<h3>Guiones</h3>`+d.tx.map(msg).join(''):'');
@@ -369,13 +388,14 @@ const V={
 mapa:['Mapa',()=>`<div id="ls" class="show">${key}${F.filter(f=>!f.r).map(frame).join('')}<p class="nx">Desde la etapa 4, quien no va a la llamada sigue acá.</p>${F.filter(f=>f.r).map(frame).join('')}<p class="nx">Con una señal, vuelve a la etapa 6 y tiene su llamada.</p></div>`],
 etiquetas:['Etiquetas',()=>`<div class="vw"><h2>Qué etiqueta va en cada momento</h2><p class="in">Cada persona lleva una de entrada y una de salida. Las demás dicen en qué momento está.</p>${TG.map(([t,p,r])=>sec(t,p,tb(['Etiqueta','Cuándo'],r.map(([k,v])=>[tag(k),rt(v)])))).join('')}${sec('Campos que se completan','No son etiquetas: guardan el dato para el closer y para medir.',tb(['Campo','Qué lleva','Quién'],CF.map(r=>[`<span class="tag">${r[0]}</span>`,r[1],r[2]])))}</div>`],
 guiones:['Guiones',()=>`<div class="vw"><h2>Todos los mensajes, en orden</h2><p class="in">Escritos como habla Manu. Lo que está entre corchetes se reemplaza. Hasta que compra, salen desde la cuenta de Manu.</p>${F.map(f=>{const x=f.nd.filter(n=>n.d.tx);return x.length?sec(f.t,'',`<div class="gd">${x.flatMap(n=>n.d.tx).map(msg).join('')}</div>`):''}).join('')}</div>`],
-manychat:['ManyChat',()=>`<div class="vw"><h2>Qué armar en ManyChat</h2><p class="in">En este orden. Cada paso deja listo el siguiente.</p><div class="sec">${steps(MC)}</div>${sec('Link de la app para el setter','Con esto cada compra queda atada al chat y al video de donde vino.',`<div class="path">${esc(LINK)}</div>`)}</div>`],
+manychat:['ManyChat',()=>`<div class="vw"><h2>Qué armar en ManyChat</h2><p class="in">En este orden. Cada paso deja listo el siguiente.</p><div class="sec">${steps(MC)}</div>${sec('Links de la app para el setter','Con esto cada compra queda atada al chat y al video de donde vino.',`<p>Cuando recomienda el de 49</p><div class="path">${esc(L49)}</div><p style="margin-top:16px">Cuando recomienda el de 78</p><div class="path">${esc(L78)}</div>`)}</div>`],
 compradores:['Compradores',()=>`<div class="vw"><h2>La rutina diaria con quien compró</h2><p class="in">ManyChat no sabe qué pasa adentro de la app. El admin sí: cada mañana se mira ahí y se escribe.</p><div class="sec">${tb(['Qué pasó','Dónde se ve hoy','Qué hace el setter'],SG)}</div>${sec('Cuándo proponer la llamada','Con una alcanza. Se marca #lt-senal-llamada y se propone el mismo día.',ul(['El test validó un concepto.','Ya vende hoy y tiene capital.','Compró la revisión de su test, cuando exista.']))}</div>`],
 numeros:['Números',()=>`<div class="vw"><h2>La app paga el anuncio, la llamada deja la ganancia</h2><p class="in">Cuentas del documento del 21/12. Suponen que 6 de cada 10 eligen el plan de 49 y 4 el de 78. Todavía no son resultados.</p>
 <div class="big"><div class="a"><strong>USD 60,60</strong><span>deja hoy cada comprador el primer día, solo con los planes</span></div><div><strong>USD 114,64</strong><span>dejaría si se arman los extras y se venden como se espera</span></div><div><strong>USD 5.000</strong><span>entran con una venta de Genesis OS</span></div></div>
 ${sec('Qué queda cada 100 compradores','Según cuánto cueste conseguir cada uno con anuncios, en dólares. No descuenta la comisión de Whop, reembolsos ni comisiones del equipo.',tb(['Costo por comprador','Hoy, solo planes','Con los extras','Hoy, más una venta de OS'],[60,100,150].map(c=>['USD '+c,m(6060-c*100),m(11464-c*100),m(6060-c*100+5000)]),'n'))}
+${sec('Qué cambia según el plan que elijan','Lo que entra cada 100 compradores en el primer cobro, en dólares.',tb(['De cada 100','Entra','Deja cada uno'],[[60,40],[50,50],[40,60]].map(([a,b])=>[a+' en el de 49 y '+b+' en el de 78',(a*49+b*78).toLocaleString('es-AR'),((a*49+b*78)/100).toLocaleString('es-AR',{minimumFractionDigits:2})]),'n')+'<p style="margin-top:14px">Cada 10 personas que eligen el de 78 en lugar del de 49 son USD 290 más, y se repiten en cada cobro mientras sigan.</p>')}
 ${sec('Por qué el chat importa tanto','',`<p>Una venta de la app que sale del chat no paga anuncio: los USD 49 o 78 entran enteros. Con anuncios, hoy el primer día empata recién si cada comprador cuesta USD 60 o menos.</p>`)}
-${sec('Qué mirar cada semana','',tb(['Número','Cómo sale','Para qué sirve'],[['Respuestas','Contestaron la primera pregunta, sobre palabras recibidas','Si es bajo, el recurso o la pregunta no enganchan'],['Reparto de salidas','Cuántos van a llamada, a la app y a recurso gratis','Muestra qué gente trae cada palabra'],['Compra desde el chat','Compraron, sobre links de la app enviados','Si es bajo, revisar el mensaje o a quién se lo mandamos'],['Primera victoria en 48 h','Compradores con producto validado, sobre compradores','Meta: 8 de cada 10'],['Compradores que llegan a llamada','Llamadas de gente de la app, sobre compradores','Dice si la app alimenta a OS'],['Asistencia','Vinieron, sobre agendadas','Si baja dos semanas seguidas, revisar la previa'],['Llamadas cada 100 palabras','Llamadas hechas por 100 dividido palabras','El número principal para comparar reels y videos']]))}</div>`],
+${sec('Qué mirar cada semana','',tb(['Número','Cómo sale','Para qué sirve'],[['Respuestas','Contestaron la primera pregunta, sobre palabras recibidas','Si es bajo, el recurso o la pregunta no enganchan'],['Reparto de salidas','Cuántos van a llamada, a la app y a recurso gratis','Muestra qué gente trae cada palabra'],['Compra desde el chat','Compraron, sobre links de la app enviados','Si es bajo, revisar el mensaje o a quién se lo mandamos'],['Reparto entre planes','Eligieron el de 78, sobre compradores del chat','Si recomendás el de 78 y pagan el de 49, revisar el mensaje o si se olvidan de cambiar el plan'],['Primera victoria en 48 h','Compradores con producto validado, sobre compradores','Meta: 8 de cada 10'],['Compradores que llegan a llamada','Llamadas de gente de la app, sobre compradores','Dice si la app alimenta a OS'],['Asistencia','Vinieron, sobre agendadas','Si baja dos semanas seguidas, revisar la previa'],['Llamadas cada 100 palabras','Llamadas hechas por 100 dividido palabras','El número principal para comparar reels y videos']]))}</div>`],
 pendientes:['Pendientes',()=>`<div class="vw"><h2>Qué falta para que funcione entero</h2><p class="in">Revisado contra la plataforma el 30/12.</p>${PD.map(([t,p,r])=>sec(t,p,steps(r))).join('')}</div>`]
 };
 const nv=$('#nv'),mn=$('#mn'),vp=$('#vp'),wd=$('#world'),bar=$('#bar'),pn=$('#pn');
